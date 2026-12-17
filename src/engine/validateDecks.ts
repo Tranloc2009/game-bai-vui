@@ -36,9 +36,13 @@ export const EXPECTED_DECK_QUOTAS: Record<
     levels: { 1: 80, 2: 70, 3: 50 },
     allowedTypes: ['rule', 'action'],
   },
+  truth_party_vn: { total: 575, levels: { 1: 200, 2: 215, 3: 160 }, allowedTypes: ['truth'] },
+  dare_party_vn: { total: 575, levels: { 1: 200, 2: 215, 3: 160 }, allowedTypes: ['dare'] },
+  pair_party_vn: { total: 575, levels: { 1: 200, 2: 215, 3: 160 }, allowedTypes: ['truth', 'dare'] },
+  chaos_party_vn: { total: 575, levels: { 1: 200, 2: 215, 3: 160 }, allowedTypes: ['dare', 'truth', 'vote', 'speed', 'rule', 'action'] },
 };
 
-export const EXPECTED_TOTAL_CARDS = 2700;
+export const EXPECTED_TOTAL_CARDS = 5000;
 
 const CardSchema = z.object({
   id: z.string().min(3).max(40).regex(/^[a-z0-9_]+$/),

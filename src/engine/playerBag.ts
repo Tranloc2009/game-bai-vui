@@ -4,6 +4,7 @@ import {
   FALLBACK_SINGLE_PLAYER_B,
   type Card,
   type CurrentDraw,
+  type PairingMode,
   type Player,
   type RngFn,
 } from '../types/game';
@@ -53,6 +54,37 @@ export interface PlayerAssignmentResult {
   nextSecondaryAppearances: Record<string, number>;
 }
 
+/** Only explicitly romantic packs require romantic-pair consent. */
+export function isRomanticPairCard(card: Card): boolean {
+  return card.requiresPlayers === 2 && ['pair_party_vn', 'couple_vn'].includes(card.deckId);
+}
+
+export function getCompatiblePartners(
+  player: Player,
+  players: readonly Player[],
+  mode: PairingMode,
+): Player[] {
+  if (mode === 'off' || player.pairingConsent !== true) return [];
+  return players.filter((candidate) => {
+    if (candidate.id === player.id || candidate.pairingConsent !== true) return false;
+    if (mode === 'any') return true;
+    return (
+      (player.gender === 'male' && candidate.gender === 'female') ||
+      (player.gender === 'female' && candidate.gender === 'male')
+    );
+  });
+}
+
+export function hasCompatiblePair(players: readonly Player[], mode: PairingMode): boolean {
+  return players.some((p) => getCompatiblePartners(p, players, mode).length > 0);
+}
+
+interface AssignmentOptions {
+  forcePrimary?: boolean;
+  pairingMode?: PairingMode;
+  preferredSecondaryId?: string;
+}
+
 /**
  * Assigns {A} and {B} fairly using the Shuffle Bag for primary player A,
  * and least-appeared selection (randomized among ties) for secondary player B.
@@ -65,12 +97,13 @@ export function assignPlayersForCard(
   lastPrimaryPlayerId: string | null,
   secondaryAppearances: Readonly<Record<string, number>>,
   rng: RngFn = Math.random,
+  options: AssignmentOptions = {},
 ): PlayerAssignmentResult {
   const playerMap = new Map(players.map((p) => [p.id, p]));
   const nextSecondary: Record<string, number> = { ...secondaryAppearances };
 
   // Card does not need players -> preserve bag & lastPrimary untouched
-  if (card.requiresPlayers === 0) {
+  if (card.requiresPlayers === 0 && !options.forcePrimary) {
     return {
       draw: {
         cardId: card.id,
@@ -113,15 +146,33 @@ export function assignPlayersForCard(
     workingBag = createPlayerBag(players, lastPrimaryPlayerId, rng);
   }
 
-  const playerAId = workingBag[0]!;
-  const remainingBag = workingBag.slice(1);
+  const romantic = isRomanticPairCard(card) && options.pairingMode !== undefined;
+  const mode = options.pairingMode ?? 'off';
+  // Find a compatible consenting A without removing non-pairing players from the bag.
+  // If everyone remaining in the bag is ineligible, draw an eligible player separately.
+  const eligibleIndex = romantic
+    ? workingBag.findIndex((id) => getCompatiblePartners(playerMap.get(id)!, players, mode).length > 0)
+    : 0;
+  const eligiblePrimary = romantic
+    ? players.filter((p) => getCompatiblePartners(p, players, mode).length > 0)
+    : [];
+  const outsideBag = eligiblePrimary.length > 1
+    ? eligiblePrimary.filter((p) => p.id !== lastPrimaryPlayerId)
+    : eligiblePrimary;
+  const outsidePrimary = outsideBag.length > 0 ? outsideBag[Math.floor(rng() * outsideBag.length)] : undefined;
+  const playerAId = eligibleIndex >= 0
+    ? workingBag[eligibleIndex]!
+    : outsidePrimary?.id ?? workingBag[0]!;
+  const remainingBag = workingBag.filter((id) => id !== playerAId);
   const playerA = playerMap.get(playerAId)!;
 
   let playerBId: string | undefined;
   let playerBName: string = FALLBACK_SINGLE_PLAYER_B;
 
   if (card.requiresPlayers === 2) {
-    const candidates = players.filter((p) => p.id !== playerAId);
+    const candidates = romantic
+      ? getCompatiblePartners(playerA, players, mode)
+      : players.filter((p) => p.id !== playerAId);
     if (candidates.length > 0) {
       // Pick from least-appeared B candidates (randomized among ties) without mutating A's bag
       let minCount = Infinity;
@@ -132,7 +183,8 @@ export function assignPlayersForCard(
         }
       }
       const leastUsed = candidates.filter((c) => (nextSecondary[c.id] ?? 0) === minCount);
-      const chosenB = leastUsed[Math.floor(rng() * leastUsed.length)]!;
+      const chosenB = candidates.find((p) => p.id === options.preferredSecondaryId) ??
+        leastUsed[Math.floor(rng() * leastUsed.length)]!;
       playerBId = chosenB.id;
       playerBName = chosenB.name;
       nextSecondary[chosenB.id] = (nextSecondary[chosenB.id] ?? 0) + 1;

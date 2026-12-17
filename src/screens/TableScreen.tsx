@@ -15,6 +15,7 @@ import {
   Volume2,
   VolumeX,
   Zap,
+  Shuffle,
 } from 'lucide-react';
 import {
   HARMLESS_FUN_PENALTIES,
@@ -30,6 +31,7 @@ import { ActiveRulesBar } from '../components/ActiveRulesBar';
 import { CardView } from '../components/CardView';
 import { ConfirmDialog } from '../components/ConfirmDialog';
 import { CountdownOverlay } from '../components/CountdownOverlay';
+import { TurnPicker } from '../components/TurnPicker';
 
 export interface TableScreenProps {
   session: GameSession;
@@ -50,6 +52,10 @@ export interface TableScreenProps {
     penaltyChoice?: string;
   }) => boolean;
   onUndoLast: () => boolean;
+  onChooseCard: (expectedCardId: string, expectedIndex: number, type: 'truth' | 'dare') => boolean;
+  availableChoiceTypes: readonly ('truth' | 'dare')[];
+  onRedrawCard: (expectedCardId: string, expectedIndex: number) => boolean;
+  canRedraw: boolean;
   onToggleBookmark: (cardId: string) => void;
   onToggleSound: () => void;
   onToggleVibration: () => void;
@@ -69,6 +75,10 @@ export function TableScreen({
   onExpireTimer,
   onAdvanceCard,
   onUndoLast,
+  onChooseCard,
+  availableChoiceTypes,
+  onRedrawCard,
+  canRedraw,
   onToggleBookmark,
   onToggleSound,
   onToggleVibration,
@@ -83,6 +93,7 @@ export function TableScreen({
 
   const currentCard = session.deckQueue[session.currentIndex];
   const currentDraw = session.currentDraw;
+  const isChoicePending = Boolean(session.choicePending);
 
   const deckMap = useMemo(() => new Map(allDecks.map((d) => [d.id, d])), [allDecks]);
   const currentDeck = currentCard ? deckMap.get(currentCard.deckId) : undefined;
@@ -174,7 +185,7 @@ export function TableScreen({
   useEffect(() => {
     const handleKeyDown = (e: KeyboardEvent) => {
       if (e.repeat) return;
-      if (exitDialogOpen || penaltyDialogOpen) return;
+      if (exitDialogOpen || penaltyDialogOpen || isChoicePending) return;
       const tag = (e.target as HTMLElement | null)?.tagName;
       if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'BUTTON' || tag === 'A') {
         return;
@@ -201,6 +212,7 @@ export function TableScreen({
     currentCard,
     exitDialogOpen,
     penaltyDialogOpen,
+    isChoicePending,
     session.timerState.phase,
     handleStartTimerClick,
     tryAdvance,
@@ -223,9 +235,9 @@ export function TableScreen({
         : 'Bật giữ sáng màn hình';
 
   return (
-    <div className="table-stage-height relative flex flex-col overflow-hidden">
+    <div className="party-table table-stage-height relative flex flex-col overflow-hidden">
       {/* Compact Top Bar */}
-      <header className="mx-auto flex w-full max-w-xl shrink-0 items-center justify-between gap-2 px-4 pt-3 pb-2 safe-top">
+      <header className="party-table-header mx-auto flex w-full max-w-xl shrink-0 items-center justify-between gap-2 px-4 pt-3 pb-2 safe-top">
         <button
           type="button"
           onClick={() => setExitDialogOpen(true)}
@@ -342,8 +354,12 @@ export function TableScreen({
       )}
 
       {/* Center 3D Card Stage */}
-      <main className="flex min-h-0 flex-1 flex-col justify-center">
-        <CardView
+      <main className="party-table-main flex min-h-0 flex-1 flex-col justify-center">
+        {isChoicePending ? <TurnPicker key={`${session.id}-${session.currentIndex}`} players={session.players} playerAId={currentDraw.playerAId} playerAName={currentDraw.playerAName} availableChoices={availableChoiceTypes} onChoose={(type) => {
+          sound.unlockAudio();
+          if (onChooseCard(currentCard.id, session.currentIndex, type)) { sound.playCardFlip(); sound.vibrateShort(); }
+        }}/>
+        : <CardView
           card={currentCard}
           draw={currentDraw}
           deck={currentDeck}
@@ -361,13 +377,13 @@ export function TableScreen({
           onVoteSelectPlayer={(playerId) => tryAdvance('voted', { votedPlayerId: playerId })}
           onVoteTieOrSkipScore={() => tryAdvance('voted', { voteTie: true })}
           disableSwipe={exitDialogOpen || penaltyDialogOpen || isVoteOverlayOpen}
-        />
+        />}
       </main>
 
       {/* Bottom One-Handed Controls */}
       <footer className="mx-auto w-full max-w-xl shrink-0 space-y-2.5 px-4 pt-2 pb-3 safe-bottom">
         {/* Primary Type-Specific Action Row */}
-        <div className="flex gap-2.5">
+        {!isChoicePending && <div className="flex gap-2.5">
           {currentCard.type === 'dare' && (
             <>
               <button
@@ -448,15 +464,18 @@ export function TableScreen({
             ))}
 
           {currentCard.type === 'truth' && (
+            <>
+              <button type="button" onClick={() => setPenaltyDialogOpen(true)} data-testid="truth-penalty-btn" className="party-penalty-button"><Smile size={19}/> Phạt vui</button>
             <button
               type="button"
               onClick={() => tryAdvance('done')}
               data-testid="truth-next-btn"
-              className="inline-flex min-h-[54px] w-full items-center justify-center gap-2 rounded-2xl bg-white px-5 py-3 text-base font-extrabold text-zinc-950 shadow-lg transition hover:bg-slate-200 active:scale-[0.98]"
+              className="inline-flex min-h-[54px] flex-[1.3] items-center justify-center gap-2 rounded-2xl bg-white px-5 py-3 text-base font-extrabold text-zinc-950 shadow-lg transition hover:bg-slate-200 active:scale-[0.98]"
             >
-              Lá tiếp theo
+              Đã trả lời
               <ArrowRight className="h-5 w-5" aria-hidden="true" />
             </button>
+            </>
           )}
 
           {currentCard.type === 'rule' && (
@@ -482,7 +501,7 @@ export function TableScreen({
               <ArrowRight className="h-5 w-5" aria-hidden="true" />
             </button>
           )}
-        </div>
+        </div>}
 
         {/* Utility Row: Always visible Undo + Skip */}
         <div className="flex items-center justify-between gap-3">
@@ -497,6 +516,13 @@ export function TableScreen({
             Quay lại 1 bước
           </button>
 
+          {session.config.truthOrDareMode && !isChoicePending && (currentCard.type === 'truth' || currentCard.type === 'dare') && (
+            <button type="button" disabled={!canRedraw} data-testid="redraw-power-btn" onClick={() => {
+              if (onRedrawCard(currentCard.id, session.currentIndex)) { sound.playCardFlip(); sound.vibrateShort(); }
+            }} className="party-power-button">
+              <Shuffle size={16}/> Đổi lá
+            </button>
+          )}
           <button
             type="button"
             onClick={() => tryAdvance('skip')}

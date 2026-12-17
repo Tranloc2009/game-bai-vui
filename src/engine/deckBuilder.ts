@@ -136,6 +136,34 @@ function sampleWithoutReplacementBalanced(
   return fisherYatesShuffle([...pickedBase, ...pickedWildcards], rng);
 }
 
+/** Preserve both Truth and Dare choice paths in capped V3 queues, without
+ * replacing surprise cards (vote/speed/rule/action) or exceeding the cap. */
+function balanceTruthDareChoices(queue: Card[], basePool: readonly Card[], rng: RngFn): Card[] {
+  const out = queue.slice();
+  const chosenIds = new Set(out.map((card) => card.id));
+  for (const type of ['truth', 'dare'] as const) {
+    const candidates = basePool.filter((card) => card.type === type && !chosenIds.has(card.id));
+    const count = out.filter((card) => card.type === type).length;
+    const opposite = type === 'truth' ? 'dare' : 'truth';
+    const oppositeCount = out.filter((card) => card.type === opposite).length;
+    const target = Math.min(Math.max(1, Math.floor((count + oppositeCount) * 0.3)), count + candidates.length);
+    const swaps = Math.min(target - count, Math.max(0, oppositeCount - 1));
+    if (swaps <= 0) continue;
+    const available = fisherYatesShuffle(candidates, rng);
+    for (let i = 0; i < swaps; i++) {
+      // A same-heat replacement keeps the original level distribution when possible.
+      const replacement = available[i]!;
+      let index = out.findIndex((c) => c.type === opposite && c.level === replacement.level);
+      if (index < 0) index = out.findIndex((c) => c.type === opposite);
+      if (index < 0) break;
+      chosenIds.delete(out[index]!.id);
+      chosenIds.add(replacement.id);
+      out[index] = replacement;
+    }
+  }
+  return out;
+}
+
 /**
  * Pure deterministic (given rng) deck builder used identically by Lobby estimation and Session start.
  */
@@ -239,6 +267,7 @@ export function buildDeck(
       config.heatLevels,
       rng,
     );
+    if (config.truthOrDareMode) combined = balanceTruthDareChoices(combined, baseCards, rng);
   } else {
     combined = fisherYatesShuffle([...baseCards, ...chosenFullWildcards], rng);
   }

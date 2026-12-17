@@ -9,14 +9,33 @@ import {
   type GameSession,
   type HistoryEntry,
   type Player,
+  type PlayerProfile,
   type RngFn,
   type SessionEventNotice,
   type TimerState,
+  type TruthDareChoice,
   type UndoCheckpoint,
 } from '../types/game';
 import { advanceActiveRules } from './activeRules';
 import { buildDeck } from './deckBuilder';
-import { assignPlayersForCard, createPlayerBag } from './playerBag';
+import {
+  assignPlayersForCard,
+  createPlayerBag,
+  getCompatiblePartners,
+  hasCompatiblePair,
+  isRomanticPairCard,
+} from './playerBag';
+
+function isChoiceCard(card: Card): boolean {
+  return card.type === 'truth' || card.type === 'dare';
+}
+
+export function assignmentOptions(config: GameConfig, card: Card) {
+  return {
+    forcePrimary: config.truthOrDareMode === true && isChoiceCard(card),
+    pairingMode: config.pairingMode ?? (config.truthOrDareMode ? 'off' : undefined),
+  } as const;
+}
 
 export const VOTE_COUNTDOWN_MS = 3200; // 3 (1000ms) -> 2 (1000ms) -> 1 (1000ms) -> reveal burst (200ms)
 export const DEFAULT_SPEED_TIMER_SEC = 5;
@@ -77,6 +96,7 @@ export function createGameSession(params: {
   config: GameConfig;
   allDecks: readonly Deck[];
   playerNames: readonly string[];
+  playerProfiles?: readonly PlayerProfile[];
   customCards?: readonly Card[];
   now?: number;
   rng?: RngFn;
@@ -85,12 +105,10 @@ export function createGameSession(params: {
   const rng = params.rng ?? Math.random;
   const customCards = (params.customCards ?? []).map((c) => ({ ...c }));
 
-  const built = buildDeck(params.config, params.allDecks, customCards, rng);
-  if (built.queue.length === 0) {
-    throw new Error('Cannot create an empty game session with 0 eligible cards.');
-  }
-
-  const players: Player[] = params.playerNames.map((name) => ({
+  const players: Player[] = params.playerNames.map((name, index) => {
+    const profiles = params.playerProfiles;
+    const profile = profiles?.[index]?.name === name ? profiles[index] : profiles?.find((p) => p.name === name);
+    return {
     id: generateSafeId('pl', rng),
     name,
     completedCount: 0,
@@ -98,11 +116,24 @@ export function createGameSession(params: {
     skipCount: 0,
     votedCount: 0,
     turnsCount: 0,
-  }));
+    ...(profile?.gender !== undefined ? { gender: profile.gender } : {}),
+    ...(profile?.pairingConsent !== undefined ? { pairingConsent: profile.pairingConsent } : {}),
+  }; });
+
+  const pairingMode = params.config.pairingMode ?? (params.config.truthOrDareMode ? 'off' : undefined);
+  const canUseRomanticPairs = pairingMode === undefined || hasCompatiblePair(players, pairingMode);
+  const eligibleDecks = canUseRomanticPairs
+    ? params.allDecks
+    : params.allDecks.map((deck) => ({ ...deck, cards: deck.cards.filter((card) => !isRomanticPairCard(card)) }));
+  const built = buildDeck(params.config, eligibleDecks, customCards, rng);
+  if (built.queue.length === 0) {
+    throw new Error('Cannot create an empty game session with 0 eligible cards.');
+  }
 
   const initialBag = createPlayerBag(players, null, rng);
   const firstCard = built.queue[0]!;
-  const assigned = assignPlayersForCard(firstCard, players, initialBag, null, {}, rng);
+  const assigned = assignPlayersForCard(firstCard, players, initialBag, null, {}, rng,
+    assignmentOptions(params.config, firstCard));
 
   // Increment turnsCount ONLY for primary player A when assigned on initial draw?
   // Wait: turnsCount should reflect turns actually played/assigned. Let's count turnsCount
@@ -138,10 +169,24 @@ export function createGameSession(params: {
     history: [],
     undoCheckpoint: null,
     turnDirection: 'clockwise',
+    ...(params.config.truthOrDareMode ? { choicePending: isChoiceCard(firstCard), redrawUsed: false } : {}),
   };
 }
 
 export type SessionAction =
+  | {
+      type: 'CHOOSE_CARD';
+      expectedCardId: string;
+      expectedIndex: number;
+      choice: TruthDareChoice;
+      now: number;
+    }
+  | {
+      type: 'REDRAW_CARD';
+      expectedCardId: string;
+      expectedIndex: number;
+      now: number;
+    }
   | {
       type: 'START_TIMER';
       expectedCardId: string;
@@ -201,6 +246,52 @@ function makeNotice(
   };
 }
 
+function cardCompatibleWithCurrentPlayer(session: GameSession, candidate: Card): boolean {
+  const mode = assignmentOptions(session.config, candidate).pairingMode;
+  if (!isRomanticPairCard(candidate) || mode === undefined) return true;
+  const player = session.players.find((p) => p.id === session.currentDraw?.playerAId);
+  return player ? getCompatiblePartners(player, session.players, mode).length > 0 : false;
+}
+
+function findChoiceIndex(session: GameSession, choice: TruthDareChoice, includeCurrent: boolean): number {
+  return session.deckQueue.findIndex((card, index) =>
+    index >= session.currentIndex + (includeCurrent ? 0 : 1) &&
+    card.type === choice && cardCompatibleWithCurrentPlayer(session, card),
+  );
+}
+
+export function getAvailableChoiceTypes(session: GameSession | null): TruthDareChoice[] {
+  if (!session || session.status !== 'playing' || session.choicePending !== true) return [];
+  return (['truth', 'dare'] as const).filter((type) => findChoiceIndex(session, type, true) >= 0);
+}
+
+export function canRedrawCurrentCard(session: GameSession | null): boolean {
+  if (!session || session.status !== 'playing' || !session.config.truthOrDareMode ||
+      session.choicePending || session.redrawUsed || session.timerState.phase === 'running') return false;
+  const currentCard = session.deckQueue[session.currentIndex];
+  return Boolean(currentCard && (currentCard.type === 'truth' || currentCard.type === 'dare') &&
+    findChoiceIndex(session, currentCard.type, false) >= 0);
+}
+
+/** Re-render the replacement with the same A and, when possible, same B. The first
+ * assignment was provisional until the turn was committed, so return its B credit. */
+function reassignCurrentCard(session: GameSession, replacement: Card, rng: RngFn) {
+  const oldDraw = session.currentDraw;
+  const bag = session.playerBag.filter((id) => id !== oldDraw?.playerAId);
+  if (oldDraw?.playerAId) bag.unshift(oldDraw.playerAId);
+  const secondary = { ...session.secondaryAppearances };
+  if (oldDraw?.playerBId) {
+    const count = secondary[oldDraw.playerBId] ?? 0;
+    if (count <= 1) delete secondary[oldDraw.playerBId];
+    else secondary[oldDraw.playerBId] = count - 1;
+  }
+  return assignPlayersForCard(replacement, session.players, bag, session.lastPrimaryPlayerId,
+    secondary, rng, {
+      ...assignmentOptions(session.config, replacement),
+      preferredSecondaryId: oldDraw?.playerBId,
+    });
+}
+
 /**
  * Pure session state machine reducer.
  * Every transition enforces strict cardId/index/phase guards so double-taps, swipe+click races,
@@ -212,6 +303,56 @@ export function reduceGameSession(
   rng: RngFn = Math.random,
 ): SessionTransitionOutput {
   switch (action.type) {
+    case 'CHOOSE_CARD':
+    case 'REDRAW_CARD': {
+      const current = session.deckQueue[session.currentIndex];
+      if (session.status !== 'playing' || !session.config.truthOrDareMode || !current ||
+          current.id !== action.expectedCardId || session.currentIndex !== action.expectedIndex ||
+          !session.currentDraw || session.timerState.phase === 'running' || !isChoiceCard(current)) {
+        return { session, notices: [], didChange: false };
+      }
+      const isRedraw = action.type === 'REDRAW_CARD';
+      if (isRedraw ? !canRedrawCurrentCard(session) : session.choicePending !== true) {
+        return { session, notices: [], didChange: false };
+      }
+      const choice = action.type === 'CHOOSE_CARD' ? action.choice : current.type as TruthDareChoice;
+      const idx = findChoiceIndex(session, choice, !isRedraw);
+      if (idx < 0) return { session, notices: [], didChange: false };
+
+      // For the already-provisional card, reveal without consuming another player.
+      if (idx === session.currentIndex) {
+        return { session: { ...session, choicePending: false, updatedAt: action.now }, notices: [], didChange: true };
+      }
+
+      const deckQueue = session.deckQueue.slice();
+      const replacement = deckQueue[idx]!;
+      if (isRedraw) {
+        // A revealed & rejected card is removed, not put back into the unseen pool.
+        deckQueue.splice(idx, 1);
+        deckQueue[session.currentIndex] = replacement;
+      } else {
+        // Choice visibility: the un-revealed original can return to the unused pool.
+        deckQueue[idx] = current;
+        deckQueue[session.currentIndex] = replacement;
+      }
+      const assigned = reassignCurrentCard(session, replacement, rng);
+      return {
+        session: {
+          ...session,
+          updatedAt: action.now,
+          deckQueue,
+          currentDraw: assigned.draw,
+          playerBag: assigned.nextBag,
+          lastPrimaryPlayerId: assigned.nextLastPrimaryPlayerId,
+          secondaryAppearances: assigned.nextSecondaryAppearances,
+          timerState: createInitialTimerState(replacement),
+          choicePending: false,
+          redrawUsed: isRedraw || session.redrawUsed === true,
+        },
+        notices: [],
+        didChange: true,
+      };
+    }
     case 'UPDATE_CONFIG_PREFS': {
       const nextSound = action.soundEnabled ?? session.config.soundEnabled;
       const nextVib = action.vibrationEnabled ?? session.config.vibrationEnabled;
@@ -374,6 +515,10 @@ export function reduceGameSession(
         return { session, notices: [], didChange: false };
       }
 
+      if (session.choicePending === true && action.outcome !== 'skip') {
+        return { session, notices: [], didChange: false };
+      }
+
       // Guard: Speed / Vote must finish countdown if running, UNLESS explicitly skipping
       if (
         (session.timerState.kind === 'speed' || session.timerState.kind === 'vote') &&
@@ -418,6 +563,10 @@ export function reduceGameSession(
         status: session.status,
         finishedAt: session.finishedAt,
         turnDirection: session.turnDirection,
+        ...(session.config.truthOrDareMode ? {
+          choicePending: session.choicePending ?? false,
+          redrawUsed: session.redrawUsed ?? false,
+        } : {}),
       };
 
       // Update player stats cleanly
@@ -545,6 +694,7 @@ export function reduceGameSession(
             timerState: { cardId: '', kind: 'none', phase: 'readyForOutcome' },
             undoCheckpoint,
             turnDirection: nextDirection,
+            ...(session.config.truthOrDareMode ? { choicePending: false, redrawUsed: false } : {}),
           },
           notices,
           didChange: true,
@@ -560,6 +710,7 @@ export function reduceGameSession(
         session.lastPrimaryPlayerId,
         session.secondaryAppearances,
         rng,
+        assignmentOptions(session.config, nextCard),
       );
 
       return {
@@ -577,6 +728,7 @@ export function reduceGameSession(
           timerState: createInitialTimerState(nextCard),
           undoCheckpoint,
           turnDirection: nextDirection,
+          ...(session.config.truthOrDareMode ? { choicePending: isChoiceCard(nextCard), redrawUsed: false } : {}),
         },
         notices,
         didChange: true,
@@ -605,6 +757,10 @@ export function reduceGameSession(
 
       const cp = session.undoCheckpoint;
       // Preserve independent bookmarks untouched!
+      // Also keep any later queue edit. Choice swaps only affect unseen suffixes,
+      // and a revealed card deliberately discarded with a redraw must never be
+      // resurrected by undoing a previous committed turn. Since the suffix starts
+      // after cp.currentIndex, the checkpoint card and index remain unchanged.
       return {
         session: {
           ...session,
@@ -621,6 +777,7 @@ export function reduceGameSession(
           history: cloneHistory(cp.history),
           timerState: { ...cp.timerState },
           turnDirection: cp.turnDirection,
+          ...(session.config.truthOrDareMode ? { choicePending: cp.choicePending ?? false, redrawUsed: cp.redrawUsed ?? false } : {}),
           // Strictly 1-step undo: lock until next advance
           undoCheckpoint: null,
         },

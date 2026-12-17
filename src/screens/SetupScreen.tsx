@@ -5,6 +5,7 @@ import {
   ChevronDown,
   ChevronUp,
   History,
+  HeartHandshake,
   Play,
   Plus,
   Shuffle,
@@ -26,11 +27,19 @@ import { generateSafeId } from '../engine/sessionReducer';
 import { validateCustomPrompt, validatePlayerName } from '../engine/textFormatter';
 import { ConfirmDialog } from '../components/ConfirmDialog';
 
+export interface PlayerDraftProfile {
+  gender?: 'male' | 'female' | 'other' | 'unspecified';
+  pairingConsent?: boolean;
+}
+
 export interface SetupScreenProps {
   allDecks: readonly Deck[];
   config: GameConfig;
   playerNamesDraft: readonly string[];
   customCardsDraft: readonly Card[];
+  playerProfiles?: Readonly<Record<string, PlayerDraftProfile>>;
+  onChangePlayerProfile?: (name: string, profile: PlayerDraftProfile) => void;
+  onChangePairingMode?: (mode: 'off' | 'any' | 'opposite') => void;
   recentPlayers: readonly string[];
   hasExistingActiveSession: boolean;
   onChangePlayerNames: (names: string[]) => void;
@@ -45,6 +54,9 @@ export function SetupScreen({
   config,
   playerNamesDraft,
   customCardsDraft,
+  playerProfiles = {},
+  onChangePlayerProfile = () => {},
+  onChangePairingMode = () => {},
   recentPlayers,
   hasExistingActiveSession,
   onChangePlayerNames,
@@ -141,12 +153,15 @@ export function SetupScreen({
     }
   };
 
+  const pairingMode = config.pairingMode ?? 'off';
+  const optedIn = playerNamesDraft.filter((name) => playerProfiles[name]?.pairingConsent);
+  const pairingReady = pairingMode === 'any' ? optedIn.length >= 2 : optedIn.some((name) => playerProfiles[name]?.gender === 'male') && optedIn.some((name) => playerProfiles[name]?.gender === 'female');
   const canStartFull = metricsWithCustom.finalCardCount > 0;
   const canStartSkip = metricsSkip.finalCardCount > 0;
 
   return (
     <div className="app-shell-height flex flex-col">
-      <main className="mx-auto w-full max-w-2xl flex-1 space-y-6 px-4 pt-4 pb-44 safe-top">
+      <main className="party-setup-main mx-auto w-full max-w-2xl flex-1 space-y-6 px-4 pt-4 pb-44 safe-top">
         {/* Header */}
         <header className="flex items-center justify-between gap-3">
           <button
@@ -156,7 +171,7 @@ export function SetupScreen({
             className="inline-flex min-h-[44px] items-center gap-2 rounded-2xl border border-white/12 bg-white/5 px-3.5 py-2 text-sm font-semibold text-slate-100 transition hover:bg-white/10"
           >
             <ArrowLeft className="h-4 w-4" aria-hidden="true" />
-            Chọn lại bộ
+            Cài đặt
           </button>
 
           <span className="rounded-full border border-white/12 bg-white/6 px-3 py-1 text-xs font-bold text-slate-200">
@@ -166,7 +181,7 @@ export function SetupScreen({
 
         <div className="space-y-1">
           <h1 className="text-2xl font-extrabold tracking-tight text-white">
-            Ai đang ngồi quanh bàn?
+            Ai tham gia?
           </h1>
           <p className="text-sm text-slate-300">
             Nhập tên (biệt danh vui cũng được) để thẻ tự gọi tên công bằng, hoặc bỏ qua để chơi ngay.
@@ -260,6 +275,35 @@ export function SetupScreen({
             <p className="text-xs text-slate-400">
               Chưa nhập tên nào — ván vẫn chơi bình thường với cách gọi “Người tới lượt”.
             </p>
+          )}
+        </section>
+
+        {/* Optional consensual pair selection */}
+        <section className="party-pair-section" aria-labelledby="pairing-title">
+          <div className="party-pair-heading">
+            <span className="party-pair-icon"><HeartHandshake size={23}/></span>
+            <div><h2 id="pairing-title">Thử thách tình cảm</h2><p>Ghép cặp khi cả hai muốn tham gia.</p></div>
+          </div>
+          <div className="party-pair-mode">
+            {([{mode:'off',label:'Tắt'},{mode:'opposite',label:'Nam – nữ'},{mode:'any',label:'Bất kỳ'}] as const).map((item) => (
+              <button key={item.mode} type="button" aria-pressed={pairingMode === item.mode} data-testid={`pair-mode-${item.mode}`} className={pairingMode === item.mode ? 'is-active' : ''} onClick={() => onChangePairingMode(item.mode)}>{item.label}</button>
+            ))}
+          </div>
+          {pairingMode !== 'off' && (
+            <div className="party-pair-profiles">
+              <p className="party-pair-hint">Chỉ đánh dấu đồng ý sau khi từng người xác nhận trực tiếp. Danh sách không được chia sẻ ra ngoài thiết bị.</p>
+              {playerNamesDraft.map((name, index) => {
+                const profile = playerProfiles[name] ?? {};
+                return <div key={name} className="party-pair-profile">
+                  <strong>{name}</strong>
+                  <select aria-label={`Giới tính tự chọn của ${name}`} value={profile.gender ?? 'unspecified'} onChange={(e) => onChangePlayerProfile(name, {...profile, gender: e.target.value as PlayerDraftProfile['gender']})} data-testid={`player-gender-${index}`}>
+                    <option value="unspecified">Không chọn</option><option value="male">Nam</option><option value="female">Nữ</option><option value="other">Khác</option>
+                  </select>
+                  <label><input type="checkbox" checked={profile.pairingConsent ?? false} onChange={(e) => onChangePlayerProfile(name,{...profile,pairingConsent:e.target.checked})} data-testid={`player-consent-${index}`}/> Đồng ý</label>
+                </div>;
+              })}
+              <p role="status" className="party-pair-hint">{pairingReady ? 'Đã có cặp phù hợp. Có thể bỏ qua bất kỳ thử thách nào.' : 'Chưa có đủ người đồng ý phù hợp. Ván vẫn chơi bình thường, không ép ghép cặp.'}</p>
+            </div>
           )}
         </section>
 

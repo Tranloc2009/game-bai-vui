@@ -14,20 +14,23 @@ import {
 import { ConfirmDialog } from './components/ConfirmDialog';
 import { PwaUpdateBanner } from './components/PwaUpdateBanner';
 import { LobbyScreen } from './screens/LobbyScreen';
-import { SetupScreen } from './screens/SetupScreen';
+import { EVENT_DECK_IDS } from './components/deckMeta';
+import { SetupScreen, type PlayerDraftProfile } from './screens/SetupScreen';
 import { TableScreen } from './screens/TableScreen';
 import { RecapScreen } from './screens/RecapScreen';
 
 type AppScreen = 'lobby' | 'setup' | 'playing' | 'recap';
 
 const DEFAULT_CONFIG: GameConfig = {
-  selectedDeckIds: ['drinking_vn'],
+  selectedDeckIds: THEMATIC_DECKS.map((deck) => deck.id),
+  truthOrDareMode: true,
+  pairingMode: 'off',
   heatLevels: [1, 2],
-  includeWildcards: false,
+  includeWildcards: true,
   progressiveDeepTalk: false,
   soundEnabled: true,
   vibrationEnabled: true,
-  gameLength: 'all',
+  gameLength: 60,
 };
 
 function loadInitialConfig(): { config: GameConfig; wakeLockPref: boolean } {
@@ -35,9 +38,8 @@ function loadInitialConfig(): { config: GameConfig; wakeLockPref: boolean } {
   if (!prefs) {
     return { config: DEFAULT_CONFIG, wakeLockPref: true };
   }
-  const validDeckIds = (prefs.lastConfig?.selectedDeckIds ?? DEFAULT_CONFIG.selectedDeckIds).filter(
-    (id) => THEMATIC_DECKS.some((d) => d.id === id),
-  );
+  const surprises = prefs.lastConfig?.truthOrDareMode ? prefs.lastConfig.includeWildcards : true;
+  const validDeckIds = THEMATIC_DECKS.map((deck) => deck.id).filter((id) => surprises || !EVENT_DECK_IDS.includes(id));
   const validHeats =
     prefs.lastConfig?.heatLevels && prefs.lastConfig.heatLevels.length > 0
       ? prefs.lastConfig.heatLevels
@@ -45,13 +47,15 @@ function loadInitialConfig(): { config: GameConfig; wakeLockPref: boolean } {
 
   return {
     config: {
-      selectedDeckIds: validDeckIds.length > 0 ? validDeckIds : ['drinking_vn'],
+      selectedDeckIds: validDeckIds,
+      truthOrDareMode: true,
+      pairingMode: 'off',
       heatLevels: validHeats,
-      includeWildcards: prefs.lastConfig?.includeWildcards ?? false,
-      progressiveDeepTalk: prefs.lastConfig?.progressiveDeepTalk ?? false,
+      includeWildcards: surprises,
+      progressiveDeepTalk: false,
       soundEnabled: prefs.soundEnabled,
       vibrationEnabled: prefs.vibrationEnabled,
-      gameLength: prefs.lastConfig?.gameLength ?? 'all',
+      gameLength: prefs.lastConfig?.gameLength ?? 60,
     },
     wakeLockPref: prefs.wakeLockPreferred,
   };
@@ -62,6 +66,7 @@ export function App() {
   const [screen, setScreen] = useState<AppScreen>('lobby');
   const [config, setConfig] = useState<GameConfig>(initial.config);
   const [playerNamesDraft, setPlayerNamesDraft] = useState<string[]>([]);
+  const [playerProfiles, setPlayerProfiles] = useState<Record<string, PlayerDraftProfile>>({});
   const [customCardsDraft, setCustomCardsDraft] = useState<Card[]>([]);
   const [recentPlayers, setRecentPlayers] = useState<string[]>(() => loadRecentPlayers());
   const [recapTarget, setRecapTarget] = useState<GameSession | null>(null);
@@ -92,6 +97,8 @@ export function App() {
           includeWildcards: nextCfg.includeWildcards,
           progressiveDeepTalk: nextCfg.progressiveDeepTalk,
           gameLength: nextCfg.gameLength,
+          truthOrDareMode: nextCfg.truthOrDareMode,
+          pairingMode: nextCfg.pairingMode,
         },
       });
     },
@@ -121,7 +128,7 @@ export function App() {
   const handleStartSkipNames = useCallback(() => {
     sound.unlockAudio();
     game.startNewSession({
-      config,
+      config: { ...config, pairingMode: 'off' },
       allDecks: ALL_DECKS,
       playerNames: [],
       customCards: [],
@@ -140,11 +147,12 @@ export function App() {
       config,
       allDecks: ALL_DECKS,
       playerNames: playerNamesDraft,
+      playerProfiles: playerNamesDraft.map((name) => ({ name, ...playerProfiles[name] })),
       customCards: customCardsDraft,
     });
     sound.playCardFlip();
     setScreen('playing');
-  }, [config, customCardsDraft, game, playerNamesDraft, sound]);
+  }, [config, customCardsDraft, game, playerNamesDraft, playerProfiles, sound]);
 
   const handleResumeSession = useCallback(() => {
     if (!game.hasResumableSession) return;
@@ -163,6 +171,7 @@ export function App() {
       config: reuseConfig,
       allDecks: ALL_DECKS,
       playerNames: reusePlayers,
+      playerProfiles: source?.players.map(({ name, gender, pairingConsent }) => ({ name, gender, pairingConsent })),
       customCards: reuseCustom,
     });
     setRecapTarget(null);
@@ -214,7 +223,13 @@ export function App() {
             customCardsDraft={customCardsDraft}
             recentPlayers={recentPlayers}
             hasExistingActiveSession={game.hasResumableSession}
-            onChangePlayerNames={setPlayerNamesDraft}
+            playerProfiles={playerProfiles}
+            onChangePlayerProfile={(name, profile) => setPlayerProfiles((prev) => ({...prev, [name]: profile}))}
+            onChangePairingMode={(pairingMode) => handleChangeConfig({...config, pairingMode})}
+            onChangePlayerNames={(names) => {
+              setPlayerNamesDraft(names);
+              setPlayerProfiles((prev) => Object.fromEntries(Object.entries(prev).filter(([name]) => names.includes(name))));
+            }}
             onChangeCustomCards={setCustomCardsDraft}
             onBackToLobby={() => setScreen('lobby')}
             onStartSkipNames={handleStartSkipNames}
@@ -234,6 +249,10 @@ export function App() {
             onStartTimer={game.startTimer}
             onExpireTimer={game.expireTimer}
             onAdvanceCard={game.advanceCard}
+            onChooseCard={game.chooseCard}
+            availableChoiceTypes={game.availableChoiceTypes}
+            onRedrawCard={game.redrawCard}
+            canRedraw={game.canRedraw}
             onUndoLast={game.undoLast}
             onToggleBookmark={game.toggleBookmark}
             onToggleSound={handleToggleSound}

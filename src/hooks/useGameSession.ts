@@ -5,9 +5,11 @@ import {
   type Deck,
   type GameConfig,
   type GameSession,
+  type PlayerProfile,
   type SessionEventNotice,
+  type TruthDareChoice,
 } from '../types/game';
-import { createGameSession, reduceGameSession } from '../engine/sessionReducer';
+import { createGameSession, reduceGameSession, getAvailableChoiceTypes, canRedrawCurrentCard } from '../engine/sessionReducer';
 import {
   ACTIVE_SESSION_KEY,
   clearActiveSession,
@@ -31,6 +33,7 @@ export interface UseGameSessionResult {
     config: GameConfig;
     allDecks: readonly Deck[];
     playerNames: readonly string[];
+    playerProfiles?: readonly PlayerProfile[];
     customCards?: readonly Card[];
   }) => GameSession;
   discardActiveSession: () => void;
@@ -38,6 +41,11 @@ export interface UseGameSessionResult {
   dismissMultiTabConflict: () => void;
   startTimer: (expectedCardId: string) => boolean;
   expireTimer: (expectedCardId: string) => boolean;
+  /** Current unseen choice types, and one optional same-type redraw. */
+  availableChoiceTypes: TruthDareChoice[];
+  canRedraw: boolean;
+  chooseCard: (expectedCardId: string, expectedIndex: number, type: TruthDareChoice) => boolean;
+  redrawCard: (expectedCardId: string, expectedIndex: number) => boolean;
   advanceCard: (params: {
     expectedCardId: string;
     expectedIndex: number;
@@ -128,12 +136,14 @@ export function useGameSession(): UseGameSessionResult {
       config: GameConfig;
       allDecks: readonly Deck[];
       playerNames: readonly string[];
+      playerProfiles?: readonly PlayerProfile[];
       customCards?: readonly Card[];
     }): GameSession => {
       const created = createGameSession({
         config: params.config,
         allDecks: params.allDecks,
         playerNames: params.playerNames,
+        playerProfiles: params.playerProfiles,
         customCards: params.customCards,
         now: Date.now(),
       });
@@ -202,6 +212,18 @@ export function useGameSession(): UseGameSessionResult {
   const expireTimer = useCallback(
     (expectedCardId: string) =>
       applyTransition({ type: 'EXPIRE_TIMER', expectedCardId, now: Date.now() }, true),
+    [applyTransition],
+  );
+
+  const chooseCard = useCallback(
+    (expectedCardId: string, expectedIndex: number, choice: TruthDareChoice) =>
+      applyTransition({ type: 'CHOOSE_CARD', expectedCardId, expectedIndex, choice, now: Date.now() }, true),
+    [applyTransition],
+  );
+
+  const redrawCard = useCallback(
+    (expectedCardId: string, expectedIndex: number) =>
+      applyTransition({ type: 'REDRAW_CARD', expectedCardId, expectedIndex, now: Date.now() }, true),
     [applyTransition],
   );
 
@@ -285,6 +307,10 @@ export function useGameSession(): UseGameSessionResult {
     dismissMultiTabConflict,
     startTimer,
     expireTimer,
+    chooseCard,
+    redrawCard,
+    availableChoiceTypes: getAvailableChoiceTypes(session),
+    canRedraw: canRedrawCurrentCard(session),
     advanceCard,
     undoLast,
     toggleBookmark,

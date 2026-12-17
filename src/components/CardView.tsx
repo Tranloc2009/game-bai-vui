@@ -76,7 +76,7 @@ export function CardView({
   const skipBadgeOpacity = useTransform(dragX, [-130, -55, 0, 55, 130], [1, 0.35, 0, 0.35, 1]);
   const [isDragging, setIsDragging] = useState(false);
 
-  const themeColor = deck?.themeColor ?? '#E11D48';
+  const themeColor = card.type === 'truth' ? '#61dccf' : card.type === 'dare' ? '#fb8379' : deck?.themeColor ?? '#eac86a';
   const deckName = card.isCustom ? 'Câu nội bộ' : (deck?.name ?? 'Bốc Bài');
   const deckIcon = card.isCustom ? 'Sparkles' : (deck?.icon ?? 'Sparkles');
   const levelMeta = HEAT_LEVEL_META[card.level];
@@ -159,7 +159,7 @@ export function CardView({
               duration: prefersReduced ? 0.12 : 0.24,
               ease: [0.22, 1, 0.36, 1],
             }}
-            className={`preserve-3d card-stock-surface relative flex max-h-[min(62dvh,520px)] min-h-[min(46dvh,340px)] w-full flex-col overflow-hidden rounded-[28px] border-2 ${
+            className={`preserve-3d card-stock-surface party-live-card relative flex max-h-[min(62dvh,520px)] min-h-[min(46dvh,340px)] w-full flex-col overflow-hidden rounded-[28px] border-2 ${
               isDragging ? 'cursor-grabbing' : canSwipe ? 'cursor-grab' : ''
             }`}
           >
@@ -195,7 +195,7 @@ export function CardView({
                   }}
                 >
                   <DeckIcon name={deckIcon} className="h-3.5 w-3.5" style={{ color: themeColor }} />
-                  <span className="truncate">{deckName}</span>
+                  <span className="truncate">{card.type === 'truth' ? 'TRUTH · Sự thật' : card.type === 'dare' ? 'DARE · Thử thách' : `Bất ngờ · ${deckName}`}</span>
                 </span>
 
                 <span

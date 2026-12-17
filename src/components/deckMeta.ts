@@ -29,3 +29,5 @@ export const CARD_TYPE_META: Record<CardType, { label: string }> = {
   rule: { label: 'Luật ngầm' },
   action: { label: 'Hành động nhanh' },
 };
+
+export const EVENT_DECK_IDS = ['vote_vn', 'speed_vn', 'chaos_party_vn'];

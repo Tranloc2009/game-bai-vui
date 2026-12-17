@@ -1,7 +1,7 @@
 {
   "name": "boc-bai-party",
   "private": true,
-  "version": "1.0.0",
+  "version": "3.0.0",
   "description": "Bốc Bài — Web/PWA bốc bài chơi nhóm Table Mode, offline-first trên 1 thiết bị giữa bàn",
   "type": "module",
   "scripts": {
@@ -13,8 +13,8 @@
     "test": "vitest run",
     "test:watch": "vitest",
     "validate:decks": "tsx scripts/validate-decks.ts",
-    "audit:decks": "tsx scripts/audit-corpus.ts",
-    "test:e2e": "tsx scripts/e2e-verify.ts"
+    "audit:decks": "tsx scripts/audit-v3.ts",
+    "test:e2e": "tsx scripts/e2e-v3.ts"
   },
   "dependencies": {
     "@fontsource/be-vietnam-pro": "^5.3.1",

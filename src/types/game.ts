@@ -15,6 +15,17 @@ export type CardType =
 
 export type HeatLevel = 1 | 2 | 3;
 
+export type TruthDareChoice = 'truth' | 'dare';
+export type PlayerGender = 'male' | 'female' | 'other' | 'unspecified';
+export type PairingMode = 'off' | 'any' | 'opposite';
+
+/** Optional, local-only preference supplied by each participating player. */
+export interface PlayerProfile {
+  name: string;
+  gender?: PlayerGender;
+  pairingConsent?: boolean;
+}
+
 export type GameLengthOption = 'all' | 30 | 60 | 100;
 
 export interface Card {
@@ -51,7 +62,7 @@ export interface Deck {
   cards: Card[];
 }
 
-export interface Player {
+export interface Player extends PlayerProfile {
   id: string;
   name: string;
   completedCount: number;
@@ -75,6 +86,8 @@ export interface GameConfig {
   soundEnabled: boolean;
   vibrationEnabled: boolean;
   gameLength?: GameLengthOption;
+  truthOrDareMode?: boolean;
+  pairingMode?: PairingMode;
 }
 
 export type CardPhase = 'ready' | 'running' | 'resolved' | 'readyForOutcome';
@@ -142,6 +155,8 @@ export interface UndoCheckpoint {
   status: 'playing' | 'finished';
   finishedAt: number | null;
   turnDirection: TurnDirection;
+  choicePending?: boolean;
+  redrawUsed?: boolean;
 }
 
 export const SESSION_SCHEMA_VERSION = 2 as const;
@@ -169,6 +184,10 @@ export interface GameSession {
   history: HistoryEntry[];
   undoCheckpoint: UndoCheckpoint | null;
   turnDirection: TurnDirection;
+  /** While true, reveal only the player name, never the assigned card text. */
+  choicePending?: boolean;
+  /** Each revealed truth/dare turn permits at most one redraw. */
+  redrawUsed?: boolean;
 }
 
 export interface SessionEventNotice {

@@ -8,7 +8,7 @@ import {
   type TimerState,
 } from '../types/game';
 import { assignPlayersForCard } from '../engine/playerBag';
-import { createInitialTimerState } from '../engine/sessionReducer';
+import { assignmentOptions, createInitialTimerState } from '../engine/sessionReducer';
 
 export const ACTIVE_SESSION_KEY = 'card_party_active_session';
 export const RECENT_PLAYERS_KEY = 'card_party_recent_players_v1';
@@ -76,6 +76,8 @@ function isValidPlayerShape(v: unknown): v is Player {
     typeof v.skipCount === 'number' &&
     typeof v.votedCount === 'number' &&
     typeof v.turnsCount === 'number'
+    && (v.gender === undefined || ['male', 'female', 'other', 'unspecified'].includes(v.gender as string))
+    && (v.pairingConsent === undefined || typeof v.pairingConsent === 'boolean')
   );
 }
 
@@ -89,6 +91,8 @@ function isValidConfigShape(v: unknown): v is GameConfig {
     typeof v.progressiveDeepTalk === 'boolean' &&
     typeof v.soundEnabled === 'boolean' &&
     typeof v.vibrationEnabled === 'boolean'
+    && (v.truthOrDareMode === undefined || typeof v.truthOrDareMode === 'boolean')
+    && (v.pairingMode === undefined || ['off', 'any', 'opposite'].includes(v.pairingMode as string))
   );
 }
 
@@ -301,6 +305,7 @@ export function deserializeGameSession(rawJson: string): StorageLoadResult<GameS
         lastPrimaryPlayerId,
         secondaryAppearances,
         detRng,
+        assignmentOptions(parsed.config as GameConfig, currentCard),
       );
       currentDraw = assigned.draw;
       playerBag = assigned.nextBag;
@@ -352,6 +357,10 @@ export function deserializeGameSession(rawJson: string): StorageLoadResult<GameS
     undoCheckpoint,
     turnDirection:
       parsed.turnDirection === 'counterclockwise' ? 'counterclockwise' : 'clockwise',
+    ...((parsed.config as GameConfig).truthOrDareMode ? {
+      choicePending: parsed.choicePending === true && (currentCard?.type === 'truth' || currentCard?.type === 'dare'),
+      redrawUsed: parsed.redrawUsed === true,
+    } : {}),
   };
 
   return { data: session, corrupted: false, migrated: isLegacyV1 };
