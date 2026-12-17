@@ -1,0 +1,1452 @@
+[
+  {
+    "deckId": "deeptalk_vn",
+    "type": "truth",
+    "level": 3,
+    "subtopic": "tuoi_tho_ky_uc",
+    "text": "Ký ức thời thơ ấu nào tưởng chừng rất nhỏ, nhưng càng lớn {A} càng nhận ra nó đã âm thầm định hình tính cách của mình hôm nay?",
+    "requiresPlayers": 1,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "deeptalk_vn",
+    "type": "truth",
+    "level": 3,
+    "subtopic": "tuoi_tho_ky_uc",
+    "text": "Có khoảnh khắc nào hồi nhỏ khiến {A} lần đầu nhận ra người lớn cũng biết yếu lòng và đang tự học cách làm người lớn không?",
+    "requiresPlayers": 1,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "deeptalk_vn",
+    "type": "truth",
+    "level": 3,
+    "subtopic": "tuoi_tho_ky_uc",
+    "text": "Nếu gặp lại phiên bản năm mười tuổi của chính mình ở một buổi chiều tan học, {A} muốn ôm đứa trẻ ấy và dặn điều gì trước tiên?",
+    "requiresPlayers": 1,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "deeptalk_vn",
+    "type": "truth",
+    "level": 3,
+    "subtopic": "tuoi_tho_ky_uc",
+    "text": "Trong căn nhà thời bé của {A}, âm thanh hay mùi hương nào mỗi khi bất chợt bắt gặp lại lập tức kéo cả một trời ký ức ùa về?",
+    "requiresPlayers": 1,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "deeptalk_vn",
+    "type": "truth",
+    "level": 3,
+    "subtopic": "tuoi_tho_ky_uc",
+    "text": "Hồi nhỏ {A} từng cố tỏ ra ngoan ngoãn hoặc mạnh mẽ vì điều gì, và thói quen ấy hiện giờ có còn theo mình nữa không?",
+    "requiresPlayers": 1,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "deeptalk_vn",
+    "type": "truth",
+    "level": 3,
+    "subtopic": "tuoi_tho_ky_uc",
+    "text": "Một câu nói vô tình của thầy cô, ông bà hoặc cha mẹ năm xưa đã theo {A} suốt nhiều năm như chiếc la bàn — đó là câu gì?",
+    "requiresPlayers": 1,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "deeptalk_vn",
+    "type": "truth",
+    "level": 3,
+    "subtopic": "tuoi_tho_ky_uc",
+    "text": "Điều hồn nhiên nào của tuổi thơ mà {A} từng đánh rơi khi mải miết lớn lên, nhưng dạo gần đây lại rất muốn tìm lại?",
+    "requiresPlayers": 1,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "deeptalk_vn",
+    "type": "truth",
+    "level": 3,
+    "subtopic": "tuoi_tho_ky_uc",
+    "text": "Nhớ lại hình ảnh rõ nhất về bản thân thuở nhỏ, {A} tin đứa trẻ năm ấy sẽ tự hào điều gì nhất khi nhìn thấy mình hôm nay?",
+    "requiresPlayers": 1,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "deeptalk_vn",
+    "type": "truth",
+    "level": 3,
+    "subtopic": "tuoi_tho_ky_uc",
+    "text": "Mời {A} kể một nếp sinh hoạt gia đình theo mình từ thuở bé, rồi hỏi xem tuổi thơ của {B} có nét đồng điệu hay hoàn toàn trái ngược?",
+    "requiresPlayers": 2,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "deeptalk_vn",
+    "type": "truth",
+    "level": 3,
+    "subtopic": "tuoi_tho_ky_uc",
+    "text": "Giữa {A} và {B}, thử lần lượt kể về một mùa hè tuổi thơ đáng nhớ rồi đoán xem người kia hồi nhỏ là đứa trẻ trầm tính hay hiếu động.",
+    "requiresPlayers": 2,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "deeptalk_vn",
+    "type": "truth",
+    "level": 3,
+    "subtopic": "tuoi_tho_ky_uc",
+    "text": "Cả bàn cùng hồi tưởng: khoảnh khắc nào trong thời đi học khiến mỗi người lần đầu cảm nhận rõ vị của sự trưởng thành?",
+    "requiresPlayers": 0,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "deeptalk_vn",
+    "type": "truth",
+    "level": 3,
+    "subtopic": "tuoi_tho_ky_uc",
+    "text": "Lần lượt theo vòng, mỗi người kể về một đồ vật thuở nhỏ không còn giữ được nữa nhưng vẫn chiếm một ngăn trang trọng trong trí nhớ.",
+    "requiresPlayers": 0,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "deeptalk_vn",
+    "type": "truth",
+    "level": 3,
+    "subtopic": "gia_tri_song",
+    "text": "Nguyên tắc sống nào quan trọng đến mức {A} thà chịu thiệt trước mắt chứ nhất quyết không đánh đổi để lấy sự thuận lợi?",
+    "requiresPlayers": 1,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "deeptalk_vn",
+    "type": "truth",
+    "level": 3,
+    "subtopic": "gia_tri_song",
+    "text": "Khái niệm \"sống tử tế\" đối với {A} ở hiện tại khác gì so với suy nghĩ ngây thơ hồi mới chập chững bước ra đời?",
+    "requiresPlayers": 1,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "deeptalk_vn",
+    "type": "truth",
+    "level": 3,
+    "subtopic": "gia_tri_song",
+    "text": "Giữa được nhiều người nể phục và được vài người thật sự hiểu mình, {A} nghiêng về phía nào và trải nghiệm nào dẫn đến lựa chọn đó?",
+    "requiresPlayers": 1,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "deeptalk_vn",
+    "type": "truth",
+    "level": 3,
+    "subtopic": "gia_tri_song",
+    "text": "{A} từng tin vào một thước đo thành công rất quen thuộc của xã hội, nhưng rồi tự mình gạch bỏ nó — thước đo ấy là gì?",
+    "requiresPlayers": 1,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "deeptalk_vn",
+    "type": "truth",
+    "level": 3,
+    "subtopic": "gia_tri_song",
+    "text": "Trong một thế giới chuộng tốc độ và kết quả ngay lập tức, giá trị chậm rãi nào mà {A} vẫn kiên trì giữ lại cho riêng mình?",
+    "requiresPlayers": 1,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "deeptalk_vn",
+    "type": "truth",
+    "level": 3,
+    "subtopic": "gia_tri_song",
+    "text": "Khi không có ai chứng kiến hay chấm điểm, điều nhỏ bé nào {A} vẫn làm đúng vì muốn giữ lòng mình ngay thẳng?",
+    "requiresPlayers": 1,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "deeptalk_vn",
+    "type": "truth",
+    "level": 3,
+    "subtopic": "gia_tri_song",
+    "text": "{A} cảm thấy mình đang sống đúng với bản chất nhất trong những hoàn cảnh thế nào, và điều gì dễ kéo mình lệch khỏi nhịp đó?",
+    "requiresPlayers": 1,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "deeptalk_vn",
+    "type": "truth",
+    "level": 3,
+    "subtopic": "gia_tri_song",
+    "text": "Nếu phải chọn ba giá trị cốt lõi làm nền móng cho mười năm tới, {A} sẽ đặt chữ nào lên vị trí đầu tiên và vì sao?",
+    "requiresPlayers": 1,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "deeptalk_vn",
+    "type": "truth",
+    "level": 3,
+    "subtopic": "gia_tri_song",
+    "text": "Mời {A} nêu một phẩm chất ở người khác khiến mình nể trọng nhất, rồi chia sẻ xem mình từng thấy nét ấy ánh lên ở {B} lúc nào.",
+    "requiresPlayers": 2,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "deeptalk_vn",
+    "type": "truth",
+    "level": 3,
+    "subtopic": "gia_tri_song",
+    "text": "Thử dừng một nhịp suy ngẫm chung: theo mỗi người, ranh giới giữa \"biết đủ để an yên\" và \"tự bằng lòng quá sớm\" nằm ở đâu?",
+    "requiresPlayers": 0,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "deeptalk_vn",
+    "type": "truth",
+    "level": 3,
+    "subtopic": "gia_tri_song",
+    "text": "Lần lượt từng người chia sẻ một đức tính từng bị xem là \"thiệt thòi\" nhưng bản thân lại thấy nó đáng quý nhất khi trưởng thành.",
+    "requiresPlayers": 0,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "deeptalk_vn",
+    "type": "truth",
+    "level": 3,
+    "subtopic": "gia_tri_song",
+    "text": "Theo góc nhìn của mỗi người trong bàn, điều gì làm nên sự giàu có thật sự của một đời người ngoài chuyện vật chất?",
+    "requiresPlayers": 0,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "deeptalk_vn",
+    "type": "truth",
+    "level": 3,
+    "subtopic": "muc_tieu_uoc_mo",
+    "text": "Có ước mơ nào {A} từng cất vào ngăn kéo vì sợ không đủ thực tế, nhưng thỉnh thoảng giữa đêm khuya nó vẫn khẽ gõ cửa?",
+    "requiresPlayers": 1,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "deeptalk_vn",
+    "type": "truth",
+    "level": 3,
+    "subtopic": "muc_tieu_uoc_mo",
+    "text": "Giả sử biết chắc sẽ không bị ai phán xét nếu thất bại, điều táo bạo nhất mà {A} muốn thử ngay trong năm nay là gì?",
+    "requiresPlayers": 1,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "deeptalk_vn",
+    "type": "truth",
+    "level": 3,
+    "subtopic": "muc_tieu_uoc_mo",
+    "text": "Mục tiêu nào trước đây {A} từng theo đuổi rất hăng hái, để rồi một ngày chợt nhận ra đó là giấc mơ vay mượn của người khác?",
+    "requiresPlayers": 1,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "deeptalk_vn",
+    "type": "truth",
+    "level": 3,
+    "subtopic": "muc_tieu_uoc_mo",
+    "text": "Khi hình dung về một ngày bình thường hạnh phúc của mình ở tuổi bốn mươi, khung cảnh đầu tiên hiện ra trong đầu {A} trông ra sao?",
+    "requiresPlayers": 1,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "deeptalk_vn",
+    "type": "truth",
+    "level": 3,
+    "subtopic": "muc_tieu_uoc_mo",
+    "text": "Điều gì ở tương lai khiến {A} vừa háo hức mong chờ, lại vừa thấp thỏm lo mình chưa kịp chuẩn bị đủ?",
+    "requiresPlayers": 1,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "deeptalk_vn",
+    "type": "truth",
+    "level": 3,
+    "subtopic": "muc_tieu_uoc_mo",
+    "text": "Trong những hoài bão lớn nhỏ từng đặt ra, có giấc mơ nào {A} đã lặng lẽ chạm tới mà quên dừng lại ăn mừng cho bản thân không?",
+    "requiresPlayers": 1,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "deeptalk_vn",
+    "type": "truth",
+    "level": 3,
+    "subtopic": "muc_tieu_uoc_mo",
+    "text": "Để đi đến phiên bản mình mong muốn trong ba năm tới, thói quen cũ hay nỗi ngại ngần nào {A} biết mình cần bỏ lại phía sau?",
+    "requiresPlayers": 1,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "deeptalk_vn",
+    "type": "truth",
+    "level": 3,
+    "subtopic": "muc_tieu_uoc_mo",
+    "text": "Ngoài những cột mốc quen thuộc như nhà cửa hay sự nghiệp, trải nghiệm sống nào nằm đầu danh sách \"nhất định phải thử một lần\" của {A}?",
+    "requiresPlayers": 1,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "deeptalk_vn",
+    "type": "truth",
+    "level": 3,
+    "subtopic": "muc_tieu_uoc_mo",
+    "text": "{A} hãy nói ra một dự định đang ấp ủ nhưng còn phân vân, rồi nghe {B} góp một góc nhìn thật lòng như người đứng ngoài sáng suốt.",
+    "requiresPlayers": 2,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "deeptalk_vn",
+    "type": "truth",
+    "level": 3,
+    "subtopic": "muc_tieu_uoc_mo",
+    "text": "{A} thử đoán năm năm nữa {B} sẽ tỏa sáng nhất ở vai trò hay cuộc sống thế nào, rồi để {B} xác nhận xem có trúng tim đen không.",
+    "requiresPlayers": 2,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "deeptalk_vn",
+    "type": "truth",
+    "level": 3,
+    "subtopic": "muc_tieu_uoc_mo",
+    "text": "Mỗi người trong bàn chia sẻ một ước mơ hồi mười tám tuổi đã đổi hướng, nhưng lại mở ra con đường hiện tại đáng trân trọng hơn.",
+    "requiresPlayers": 0,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "deeptalk_vn",
+    "type": "truth",
+    "level": 3,
+    "subtopic": "muc_tieu_uoc_mo",
+    "text": "Cả bàn lần lượt nói về một điều nhỏ bé muốn tự tay xây dựng cho cộng đồng, gia đình hoặc chính cuộc sống mình trong tương lai gần.",
+    "requiresPlayers": 0,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "deeptalk_vn",
+    "type": "truth",
+    "level": 3,
+    "subtopic": "tinh_ban_ket_noi",
+    "text": "Ở cạnh một người bạn như thế nào thì {A} mới thật sự tháo bỏ lớp vỏ gồng gánh để cho phép mình im lặng mà không thấy ngại?",
+    "requiresPlayers": 1,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "deeptalk_vn",
+    "type": "truth",
+    "level": 3,
+    "subtopic": "tinh_ban_ket_noi",
+    "text": "{A} từng học được bài học sâu sắc nào từ một tình bạn đã nhạt dần theo năm tháng mà không hề có cuộc cãi vã nào?",
+    "requiresPlayers": 1,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "deeptalk_vn",
+    "type": "truth",
+    "level": 3,
+    "subtopic": "tinh_ban_ket_noi",
+    "text": "Khi đang chông chênh nhất, {A} thường muốn bạn thân ngồi nghe mình trút bầu tâm sự, góp ý thẳng thắn, hay chỉ cần rủ đi ăn một bữa?",
+    "requiresPlayers": 1,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "deeptalk_vn",
+    "type": "truth",
+    "level": 3,
+    "subtopic": "tinh_ban_ket_noi",
+    "text": "Có điều gì về cách yêu thương của bản thân mà {A} nhận ra đôi khi khá vụng về, nên người thân thiết phải tinh ý mới hiểu được?",
+    "requiresPlayers": 1,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "deeptalk_vn",
+    "type": "truth",
+    "level": 3,
+    "subtopic": "tinh_ban_ket_noi",
+    "text": "Phẩm chất nào ở những người bạn quanh mình khiến {A} cảm thấy may mắn vì họ đã xuất hiện đúng chặng đường mình cần nhất?",
+    "requiresPlayers": 1,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "deeptalk_vn",
+    "type": "truth",
+    "level": 3,
+    "subtopic": "tinh_ban_ket_noi",
+    "text": "Trong tình bạn trưởng thành, {A} nghĩ điều gì khó giữ hơn: sự đồng hành lúc vui vẻ, hay sự chân thành khi phải nói lời góp ý khó nghe?",
+    "requiresPlayers": 1,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "deeptalk_vn",
+    "type": "truth",
+    "level": 3,
+    "subtopic": "tinh_ban_ket_noi",
+    "text": "Kỷ niệm nào với bạn bè khiến {A} tin chắc rằng những mối quan hệ bền lâu không cần gặp nhau mỗi ngày mới gọi là thân?",
+    "requiresPlayers": 1,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "deeptalk_vn",
+    "type": "truth",
+    "level": 3,
+    "subtopic": "tinh_ban_ket_noi",
+    "text": "Nhân lúc ngồi cạnh nhau, {A} nói thẳng một điểm ở {B} khiến mình luôn thấy yên tâm mỗi khi trò chuyện hoặc làm việc cùng nhau.",
+    "requiresPlayers": 2,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "deeptalk_vn",
+    "type": "truth",
+    "level": 3,
+    "subtopic": "tinh_ban_ket_noi",
+    "text": "Nếu được tặng {B} một lời chúc thật lòng cho giai đoạn sắp tới, gác lại những câu xã giao quen miệng, {A} sẽ chúc điều gì?",
+    "requiresPlayers": 2,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "deeptalk_vn",
+    "type": "truth",
+    "level": 3,
+    "subtopic": "tinh_ban_ket_noi",
+    "text": "{A} từng có ấn tượng ban đầu về {B} như thế nào, và điều gì ở {B} về sau đã khiến góc nhìn đó sâu sắc hơn hẳn?",
+    "requiresPlayers": 2,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "deeptalk_vn",
+    "type": "truth",
+    "level": 3,
+    "subtopic": "tinh_ban_ket_noi",
+    "text": "Vòng chia sẻ chung: dấu hiệu nào cho thấy một mối quan hệ đã chuyển từ \"quen biết vui vẻ\" sang \"đủ tin cậy để đồng hành lâu dài\"?",
+    "requiresPlayers": 0,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "deeptalk_vn",
+    "type": "truth",
+    "level": 3,
+    "subtopic": "tinh_ban_ket_noi",
+    "text": "Lần lượt từng người kể một khoảnh khắc được bạn bè lắng nghe trọn vẹn mà đến giờ nghĩ lại vẫn thấy ấm lòng.",
+    "requiresPlayers": 0,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "deeptalk_vn",
+    "type": "truth",
+    "level": 3,
+    "subtopic": "biet_on_nho_nho",
+    "text": "Có sự hy sinh thầm lặng nào của người thân mà ngày xưa {A} xem là hiển nhiên, mãi đến khi tự lập mới giật mình thương?",
+    "requiresPlayers": 1,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "deeptalk_vn",
+    "type": "truth",
+    "level": 3,
+    "subtopic": "biet_on_nho_nho",
+    "text": "Có ai từng kiên nhẫn bao dung cho sự non nớt hay nóng nảy trước đây của {A} khiến đến tận bây giờ nhớ lại vẫn thấy biết ơn không?",
+    "requiresPlayers": 1,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "deeptalk_vn",
+    "type": "truth",
+    "level": 3,
+    "subtopic": "biet_on_nho_nho",
+    "text": "Một hành động tử tế rất nhỏ từ người lạ từng cứu rỗi tâm trạng của {A} trong một ngày tưởng như quá tải — chuyện ấy xảy ra thế nào?",
+    "requiresPlayers": 1,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "deeptalk_vn",
+    "type": "truth",
+    "level": 3,
+    "subtopic": "biet_on_nho_nho",
+    "text": "{A} muốn nhắc tên một người từng tin tưởng mình ngay cả khi bản thân còn đầy nghi ngờ — họ đã truyền động lực ấy bằng cách nào?",
+    "requiresPlayers": 1,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "deeptalk_vn",
+    "type": "truth",
+    "level": 3,
+    "subtopic": "biet_on_nho_nho",
+    "text": "Giữa nhịp sống bận rộn, điều bình dị nào diễn ra mỗi ngày quanh {A} mà chỉ cần chậm lại một nhịp là thấy lòng dịu hẳn?",
+    "requiresPlayers": 1,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "deeptalk_vn",
+    "type": "truth",
+    "level": 3,
+    "subtopic": "biet_on_nho_nho",
+    "text": "Có giai đoạn khó khăn nào trong quá khứ mà giờ nhìn lại, {A} lại bất ngờ thấy biết ơn vì nó đã rèn mình vững vàng hơn?",
+    "requiresPlayers": 1,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "deeptalk_vn",
+    "type": "truth",
+    "level": 3,
+    "subtopic": "biet_on_nho_nho",
+    "text": "Ai là người mà {A} vẫn nợ một lời cảm ơn tử tế chưa kịp nói ra vì cứ ngại ngùng hoặc nghĩ còn nhiều dịp?",
+    "requiresPlayers": 1,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "deeptalk_vn",
+    "type": "truth",
+    "level": 3,
+    "subtopic": "biet_on_nho_nho",
+    "text": "Khoảnh khắc bình dị nào bên gia đình — như bữa cơm chiều hay câu dặn dò quen miệng — mà {A} càng trưởng thành càng thấy quý hơn mọi thứ xa hoa?",
+    "requiresPlayers": 1,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "deeptalk_vn",
+    "type": "truth",
+    "level": 3,
+    "subtopic": "biet_on_nho_nho",
+    "text": "Dành một nhịp chân thành: {A} nhớ lại một lần {B} giúp đỡ hoặc mang lại năng lượng tích cực cho mình — dù nhỏ thôi — và nói lời cảm ơn ngay lúc này.",
+    "requiresPlayers": 2,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "deeptalk_vn",
+    "type": "truth",
+    "level": 3,
+    "subtopic": "biet_on_nho_nho",
+    "text": "Giữa {A} và {B}, mỗi người hãy kể một điều tốt đẹp ở đối phương mà có thể chính họ cũng không nhận ra mình đang lan tỏa.",
+    "requiresPlayers": 2,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "deeptalk_vn",
+    "type": "truth",
+    "level": 3,
+    "subtopic": "biet_on_nho_nho",
+    "text": "Nhìn lại tuần vừa qua cùng nhau: một chi tiết tưởng như vụn vặt nào lại trở thành điểm sáng khiến mỗi người mỉm cười?",
+    "requiresPlayers": 0,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "deeptalk_vn",
+    "type": "truth",
+    "level": 3,
+    "subtopic": "biet_on_nho_nho",
+    "text": "Từ trái sang phải, mỗi người kể tên một người thầy, người anh chị hoặc người đồng hành đã âm thầm mở ra cánh cửa mới cho mình.",
+    "requiresPlayers": 0,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "deeptalk_vn",
+    "type": "truth",
+    "level": 3,
+    "subtopic": "so_thich_dam_me",
+    "text": "Hoạt động hay đam mê nào giúp {A} quên hẳn khái niệm thời gian và cảm thấy tâm trí mình đang thật sự thở?",
+    "requiresPlayers": 1,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "deeptalk_vn",
+    "type": "truth",
+    "level": 3,
+    "subtopic": "so_thich_dam_me",
+    "text": "Có sở thích nào ngày xưa mang lại cho {A} niềm vui thuần khiết, nhưng khi biến thành áp lực phải giỏi lại bỗng thấy xa lạ không?",
+    "requiresPlayers": 1,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "deeptalk_vn",
+    "type": "truth",
+    "level": 3,
+    "subtopic": "so_thich_dam_me",
+    "text": "Một cuốn sách, bộ phim hay bản nhạc nào đã chạm đúng vào giai đoạn nhạy cảm của {A} đến mức xem xong thấy thế giới khác đi một chút?",
+    "requiresPlayers": 1,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "deeptalk_vn",
+    "type": "truth",
+    "level": 3,
+    "subtopic": "so_thich_dam_me",
+    "text": "Nếu cuộc sống cho {A} hẳn một năm chỉ để học sâu một bộ môn hoàn toàn không phục vụ việc kiếm tiền, lựa chọn ấy sẽ là gì?",
+    "requiresPlayers": 1,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "deeptalk_vn",
+    "type": "truth",
+    "level": 3,
+    "subtopic": "so_thich_dam_me",
+    "text": "Nơi chốn nào — dù là góc phố quen, quán cà phê cũ hay vùng đất xa — luôn là trạm sạc tinh thần mỗi khi {A} cạn năng lượng?",
+    "requiresPlayers": 1,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "deeptalk_vn",
+    "type": "truth",
+    "level": 3,
+    "subtopic": "so_thich_dam_me",
+    "text": "Đam mê nào từng khiến {A} kiên trì theo đuổi suốt thời gian dài dù xung quanh ít ai hiểu được sức hút của nó?",
+    "requiresPlayers": 1,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "deeptalk_vn",
+    "type": "truth",
+    "level": 3,
+    "subtopic": "so_thich_dam_me",
+    "text": "Trong những lúc bận rộn nhất, {A} giữ ngọn lửa tò mò và niềm vui khám phá của mình không bị tắt đi bằng cách nào?",
+    "requiresPlayers": 1,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "deeptalk_vn",
+    "type": "truth",
+    "level": 3,
+    "subtopic": "so_thich_dam_me",
+    "text": "Có kỹ năng nghệ thuật hay thủ công nào {A} luôn ngưỡng mộ mỗi khi nhìn người khác làm, và muốn tự tay chạm tới ít nhất một lần?",
+    "requiresPlayers": 1,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "deeptalk_vn",
+    "type": "truth",
+    "level": 3,
+    "subtopic": "so_thich_dam_me",
+    "text": "{A} hãy kể về một niềm say mê riêng khiến mắt mình sáng lên khi nhắc tới, rồi mời {B} chia sẻ điều cũng có sức hút tương tự với họ.",
+    "requiresPlayers": 2,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "deeptalk_vn",
+    "type": "truth",
+    "level": 3,
+    "subtopic": "so_thich_dam_me",
+    "text": "Cả bàn lần lượt chia sẻ một tác phẩm — nhạc, phim hoặc sách — mà mỗi người tin rằng ai cũng nên trải nghiệm ít nhất một lần khi trưởng thành.",
+    "requiresPlayers": 0,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "deeptalk_vn",
+    "type": "truth",
+    "level": 3,
+    "subtopic": "so_thich_dam_me",
+    "text": "Theo mỗi người trong bàn, điều gì quan trọng hơn với một sở thích cá nhân: làm thật xuất sắc hay đơn giản là cho phép mình vụng về mà vẫn vui?",
+    "requiresPlayers": 0,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "deeptalk_vn",
+    "type": "truth",
+    "level": 3,
+    "subtopic": "so_thich_dam_me",
+    "text": "Mỗi người kể về một thú vui rất đời thường mà hồi trẻ hơn từng nghĩ là nhàm chán, nhưng càng lớn lại càng thấy mê.",
+    "requiresPlayers": 0,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "deeptalk_vn",
+    "type": "truth",
+    "level": 3,
+    "subtopic": "buoc_ngoat_truong_thanh",
+    "text": "Cánh cửa nào từng đóng sập lại khiến {A} hụt hẫng rất lâu, nhưng đứng từ hôm nay ngoái nhìn lại mới thấy đó là sự bảo vệ?",
+    "requiresPlayers": 1,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "deeptalk_vn",
+    "type": "truth",
+    "level": 3,
+    "subtopic": "buoc_ngoat_truong_thanh",
+    "text": "{A} đã thật sự vượt qua một nỗi sợ lớn nào của tuổi trẻ, và khoảnh khắc nhận ra mình không còn sợ nó nữa diễn ra ra sao?",
+    "requiresPlayers": 1,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "deeptalk_vn",
+    "type": "truth",
+    "level": 3,
+    "subtopic": "buoc_ngoat_truong_thanh",
+    "text": "Sai lầm nào trong quá khứ từng làm {A} day dứt suốt thời gian dài, cho đến khi học được cách tha thứ cho phiên bản thiếu kinh nghiệm ngày ấy?",
+    "requiresPlayers": 1,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "deeptalk_vn",
+    "type": "truth",
+    "level": 3,
+    "subtopic": "buoc_ngoat_truong_thanh",
+    "text": "Có cuộc trò chuyện hay chuyến đi một mình nào đã trở thành dấu mốc khiến cách nhìn cuộc đời của {A} rẽ sang một trang hoàn toàn mới?",
+    "requiresPlayers": 1,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "deeptalk_vn",
+    "type": "truth",
+    "level": 3,
+    "subtopic": "buoc_ngoat_truong_thanh",
+    "text": "Phải trải qua chuyện gì {A} mới thực sự thấm câu \"không phải lúc nào cố gắng hơn cũng tốt bằng biết dừng đúng lúc\"?",
+    "requiresPlayers": 1,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "deeptalk_vn",
+    "type": "truth",
+    "level": 3,
+    "subtopic": "buoc_ngoat_truong_thanh",
+    "text": "Giai đoạn chênh vênh nào tưởng như kéo dài mãi, nhưng cuối cùng lại trở thành nền móng giúp {A} điềm tĩnh hơn trước sóng gió?",
+    "requiresPlayers": 1,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "deeptalk_vn",
+    "type": "truth",
+    "level": 3,
+    "subtopic": "buoc_ngoat_truong_thanh",
+    "text": "Quyết định nào {A} từng phải cân nhắc đến mất ngủ vì không có đáp án hoàn hảo, và bài học lớn nhất rút ra sau đó là gì?",
+    "requiresPlayers": 1,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "deeptalk_vn",
+    "type": "truth",
+    "level": 3,
+    "subtopic": "buoc_ngoat_truong_thanh",
+    "text": "{A} nhận ra mình đã trưởng thành rõ rệt nhất vào lúc nào: khi tự lo được cuộc sống, hay khi giữ được bình tĩnh lúc mọi thứ lệch kế hoạch?",
+    "requiresPlayers": 1,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "deeptalk_vn",
+    "type": "truth",
+    "level": 3,
+    "subtopic": "buoc_ngoat_truong_thanh",
+    "text": "{A} hãy chia sẻ một bước ngoặt từng khiến mình thay đổi nhiều nhất, rồi hỏi {B} rằng ở hoàn cảnh tương tự họ sẽ chọn phản ứng ra sao.",
+    "requiresPlayers": 2,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "deeptalk_vn",
+    "type": "truth",
+    "level": 3,
+    "subtopic": "buoc_ngoat_truong_thanh",
+    "text": "Giữa {A} và {B}, thử kể cho nhau nghe một bài học trưởng thành mà cả hai đều phải tự vấp ngã mới thật sự tin, dù người lớn từng nhắc nhiều lần.",
+    "requiresPlayers": 2,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "deeptalk_vn",
+    "type": "truth",
+    "level": 3,
+    "subtopic": "buoc_ngoat_truong_thanh",
+    "text": "Cả bàn cùng thảo luận ngắn: điều gì đánh dấu khoảnh khắc một người thật sự bước qua tuổi trẻ bồng bột để trở nên điềm đạm hơn?",
+    "requiresPlayers": 0,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "deeptalk_vn",
+    "type": "truth",
+    "level": 3,
+    "subtopic": "buoc_ngoat_truong_thanh",
+    "text": "Lần lượt từng người kể về một kỳ vọng cũ mình từng ôm rất chặt, rồi cảm giác nhẹ nhõm ra sao vào ngày quyết định buông xuống.",
+    "requiresPlayers": 0,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "deeptalk_vn",
+    "type": "truth",
+    "level": 3,
+    "subtopic": "buoc_ngoat_truong_thanh",
+    "text": "Mỗi người trong bàn chia sẻ một cách giữ vững lòng tin mà mình học được qua những lần kế hoạch cuộc đời không đi đúng kịch bản.",
+    "requiresPlayers": 0,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "deeptalk_vn",
+    "type": "truth",
+    "level": 3,
+    "subtopic": "tu_hieu_ban_than",
+    "text": "Nét tính cách nào của chính mình từng khiến {A} thấy mâu thuẫn nhất, ví dụ vừa thích kết nối sâu sắc lại vừa cần ở một mình?",
+    "requiresPlayers": 1,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "deeptalk_vn",
+    "type": "truth",
+    "level": 3,
+    "subtopic": "tu_hieu_ban_than",
+    "text": "Khi cảm xúc bắt đầu quá tải, phản ứng bản năng đầu tiên của {A} thường là thu mình vào vỏ ốc, làm việc điên cuồng, hay tìm người tâm sự?",
+    "requiresPlayers": 1,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "deeptalk_vn",
+    "type": "truth",
+    "level": 3,
+    "subtopic": "tu_hieu_ban_than",
+    "text": "Có điểm yếu hay khuyết điểm nào của bản thân mà trước kia {A} cố giấu thật kỹ, nhưng nay đã đủ bình thản để gọi tên nó?",
+    "requiresPlayers": 1,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "deeptalk_vn",
+    "type": "truth",
+    "level": 3,
+    "subtopic": "tu_hieu_ban_than",
+    "text": "Người ngoài thường hay hiểu lầm điều gì nhất về {A} chỉ qua vẻ bề ngoài hoặc vài lần tiếp xúc đầu tiên?",
+    "requiresPlayers": 1,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "deeptalk_vn",
+    "type": "truth",
+    "level": 3,
+    "subtopic": "tu_hieu_ban_than",
+    "text": "{A} thường tự trách bản thân khắt khe nhất ở chuyện gì, dù nếu bạn thân rơi vào tình huống y hệt thì mình lại sẵn sàng cảm thông ngay?",
+    "requiresPlayers": 1,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "deeptalk_vn",
+    "type": "truth",
+    "level": 3,
+    "subtopic": "tu_hieu_ban_than",
+    "text": "Ranh giới cá nhân nào {A} mất khá nhiều năm mới học được cách nói \"không\" nhẹ nhàng mà không còn thấy áy náy?",
+    "requiresPlayers": 1,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "deeptalk_vn",
+    "type": "truth",
+    "level": 3,
+    "subtopic": "tu_hieu_ban_than",
+    "text": "Điều gì ở {A} mà ngay cả bản thân cũng phải mất một chặng đường dài quan sát mới thừa nhận đó chính là nhu cầu cảm xúc thật của mình?",
+    "requiresPlayers": 1,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "deeptalk_vn",
+    "type": "truth",
+    "level": 3,
+    "subtopic": "tu_hieu_ban_than",
+    "text": "Trong lúc yếu lòng nhất, lời tự nhủ nào có sức kéo {A} đứng dậy tốt hơn bất kỳ lời khuyên sáo rỗng nào từ bên ngoài?",
+    "requiresPlayers": 1,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "deeptalk_vn",
+    "type": "truth",
+    "level": 3,
+    "subtopic": "tu_hieu_ban_than",
+    "text": "{A} hãy tự mô tả một điểm mạnh thầm lặng của mình, rồi để {B} bổ sung thêm một ưu điểm khác mà {A} hay tự xem nhẹ.",
+    "requiresPlayers": 2,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "deeptalk_vn",
+    "type": "truth",
+    "level": 3,
+    "subtopic": "tu_hieu_ban_than",
+    "text": "Theo cảm nhận của {A}, dấu hiệu nhỏ nào cho thấy {B} đang mệt lòng dù bên ngoài vẫn cố giữ vẻ điềm tĩnh? Để {B} xác nhận xem có tinh ý không.",
+    "requiresPlayers": 2,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "deeptalk_vn",
+    "type": "truth",
+    "level": 3,
+    "subtopic": "tu_hieu_ban_than",
+    "text": "Cả bàn lần lượt chia sẻ một tín hiệu cảnh báo sớm của riêng mình cho thấy tâm trí đã đến lúc cần tạm dừng và nghỉ ngơi.",
+    "requiresPlayers": 0,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "deeptalk_vn",
+    "type": "truth",
+    "level": 3,
+    "subtopic": "tu_hieu_ban_than",
+    "text": "Mỗi người nói ra một sự thật giản dị về bản thân mà phải mất nhiều năm đối thoại với chính mình mới dám thừa nhận nhẹ nhàng.",
+    "requiresPlayers": 0,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "deeptalk_vn",
+    "type": "truth",
+    "level": 3,
+    "subtopic": "goc_nhin_quan_diem",
+    "text": "Quan điểm nào {A} từng bảo vệ rất quyết liệt vài năm trước, nhưng trải nghiệm thực tế sau này đã khiến mình đổi ý hoàn toàn?",
+    "requiresPlayers": 1,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "deeptalk_vn",
+    "type": "truth",
+    "level": 3,
+    "subtopic": "goc_nhin_quan_diem",
+    "text": "Theo {A}, tha thứ cho một người đã làm mình thất vọng có nhất thiết phải quay lại thân thiết như cũ, hay chỉ cần buông bớt nặng lòng?",
+    "requiresPlayers": 1,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "deeptalk_vn",
+    "type": "truth",
+    "level": 3,
+    "subtopic": "goc_nhin_quan_diem",
+    "text": "Với {A}, sự khác biệt lớn nhất giữa \"ở một mình\" và \"cô đơn\" nằm ở cảm giác nào?",
+    "requiresPlayers": 1,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "deeptalk_vn",
+    "type": "truth",
+    "level": 3,
+    "subtopic": "goc_nhin_quan_diem",
+    "text": "{A} nghĩ tình yêu hay tình bạn bền vững đến từ sự hợp nhau ngay từ đầu nhiều hơn, hay từ thiện chí cùng sửa mình theo năm tháng?",
+    "requiresPlayers": 1,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "deeptalk_vn",
+    "type": "truth",
+    "level": 3,
+    "subtopic": "goc_nhin_quan_diem",
+    "text": "Trước áp lực đồng trang lứa ngày càng rõ rệt trên mạng xã hội, {A} tự tạo cho mình góc nhìn nào để không bị cuốn vào cuộc đua ngầm ấy?",
+    "requiresPlayers": 1,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "deeptalk_vn",
+    "type": "truth",
+    "level": 3,
+    "subtopic": "goc_nhin_quan_diem",
+    "text": "Có chân lý tưởng như ngược đời nào trong cuộc sống mà càng trải qua nhiều chuyện {A} lại càng thấy đúng đến lạ không?",
+    "requiresPlayers": 1,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "deeptalk_vn",
+    "type": "truth",
+    "level": 3,
+    "subtopic": "goc_nhin_quan_diem",
+    "text": "Nếu phải định nghĩa sự \"dũng cảm\" trong đời sống thường nhật chứ không phải chuyện phim ảnh, {A} sẽ mô tả nó bằng hành động nào?",
+    "requiresPlayers": 1,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "deeptalk_vn",
+    "type": "truth",
+    "level": 3,
+    "subtopic": "goc_nhin_quan_diem",
+    "text": "{A} và {B} cùng trao đổi nhanh: giữa nói sự thật ngay để rõ ràng và chọn lúc êm dịu hơn để tránh làm đau nhau, mỗi người nghiêng về cách nào?",
+    "requiresPlayers": 2,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "deeptalk_vn",
+    "type": "truth",
+    "level": 3,
+    "subtopic": "goc_nhin_quan_diem",
+    "text": "{A} đặt một câu hỏi triết lý đời thường mà mình vẫn còn bỏ ngỏ đáp án, rồi cùng {B} bàn xem có góc nhìn nào mới mẻ không.",
+    "requiresPlayers": 2,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "deeptalk_vn",
+    "type": "truth",
+    "level": 3,
+    "subtopic": "goc_nhin_quan_diem",
+    "text": "Một câu hỏi mở cho mọi người: liệu con người có thật sự thay đổi được bản tính, hay chỉ học cách điều chỉnh phản ứng của mình tốt hơn theo thời gian?",
+    "requiresPlayers": 0,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "deeptalk_vn",
+    "type": "truth",
+    "level": 3,
+    "subtopic": "goc_nhin_quan_diem",
+    "text": "Mỗi người chia sẻ một góc nhìn về chữ \"đủ\": điều gì giúp ta biết mình đã cố gắng đủ trong một mối quan hệ hay một công việc?",
+    "requiresPlayers": 0,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "deeptalk_vn",
+    "type": "truth",
+    "level": 3,
+    "subtopic": "goc_nhin_quan_diem",
+    "text": "Lần lượt từng người nêu một định kiến phổ biến về thế hệ trẻ Việt Nam mà mình thấy chưa công bằng nhất, kèm lý do.",
+    "requiresPlayers": 0,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "deeptalk_vn",
+    "type": "truth",
+    "level": 3,
+    "subtopic": "thoi_quen_tinh_than",
+    "text": "Khi đầu óc bị bao vây bởi những suy nghĩ lặp đi lặp lại lúc nửa đêm, {A} thường làm gì để kéo mình trở về thực tại bình an hơn?",
+    "requiresPlayers": 1,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "deeptalk_vn",
+    "type": "truth",
+    "level": 3,
+    "subtopic": "thoi_quen_tinh_than",
+    "text": "Một nghi thức nhỏ hằng ngày hoặc cuối tuần nào giúp {A} dọn dẹp lại tinh thần sau những ngày dài chạy theo guồng quay?",
+    "requiresPlayers": 1,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "deeptalk_vn",
+    "type": "truth",
+    "level": 3,
+    "subtopic": "thoi_quen_tinh_than",
+    "text": "{A} xử lý cảm giác ghen tị hoặc tự ti thoáng qua khi thấy người khác đi nhanh hơn mình theo cách nào để không biến nó thành cay đắng?",
+    "requiresPlayers": 1,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "deeptalk_vn",
+    "type": "truth",
+    "level": 3,
+    "subtopic": "thoi_quen_tinh_than",
+    "text": "Cách chăm sóc sức khỏe tinh thần nào mà {A} ước giá như mình đã biết và thực hành sớm hơn từ thời còn đi học?",
+    "requiresPlayers": 1,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "deeptalk_vn",
+    "type": "truth",
+    "level": 3,
+    "subtopic": "thoi_quen_tinh_than",
+    "text": "Khi một ngày trôi qua với toàn chuyện không như ý, điều nhỏ nhất nào đủ sức giúp {A} khép lại buổi tối ấy một cách êm dịu?",
+    "requiresPlayers": 1,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "deeptalk_vn",
+    "type": "truth",
+    "level": 3,
+    "subtopic": "thoi_quen_tinh_than",
+    "text": "{A} thường chọn đối diện trực tiếp với nỗi buồn cho qua hẳn, hay tìm cách chuyển hướng sự chú ý để thời gian tự làm dịu nó?",
+    "requiresPlayers": 1,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "deeptalk_vn",
+    "type": "truth",
+    "level": 3,
+    "subtopic": "thoi_quen_tinh_than",
+    "text": "Giữa thành phố ồn ào và lịch trình dày đặc, {A} giữ cho mình một khoảng lặng thật sự thuộc về riêng bản thân vào lúc nào trong tuần?",
+    "requiresPlayers": 1,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "deeptalk_vn",
+    "type": "truth",
+    "level": 3,
+    "subtopic": "thoi_quen_tinh_than",
+    "text": "Thói quen suy nghĩ tiêu cực nào {A} đã nhận diện được và đang từng bước thay thế bằng cách nói chuyện dịu dàng hơn với chính mình?",
+    "requiresPlayers": 1,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "deeptalk_vn",
+    "type": "truth",
+    "level": 3,
+    "subtopic": "thoi_quen_tinh_than",
+    "text": "{A} chia sẻ một cách tự vực dậy tinh thần hiệu quả nhất của mình, rồi nghe {B} góp thêm một mẹo giữ bình tĩnh mà họ hay dùng.",
+    "requiresPlayers": 2,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "deeptalk_vn",
+    "type": "truth",
+    "level": 3,
+    "subtopic": "thoi_quen_tinh_than",
+    "text": "Cả bàn lần lượt kể về một \"liều thuốc tinh thần\" không tốn tiền nhưng luôn phát huy tác dụng mỗi khi thấy lòng chênh vênh.",
+    "requiresPlayers": 0,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "deeptalk_vn",
+    "type": "truth",
+    "level": 3,
+    "subtopic": "thoi_quen_tinh_than",
+    "text": "Mỗi người trong bàn chia sẻ một ranh giới về thời gian hoặc năng lượng mà mình đang tập giữ để không còn rơi vào cảnh kiệt sức âm thầm.",
+    "requiresPlayers": 0,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "deeptalk_vn",
+    "type": "truth",
+    "level": 3,
+    "subtopic": "thoi_quen_tinh_than",
+    "text": "Theo kinh nghiệm của từng người, điều gì dễ bào mòn bình an nội tâm nhất mà ta thường ít để ý cho tới khi đã quá mệt?",
+    "requiresPlayers": 0,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "deeptalk_vn",
+    "type": "truth",
+    "level": 3,
+    "subtopic": "cong_viec_hoc_tap_y_nghia",
+    "text": "Khoảnh khắc nào trong học tập hoặc công việc khiến {A} cảm thấy công sức mình bỏ ra thật sự mang lại giá trị cho ai đó chứ không chỉ chạy deadline?",
+    "requiresPlayers": 1,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "deeptalk_vn",
+    "type": "truth",
+    "level": 3,
+    "subtopic": "cong_viec_hoc_tap_y_nghia",
+    "text": "{A} đã từng trải qua cảm giác tự nghi ngờ năng lực bản thân ngay cả khi đang làm tốt chưa, và điều gì giúp mình vượt qua cảm giác đó?",
+    "requiresPlayers": 1,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "deeptalk_vn",
+    "type": "truth",
+    "level": 3,
+    "subtopic": "cong_viec_hoc_tap_y_nghia",
+    "text": "Một thất bại hoặc lần bị từ chối trong công việc, học hành nào từng làm {A} chùn bước, nhưng rốt cuộc lại dạy bài học đắt giá nhất?",
+    "requiresPlayers": 1,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "deeptalk_vn",
+    "type": "truth",
+    "level": 3,
+    "subtopic": "cong_viec_hoc_tap_y_nghia",
+    "text": "Ngoài thu nhập và chức danh, yếu tố nào ở môi trường làm việc hoặc học tập đủ sức giữ {A} gắn bó bằng cả sự nhiệt thành?",
+    "requiresPlayers": 1,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "deeptalk_vn",
+    "type": "truth",
+    "level": 3,
+    "subtopic": "cong_viec_hoc_tap_y_nghia",
+    "text": "Có lúc nào {A} nhận ra mình đang gắn quá chặt giá trị bản thân vào thành tích công việc, để rồi phải học cách tách hai thứ đó ra không?",
+    "requiresPlayers": 1,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "deeptalk_vn",
+    "type": "truth",
+    "level": 3,
+    "subtopic": "cong_viec_hoc_tap_y_nghia",
+    "text": "Nếu được chọn một việc khiến {A} thấy tự hào mỗi sáng thức dậy dù không quá hào nhoáng, công việc ấy cần mang lại ý nghĩa gì?",
+    "requiresPlayers": 1,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "deeptalk_vn",
+    "type": "truth",
+    "level": 3,
+    "subtopic": "cong_viec_hoc_tap_y_nghia",
+    "text": "Người đồng nghiệp, sếp cũ hay người thầy nào đã định nghĩa lại cách {A} nhìn nhận về sự chuyên nghiệp và lòng tận tâm?",
+    "requiresPlayers": 1,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "deeptalk_vn",
+    "type": "truth",
+    "level": 3,
+    "subtopic": "cong_viec_hoc_tap_y_nghia",
+    "text": "Khi rơi vào giai đoạn cạn cảm hứng với con đường đang đi, {A} thường tìm lại lý do ban đầu mình bắt đầu bằng cách nào?",
+    "requiresPlayers": 1,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "deeptalk_vn",
+    "type": "truth",
+    "level": 3,
+    "subtopic": "cong_viec_hoc_tap_y_nghia",
+    "text": "{A} hãy kể một áp lực nghề nghiệp hoặc học tập âm thầm mình hay gặp, rồi xem {B} có từng đi qua cảm giác tương tự không.",
+    "requiresPlayers": 2,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "deeptalk_vn",
+    "type": "truth",
+    "level": 3,
+    "subtopic": "cong_viec_hoc_tap_y_nghia",
+    "text": "Nhìn cách {B} nỗ lực cho mục tiêu của họ, điều gì khiến {A} nể phục nhất và muốn học hỏi áp dụng cho hành trình của mình?",
+    "requiresPlayers": 2,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "deeptalk_vn",
+    "type": "truth",
+    "level": 3,
+    "subtopic": "cong_viec_hoc_tap_y_nghia",
+    "text": "Cùng trao đổi nhẹ: nên chọn công việc đúng đam mê nhưng nhiều thử thách, hay công việc vững vàng để nuôi dưỡng đam mê ngoài giờ?",
+    "requiresPlayers": 0,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "deeptalk_vn",
+    "type": "truth",
+    "level": 3,
+    "subtopic": "cong_viec_hoc_tap_y_nghia",
+    "text": "Lần lượt từng người kể về một dự án, bài làm hoặc việc tử tế trong nghề khiến mình vẫn mỉm cười tự hào mỗi khi nhớ lại.",
+    "requiresPlayers": 0,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "deeptalk_vn",
+    "type": "truth",
+    "level": 3,
+    "subtopic": "loi_nhan_cho_tuong_lai",
+    "text": "Giả sử hai mươi năm sau có người kể lại câu chuyện về quãng thời gian hiện tại của {A}, {A} mong chương đời này được đặt tiêu đề là gì?",
+    "requiresPlayers": 1,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "deeptalk_vn",
+    "type": "truth",
+    "level": 3,
+    "subtopic": "loi_nhan_cho_tuong_lai",
+    "text": "Điều gì ở con người mình hiện tại mà {A} hy vọng dù thời gian trôi qua bao lâu và cuộc đời đổi thay thế nào cũng đừng đánh mất?",
+    "requiresPlayers": 1,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "deeptalk_vn",
+    "type": "truth",
+    "level": 3,
+    "subtopic": "loi_nhan_cho_tuong_lai",
+    "text": "Khi về già và ngồi kể chuyện đời bên ấm trà, {A} mong người xung quanh nhớ đến mình qua cảm giác bình yên hay dấu ấn nào nhất?",
+    "requiresPlayers": 1,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "deeptalk_vn",
+    "type": "truth",
+    "level": 3,
+    "subtopic": "loi_nhan_cho_tuong_lai",
+    "text": "Có lời hứa thầm lặng nào với bản thân mà {A} nhất định muốn hoàn thành trước khi bước sang thập kỷ tiếp theo của cuộc đời?",
+    "requiresPlayers": 1,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "deeptalk_vn",
+    "type": "truth",
+    "level": 3,
+    "subtopic": "loi_nhan_cho_tuong_lai",
+    "text": "Nếu có thể để lại một câu khuyên chân thành cho thế hệ trẻ hơn dựa trên trải nghiệm của riêng mình, {A} sẽ chọn câu nào?",
+    "requiresPlayers": 1,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "deeptalk_vn",
+    "type": "truth",
+    "level": 3,
+    "subtopic": "loi_nhan_cho_tuong_lai",
+    "text": "Giả sử phiên bản mười năm nữa của {A} có thể quay về vỗ vai ngay tối nay, {A} nghĩ người ấy sẽ nhắn câu gì để mình bớt âu lo?",
+    "requiresPlayers": 1,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "deeptalk_vn",
+    "type": "truth",
+    "level": 3,
+    "subtopic": "loi_nhan_cho_tuong_lai",
+    "text": "Điều quý giá nào không thể đo đếm bằng vật chất mà {A} muốn truyền lại cho những người mình thương yêu sau này?",
+    "requiresPlayers": 1,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "deeptalk_vn",
+    "type": "truth",
+    "level": 3,
+    "subtopic": "loi_nhan_cho_tuong_lai",
+    "text": "Một lời cam kết dịu dàng nhưng nghiêm túc nào mà {A} muốn tự đặt ra cho cách mình đối xử với bản thân từ hôm nay trở đi?",
+    "requiresPlayers": 1,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "deeptalk_vn",
+    "type": "truth",
+    "level": 3,
+    "subtopic": "loi_nhan_cho_tuong_lai",
+    "text": "Giả sử năm năm sau {A} và {B} vẫn ngồi cùng nhau trong buổi tối yên bình thế này, {A} mong lúc ấy cả hai sẽ đang kể cho nhau nghe chuyện gì?",
+    "requiresPlayers": 2,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "deeptalk_vn",
+    "type": "truth",
+    "level": 3,
+    "subtopic": "loi_nhan_cho_tuong_lai",
+    "text": "{A} hãy gửi một lời nhắn như viên nang thời gian cho {B} mở ra vào ngày mỏi mệt trong tương lai, nhắc người kia nhớ mình đáng quý đến nhường nào.",
+    "requiresPlayers": 2,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "deeptalk_vn",
+    "type": "truth",
+    "level": 3,
+    "subtopic": "loi_nhan_cho_tuong_lai",
+    "text": "Cả bàn lần lượt nói một điều mình muốn giữ gìn thật kỹ để mười năm nữa nhìn lại không phải thốt lên hai chữ \"giá như\".",
+    "requiresPlayers": 0,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "deeptalk_vn",
+    "type": "truth",
+    "level": 3,
+    "subtopic": "loi_nhan_cho_tuong_lai",
+    "text": "Trước khi khép lại vòng này, mỗi người chọn một điều tốt đẹp mình muốn gieo mầm ngay từ ngày mai cho phiên bản tương lai của chính mình.",
+    "requiresPlayers": 0,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  }
+]

@@ -1,0 +1,137 @@
+{
+  "version": "1.0.0",
+  "targetTotal": 2700,
+  "provenance": "original-ai-assisted",
+  "rubric": {
+    "criteria": [
+      "engagement_or_story_spark",
+      "clarity_and_table_readability",
+      "natural_vietnamese_tone",
+      "idea_distinctiveness",
+      "deck_type_level_fit"
+    ],
+    "maxPerCriterion": 2,
+    "minAcceptScore": 8,
+    "minCriterionFloor": 1
+  },
+  "decks": {
+    "drinking_vn": {
+      "name": "Tới Bến",
+      "category": "drinking",
+      "quota": { "1": 200, "2": 180, "3": 120, "total": 500 },
+      "allowedTypes": ["dare", "action"],
+      "subtopics": [
+        "dien_xuat_hinh_the",
+        "doan_tu_hanh_dong",
+        "ngau_hung_ke_chuyen",
+        "phoi_hop_hai_nguoi",
+        "ky_nang_giong_noi",
+        "thu_thach_loi_noi",
+        "ky_niem_hoc_duong_doi_song",
+        "khen_tang_lan_toa",
+        "nhay_cam_am_nhac",
+        "vai_dien_nhanh",
+        "phan_xa_tap_the",
+        "sang_tao_vat_dung_tren_ban"
+      ]
+    },
+    "vote_vn": {
+      "name": "Đứa Nào?",
+      "category": "vote",
+      "quota": { "1": 200, "2": 180, "3": 120, "total": 500 },
+      "allowedTypes": ["vote"],
+      "subtopics": [
+        "tinh_cach_thuong_ngay",
+        "thoi_quen_gio_giac",
+        "tinh_ban_hoi_nhom",
+        "ke_hoach_va_doi_y",
+        "an_uong_am_thuc",
+        "du_lich_di_choi",
+        "tinh_huong_hai_huoc",
+        "tai_nang_ngam",
+        "phan_ung_bat_ngo",
+        "teamwork_cong_viec_hoc_tap",
+        "mua_sam_tieu_dung",
+        "gu_giai_tri_mang_xa_hoi"
+      ]
+    },
+    "speed_vn": {
+      "name": "5 Giây",
+      "category": "speed",
+      "quota": { "1": 200, "2": 180, "3": 120, "total": 500 },
+      "allowedTypes": ["speed"],
+      "subtopics": [
+        "mon_an_do_uong_viet",
+        "dia_diem_du_lich",
+        "do_vat_hang_ngay",
+        "truong_lop_van_phong",
+        "thien_nhien_dong_vat",
+        "the_thao_van_dong",
+        "phim_nhac_giai_tri",
+        "lien_tuong_chu_cai_mau_sac",
+        "tinh_huong_gia_tuong",
+        "thoi_quen_doi_song",
+        "cong_nghe_mang_xa_hoi",
+        "le_hoi_van_hoa_viet"
+      ]
+    },
+    "deeptalk_vn": {
+      "name": "Tâm Sự Sâu",
+      "category": "deeptalk",
+      "quota": { "1": 200, "2": 180, "3": 120, "total": 500 },
+      "allowedTypes": ["truth"],
+      "subtopics": [
+        "tuoi_tho_ky_uc",
+        "gia_tri_song",
+        "muc_tieu_uoc_mo",
+        "tinh_ban_ket_noi",
+        "biet_on_nho_nho",
+        "so_thich_dam_me",
+        "buoc_ngoat_truong_thanh",
+        "tu_hieu_ban_than",
+        "goc_nhin_quan_diem",
+        "thoi_quen_tinh_than",
+        "cong_viec_hoc_tap_y_nghia",
+        "loi_nhan_cho_tuong_lai"
+      ]
+    },
+    "couple_vn": {
+      "name": "Đêm Nay",
+      "category": "deeptalk",
+      "quota": { "1": 200, "2": 180, "3": 120, "total": 500 },
+      "allowedTypes": ["truth", "dare", "action"],
+      "subtopics": [
+        "an_tuong_ban_dau",
+        "so_thich_gu_chung",
+        "thoi_quen_doi_thuong",
+        "cuoc_hen_tuong_tuong",
+        "giao_tiep_hieu_nhau",
+        "ky_niem_chung",
+        "cach_quan_tam_nho",
+        "lang_nghe_dong_cam",
+        "tuong_lai_nhe_nhang",
+        "ranh_gioi_va_ton_trong",
+        "thu_thach_tuong_tac_de_thuong",
+        "khoanh_khac_binh_yen"
+      ]
+    },
+    "wildcards_vn": {
+      "name": "Luật Ngầm",
+      "category": "wildcard",
+      "quota": { "1": 80, "2": 70, "3": 50, "total": 200 },
+      "allowedTypes": ["rule", "action"],
+      "subtopics": [
+        "luat_ngon_tu",
+        "nickname_tu_nguyen",
+        "phan_xa_nhanh",
+        "cach_chao_va_gioi_thieu",
+        "dong_tac_tay_bieu_cam",
+        "ghep_cap_dong_minh",
+        "tro_nho_ca_ban",
+        "doi_nhip_va_chieu_luot",
+        "phong_cach_noi_chuyen",
+        "nghi_thuc_vui_ban_tiec"
+      ]
+    }
+  }
+}

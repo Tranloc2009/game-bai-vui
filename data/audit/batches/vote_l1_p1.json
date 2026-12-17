@@ -1,0 +1,1132 @@
+[
+  {
+    "deckId": "vote_vn",
+    "type": "vote",
+    "level": 1,
+    "subtopic": "tinh_cach_thuong_ngay",
+    "text": "Đứa nào dễ chạy tới làm quen với bé mèo hay chú cún ngoài quán cà phê trước cả khi nhìn thực đơn?",
+    "requiresPlayers": 0,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "vote_vn",
+    "type": "vote",
+    "level": 1,
+    "subtopic": "tinh_cach_thuong_ngay",
+    "text": "Hễ trời đổ mưa bất chợt, ai trong bàn tự động thấy tâm trạng lãng mạn như đang đóng phim điện ảnh?",
+    "requiresPlayers": 0,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "vote_vn",
+    "type": "vote",
+    "level": 1,
+    "subtopic": "tinh_cach_thuong_ngay",
+    "text": "Ai có khả năng khen một chi tiết nhỏ xíu của người đối diện khiến họ vui rạng rỡ cả buổi chiều?",
+    "requiresPlayers": 0,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "vote_vn",
+    "type": "vote",
+    "level": 1,
+    "subtopic": "tinh_cach_thuong_ngay",
+    "text": "Giữa bàn này, ai giữ được gương mặt bình tĩnh nhất dù bên trong đang hốt hoảng vì quên chìa khóa xe?",
+    "requiresPlayers": 0,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "vote_vn",
+    "type": "vote",
+    "level": 1,
+    "subtopic": "tinh_cach_thuong_ngay",
+    "text": "Bước vào một không gian mới lạ, ai thường bật ngay chế độ quan sát tỉ mỉ từng góc trang trí?",
+    "requiresPlayers": 0,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "vote_vn",
+    "type": "vote",
+    "level": 1,
+    "subtopic": "tinh_cach_thuong_ngay",
+    "text": "Người nào dễ bật cười trước một câu đùa nhạt đến mức cả hội phải cười theo vì điệu cười giòn tan đó?",
+    "requiresPlayers": 0,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "vote_vn",
+    "type": "vote",
+    "level": 1,
+    "subtopic": "tinh_cach_thuong_ngay",
+    "text": "Trong hội mình, ai thích chọn góc ngồi yên tĩnh nhưng lại nghe không sót mẩu chuyện vui nào quanh bàn?",
+    "requiresPlayers": 0,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "vote_vn",
+    "type": "vote",
+    "level": 1,
+    "subtopic": "tinh_cach_thuong_ngay",
+    "text": "Ai tự nhận mình hướng nội nhưng bước ra phố vẫn bắt chuyện rôm rả với bác bảo vệ hay cô bán nước?",
+    "requiresPlayers": 0,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "vote_vn",
+    "type": "vote",
+    "level": 1,
+    "subtopic": "tinh_cach_thuong_ngay",
+    "text": "Đứa nào dễ mềm lòng gật đầu giúp ngay khi bạn bè mới chỉ mở miệng nhờ vả được nửa câu?",
+    "requiresPlayers": 0,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "vote_vn",
+    "type": "vote",
+    "level": 1,
+    "subtopic": "tinh_cach_thuong_ngay",
+    "text": "Ra quán ngồi trò chuyện, ai hay vô thức xếp lại ly nước và hộp khăn giấy trên bàn cho thẳng hàng?",
+    "requiresPlayers": 0,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "vote_vn",
+    "type": "vote",
+    "level": 1,
+    "subtopic": "tinh_cach_thuong_ngay",
+    "text": "Chỉ cần nghe một giai điệu quen vang lên từ loa quán, ai sẽ tự động nhịp chân lắc lư theo ngay?",
+    "requiresPlayers": 0,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "vote_vn",
+    "type": "vote",
+    "level": 1,
+    "subtopic": "tinh_cach_thuong_ngay",
+    "text": "Ai hay bảo \"sao cũng được\" nhưng ánh mắt lại sáng rực lên liền khi cả nhóm chốt đúng ý mình thích?",
+    "requiresPlayers": 0,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "vote_vn",
+    "type": "vote",
+    "level": 1,
+    "subtopic": "tinh_cach_thuong_ngay",
+    "text": "Ai giữ thói quen nói lời cảm ơn siêu lễ phép từ anh giao hàng cho tới bạn phục vụ bàn?",
+    "requiresPlayers": 0,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "vote_vn",
+    "type": "vote",
+    "level": 1,
+    "subtopic": "tinh_cach_thuong_ngay",
+    "text": "Sau một buổi cuối tuần dọn phòng sạch bóng, ai dễ nổi hứng viết ngay bản kế hoạch làm mới cuộc đời?",
+    "requiresPlayers": 0,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "vote_vn",
+    "type": "vote",
+    "level": 1,
+    "subtopic": "tinh_cach_thuong_ngay",
+    "text": "Lúc đang tập trung tìm đồ hoặc gỡ rối việc khó, ai thường tự lẩm bẩm trò chuyện một mình?",
+    "requiresPlayers": 0,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "vote_vn",
+    "type": "vote",
+    "level": 1,
+    "subtopic": "tinh_cach_thuong_ngay",
+    "text": "Ai sở hữu trí nhớ chọn lọc siêu thú vị: quên chuyện hôm qua nhưng nhớ rõ từng chi tiết vui ba năm trước?",
+    "requiresPlayers": 0,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "vote_vn",
+    "type": "vote",
+    "level": 1,
+    "subtopic": "tinh_cach_thuong_ngay",
+    "text": "Đi ngang qua hàng cây xanh hay khóm hoa nhỏ ven đường, ai nhất định phải chậm bước ngắm vài giây?",
+    "requiresPlayers": 0,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "vote_vn",
+    "type": "vote",
+    "level": 1,
+    "subtopic": "tinh_cach_thuong_ngay",
+    "text": "Ai đích thị là \"trạm phát năng lượng\" giúp không khí buổi gặp gỡ bớt gượng ngay từ phút đầu tiên?",
+    "requiresPlayers": 0,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "vote_vn",
+    "type": "vote",
+    "level": 1,
+    "subtopic": "tinh_cach_thuong_ngay",
+    "text": "Đếm 3-2-1, chỉ ngay người dễ đỏ tai ngại ngùng nhất khi bất ngờ được cả bàn khen thật lòng!",
+    "requiresPlayers": 0,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "vote_vn",
+    "type": "vote",
+    "level": 1,
+    "subtopic": "thoi_quen_gio_giac",
+    "text": "Ai đặt hẳn năm khung báo thức cách nhau ba phút mỗi sáng nhưng vẫn nằm suy tư thêm mười phút?",
+    "requiresPlayers": 0,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "vote_vn",
+    "type": "vote",
+    "level": 1,
+    "subtopic": "thoi_quen_gio_giac",
+    "text": "Đứa nào chuyên báo \"sắp tới nơi rồi\" trong khi thực chất mới vừa dắt xe ra khỏi cổng nhà?",
+    "requiresPlayers": 0,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "vote_vn",
+    "type": "vote",
+    "level": 1,
+    "subtopic": "thoi_quen_gio_giac",
+    "text": "Mỗi lần hội mình hẹn đi cà phê, ai luôn có mặt sớm nhất để chọn góc bàn mát và ngồi ngắm phố?",
+    "requiresPlayers": 0,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "vote_vn",
+    "type": "vote",
+    "level": 1,
+    "subtopic": "thoi_quen_gio_giac",
+    "text": "Ban ngày ngáp ngắn ngáp dài nhưng cứ qua mười một giờ đêm lại tỉnh táo như cú mèo, đó là ai?",
+    "requiresPlayers": 0,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "vote_vn",
+    "type": "vote",
+    "level": 1,
+    "subtopic": "thoi_quen_gio_giac",
+    "text": "Ai có tài đặt lưng xuống ghế nghỉ trưa mười lăm phút là chìm vào giấc ngủ ngon lành ngay tắp lự?",
+    "requiresPlayers": 0,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "vote_vn",
+    "type": "vote",
+    "level": 1,
+    "subtopic": "thoi_quen_gio_giac",
+    "text": "Trong nhóm mình, ai hay thề tối nay đi ngủ từ mười giờ nhưng cuối cùng vẫn thức qua nửa đêm?",
+    "requiresPlayers": 0,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "vote_vn",
+    "type": "vote",
+    "level": 1,
+    "subtopic": "thoi_quen_gio_giac",
+    "text": "Cuối tuần không phải đi học hay đi làm, ai giữ kỷ lục ngủ nướng thẳng giấc tới khi nắng rọi khắp phòng?",
+    "requiresPlayers": 0,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "vote_vn",
+    "type": "vote",
+    "level": 1,
+    "subtopic": "thoi_quen_gio_giac",
+    "text": "Sáng sớm, ai bắt buộc phải nhấp một ngụm cà phê hoặc trà đậm mới chính thức khởi động được não bộ?",
+    "requiresPlayers": 0,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "vote_vn",
+    "type": "vote",
+    "level": 1,
+    "subtopic": "thoi_quen_gio_giac",
+    "text": "Cứ chạm đúng khung bốn giờ chiều, ai trong bàn tự động rơi vào trạng thái đói bụng và thèm ăn vặt?",
+    "requiresPlayers": 0,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "vote_vn",
+    "type": "vote",
+    "level": 1,
+    "subtopic": "thoi_quen_gio_giac",
+    "text": "Dù sắp sát giờ hẹn, người nào vẫn bình tĩnh chỉnh trang thật đẹp chứ nhất quyết không mặc vội ra đường?",
+    "requiresPlayers": 0,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "vote_vn",
+    "type": "vote",
+    "level": 1,
+    "subtopic": "thoi_quen_gio_giac",
+    "text": "Ai dễ bị lệch hẳn nhịp sinh học ngủ nghỉ chỉ sau đúng một kỳ nghỉ lễ kéo dài ba ngày?",
+    "requiresPlayers": 0,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "vote_vn",
+    "type": "vote",
+    "level": 1,
+    "subtopic": "thoi_quen_gio_giac",
+    "text": "Hễ mải mê trò chuyện hoặc làm thứ mình thích, đứa nào hay quên bẵng luôn việc xem đồng hồ?",
+    "requiresPlayers": 0,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "vote_vn",
+    "type": "vote",
+    "level": 1,
+    "subtopic": "thoi_quen_gio_giac",
+    "text": "Ai giữ thói quen ăn bữa sáng đầy đủ đúng giờ đều đặn nhất, hiếm khi nào chịu bỏ bữa đầu ngày?",
+    "requiresPlayers": 0,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "vote_vn",
+    "type": "vote",
+    "level": 1,
+    "subtopic": "thoi_quen_gio_giac",
+    "text": "Vừa tắt chuông báo thức buổi sáng, ai hay tự thương lượng với bản thân cho nằm thêm đúng năm phút nữa?",
+    "requiresPlayers": 0,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "vote_vn",
+    "type": "vote",
+    "level": 1,
+    "subtopic": "thoi_quen_gio_giac",
+    "text": "Giữa cả hội, ai có tài căn giờ siêu chuẩn để bước tới quán đúng lúc đồ ăn vừa dọn ra nóng hổi?",
+    "requiresPlayers": 0,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "vote_vn",
+    "type": "vote",
+    "level": 1,
+    "subtopic": "thoi_quen_gio_giac",
+    "text": "Ai có khả năng nửa đêm bỗng nổi hứng dọn dẹp bàn làm việc và gấp lại cả tủ quần áo gọn gàng?",
+    "requiresPlayers": 0,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "vote_vn",
+    "type": "vote",
+    "level": 1,
+    "subtopic": "thoi_quen_gio_giac",
+    "text": "Thử đoán xem ai chuyên thức khuya suy ngẫm đủ chuyện trên đời rồi sáng hôm sau quên sạch mình nghĩ gì?",
+    "requiresPlayers": 0,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "vote_vn",
+    "type": "vote",
+    "level": 1,
+    "subtopic": "thoi_quen_gio_giac",
+    "text": "Ngồi trên chuyến xe đường dài có máy lạnh mát rượi, ai sẽ là người gật gù buồn ngủ nhanh nhất?",
+    "requiresPlayers": 0,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "vote_vn",
+    "type": "vote",
+    "level": 1,
+    "subtopic": "thoi_quen_gio_giac",
+    "text": "Ai sở hữu đồng hồ sinh học chuẩn mực nhất bàn, hiếm khi đến trễ dù gặp trời mưa hay giờ cao điểm?",
+    "requiresPlayers": 0,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "vote_vn",
+    "type": "vote",
+    "level": 1,
+    "subtopic": "tinh_ban_hoi_nhom",
+    "text": "Ai trong bàn luôn nhớ rõ ngày sinh nhật của từng thành viên mà chẳng cần tới lịch nhắc?",
+    "requiresPlayers": 0,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "vote_vn",
+    "type": "vote",
+    "level": 1,
+    "subtopic": "tinh_ban_hoi_nhom",
+    "text": "Mỗi khi có người gặp chuyện rối bời, ai thường được tin tưởng chọn làm tổng đài tư vấn tâm lý?",
+    "requiresPlayers": 0,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "vote_vn",
+    "type": "vote",
+    "level": 1,
+    "subtopic": "tinh_ban_hoi_nhom",
+    "text": "Ai chuyên đứng ra rủ rê và giữ nhịp tụ tập để cả nhóm không rơi vào cảnh lâu ngày chưa gặp?",
+    "requiresPlayers": 0,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "vote_vn",
+    "type": "vote",
+    "level": 1,
+    "subtopic": "tinh_ban_hoi_nhom",
+    "text": "Người nào hay mang đủ món đồ cứu nguy trong túi như khăn giấy, băng cá nhân hay viên kẹo ngậm?",
+    "requiresPlayers": 0,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "vote_vn",
+    "type": "vote",
+    "level": 1,
+    "subtopic": "tinh_ban_hoi_nhom",
+    "text": "Nếu bạn kể đi kể lại cùng một câu chuyện, ai vẫn đủ kiên nhẫn ngồi nghe và gật gù nhập tâm?",
+    "requiresPlayers": 0,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "vote_vn",
+    "type": "vote",
+    "level": 1,
+    "subtopic": "tinh_ban_hoi_nhom",
+    "text": "Ai xứng danh thợ chụp ảnh có tâm nhất hội, sẵn sàng canh góc đủ kiểu để bạn mình có tấm hình ưng ý?",
+    "requiresPlayers": 0,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "vote_vn",
+    "type": "vote",
+    "level": 1,
+    "subtopic": "tinh_ban_hoi_nhom",
+    "text": "Trong bữa ăn chung, ai hay lặng lẽ rót thêm nước và gắp món ngon để phần mọi người quanh bàn?",
+    "requiresPlayers": 0,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "vote_vn",
+    "type": "vote",
+    "level": 1,
+    "subtopic": "tinh_ban_hoi_nhom",
+    "text": "Khi cả nhóm tranh luận mãi chưa xong chuyện ăn gì, đi đâu, ai sẽ đứng ra hòa giải khéo léo nhất?",
+    "requiresPlayers": 0,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "vote_vn",
+    "type": "vote",
+    "level": 1,
+    "subtopic": "tinh_ban_hoi_nhom",
+    "text": "Đứa nào thích sáng tạo biệt danh hài hước cho từng người trong hội rồi gọi riết thành tên quen thuộc?",
+    "requiresPlayers": 0,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "vote_vn",
+    "type": "vote",
+    "level": 1,
+    "subtopic": "tinh_ban_hoi_nhom",
+    "text": "Ai sẵn sàng chạy qua đi cùng bạn bè dù chỉ là một buổi dạo phố mua vài món đồ lặt vặt?",
+    "requiresPlayers": 0,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "vote_vn",
+    "type": "vote",
+    "level": 1,
+    "subtopic": "tinh_ban_hoi_nhom",
+    "text": "Dù cả tuần bận rộn túi bụi, ai vẫn luôn cố gắng thu xếp có mặt mỗi khi hội bạn thân gọi tụ tập?",
+    "requiresPlayers": 0,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "vote_vn",
+    "type": "vote",
+    "level": 1,
+    "subtopic": "tinh_ban_hoi_nhom",
+    "text": "Giữa bàn này, ai là \"kho lưu trữ kỷ niệm\" nhớ vanh vách mọi chuyến đi chơi vui nhất của cả nhóm?",
+    "requiresPlayers": 0,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "vote_vn",
+    "type": "vote",
+    "level": 1,
+    "subtopic": "tinh_ban_hoi_nhom",
+    "text": "Ai tinh ý đến mức chỉ cần nhìn nét mặt là đoán ra ngay hôm nay bạn mình đang vui hay hơi mệt?",
+    "requiresPlayers": 0,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "vote_vn",
+    "type": "vote",
+    "level": 1,
+    "subtopic": "tinh_ban_hoi_nhom",
+    "text": "Trước mỗi kỳ thi hay buổi phỏng vấn quan trọng của bạn bè, ai là người cổ vũ nhiệt tình nhất?",
+    "requiresPlayers": 0,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "vote_vn",
+    "type": "vote",
+    "level": 1,
+    "subtopic": "tinh_ban_hoi_nhom",
+    "text": "Kết thúc buổi đi chơi tối, ai hay nán lại cuối cùng để chắc chắn từng thành viên đều lên đường về ổn thỏa?",
+    "requiresPlayers": 0,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "vote_vn",
+    "type": "vote",
+    "level": 1,
+    "subtopic": "tinh_ban_hoi_nhom",
+    "text": "Đi xa về, ai có thói quen chọn mua từng món quà lưu niệm nhỏ xinh chia đều cho cả hội?",
+    "requiresPlayers": 0,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "vote_vn",
+    "type": "vote",
+    "level": 1,
+    "subtopic": "tinh_ban_hoi_nhom",
+    "text": "Bình chọn xem ai dễ khiến buổi cà phê định ngồi một tiếng kéo dài thành ba tiếng vì quá nhiều chuyện hay!",
+    "requiresPlayers": 0,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "vote_vn",
+    "type": "vote",
+    "level": 1,
+    "subtopic": "tinh_ban_hoi_nhom",
+    "text": "Ai sẵn lòng theo bạn đến thử một quán mới mở tận bên kia thành phố chỉ vì nghe bạn đang thèm?",
+    "requiresPlayers": 0,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "vote_vn",
+    "type": "vote",
+    "level": 1,
+    "subtopic": "tinh_ban_hoi_nhom",
+    "text": "Trong nhóm mình, ai mang lại cảm giác gần gũi nhất, mới gặp vài lần đã thấy thân thiết như bạn cũ?",
+    "requiresPlayers": 0,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "vote_vn",
+    "type": "vote",
+    "level": 1,
+    "subtopic": "ke_hoach_va_doi_y",
+    "text": "Ai chuyên lập bảng lịch trình đi chơi chi tiết từng tiếng đồng hồ nhưng rồi vẫn vui vẻ phá lệ theo cảm hứng?",
+    "requiresPlayers": 0,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "vote_vn",
+    "type": "vote",
+    "level": 1,
+    "subtopic": "ke_hoach_va_doi_y",
+    "text": "Ban đầu bảo hôm nay chỉ muốn ở nhà nghỉ ngơi nhưng mười phút sau đã thay đồ ra phố, đứa nào hay vậy?",
+    "requiresPlayers": 0,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "vote_vn",
+    "type": "vote",
+    "level": 1,
+    "subtopic": "ke_hoach_va_doi_y",
+    "text": "Đứng trước quầy gọi nước, ai có thể đổi món ba lần liền trong lúc bạn thu ngân kiên nhẫn chờ đợi?",
+    "requiresPlayers": 0,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "vote_vn",
+    "type": "vote",
+    "level": 1,
+    "subtopic": "ke_hoach_va_doi_y",
+    "text": "Người nào hay nảy ra kèo đi chơi ngẫu hứng lúc chín giờ tối rồi thuyết phục cả hội lên đường ngay?",
+    "requiresPlayers": 0,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "vote_vn",
+    "type": "vote",
+    "level": 1,
+    "subtopic": "ke_hoach_va_doi_y",
+    "text": "Ai lúc nào cũng chuẩn bị sẵn phương án B lẫn phương án C phòng khi kế hoạch ban đầu gặp mưa?",
+    "requiresPlayers": 0,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "vote_vn",
+    "type": "vote",
+    "level": 1,
+    "subtopic": "ke_hoach_va_doi_y",
+    "text": "Vừa chốt xong điểm hẹn cả nhóm, ai lại bất ngờ gợi ý thêm một nơi nghe hấp dẫn chẳng kém?",
+    "requiresPlayers": 0,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "vote_vn",
+    "type": "vote",
+    "level": 1,
+    "subtopic": "ke_hoach_va_doi_y",
+    "text": "Ai hay liệt kê cả chục việc định làm dịp cuối tuần nhưng xong hai việc đã thấy quá mãn nguyện?",
+    "requiresPlayers": 0,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "vote_vn",
+    "type": "vote",
+    "level": 1,
+    "subtopic": "ke_hoach_va_doi_y",
+    "text": "Trong hội mình, ai có thể chốt kèo du lịch trước tận hai tháng kèm danh sách quán ngon đầy đủ?",
+    "requiresPlayers": 0,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "vote_vn",
+    "type": "vote",
+    "level": 1,
+    "subtopic": "ke_hoach_va_doi_y",
+    "text": "Đang đi đúng lộ trình, ai dễ rẽ ngang ngay chỉ vì chạy qua một tiệm bánh thơm lừng hay quán trà xinh?",
+    "requiresPlayers": 0,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "vote_vn",
+    "type": "vote",
+    "level": 1,
+    "subtopic": "ke_hoach_va_doi_y",
+    "text": "Ai hay nói đi đâu cũng chiều nhưng khi cả bàn đưa ra ba lựa chọn lại phân vân suốt mười lăm phút?",
+    "requiresPlayers": 0,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "vote_vn",
+    "type": "vote",
+    "level": 1,
+    "subtopic": "ke_hoach_va_doi_y",
+    "text": "Giữa bàn này, ai chuộng phong cách xách balo lên đường không cần lịch trình, tới đâu vui tới đó?",
+    "requiresPlayers": 0,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "vote_vn",
+    "type": "vote",
+    "level": 1,
+    "subtopic": "ke_hoach_va_doi_y",
+    "text": "Đứa nào hay lên quyết tâm tập thể dục đều đặn từ đầu tuần rồi nhẹ nhàng dời lịch sang thứ Hai tuần kế tiếp?",
+    "requiresPlayers": 0,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "vote_vn",
+    "type": "vote",
+    "level": 1,
+    "subtopic": "ke_hoach_va_doi_y",
+    "text": "Trước giờ ra khỏi cửa nửa tiếng, ai dễ đột ngột đổi sang bộ trang phục khác vì thấy hợp thời tiết hơn?",
+    "requiresPlayers": 0,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "vote_vn",
+    "type": "vote",
+    "level": 1,
+    "subtopic": "ke_hoach_va_doi_y",
+    "text": "Ai là cao thủ chốt kèo của nhóm, chỉ cần nói ba câu dứt khoát là cả bàn hết do dự và lên xe ngay?",
+    "requiresPlayers": 0,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "vote_vn",
+    "type": "vote",
+    "level": 1,
+    "subtopic": "ke_hoach_va_doi_y",
+    "text": "Hẹn nhau chín giờ tối về sớm cho khỏe nhưng cuối buổi lại rủ cả hội đi ăn chè tăng hai, ai đây?",
+    "requiresPlayers": 0,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "vote_vn",
+    "type": "vote",
+    "level": 1,
+    "subtopic": "ke_hoach_va_doi_y",
+    "text": "Ai từng dự định đọc hết cuốn sách dày trong kỳ nghỉ nhưng cuối cùng lại bị cuốn vào một bộ phim khác?",
+    "requiresPlayers": 0,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "vote_vn",
+    "type": "vote",
+    "level": 1,
+    "subtopic": "ke_hoach_va_doi_y",
+    "text": "Ai có thói quen ghi đầy các dự định lớn nhỏ vào sổ tay rồi vài tháng sau mở lại tự thấy bất ngờ?",
+    "requiresPlayers": 0,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "vote_vn",
+    "type": "vote",
+    "level": 1,
+    "subtopic": "ke_hoach_va_doi_y",
+    "text": "Khi có ai rủ đổi gió đi xem kịch, vẽ tranh hay làm gốm cuối tuần, ai sẽ hưởng ứng nhiệt tình nhất?",
+    "requiresPlayers": 0,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "vote_vn",
+    "type": "vote",
+    "level": 1,
+    "subtopic": "ke_hoach_va_doi_y",
+    "text": "Nếu kế hoạch đi chơi gặp sự cố đóng cửa bất ngờ, ai sẽ nhanh trí xoay sang điểm khác vui không kém?",
+    "requiresPlayers": 0,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "vote_vn",
+    "type": "vote",
+    "level": 1,
+    "subtopic": "an_uong_am_thuc",
+    "text": "Món ăn vừa được bưng ra bàn, ai nhất định phải chụp hình góc đẹp trước khi cả hội được cầm đũa?",
+    "requiresPlayers": 0,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "vote_vn",
+    "type": "vote",
+    "level": 1,
+    "subtopic": "an_uong_am_thuc",
+    "text": "Mỗi lần gọi trà sữa, đứa nào phải chỉnh kỹ mức đường, mức đá và thêm đủ ba loại topping mới chịu?",
+    "requiresPlayers": 0,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "vote_vn",
+    "type": "vote",
+    "level": 1,
+    "subtopic": "an_uong_am_thuc",
+    "text": "Ai xứng danh bản đồ ẩm thực sống của hội, hỏi quận nào có quán ngon là đọc vanh vách tên đường?",
+    "requiresPlayers": 0,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "vote_vn",
+    "type": "vote",
+    "level": 1,
+    "subtopic": "an_uong_am_thuc",
+    "text": "Ai trong bàn có năng lực kỳ diệu: vừa ăn no căng món chính nhưng vẫn còn chỗ riêng cho món tráng miệng?",
+    "requiresPlayers": 0,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "vote_vn",
+    "type": "vote",
+    "level": 1,
+    "subtopic": "an_uong_am_thuc",
+    "text": "Đi ăn phở hay bún nước, ai thuộc phe kiên quyết dặn quán không hành lá hoặc gạt rau thơm sang một góc?",
+    "requiresPlayers": 0,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "vote_vn",
+    "type": "vote",
+    "level": 1,
+    "subtopic": "an_uong_am_thuc",
+    "text": "Giữa cả hội, ai ăn cay đỉnh nhất, cứ thấy hũ sa tế hay đĩa ớt tươi là hào hứng thêm ngay vào chén?",
+    "requiresPlayers": 0,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "vote_vn",
+    "type": "vote",
+    "level": 1,
+    "subtopic": "an_uong_am_thuc",
+    "text": "Quay lại quán ruột lần thứ mười, người nào vẫn trung thành gọi đúng một món quen vì sợ thử món lạ?",
+    "requiresPlayers": 0,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "vote_vn",
+    "type": "vote",
+    "level": 1,
+    "subtopic": "an_uong_am_thuc",
+    "text": "Ai thích thử đủ mọi món sáng tạo trong thực đơn từ trà trái cây vị lạ tới các món ăn vặt mới nổi?",
+    "requiresPlayers": 0,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "vote_vn",
+    "type": "vote",
+    "level": 1,
+    "subtopic": "an_uong_am_thuc",
+    "text": "Ai hay mở miệng bảo \"hôm nay ăn nhẹ thôi\" nhưng lại là người thưởng thức ngon miệng nhất cả bàn?",
+    "requiresPlayers": 0,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "vote_vn",
+    "type": "vote",
+    "level": 1,
+    "subtopic": "an_uong_am_thuc",
+    "text": "Đứa nào sẵn sàng chạy xe sang quận khác lúc tối muộn chỉ vì chợt thèm đúng một tô hủ tiếu hay chén chè?",
+    "requiresPlayers": 0,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "vote_vn",
+    "type": "vote",
+    "level": 1,
+    "subtopic": "an_uong_am_thuc",
+    "text": "Ai có tài pha nước chấm siêu vừa miệng, từ muối ớt xanh cho tới chén nước mắm chua ngọt?",
+    "requiresPlayers": 0,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "vote_vn",
+    "type": "vote",
+    "level": 1,
+    "subtopic": "an_uong_am_thuc",
+    "text": "Trong nhóm mình, ai dễ bị chinh phục nhất bởi bánh tráng trộn, cá viên chiên hay xoài lắc vỉa hè?",
+    "requiresPlayers": 0,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "vote_vn",
+    "type": "vote",
+    "level": 1,
+    "subtopic": "an_uong_am_thuc",
+    "text": "Ra quán cà phê, ai thường ưu tiên những ly bạc xỉu sữa ngậy thơm lừng hơn là cà phê đen đậm đắng?",
+    "requiresPlayers": 0,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "vote_vn",
+    "type": "vote",
+    "level": 1,
+    "subtopic": "an_uong_am_thuc",
+    "text": "Cuối tuần rảnh rỗi, ai thích tự vào bếp thử nấu công thức mới rồi hào hứng mời bạn bè chấm điểm?",
+    "requiresPlayers": 0,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "vote_vn",
+    "type": "vote",
+    "level": 1,
+    "subtopic": "an_uong_am_thuc",
+    "text": "Ai là người ăn chậm rãi và nhâm nhi kỹ nhất hội, hầu như luôn đặt đũa xuống sau cùng?",
+    "requiresPlayers": 0,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "vote_vn",
+    "type": "vote",
+    "level": 1,
+    "subtopic": "an_uong_am_thuc",
+    "text": "Cứ hễ trời trở gió se lạnh, ai lập tức nghĩ ngay đến một nồi lẩu nghi ngút khói hoặc bắp nướng nóng hổi?",
+    "requiresPlayers": 0,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "vote_vn",
+    "type": "vote",
+    "level": 1,
+    "subtopic": "an_uong_am_thuc",
+    "text": "Ai thích tìm đến các tiệm bánh ngọt tinh tế có góc ngồi yên ả hơn là những quán quá đông ồn ào?",
+    "requiresPlayers": 0,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "vote_vn",
+    "type": "vote",
+    "level": 1,
+    "subtopic": "an_uong_am_thuc",
+    "text": "Đi ăn tiệc nướng hay sinh nhật, ai thường xung phong phụ trách khâu lật đồ nướng và cắt bánh khéo tay?",
+    "requiresPlayers": 0,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "vote_vn",
+    "type": "vote",
+    "level": 1,
+    "subtopic": "an_uong_am_thuc",
+    "text": "Chỉ cần thấy thực đơn in hình minh họa bắt mắt, ai dễ hào hứng đề nghị gọi thêm một đĩa cho cả bàn chia nhau?",
+    "requiresPlayers": 0,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "vote_vn",
+    "type": "vote",
+    "level": 1,
+    "subtopic": "du_lich_di_choi",
+    "text": "Trước ngày đi du lịch cả tuần, ai đã xếp xong vali gọn gàng với đủ bộ đồ phối sẵn cho từng buổi?",
+    "requiresPlayers": 0,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "vote_vn",
+    "type": "vote",
+    "level": 1,
+    "subtopic": "du_lich_di_choi",
+    "text": "Đi chơi xa tận ba ngày nhưng hành lý gọn nhẹ như đi dạo phố cuối tuần, đó là ai trong bàn?",
+    "requiresPlayers": 0,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "vote_vn",
+    "type": "vote",
+    "level": 1,
+    "subtopic": "du_lich_di_choi",
+    "text": "Tới một thành phố hoàn toàn xa lạ, ai vẫn dễ dàng nắm vai hoa tiêu dẫn đường cho cả nhóm?",
+    "requiresPlayers": 0,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "vote_vn",
+    "type": "vote",
+    "level": 1,
+    "subtopic": "du_lich_di_choi",
+    "text": "Đứa nào dễ bị nhầm hướng đường nhất hội ngay cả khi đang đứng ở khu trung tâm quen thuộc?",
+    "requiresPlayers": 0,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "vote_vn",
+    "type": "vote",
+    "level": 1,
+    "subtopic": "du_lich_di_choi",
+    "text": "Lên Đà Lạt nghỉ dưỡng, ai chỉ thích ngồi quán cà phê ngắm rừng thông suốt buổi thay vì chạy lịch dày đặc?",
+    "requiresPlayers": 0,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "vote_vn",
+    "type": "vote",
+    "level": 1,
+    "subtopic": "du_lich_di_choi",
+    "text": "Nếu cả nhóm đi biển, ai sẽ mê nhất cảm giác dạo bờ cát lúc chiều tà và nhặt vỏ ốc mang về?",
+    "requiresPlayers": 0,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "vote_vn",
+    "type": "vote",
+    "level": 1,
+    "subtopic": "du_lich_di_choi",
+    "text": "Ai thích thuê homestay ấm cúng để cùng hội nấu nướng và chơi bài hơn là chen chúc ở điểm tham quan đông người?",
+    "requiresPlayers": 0,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "vote_vn",
+    "type": "vote",
+    "level": 1,
+    "subtopic": "du_lich_di_choi",
+    "text": "Nếu có chuyến du lịch xuyên Việt bằng tàu hỏa ngắm cảnh qua ô cửa kính, ai sẽ xung phong đăng ký đầu tiên?",
+    "requiresPlayers": 0,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "vote_vn",
+    "type": "vote",
+    "level": 1,
+    "subtopic": "du_lich_di_choi",
+    "text": "Bước vào bảo tàng hay khu di tích cổ, ai sẽ là người đứng đọc kỹ từng bảng thuyết minh lâu nhất nhóm?",
+    "requiresPlayers": 0,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "vote_vn",
+    "type": "vote",
+    "level": 1,
+    "subtopic": "du_lich_di_choi",
+    "text": "Suốt chặng đường lái xe đường dài, ai sẽ là người giữ tỉnh táo trò chuyện rôm rả tiếp sức cho bác tài?",
+    "requiresPlayers": 0,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "vote_vn",
+    "type": "vote",
+    "level": 1,
+    "subtopic": "du_lich_di_choi",
+    "text": "Leo dốc bộ hơi thở dốc nhưng vừa thấy khung cảnh hùng vĩ lại tràn đầy năng lượng ngay, ai là người đó?",
+    "requiresPlayers": 0,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "vote_vn",
+    "type": "vote",
+    "level": 1,
+    "subtopic": "du_lich_di_choi",
+    "text": "Đi du lịch ở vùng đất mới, ai thích dậy sớm ra chợ địa phương ăn sáng và hòa vào nhịp sống bản xứ?",
+    "requiresPlayers": 0,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "vote_vn",
+    "type": "vote",
+    "level": 1,
+    "subtopic": "du_lich_di_choi",
+    "text": "Giữa cả hội, ai đáng tin nhất để giao giữ vé tàu xe, canh giờ khởi hành và nhắc mọi người khỏi quên hành lý?",
+    "requiresPlayers": 0,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "vote_vn",
+    "type": "vote",
+    "level": 1,
+    "subtopic": "du_lich_di_choi",
+    "text": "Ai có duyên tìm ra những quán ăn nhỏ xinh trong hẻm hay góc nhìn cực phẩm ít khách du lịch biết?",
+    "requiresPlayers": 0,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "vote_vn",
+    "type": "vote",
+    "level": 1,
+    "subtopic": "du_lich_di_choi",
+    "text": "Nếu cả nhóm tổ chức cắm trại ngoài trời, ai sẽ xung phong lo khâu dựng lều và bày biện bàn ghế?",
+    "requiresPlayers": 0,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "vote_vn",
+    "type": "vote",
+    "level": 1,
+    "subtopic": "du_lich_di_choi",
+    "text": "Ai luôn nhớ đem theo áo khoác mỏng, kem chống nắng hoặc chiếc ô gấp cứu nguy cho hội lúc trời trở chứng?",
+    "requiresPlayers": 0,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "vote_vn",
+    "type": "vote",
+    "level": 1,
+    "subtopic": "du_lich_di_choi",
+    "text": "Sau mỗi chuyến đi chơi, ai hay cất giữ cẩn thận từng cuống vé tham quan hay tấm bản đồ giấy làm kỷ niệm?",
+    "requiresPlayers": 0,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "vote_vn",
+    "type": "vote",
+    "level": 1,
+    "subtopic": "du_lich_di_choi",
+    "text": "Chân vừa bước về tới cửa nhà sau chuyến du lịch, ai đã bắt đầu mơ mộng về điểm đến cho chuyến kế tiếp?",
+    "requiresPlayers": 0,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  }
+]

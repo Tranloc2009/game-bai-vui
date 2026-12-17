@@ -1,0 +1,96 @@
+{
+  "ranAt": "2026-12-17T13:42:04.366Z",
+  "baseUrl": "http://127.0.0.1:4173",
+  "results": [
+    {
+      "id": "E01",
+      "name": "Single deck -> 0 players -> Table -> Recap",
+      "status": "PASS",
+      "detail": "380 real cards, 1/30 recap, 0 console errors"
+    },
+    {
+      "id": "E14",
+      "name": "Unicode diacritics, HTML safety, unknown placeholder validation",
+      "status": "PASS",
+      "detail": "Literal text rendered safely, {X} rejected"
+    },
+    {
+      "id": "E02",
+      "name": "Mix 3 decks + 4 players + 3 custom + Wildcards",
+      "status": "PASS",
+      "detail": "60-card session launched with 4 Vietnamese players & 3 custom cards"
+    },
+    {
+      "id": "E08",
+      "name": "Rapid double-tap transition guard",
+      "status": "PASS",
+      "detail": "Double-click on skip advanced strictly 1 card (1 -> 2)"
+    },
+    {
+      "id": "E09",
+      "name": "Reload & Resume restores exact session state",
+      "status": "PASS",
+      "detail": "Restored Lá 2/60 (vt_l1_169) identically after reload"
+    },
+    {
+      "id": "E07",
+      "name": "1-step Undo rolls back pointer/state and preserves bookmarks",
+      "status": "PASS",
+      "detail": "Restored card 1, kept bookmark, locked second undo"
+    },
+    {
+      "id": "E10",
+      "name": "Recap & Play Again creates fresh session with zeroed counters",
+      "status": "PASS",
+      "detail": "New session ID sess_02945c13-de6a-4f19-8891-9f9fcb068cd8 at index 0"
+    },
+    {
+      "id": "E04",
+      "name": "Speed strict DOM hiding, 5s deadline accuracy & no auto-advance",
+      "status": "PASS",
+      "detail": "Hidden pre-start, revealed on tap, stopped at 0.0s without auto-skip"
+    },
+    {
+      "id": "E05",
+      "name": "Vote 3-2-1 overlay & player vote tally",
+      "status": "PASS",
+      "detail": "Overlay rendered, resolved to chips, An votedCount=1"
+    },
+    {
+      "id": "E03",
+      "name": "Two-player distinct A!=B & reload immutability",
+      "status": "PASS",
+      "detail": "Lan & Minh stayed identical across reload"
+    },
+    {
+      "id": "E06",
+      "name": "Active rules lifecycle & FIFO max-2 eviction",
+      "status": "PASS",
+      "detail": "Rule 1=4, Rule 2=5, Rule 3 evicted Rule 1 FIFO"
+    },
+    {
+      "id": "E11",
+      "name": "Real PWA offline reload, resume, play & recap",
+      "status": "PASS",
+      "detail": "SW active & controlling, 0 external requests, full offline reload+play+recap OK"
+    },
+    {
+      "id": "E12",
+      "name": "Unsupported WakeLock, corrupted/quota storage & reduced-motion fallbacks",
+      "status": "PASS",
+      "detail": "Recovered corrupted JSON, displayed storage notice, disabled WakeLock cleanly"
+    },
+    {
+      "id": "E15",
+      "name": "Keyboard Escape dialog close, focus trap & ARIA labels",
+      "status": "PASS",
+      "detail": "Dialog opened, Escape closed cleanly, zero errors"
+    },
+    {
+      "id": "E13",
+      "name": "Responsive layout across 375px..1366px & landscape",
+      "status": "PASS",
+      "detail": "0 horizontal overflow, all bottom CTAs visible across all 5 viewports"
+    }
+  ]
+}

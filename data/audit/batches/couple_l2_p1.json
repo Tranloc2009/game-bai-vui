@@ -1,0 +1,1032 @@
+[
+  {
+    "deckId": "couple_vn",
+    "type": "truth",
+    "level": 2,
+    "subtopic": "an_tuong_ban_dau",
+    "text": "Có chi tiết rất nhỏ ở lần đầu gặp mà {A} vẫn nhớ như in dù chắc chắn {B} không nghĩ mình bị để ý không?",
+    "requiresPlayers": 2,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "couple_vn",
+    "type": "truth",
+    "level": 2,
+    "subtopic": "an_tuong_ban_dau",
+    "text": "Giữa cảm giác tò mò thú vị và sự ngại ngùng rụt rè, cảm xúc nào thường chiếm ưu thế khi {A} mới bắt đầu để ý ai đó?",
+    "requiresPlayers": 1,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "couple_vn",
+    "type": "truth",
+    "level": 2,
+    "subtopic": "an_tuong_ban_dau",
+    "text": "Lúc mới quen, {A} từng vô tình giữ khoảng cách ở điểm nào trước khi thật sự thoải mái mở lòng với {B}?",
+    "requiresPlayers": 2,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "couple_vn",
+    "type": "truth",
+    "level": 2,
+    "subtopic": "an_tuong_ban_dau",
+    "text": "Khi mới tiếp xúc với một người hợp gu, {A} hay cố tỏ ra thật điềm tĩnh hay dễ để lộ vẻ háo hức qua ánh mắt?",
+    "requiresPlayers": 1,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "couple_vn",
+    "type": "truth",
+    "level": 2,
+    "subtopic": "an_tuong_ban_dau",
+    "text": "Nét tính cách nào của {B} ban đầu khiến {A} hơi bất ngờ, nhưng càng thân lại càng thấy cuốn hút lạ thường?",
+    "requiresPlayers": 2,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "couple_vn",
+    "type": "truth",
+    "level": 2,
+    "subtopic": "an_tuong_ban_dau",
+    "text": "Trong những buổi đầu tìm hiểu, cả bàn nghĩ sự chân thành mộc mạc hay khiếu hài hước duyên dáng dễ ghi điểm sâu hơn?",
+    "requiresPlayers": 0,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "couple_vn",
+    "type": "truth",
+    "level": 2,
+    "subtopic": "an_tuong_ban_dau",
+    "text": "Có một thói quen vô thức nào {A} hay làm khi đứng trước người mình có cảm tình mà chính mình mãi sau mới nhận ra?",
+    "requiresPlayers": 1,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "couple_vn",
+    "type": "truth",
+    "level": 2,
+    "subtopic": "an_tuong_ban_dau",
+    "text": "Nếu quay lại đúng buổi nói chuyện đầu tiên của hai người, {A} muốn giữ nguyên khoảnh khắc nào nhất bên {B}?",
+    "requiresPlayers": 2,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "couple_vn",
+    "type": "truth",
+    "level": 2,
+    "subtopic": "an_tuong_ban_dau",
+    "text": "Với {A}, ranh giới nào phân biệt giữa cảm giác chỉ thấy một người thú vị với khoảnh khắc bắt đầu muốn tìm hiểu nghiêm túc?",
+    "requiresPlayers": 1,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "couple_vn",
+    "type": "truth",
+    "level": 2,
+    "subtopic": "an_tuong_ban_dau",
+    "text": "Điều gì ở cách {B} cư xử với những người xung quanh ngay từ đầu đã khiến {A} cảm thấy rất đáng tin cậy?",
+    "requiresPlayers": 2,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "couple_vn",
+    "type": "truth",
+    "level": 2,
+    "subtopic": "an_tuong_ban_dau",
+    "text": "Khi ấn tượng ban đầu của {A} về một người bị đảo ngược hoàn toàn theo hướng dễ thương, cảm giác ấy thường ra sao?",
+    "requiresPlayers": 1,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "couple_vn",
+    "type": "truth",
+    "level": 2,
+    "subtopic": "an_tuong_ban_dau",
+    "text": "{A} thường bị thu hút sớm hơn bởi cách người đối diện lắng nghe chăm chú hay bởi cách họ hào hứng kể về đam mê?",
+    "requiresPlayers": 1,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "couple_vn",
+    "type": "truth",
+    "level": 2,
+    "subtopic": "an_tuong_ban_dau",
+    "text": "Kỷ niệm hài hước hoặc bối rối đáng yêu nhất mà mọi người từng trải qua trong những buổi hẹn đầu đời là gì?",
+    "requiresPlayers": 0,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "couple_vn",
+    "type": "truth",
+    "level": 2,
+    "subtopic": "an_tuong_ban_dau",
+    "text": "Lần đầu muốn gây thiện cảm với ai đó, {A} từng chuẩn bị kỹ một chủ đề trò chuyện nhưng cuối cùng lại quên sạch chưa?",
+    "requiresPlayers": 1,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "couple_vn",
+    "type": "dare",
+    "level": 2,
+    "subtopic": "an_tuong_ban_dau",
+    "text": "Như đang giới thiệu nhân vật chính trong một bộ phim thanh xuân, {A} thử miêu tả lại ấn tượng đầu tiên về {B} trong 20 giây.",
+    "requiresPlayers": 2,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "couple_vn",
+    "type": "dare",
+    "level": 2,
+    "subtopic": "an_tuong_ban_dau",
+    "text": "Diễn lại đúng biểu cảm tự nhiên của {A} khi bất ngờ chạm mặt người mình có thiện cảm ở quán cà phê quen.",
+    "requiresPlayers": 1,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "couple_vn",
+    "type": "action",
+    "level": 2,
+    "subtopic": "an_tuong_ban_dau",
+    "text": "Cả {A} và {B} cùng đếm đến ba rồi nói một tính từ miêu tả ấn tượng sâu sắc nhất về đối phương ở hiện tại.",
+    "requiresPlayers": 2,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "couple_vn",
+    "type": "truth",
+    "level": 2,
+    "subtopic": "so_thich_gu_chung",
+    "text": "Có sở thích nào của {B} mà trước đây {A} chưa từng thử, nhưng giờ lại thấy tò mò muốn trải nghiệm cùng nhau?",
+    "requiresPlayers": 2,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "couple_vn",
+    "type": "truth",
+    "level": 2,
+    "subtopic": "so_thich_gu_chung",
+    "text": "Giữa việc có cùng gu âm nhạc với cùng khẩu vị ăn đêm, {A} thấy điểm chung nào dễ giữ lửa hào hứng lâu hơn?",
+    "requiresPlayers": 1,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "couple_vn",
+    "type": "truth",
+    "level": 2,
+    "subtopic": "so_thich_gu_chung",
+    "text": "Nếu {A} và {B} mở chung một tiệm cà phê nhỏ cuối hẻm, mỗi người sẽ phụ trách góc không gian hay món đặc trưng nào?",
+    "requiresPlayers": 2,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "couple_vn",
+    "type": "truth",
+    "level": 2,
+    "subtopic": "so_thich_gu_chung",
+    "text": "Hai người hợp nhau có nhất thiết phải chung mọi sở thích, hay khác nhau vài điểm lại giúp câu chuyện đỡ nhàm chán hơn?",
+    "requiresPlayers": 0,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "couple_vn",
+    "type": "truth",
+    "level": 2,
+    "subtopic": "so_thich_gu_chung",
+    "text": "Một bộ phim, cuốn sách hoặc bản nhạc nào mà {A} luôn muốn ngồi xem hoặc nghe lại cạnh người mình thật sự quý mến?",
+    "requiresPlayers": 1,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "couple_vn",
+    "type": "truth",
+    "level": 2,
+    "subtopic": "so_thich_gu_chung",
+    "text": "Trong những gu giải trí khác nhau của hai người, {A} thấy mình sẵn sàng chiều theo sở thích nào của {B} nhất?",
+    "requiresPlayers": 2,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "couple_vn",
+    "type": "truth",
+    "level": 2,
+    "subtopic": "so_thich_gu_chung",
+    "text": "Buổi chiều cuối tuần không bận rộn, {A} nghiêng về kiểu dạo phố săn quán ăn ngon hay nằm nghe nhạc tại homestay yên tĩnh?",
+    "requiresPlayers": 1,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "couple_vn",
+    "type": "truth",
+    "level": 2,
+    "subtopic": "so_thich_gu_chung",
+    "text": "Món ăn vặt hoặc món nước quen thuộc nào khiến {A} chỉ cần nhìn thấy ngoài phố là lập tức nhớ tới {B}?",
+    "requiresPlayers": 2,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "couple_vn",
+    "type": "truth",
+    "level": 2,
+    "subtopic": "so_thich_gu_chung",
+    "text": "Nếu phải chọn một hoạt động chung cho cuối tuần mưa rả rích, mọi người chọn nấu nướng tại nhà hay trốn vào rạp chiếu phim?",
+    "requiresPlayers": 0,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "couple_vn",
+    "type": "truth",
+    "level": 2,
+    "subtopic": "so_thich_gu_chung",
+    "text": "Có một thú vui nho nhỏ hơi trái gu số đông nào mà {A} hy vọng người đồng hành sẽ không chê cười mà còn hùa theo?",
+    "requiresPlayers": 1,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "couple_vn",
+    "type": "truth",
+    "level": 2,
+    "subtopic": "so_thich_gu_chung",
+    "text": "Khi đi du lịch cùng người thương, {A} thuộc hệ lên lịch trình tỉ mỉ từng quán ăn hay thích lang thang tùy hứng theo cảm xúc?",
+    "requiresPlayers": 1,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "couple_vn",
+    "type": "truth",
+    "level": 2,
+    "subtopic": "so_thich_gu_chung",
+    "text": "Nếu {A} được chọn một ca khúc Việt làm nhạc nền cho những lần đi chơi cùng {B}, đó sẽ là giai điệu như thế nào?",
+    "requiresPlayers": 2,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "couple_vn",
+    "type": "truth",
+    "level": 2,
+    "subtopic": "so_thich_gu_chung",
+    "text": "Cảm giác thú vị nhất khi {A} giới thiệu một quán ruột cho người đặc biệt và thấy họ cũng khen ngon là gì?",
+    "requiresPlayers": 1,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "couple_vn",
+    "type": "dare",
+    "level": 2,
+    "subtopic": "so_thich_gu_chung",
+    "text": "Đoán thử ba món ăn hoặc hương vị nằm trong danh sách yêu thích của {B}, rồi {A} kể nhanh lý do mình đoán như vậy.",
+    "requiresPlayers": 2,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "couple_vn",
+    "type": "dare",
+    "level": 2,
+    "subtopic": "so_thich_gu_chung",
+    "text": "{A} hãy ngân nga hoặc đọc tên hai bài hát phản ánh đúng tâm trạng của mình vào một buổi tối đi dạo mát mẻ.",
+    "requiresPlayers": 1,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "couple_vn",
+    "type": "dare",
+    "level": 2,
+    "subtopic": "so_thich_gu_chung",
+    "text": "Trong 25 giây, {A} thử thuyết phục {B} trải nghiệm một sở thích riêng của mình bằng lời rủ rê ngọt ngào nhất.",
+    "requiresPlayers": 2,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "couple_vn",
+    "type": "action",
+    "level": 2,
+    "subtopic": "so_thich_gu_chung",
+    "text": "Cả bàn lần lượt nêu nhanh một điểm đến trong nước muốn đi cùng người thương mà không được trùng với người nói trước.",
+    "requiresPlayers": 0,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "couple_vn",
+    "type": "truth",
+    "level": 2,
+    "subtopic": "thoi_quen_doi_thuong",
+    "text": "Thói quen nhỏ nào vào buổi sáng của {A} mà người ở gần thường phải mất một thời gian mới hiểu và thấy đáng yêu?",
+    "requiresPlayers": 1,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "couple_vn",
+    "type": "truth",
+    "level": 2,
+    "subtopic": "thoi_quen_doi_thuong",
+    "text": "{A} để ý thấy {B} thường có dấu hiệu nhỏ xíu nào mỗi khi đang đói bụng, buồn ngủ hoặc hơi mệt sau giờ làm?",
+    "requiresPlayers": 2,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "couple_vn",
+    "type": "truth",
+    "level": 2,
+    "subtopic": "thoi_quen_doi_thuong",
+    "text": "Giữa người luôn đến sớm chờ trước và người hay cuống cuồng sát giờ, {A} thường ở vai nào và thấy ra sao khi người kia trái ngược?",
+    "requiresPlayers": 1,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "couple_vn",
+    "type": "truth",
+    "level": 2,
+    "subtopic": "thoi_quen_doi_thuong",
+    "text": "Một thói quen sinh hoạt bình dị nào của người khác lại dễ khiến chúng ta cảm thấy họ thật ấm áp và tinh tế?",
+    "requiresPlayers": 0,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "couple_vn",
+    "type": "truth",
+    "level": 2,
+    "subtopic": "thoi_quen_doi_thuong",
+    "text": "Nếu {A} và {B} cùng đi siêu thị mua đồ nấu bữa tối, {A} đoán ai sẽ là người hay bỏ thêm đồ ăn vặt ngoài danh sách?",
+    "requiresPlayers": 2,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "couple_vn",
+    "type": "truth",
+    "level": 2,
+    "subtopic": "thoi_quen_doi_thuong",
+    "text": "Sau một ngày chạy deadline mệt nhoài, {A} cần khoảng bao lâu yên tĩnh để nạp lại năng lượng trước khi trò chuyện rôm rả?",
+    "requiresPlayers": 1,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "couple_vn",
+    "type": "truth",
+    "level": 2,
+    "subtopic": "thoi_quen_doi_thuong",
+    "text": "Nếu phải đổi vị trí ngồi làm việc hoặc góc học tập với {B} trọn một buổi, {A} nghĩ thứ gì trên bàn của {B} sẽ khiến mình bất ngờ nhất?",
+    "requiresPlayers": 2,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "couple_vn",
+    "type": "truth",
+    "level": 2,
+    "subtopic": "thoi_quen_doi_thuong",
+    "text": "Khi ngồi quán cà phê lâu cùng nhau, {A} thường chăm chú nói chuyện liên tục hay thích xen kẽ những lúc ngắm phố phường?",
+    "requiresPlayers": 1,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "couple_vn",
+    "type": "truth",
+    "level": 2,
+    "subtopic": "thoi_quen_doi_thuong",
+    "text": "Thói quen nhỏ nào tưởng chừng vụn vặt nhưng lại ảnh hưởng khá lớn đến sự ăn ý của hai người khi ở cạnh nhau thường xuyên?",
+    "requiresPlayers": 0,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "couple_vn",
+    "type": "truth",
+    "level": 2,
+    "subtopic": "thoi_quen_doi_thuong",
+    "text": "Có câu cửa miệng hoặc cách phản ứng vui vui nào mà {A} hay lặp lại khi bất ngờ hoặc khi được khen không?",
+    "requiresPlayers": 1,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "couple_vn",
+    "type": "truth",
+    "level": 2,
+    "subtopic": "thoi_quen_doi_thuong",
+    "text": "Nếu đổi nhịp sinh hoạt một ngày với {B}, {A} nghĩ khung giờ nào trong ngày sẽ khiến mình bỡ ngỡ nhất?",
+    "requiresPlayers": 2,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "couple_vn",
+    "type": "truth",
+    "level": 2,
+    "subtopic": "thoi_quen_doi_thuong",
+    "text": "Trong chuyện ăn vặt và chọn món hằng ngày, {A} thuộc kiểu dễ tính sao cũng được hay luôn có vài nguyên tắc nhỏ khá rõ ràng?",
+    "requiresPlayers": 1,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "couple_vn",
+    "type": "truth",
+    "level": 2,
+    "subtopic": "thoi_quen_doi_thuong",
+    "text": "Lúc tâm trạng vui phơi phới, nhịp nói và cử chỉ thường ngày của {A} thay đổi rõ rệt nhất ở điểm nào?",
+    "requiresPlayers": 1,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "couple_vn",
+    "type": "truth",
+    "level": 2,
+    "subtopic": "thoi_quen_doi_thuong",
+    "text": "Giữa việc cùng nhau dọn dẹp gọn gàng và cùng nhau bày bừa nấu một bữa ăn cầu kỳ, khung cảnh nào mang lại cảm giác gắn kết hơn?",
+    "requiresPlayers": 0,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "couple_vn",
+    "type": "dare",
+    "level": 2,
+    "subtopic": "thoi_quen_doi_thuong",
+    "text": "Mô phỏng lại một cử chỉ hoặc cách gọi món quen thuộc của {B} theo phiên bản thật dễ thương, để cả bàn chấm điểm độ giống cho {A}.",
+    "requiresPlayers": 2,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "couple_vn",
+    "type": "dare",
+    "level": 2,
+    "subtopic": "thoi_quen_doi_thuong",
+    "text": "Nói tốc độ trong 20 giây: {A} liệt kê ba thói quen nhỏ vào buổi tối giúp bản thân thả lỏng và ngủ ngon hơn.",
+    "requiresPlayers": 1,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "couple_vn",
+    "type": "action",
+    "level": 2,
+    "subtopic": "thoi_quen_doi_thuong",
+    "text": "{A} và {B} cùng giơ tay chấm điểm từ một đến năm xem nhịp sinh hoạt sáng tối của hai người hiện tại ăn khớp cỡ nào, rồi giải thích nhanh.",
+    "requiresPlayers": 2,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "couple_vn",
+    "type": "truth",
+    "level": 2,
+    "subtopic": "cuoc_hen_tuong_tuong",
+    "text": "Nếu cả hai có trọn một ngày trời se lạnh ở Đà Lạt mà không phải vội đi đâu, {A} sẽ vẽ lịch trình cùng {B} ra sao?",
+    "requiresPlayers": 2,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "couple_vn",
+    "type": "truth",
+    "level": 2,
+    "subtopic": "cuoc_hen_tuong_tuong",
+    "text": "Một buổi hẹn lý tưởng vào tối mưa rào đối với {A} sẽ diễn ra ở không gian như thế nào và có mùi hương gì đặc trưng?",
+    "requiresPlayers": 1,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "couple_vn",
+    "type": "truth",
+    "level": 2,
+    "subtopic": "cuoc_hen_tuong_tuong",
+    "text": "Nếu bất ngờ được tặng hai vé tàu hỏa đi dọc miền Trung vào cuối tuần này, {A} muốn làm điều gì đầu tiên trên tàu cùng {B}?",
+    "requiresPlayers": 2,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "couple_vn",
+    "type": "truth",
+    "level": 2,
+    "subtopic": "cuoc_hen_tuong_tuong",
+    "text": "Giữa buổi hẹn ngắm bình minh sớm ngoài biển và buổi hẹn ngắm đèn thành phố lúc chiều muộn, khung giờ nào dễ làm tim {A} rung rinh hơn?",
+    "requiresPlayers": 1,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "couple_vn",
+    "type": "truth",
+    "level": 2,
+    "subtopic": "cuoc_hen_tuong_tuong",
+    "text": "Điều gì biến một cuộc hẹn rất giản dị ở vỉa hè hoặc công viên trở nên đáng nhớ hơn cả những nhà hàng sang trọng?",
+    "requiresPlayers": 0,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "couple_vn",
+    "type": "truth",
+    "level": 2,
+    "subtopic": "cuoc_hen_tuong_tuong",
+    "text": "Nếu được tự tay thiết kế một buổi hẹn chủ đề hoài niệm tuổi học trò cho {B}, {A} sẽ đưa trò chơi hay món ăn nào vào?",
+    "requiresPlayers": 2,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "couple_vn",
+    "type": "truth",
+    "level": 2,
+    "subtopic": "cuoc_hen_tuong_tuong",
+    "text": "Trong tưởng tượng của {A}, một buổi hẹn vừa vui vừa đủ sâu lắng kéo dài ba tiếng nên bắt đầu và kết thúc bằng hoạt động nào?",
+    "requiresPlayers": 1,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "couple_vn",
+    "type": "truth",
+    "level": 2,
+    "subtopic": "cuoc_hen_tuong_tuong",
+    "text": "Giả sử {A} và {B} bị lạc vào một thị trấn ven biển xa lạ không có kế hoạch trước, hai người sẽ tận hưởng buổi chiều đó thế nào?",
+    "requiresPlayers": 2,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "couple_vn",
+    "type": "truth",
+    "level": 2,
+    "subtopic": "cuoc_hen_tuong_tuong",
+    "text": "{A} có từng ấp ủ ý tưởng cho một buổi hẹn hơi khác thường như đi nhà sách chọn sách cho nhau hay đi workshop làm gốm chưa?",
+    "requiresPlayers": 1,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "couple_vn",
+    "type": "truth",
+    "level": 2,
+    "subtopic": "cuoc_hen_tuong_tuong",
+    "text": "Khi một kế hoạch hẹn hò bị cơn mưa bất chợt phá vỡ, phản ứng nào từ người đi cùng sẽ khiến {A} thấy buổi hẹn còn vui hơn?",
+    "requiresPlayers": 1,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "couple_vn",
+    "type": "truth",
+    "level": 2,
+    "subtopic": "cuoc_hen_tuong_tuong",
+    "text": "Nếu {A} chuẩn bị một buổi dã ngoại chiều cuối tuần cho {B}, ba món đồ hoặc món ăn nhỏ nhất định phải có trong giỏ là gì?",
+    "requiresPlayers": 2,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "couple_vn",
+    "type": "truth",
+    "level": 2,
+    "subtopic": "cuoc_hen_tuong_tuong",
+    "text": "Nếu chỉ có đúng một tiếng rảnh giữa tuần sau giờ tan tầm, buổi hẹn ngắn gọn kiểu nào vẫn đủ nạp đầy niềm vui cho cả hai?",
+    "requiresPlayers": 0,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "couple_vn",
+    "type": "truth",
+    "level": 2,
+    "subtopic": "cuoc_hen_tuong_tuong",
+    "text": "Một góc phố quen hoặc kiểu quán nào mà {A} luôn nghĩ sẽ cực kỳ hợp cho một buổi tối chuyện trò thâu đêm không thấy chán?",
+    "requiresPlayers": 1,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "couple_vn",
+    "type": "dare",
+    "level": 2,
+    "subtopic": "cuoc_hen_tuong_tuong",
+    "text": "Vào vai hướng dẫn viên du lịch, {A} giới thiệu gói lịch trình hẹn hò nửa ngày độc quyền dành riêng cho {B} trong 30 giây.",
+    "requiresPlayers": 2,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "couple_vn",
+    "type": "dare",
+    "level": 2,
+    "subtopic": "cuoc_hen_tuong_tuong",
+    "text": "Chọn ngay ba chi tiết bất kỳ gồm thời tiết, món ăn và bản nhạc để {A} ghép thành tên một buổi hẹn nghe như tựa phim.",
+    "requiresPlayers": 1,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "couple_vn",
+    "type": "dare",
+    "level": 2,
+    "subtopic": "cuoc_hen_tuong_tuong",
+    "text": "Chỉ dùng đúng bốn câu ngắn, {A} thử mời người đối diện đi một buổi hẹn cuối tuần nghe thật tự nhiên mà khó lòng từ chối.",
+    "requiresPlayers": 1,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "couple_vn",
+    "type": "action",
+    "level": 2,
+    "subtopic": "cuoc_hen_tuong_tuong",
+    "text": "{A} nói tên một địa điểm hẹn hò bất kỳ, {B} lập tức nối tiếp bằng hoạt động cả hai sẽ làm ở đó; lặp qua lại ba nhịp thật ăn ý.",
+    "requiresPlayers": 2,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "couple_vn",
+    "type": "truth",
+    "level": 2,
+    "subtopic": "giao_tiep_hieu_nhau",
+    "text": "Khi hơi hụt hẫng vì một chuyện nhỏ, {A} thường muốn nói thẳng ngay cho nhẹ lòng hay cần lắng lại một chút mới chia sẻ?",
+    "requiresPlayers": 1,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "couple_vn",
+    "type": "truth",
+    "level": 2,
+    "subtopic": "giao_tiep_hieu_nhau",
+    "text": "Cách mở lời nhẹ nhàng nào từ {B} sẽ giúp {A} dễ dàng nói thật cảm nghĩ của mình ngay cả khi đang hơi ngại?",
+    "requiresPlayers": 2,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "couple_vn",
+    "type": "truth",
+    "level": 2,
+    "subtopic": "giao_tiep_hieu_nhau",
+    "text": "Có kiểu câu nói đùa vô tư nào dễ khiến {A} chững lại một nhịp dù biết đối phương hoàn toàn không có ý xấu không?",
+    "requiresPlayers": 1,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "couple_vn",
+    "type": "truth",
+    "level": 2,
+    "subtopic": "giao_tiep_hieu_nhau",
+    "text": "Khi hai người hiểu lầm nhau chỉ vì cách diễn đạt vội vàng, câu nói nào thường giúp không khí dịu xuống nhanh nhất?",
+    "requiresPlayers": 0,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "couple_vn",
+    "type": "truth",
+    "level": 2,
+    "subtopic": "giao_tiep_hieu_nhau",
+    "text": "Theo {A}, điểm nào trong cách {B} trò chuyện khiến người nghe luôn cảm thấy được tôn trọng và thoải mái bộc bạch?",
+    "requiresPlayers": 2,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "couple_vn",
+    "type": "truth",
+    "level": 2,
+    "subtopic": "giao_tiep_hieu_nhau",
+    "text": "Lúc {A} nói câu 'không sao đâu' với giọng trầm hơn thường lệ, thực ra điều {A} mong đối phương hiểu hoặc hỏi thêm là gì?",
+    "requiresPlayers": 1,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "couple_vn",
+    "type": "truth",
+    "level": 2,
+    "subtopic": "giao_tiep_hieu_nhau",
+    "text": "Nếu {A} và {B} có hai ý kiến trái ngược khi chọn kế hoạch cuối tuần, {A} nghĩ cách thương lượng nào hợp với cả hai nhất?",
+    "requiresPlayers": 2,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "couple_vn",
+    "type": "truth",
+    "level": 2,
+    "subtopic": "giao_tiep_hieu_nhau",
+    "text": "{A} thường thấy dễ diễn đạt tình cảm hơn qua lời nói trực tiếp, qua hành động âm thầm hay qua một tờ giấy note viết tay?",
+    "requiresPlayers": 1,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "couple_vn",
+    "type": "truth",
+    "level": 2,
+    "subtopic": "giao_tiep_hieu_nhau",
+    "text": "Trong một cuộc trò chuyện sâu, điều gì quan trọng hơn: hỏi đúng câu hỏi chạm tâm lý hay biết cách im lặng đúng lúc?",
+    "requiresPlayers": 0,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "couple_vn",
+    "type": "truth",
+    "level": 2,
+    "subtopic": "giao_tiep_hieu_nhau",
+    "text": "Có một chủ đề tưởng như nhỏ nhặt nhưng {A} rất muốn một ngày nào đó được nghe góc nhìn thật kỹ từ {B} không?",
+    "requiresPlayers": 2,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "couple_vn",
+    "type": "truth",
+    "level": 2,
+    "subtopic": "giao_tiep_hieu_nhau",
+    "text": "Khi vô tình lỡ lời làm người quý mến hơi chạnh lòng, cách làm lành tự nhiên và chân thành nhất của {A} là gì?",
+    "requiresPlayers": 1,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "couple_vn",
+    "type": "truth",
+    "level": 2,
+    "subtopic": "giao_tiep_hieu_nhau",
+    "text": "Tín hiệu nào ở giọng nói hoặc ánh mắt cho thấy {A} đang thật sự hào hứng muốn kéo dài cuộc trò chuyện thêm nữa?",
+    "requiresPlayers": 1,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "couple_vn",
+    "type": "truth",
+    "level": 2,
+    "subtopic": "giao_tiep_hieu_nhau",
+    "text": "Vì sao đôi khi hai người càng thân lại càng dễ quên nói lời cảm ơn hoặc lời khen cho những điều tốt đẹp nhỏ bé?",
+    "requiresPlayers": 0,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "couple_vn",
+    "type": "dare",
+    "level": 2,
+    "subtopic": "giao_tiep_hieu_nhau",
+    "text": "{A} hãy thử nói một câu góp ý rất nhỏ theo phiên bản thật ngọt ngào và tinh tế để {B} nghe xong chỉ muốn mỉm cười.",
+    "requiresPlayers": 2,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "couple_vn",
+    "type": "dare",
+    "level": 2,
+    "subtopic": "giao_tiep_hieu_nhau",
+    "text": "Giả sử lỡ đến trễ 15 phút vì kẹt xe, {A} thử nói ngay một lời xin lỗi siêu chân thành khiến người chờ dịu lòng.",
+    "requiresPlayers": 1,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "couple_vn",
+    "type": "dare",
+    "level": 2,
+    "subtopic": "giao_tiep_hieu_nhau",
+    "text": "Chọn ba từ khóa không trùng nhau, {A} phác họa phong cách giao tiếp đáng mến nhất của {B}.",
+    "requiresPlayers": 2,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "couple_vn",
+    "type": "action",
+    "level": 2,
+    "subtopic": "giao_tiep_hieu_nhau",
+    "text": "{A} và {B} lần lượt đặt cho nhau một câu hỏi 'chọn A hay B' về thói quen trò chuyện và trả lời ngay trong ba giây.",
+    "requiresPlayers": 2,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "couple_vn",
+    "type": "truth",
+    "level": 2,
+    "subtopic": "ky_niem_chung",
+    "text": "Trong những lần gặp gỡ gần đây, có khoảnh khắc bình dị nào bên {B} mà {A} bỗng thấy vui âm ỉ đến tận lúc về nhà?",
+    "requiresPlayers": 2,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "couple_vn",
+    "type": "truth",
+    "level": 2,
+    "subtopic": "ky_niem_chung",
+    "text": "Giữa việc nhắc lại một kỷ niệm vui cũ để cười nghiêng ngả và việc âm thầm tạo ra một kỷ niệm mới toanh, {A} hay chủ động làm điều nào hơn?",
+    "requiresPlayers": 1,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "couple_vn",
+    "type": "truth",
+    "level": 2,
+    "subtopic": "ky_niem_chung",
+    "text": "Nếu đặt một cái tên thật dễ thương cho chặng thời gian quen biết đến nay của {A} và {B}, {A} sẽ gọi đó là chương gì?",
+    "requiresPlayers": 2,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "couple_vn",
+    "type": "truth",
+    "level": 2,
+    "subtopic": "ky_niem_chung",
+    "text": "Mùi hương, giai điệu hoặc khung giờ nào trong ngày dễ kéo {A} quay về một kỷ niệm đẹp khiến lòng thấy dịu lại?",
+    "requiresPlayers": 1,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "couple_vn",
+    "type": "truth",
+    "level": 2,
+    "subtopic": "ky_niem_chung",
+    "text": "Kỷ niệm đẹp nhất giữa hai người thường đến từ những chuyến đi chuẩn bị kỹ hay từ những sự cố nhỏ bất ngờ hóa ra lại vui?",
+    "requiresPlayers": 0,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "couple_vn",
+    "type": "truth",
+    "level": 2,
+    "subtopic": "ky_niem_chung",
+    "text": "Có một câu nói vu vơ hoặc tràng cười nào của {B} từng khiến {A} nhớ mãi mỗi khi tình cờ gặp lại bối cảnh tương tự?",
+    "requiresPlayers": 2,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "couple_vn",
+    "type": "truth",
+    "level": 2,
+    "subtopic": "ky_niem_chung",
+    "text": "Kỷ niệm thời đi học hoặc tuổi đôi mươi nào mà {A} cảm thấy rất thú vị khi kể lại cho người mình muốn hiểu mình sâu hơn?",
+    "requiresPlayers": 1,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "couple_vn",
+    "type": "truth",
+    "level": 2,
+    "subtopic": "ky_niem_chung",
+    "text": "Nếu được đóng khung một khoảnh khắc từ đầu buổi tụ tập hôm nay với {B} làm kỷ niệm riêng, {A} chọn đúng giây phút nào?",
+    "requiresPlayers": 2,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "couple_vn",
+    "type": "truth",
+    "level": 2,
+    "subtopic": "ky_niem_chung",
+    "text": "Khi một sự cố nhỏ như lạc đường hay quán ruột đóng cửa xảy ra, {A} thường cười xòa biến thành kỷ niệm hay hơi tiếc nuối?",
+    "requiresPlayers": 1,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "couple_vn",
+    "type": "truth",
+    "level": 2,
+    "subtopic": "ky_niem_chung",
+    "text": "Mọi người thấy điều gì khiến một kỷ niệm cũ dù kể đi kể lại nhiều lần vẫn giữ nguyên cảm giác ấm áp như mới hôm qua?",
+    "requiresPlayers": 0,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "couple_vn",
+    "type": "truth",
+    "level": 2,
+    "subtopic": "ky_niem_chung",
+    "text": "Món quà nhỏ mang tính kỷ niệm nào dù không đắt giá nhưng lại khiến {A} trân trọng cất giữ suốt nhiều năm?",
+    "requiresPlayers": 1,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "couple_vn",
+    "type": "truth",
+    "level": 2,
+    "subtopic": "ky_niem_chung",
+    "text": "Trong mắt {A}, lần phối hợp hoặc chuyện trò nào cùng {B} mang lại cảm giác hai người hợp cạ một cách bất ngờ nhất?",
+    "requiresPlayers": 2,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "couple_vn",
+    "type": "truth",
+    "level": 2,
+    "subtopic": "ky_niem_chung",
+    "text": "{A} thích tạo ra một truyền thống nhỏ riêng cho hai người như ghé cùng một quán mỗi dịp đặc biệt hay thích mỗi lần đổi một trải nghiệm mới?",
+    "requiresPlayers": 1,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "couple_vn",
+    "type": "truth",
+    "level": 2,
+    "subtopic": "ky_niem_chung",
+    "text": "Nếu tự viết một dòng nhật ký ngắn tổng kết cảm xúc của buổi tối hôm nay, {A} sẽ mở đầu bằng hình ảnh nào?",
+    "requiresPlayers": 1,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "couple_vn",
+    "type": "dare",
+    "level": 2,
+    "subtopic": "ky_niem_chung",
+    "text": "Theo phong cách người dẫn chương trình radio đêm khuya, {A} kể lại một khoảnh khắc đáng nhớ gần đây có mặt {B}.",
+    "requiresPlayers": 2,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "couple_vn",
+    "type": "dare",
+    "level": 2,
+    "subtopic": "ky_niem_chung",
+    "text": "Kể ngay một kỷ niệm nhỏ siêu dễ thương hồi bé của {A} mà ít người trên bàn này từng được nghe.",
+    "requiresPlayers": 1,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "couple_vn",
+    "type": "dare",
+    "level": 2,
+    "subtopic": "ky_niem_chung",
+    "text": "Thử tài tinh ý: {A} đoán xem khoảnh khắc nào từ đầu buổi hôm nay khiến {B} bật cười thoải mái nhất rồi hỏi {B} xác nhận.",
+    "requiresPlayers": 2,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  },
+  {
+    "deckId": "couple_vn",
+    "type": "action",
+    "level": 2,
+    "subtopic": "ky_niem_chung",
+    "text": "Mỗi người trên bàn nói nhanh một từ khóa gợi nhắc một kỷ niệm vui nhất của bản thân trong tháng vừa qua.",
+    "requiresPlayers": 0,
+    "provenance": "original-ai-assisted",
+    "rubric": [2, 2, 2, 2, 2]
+  }
+]

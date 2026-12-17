@@ -1,0 +1,51 @@
+{
+  "name": "boc-bai-party",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Bốc Bài — Web/PWA bốc bài chơi nhóm Table Mode, offline-first trên 1 thiết bị giữa bàn",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "npm run validate:decks && tsc -b && vite build",
+    "preview": "vite preview --host 127.0.0.1 --port 4173",
+    "typecheck": "tsc -b --noEmit",
+    "lint": "eslint src scripts tests",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "validate:decks": "tsx scripts/validate-decks.ts",
+    "audit:decks": "tsx scripts/audit-corpus.ts",
+    "test:e2e": "tsx scripts/e2e-verify.ts"
+  },
+  "dependencies": {
+    "@fontsource/be-vietnam-pro": "^5.3.1",
+    "framer-motion": "^12.23.24",
+    "lucide-react": "^0.546.0",
+    "react": "^19.0.1",
+    "react-dom": "^19.0.1",
+    "zod": "^4.3.6"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.39.2",
+    "@tailwindcss/vite": "^4.3.5",
+    "@testing-library/jest-dom": "^6.9.1",
+    "@testing-library/react": "^16.3.3",
+    "@testing-library/user-event": "^14.6.1",
+    "@types/node": "^22.14.0",
+    "@types/react": "^19.0.10",
+    "@types/react-dom": "^19.0.4",
+    "@vitejs/plugin-react": "^4.7.0",
+    "eslint": "^9.39.2",
+    "eslint-plugin-react-hooks": "^5.2.0",
+    "eslint-plugin-react-refresh": "^0.4.20",
+    "globals": "^16.5.0",
+    "happy-dom": "^20.0.0",
+    "playwright-core": "^1.56.1",
+    "tailwindcss": "^4.3.5",
+    "tsx": "^4.21.0",
+    "typescript": "~5.8.3",
+    "typescript-eslint": "^8.50.0",
+    "vite": "^6.4.1",
+    "vite-plugin-pwa": "^2.0.0",
+    "vitest": "^5.1.2"
+  }
+}
