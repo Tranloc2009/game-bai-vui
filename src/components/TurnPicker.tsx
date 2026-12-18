@@ -42,8 +42,8 @@ export function TurnPicker({ players, playerAId, playerAName, availableChoices, 
     <div className="party-turn-picker" data-testid="truth-dare-choice">
       <div className="party-turn-heading">
         <p className="party-kicker"><span/> LƯỢT CHƠI</p>
-        <h1>{count > 0 && !revealed ? 'Ai là người tiếp theo?' : playerAName || 'Người tới lượt'}</h1>
-        <p>{count > 0 && !revealed ? 'Quay vòng tên, hoặc chọn luôn một lá bài.' : 'Sẵn sàng chọn sự thật hay thử thách?'}</p>
+        <h1>{count > 0 && !revealed ? 'Tới công chuyện với ai đây?' : playerAName || 'Người tới lượt'}</h1>
+        <p>{count > 0 && !revealed ? 'Quay tên xem lần này ai lên thớt.' : 'Khai thật hay thử một pha khó đỡ?'}</p>
       </div>
       {count > 0 && (
         <div className="party-wheel-area">

@@ -3,7 +3,7 @@ import type { Deck } from '../../types/game';
 export const WILDCARDS_DECK: Deck = {
   "id": "wildcards_vn",
   "name": "Luật Ngầm",
-  "subtitle": "Luật tạm thời & hành động đổi nhịp ván",
+  "subtitle": "Luật ngầm: cả hội hóa meme!",
   "category": "wildcard",
   "themeColor": "#10B981",
   "accentGradient": "from-emerald-500 to-teal-600",
@@ -14,7 +14,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "rule",
       "level": 1,
-      "text": "Trước khi vào lượt, ai cũng chào kiểu tiếp viên hàng không kèm câu 'Chào mừng quý khách tới chuyến bay vui vẻ!'.",
+      "text": "Cứ tới lượt là chào kiểu tiếp viên: «Chào mừng lên chuyến bay tới căn tin!».",
       "requiresPlayers": 0,
       "durationTurns": 6
     },
@@ -23,7 +23,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "action",
       "level": 1,
-      "text": "Cú ngoặt bất ngờ! Chiều vòng lượt trên bàn lập tức đảo ngược kể từ lượt kế tiếp.",
+      "text": "Ủa alo, quay xe! Đổi chiều chơi ngay từ lượt kế tiếp.",
       "requiresPlayers": 0,
       "actionEffect": "reverse_direction"
     },
@@ -32,7 +32,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "rule",
       "level": 1,
-      "text": "Khi đang phát biểu, tay bạn bắt buộc phải khua nhẹ minh họa như người thuyết trình; để tay yên là phải diễn lại câu vừa nói.",
+      "text": "Bật mode thuyết trình nhóm: nói câu nào minh họa bằng tay câu đó.",
       "requiresPlayers": 0,
       "durationTurns": 4
     },
@@ -41,7 +41,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "rule",
       "level": 1,
-      "text": "{A} và {B} kết thành cặp bài trùng: hễ một người gật đầu xác nhận điều gì, người kia phải đồng thanh 'Chính xác!' ngay.",
+      "text": "{A} gật đầu là tín hiệu để {B} đáp «Chốt đơn!», kể cả lúc chẳng liên quan.",
       "requiresPlayers": 2,
       "durationTurns": 6
     },
@@ -50,7 +50,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "rule",
       "level": 1,
-      "text": "Cấm nhắc từ 'không' khi trò chuyện; hễ ai lỡ miệng phải tự đổi sang cách nói tích cực rồi mới nói tiếp.",
+      "text": "Cấm nói «không». Lỡ mồm thì tìm cách diễn đạt mới ngay.",
       "requiresPlayers": 0,
       "durationTurns": 4
     },
@@ -59,7 +59,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "rule",
       "level": 1,
-      "text": "Nghi thức vỗ tay kiểu giải golf: sau mỗi lượt, cả bàn vỗ tay thật nhỏ nhẹ và lịch lãm thay vì vỗ ồn ào.",
+      "text": "Xong mỗi lá, cả bàn vỗ tay tí hon như khán giả trong thư viện.",
       "requiresPlayers": 0,
       "durationTurns": 6
     },
@@ -68,7 +68,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "rule",
       "level": 1,
-      "text": "Cả bàn đồng loạt gọi {A} là 'Trưởng ban ăn chơi'; hễ ai gọi nhầm tên cũ thì phải khen {A} một câu.",
+      "text": "Phong {A} làm «Chủ tịch hội ăn vặt». Gọi sai chức vụ thì khen chủ tịch một câu.",
       "requiresPlayers": 1,
       "durationTurns": 6
     },
@@ -77,7 +77,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "rule",
       "level": 1,
-      "text": "Hễ {A} đặt ngón trỏ lên chóp mũi, cả bàn lập tức làm theo; người chậm nhất kể tên một món ăn sáng yêu thích.",
+      "text": "{A} chạm mũi là cả bàn bắt chước. Ai chậm nhất kể món khoái khẩu ở căn tin.",
       "requiresPlayers": 1,
       "durationTurns": 4
     },
@@ -86,7 +86,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "rule",
       "level": 1,
-      "text": "Chế độ thì thầm bí mật: cả bàn hạ tông giọng xuống mức nhỏ nhẹ như đang bàn kế hoạch tạo bất ngờ ở quán cà phê.",
+      "text": "Chế độ lén tám trong giờ tự học: cả bàn nói nhỏ mà vẫn rõ.",
       "requiresPlayers": 0,
       "durationTurns": 4
     },
@@ -95,7 +95,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "rule",
       "level": 1,
-      "text": "Trò chơi mắt tinh: ai phát hiện người đối diện chống tay lên mặt đầu tiên thì hô 'Bắt quả tang!' để nhận tràng vỗ tay.",
+      "text": "Thấy ai chống cằm, hô «Sắp ngủ gật kìa!». Không tính khi người ấy đang định trả lời.",
       "requiresPlayers": 0,
       "durationTurns": 4
     },
@@ -104,7 +104,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "rule",
       "level": 1,
-      "text": "Mở đầu mỗi phát biểu bằng lời dẫn 'Bản tin nóng từ bàn cà phê xin đưa tin...'; ai quên phải đọc lại cho tròn vai.",
+      "text": "Mỗi lần lên tiếng, mở đầu kiểu đọc bản tin: «Tin nóng từ bàn mình đây!».",
       "requiresPlayers": 0,
       "durationTurns": 4
     },
@@ -113,7 +113,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "action",
       "level": 1,
-      "text": "{A} cầm còi bẻ lái! Vòng chơi xoay ngược chiều ngay lập tức, chuẩn bị tinh thần đón lượt bất ngờ nào.",
+      "text": "{A} bẻ lái một phát: từ lượt tiếp theo, chơi ngược hướng.",
       "requiresPlayers": 1,
       "actionEffect": "reverse_direction"
     },
@@ -122,7 +122,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "rule",
       "level": 1,
-      "text": "Chế độ triết gia: mỗi khi nghe người khác nói, cả bàn đồng loạt chống cằm gật gù cực kỳ suy tư.",
+      "text": "Nghe người khác nói thì chống cằm gật gù như vừa được tiết lộ công thức vũ trụ.",
       "requiresPlayers": 0,
       "durationTurns": 4
     },
@@ -131,7 +131,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "rule",
       "level": 1,
-      "text": "{A} là người phát ngôn còn {B} là phiên dịch hình thể: mỗi lần {A} nói, {B} dùng tay minh họa theo cho sinh động.",
+      "text": "{A} làm người phát ngôn, {B} minh họa toàn bộ lời nói bằng động tác tay như đang bật phụ đề sống.",
       "requiresPlayers": 2,
       "durationTurns": 4
     },
@@ -140,7 +140,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "rule",
       "level": 1,
-      "text": "Hễ ai sắp bật cười thành tiếng thì đổi ngay sang câu 'Thật thú vị nha!' bằng giọng thật điềm tĩnh.",
+      "text": "Lúc suýt cười, thay bằng câu «Tôi thấy chuyện này rất bình thường» với vẻ mặt nghiêm túc.",
       "requiresPlayers": 0,
       "durationTurns": 4
     },
@@ -149,7 +149,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "rule",
       "level": 1,
-      "text": "Lễ trao vương miện vô hình: ai vừa xong lượt sẽ giả động tác đội vương miện cho chính mình trước khi nhường lượt tiếp theo.",
+      "text": "Xong lượt, tự đội vương miện tưởng tượng. Hôm nay mình là nhân vật chính.",
       "requiresPlayers": 0,
       "durationTurns": 4
     },
@@ -158,7 +158,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "rule",
       "level": 1,
-      "text": "Mỗi người tự chọn một món ăn Việt làm mật danh; muốn gọi ai phải gọi đúng tên món người đó chọn.",
+      "text": "Cả bàn tự chọn mật danh là món ăn vặt rồi dùng tên món để gọi nhau.",
       "requiresPlayers": 0,
       "durationTurns": 4
     },
@@ -167,7 +167,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "rule",
       "level": 1,
-      "text": "Khi có ai vô tình nhắc tới đồ ăn, tất cả nhanh tay xoa bụng một vòng; ai chậm nhất tự nhận danh hiệu 'người hay quên'.",
+      "text": "Cứ nghe nhắc tới đồ ăn là mọi người xoa bụng một vòng. Người chậm nhất chọn món cho buổi tụ tập tưởng tượng.",
       "requiresPlayers": 0,
       "durationTurns": 4
     },
@@ -176,7 +176,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "rule",
       "level": 1,
-      "text": "Cả bàn chuyển sang giọng review ẩm thực cực kỳ có tâm, nói câu gì cũng nghe như đang khen một tô phở ngon xuất sắc.",
+      "text": "Nói chuyện kiểu review đồ ăn: câu nào cũng có vẻ như đang chấm điểm tô bún 9/10.",
       "requiresPlayers": 0,
       "durationTurns": 4
     },
@@ -185,7 +185,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "rule",
       "level": 1,
-      "text": "Luật né từ đệm: ai vô tình buột miệng 'ờm', 'à', 'kiểu như' phải kể tên một loại trái cây rồi mới nói tiếp.",
+      "text": "Ai buột miệng «ờm», «à», «kiểu» thì chen một tên trái cây vào đúng chỗ ấy.",
       "requiresPlayers": 0,
       "durationTurns": 4
     },
@@ -194,7 +194,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "rule",
       "level": 1,
-      "text": "Trước mỗi lượt bốc bài, {A} đóng vai MC giới thiệu người sắp chơi kèm một lời tâng bốc ngắn nghe thật kêu.",
+      "text": "{A} làm MC, giới thiệu người sắp bốc bài như idol vừa xuất hiện.",
       "requiresPlayers": 1,
       "durationTurns": 4
     },
@@ -203,7 +203,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "action",
       "level": 1,
-      "text": "Cả bàn quay xe đổi gió! Chiều vòng lượt lập tức đảo ngược so với hướng đang chạy.",
+      "text": "Plot twist! Bàn này đổi chiều chơi từ lượt tiếp theo.",
       "requiresPlayers": 0,
       "actionEffect": "reverse_direction"
     },
@@ -212,7 +212,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "rule",
       "level": 1,
-      "text": "{A} phải giữ gương mặt siêu nghiêm nghị trong suốt lượt của mình; hễ bật cười thì tự vỗ tay 3 nhịp giải tỏa.",
+      "text": "{A} bật gương mặt học sinh đang nghe giám thị. Lỡ cười thì tự vỗ tay ba nhịp.",
       "requiresPlayers": 1,
       "durationTurns": 4
     },
@@ -221,7 +221,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "rule",
       "level": 1,
-      "text": "Khi {A} đang thực hiện thử thách, {B} đóng vai cổ động viên nhiệt tình vỗ tay đều nhịp từ đầu đến cuối.",
+      "text": "{A} lên bài, {B} làm fan đứng hình vẫy lightstick tưởng tượng để cổ vũ.",
       "requiresPlayers": 2,
       "durationTurns": 4
     },
@@ -230,7 +230,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "rule",
       "level": 1,
-      "text": "Mọi câu hỏi đặt ra trên bàn đều phải bắt đầu bằng 'Cho hỏi nhẹ...'; ai quên phải hỏi lại từ đầu.",
+      "text": "Hỏi câu gì cũng mở đầu bằng «Ê hỏi nhẹ cái...».",
       "requiresPlayers": 0,
       "durationTurns": 5
     },
@@ -239,7 +239,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "rule",
       "level": 1,
-      "text": "{A} trở thành giám khảo hoa hậu: cuối mỗi lượt của người khác, {A} chấm điểm biểu diễn kèm một lời khen có cánh.",
+      "text": "{A} làm giám khảo chương trình tài năng, nhận xét mỗi lượt bằng một lời khen có lý do.",
       "requiresPlayers": 1,
       "durationTurns": 4
     },
@@ -248,7 +248,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "rule",
       "level": 1,
-      "text": "{A} mang danh hiệu 'Giáo sư' còn {B} là 'Trợ giảng'; ai nhắc tới hai người mà thiếu chức danh phải gật đầu xin lỗi.",
+      "text": "Cả bàn gọi {A} là «Giáo sư deadline», {B} là «Trợ giảng chill». Gọi thiếu chức danh thì sửa ngay.",
       "requiresPlayers": 2,
       "durationTurns": 6
     },
@@ -257,7 +257,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "rule",
       "level": 1,
-      "text": "Bất cứ lúc nào {A} giơ ký hiệu chữ V, cả bàn lập tức tạo dáng chụp ảnh nhóm; ai chậm nhất làm mặt dễ thương 3 giây.",
+      "text": "{A} giơ chữ V là cả bàn tạo dáng ảnh lớp trong một giây.",
       "requiresPlayers": 1,
       "durationTurns": 5
     },
@@ -266,7 +266,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "rule",
       "level": 1,
-      "text": "{A} nói chuyện bằng giọng MC hội chợ cực kỳ hào hứng; hễ lỡ tụt năng lượng thì tự vỗ tay 2 cái để bật lại phong độ.",
+      "text": "{A} nói câu nào cũng hào hứng như vừa hô trúng giải lớn ở hội chợ trường.",
       "requiresPlayers": 1,
       "durationTurns": 4
     },
@@ -275,7 +275,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "rule",
       "level": 1,
-      "text": "{A} trở thành nhạc trưởng nhịp vỗ: mỗi khi {A} vỗ tay một cái, cả bàn lập tức vỗ đáp lại đúng hai nhịp giòn tan.",
+      "text": "{A} vỗ tay một cái, cả bàn phải đáp lại đúng hai cái.",
       "requiresPlayers": 1,
       "durationTurns": 4
     },
@@ -284,7 +284,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "rule",
       "level": 1,
-      "text": "Kết thúc phần nói của mình, ai cũng chào kết kiểu YouTuber: 'Đừng quên bấm thích và hẹn gặp ở lượt sau!'.",
+      "text": "Xong lượt thì chào kiểu YouTuber: «Video tới đây là hết, hẹn mọi người lá sau!».",
       "requiresPlayers": 0,
       "durationTurns": 5
     },
@@ -293,7 +293,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "action",
       "level": 1,
-      "text": "Nhịp thở 5 giây: cả bàn cùng duỗi vai, hít sâu một nhịp rồi vỗ tay đồng loạt ba cái để nạp lại năng lượng trước lượt mới.",
+      "text": "Nghỉ năm giây: duỗi vai, hít thở, cả bàn vỗ tay ba cái rồi quay lại game.",
       "requiresPlayers": 0
     },
     {
@@ -301,7 +301,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "rule",
       "level": 1,
-      "text": "Ai muốn xin phát biểu phải giơ tay vuông góc như học sinh gương mẫu, chờ người bên cạnh gật đầu mới nói.",
+      "text": "Muốn phát biểu phải giơ tay như học sinh sắp xung phong lấy điểm cộng.",
       "requiresPlayers": 0,
       "durationTurns": 5
     },
@@ -310,7 +310,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "rule",
       "level": 1,
-      "text": "{A} và {B} lập đội song kiếm hợp bích: muốn xin thêm 3 giây suy nghĩ, cả hai phải đồng loạt giơ hai ngón cái.",
+      "text": "{A} với {B} muốn xin thêm ba giây thì cùng giơ hai ngón cái như vừa duyệt ngân sách.",
       "requiresPlayers": 2,
       "durationTurns": 5
     },
@@ -319,7 +319,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "rule",
       "level": 1,
-      "text": "Tạm cấm gọi tên thật của bất kỳ ai; muốn nhắc tới ai thì mô tả màu áo hoặc vị trí ngồi của người đó.",
+      "text": "Cấm gọi tên thật! Chỉ được gọi nhau bằng màu áo hoặc vị trí ngồi.",
       "requiresPlayers": 0,
       "durationTurns": 4
     },
@@ -328,7 +328,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "rule",
       "level": 1,
-      "text": "Cứ xong một lá bài, cả bàn đồng thanh hô 'Tuyệt vời ông mặt trời!' kèm động tác vẫy hai tay cổ vũ.",
+      "text": "Cứ xong một lá, cả nhóm đồng thanh «Mượt như nhạc!» và làm động tác cổ vũ.",
       "requiresPlayers": 0,
       "durationTurns": 4
     },
@@ -337,7 +337,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "rule",
       "level": 1,
-      "text": "{A} tạm nhận biệt danh 'Chủ tịch trà đá'; mỗi khi {A} phát biểu, cả bàn gật gù tỏ vẻ nghiêm túc tiếp thu.",
+      "text": "{A} làm «Chủ tịch trà đá», nói gì cả bàn cũng gật gù như nghe đề án lớn.",
       "requiresPlayers": 1,
       "durationTurns": 4
     },
@@ -346,7 +346,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "rule",
       "level": 1,
-      "text": "Hễ có người vừa đọc xong lá bài, cả bàn gõ nhịp 'cộc cộc' lên mặt bàn; ai lỡ nhịp phải hô to 'Có mặt!'.",
+      "text": "Nghe lá mới đọc xong, cả bàn gõ nhẹ hai nhịp như tiết mục bắt đầu.",
       "requiresPlayers": 0,
       "durationTurns": 4
     },
@@ -355,7 +355,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "rule",
       "level": 1,
-      "text": "Phong cách quý tộc nhẹ nhàng: mọi lời nói đều thêm từ 'xin phép' hoặc 'cảm phiền' nghe thật lịch thiệp.",
+      "text": "Nói chuyện kiểu quý tộc: chen «xin phép» hoặc «phiền quý vị» vào câu.",
       "requiresPlayers": 0,
       "durationTurns": 5
     },
@@ -364,7 +364,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "rule",
       "level": 1,
-      "text": "Quả bóng vô hình: xong lượt, người chơi giả động tác tung bóng sang người tiếp theo để người kia chụp lấy rồi mới nói.",
+      "text": "Xong bài thì giả vờ tung quả bóng sang người kế tiếp để người đó đón lượt.",
       "requiresPlayers": 0,
       "durationTurns": 3
     },
@@ -373,7 +373,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "rule",
       "level": 1,
-      "text": "Ai tới lượt phải tự giới thiệu tên kèm tâm trạng theo mẫu 'Tôi là..., hôm nay cực kỳ...'; thiếu là nói lại ngay.",
+      "text": "Tự giới thiệu tên kèm mood hôm nay trước khi vào lượt. Mood được đặt tên vô tri.",
       "requiresPlayers": 0,
       "durationTurns": 4
     },
@@ -382,7 +382,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "rule",
       "level": 1,
-      "text": "Tăng tốc nhẹ: ai tới lượt cần phản hồi ngay trong 5 giây đầu sau khi đọc xong bài; nghĩ lâu quá thì cả bàn đếm ngược '3, 2, 1!'.",
+      "text": "Đọc xong lá, trả lời trong năm giây nếu có thể; cả bàn đếm ngược vui «3, 2, 1!».",
       "requiresPlayers": 0,
       "durationTurns": 3
     },
@@ -391,7 +391,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "rule",
       "level": 1,
-      "text": "Mọi biểu cảm ngạc nhiên trên bàn đều phải kèm động tác che miệng nhẹ đầy kịch tính kiểu phim truyền hình.",
+      "text": "Muốn tỏ ra bất ngờ thì phải che miệng như đang xem tập cuối phim tình cảm.",
       "requiresPlayers": 0,
       "durationTurns": 4
     },
@@ -400,7 +400,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "rule",
       "level": 1,
-      "text": "Hễ {B} chuẩn bị kết thúc câu nói, {A} phải nối thêm một từ cảm thán vui như 'Quá đỉnh!' hoặc 'Chuẩn bài!' để chốt hạ.",
+      "text": "{B} vừa dứt câu là {A} chèn ngay một tiếng «Uầy!», «Xịn!» hay «Ghê nha!».",
       "requiresPlayers": 2,
       "durationTurns": 4
     },
@@ -409,7 +409,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "rule",
       "level": 1,
-      "text": "{A} chọn một từ quen thuộc như 'trà sữa' hay 'đẹp'; cả bàn phải né từ đó, ai lỡ nhắc thì gõ bàn ba cái.",
+      "text": "{A} chọn từ cấm. Ai nói trúng thì gõ bàn ba tiếng để báo tự bắt quả tang.",
       "requiresPlayers": 1,
       "durationTurns": 4
     },
@@ -418,7 +418,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "rule",
       "level": 1,
-      "text": "Nghi thức kéo rèm mở màn: trước khi ai đó trả lời, hai người ngồi cạnh vờ kéo tấm rèm sân khấu sang hai phía cho thật long trọng.",
+      "text": "Trước mỗi lượt, hai bạn ngồi cạnh giả vờ kéo rèm để nhân vật chính lên sân khấu.",
       "requiresPlayers": 0,
       "durationTurns": 5
     },
@@ -427,7 +427,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "rule",
       "level": 1,
-      "text": "Đổi xưng hô thành 'đại hiệp' và 'tại hạ' cho đậm chất kiếm hiệp; ai quên thì chắp tay chào nhẹ một cái.",
+      "text": "Từ nay xưng «đại hiệp» và «tại hạ». Quên thì chắp tay chào rồi nói lại.",
       "requiresPlayers": 0,
       "durationTurns": 5
     },
@@ -436,7 +436,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "rule",
       "level": 1,
-      "text": "Cứ mỗi lần {A} chớp mắt liên tục ba cái ra hiệu, {B} phải nhanh miệng hô 'Bắt được rồi!'; trượt nhịp thì hai người cùng vỗ tay.",
+      "text": "{A} chớp mắt ba cái, {B} đáp «Tín hiệu đã nhận!». Lệch sóng thì cười bỏ qua.",
       "requiresPlayers": 2,
       "durationTurns": 4
     },
@@ -445,7 +445,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "rule",
       "level": 1,
-      "text": "Nói như hướng dẫn viên du lịch: hễ giải thích điều gì, hãy xòe tay sang hai bên và dẫn dắt thật cuốn hút.",
+      "text": "Giải thích chuyện gì cũng như hướng dẫn viên review tour đi uống trà sữa.",
       "requiresPlayers": 0,
       "durationTurns": 4
     },
@@ -454,7 +454,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "rule",
       "level": 1,
-      "text": "Luật nối đuôi nhẹ nhàng: câu mở đầu của người sau phải chứa ít nhất một từ xuất hiện trong câu cuối của người trước.",
+      "text": "Người sau phải nhét một từ trong câu của người trước vào câu mở đầu của mình.",
       "requiresPlayers": 0,
       "durationTurns": 4
     },
@@ -463,7 +463,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "rule",
       "level": 1,
-      "text": "Khi {A} mở lời, {B} lập tức dẫn tiếp như người chủ trì: 'Xin một tràng pháo tay cho nhân vật chính!'.",
+      "text": "{A} vừa bắt đầu nói, {B} làm MC đệm thêm «Xin spotlight cho nhân vật chính!».",
       "requiresPlayers": 2,
       "durationTurns": 4
     },
@@ -472,7 +472,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "rule",
       "level": 1,
-      "text": "Nhịp chậm thư giãn: cả bàn chuyển sang nói chuyện chậm rãi như đang ngắm mưa ở Đà Lạt; ai nói vội phải giảm tốc lại.",
+      "text": "Bật chế độ Đà Lạt: kéo chậm tốc độ nói như cả bàn đang ngồi ngắm mây.",
       "requiresPlayers": 0,
       "durationTurns": 4
     },
@@ -481,7 +481,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "rule",
       "level": 1,
-      "text": "Khi {A} kể chuyện hoặc trả lời, tay luôn giữ dáng cầm micro tưởng tượng sát miệng; buông tay xuống là phải nói nhỏ lại.",
+      "text": "{A} cầm micro tưởng tượng mỗi khi trả lời. Rớt micro thì nói nhỏ như sắp hết pin.",
       "requiresPlayers": 1,
       "durationTurns": 3
     },
@@ -490,7 +490,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "rule",
       "level": 1,
-      "text": "{A} nhận vai thư ký vui tính của {B}: sau mỗi lượt của {B}, {A} chấm điểm từ 8 đến 10 kèm một lý do hài hước.",
+      "text": "Sau mỗi lượt của {B}, {A} cho điểm 8 đến 10 kèm nhận xét kiểu giám khảo yêu đời.",
       "requiresPlayers": 2,
       "durationTurns": 4
     },
@@ -499,7 +499,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "rule",
       "level": 1,
-      "text": "Luật nói gọn: mỗi lần lên tiếng tối đa 6 chữ; ai nói dài hơn lập tức bị cả bàn vẫy tay dừng lại.",
+      "text": "Nói chuyện phiên bản cap ngắn: mỗi lần phát biểu tối đa sáu tiếng.",
       "requiresPlayers": 0,
       "durationTurns": 2
     },
@@ -508,7 +508,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "rule",
       "level": 1,
-      "text": "{A} giữ chiếc chuông tưởng tượng: khi câu trả lời quá hay, {A} bấm 'ting ting!' để cả bàn đồng loạt gật gù tán thưởng.",
+      "text": "{A} làm chuông báo câu hay: thích thì hô «Ting ting!», cả bàn cùng gật đầu.",
       "requiresPlayers": 1,
       "durationTurns": 4
     },
@@ -517,7 +517,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "rule",
       "level": 1,
-      "text": "Khi nhắc đến {A}, mọi người phải thêm chữ 'Bác sĩ' phía trước; ai lỡ gọi thiếu thì vẫy tay chào lại cho chuẩn lễ.",
+      "text": "Mọi người gọi {A} bằng «Bác sĩ chữa chán». Thiếu chức danh thì tự đính chính.",
       "requiresPlayers": 1,
       "durationTurns": 4
     },
@@ -526,7 +526,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "rule",
       "level": 1,
-      "text": "Luật chống chỉ tay: ai vô tình chỉ ngón trỏ vào người khác sẽ bị cả bàn nhắc 'Ơ kìa!' rồi đổi sang xòe cả bàn tay.",
+      "text": "Chuyển thói quen chỉ ngón trỏ sang xòe bàn tay kiểu MC giới thiệu tiết mục.",
       "requiresPlayers": 0,
       "durationTurns": 3
     },
@@ -535,7 +535,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "rule",
       "level": 1,
-      "text": "{A} nhập vai biên tập viên dự báo thời tiết, trả lời mọi câu hỏi kèm điệu bộ chỉ bản đồ tưởng tượng trước mặt.",
+      "text": "{A} trả lời bằng phong cách dự báo thời tiết, kể cả câu hỏi chẳng dính tí khí tượng nào.",
       "requiresPlayers": 1,
       "durationTurns": 3
     },
@@ -544,7 +544,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "action",
       "level": 1,
-      "text": "Nối chữ siêu tốc đúng 1 vòng bàn bắt đầu từ từ 'Cà phê'; ai bí quá 4 giây sẽ hát ngân nga một câu thiếu nhi bất kỳ.",
+      "text": "Nối chữ từ «Cà phê» đúng một vòng. Bí hơn bốn giây thì được ngân một câu nhạc vui rồi chuyền.",
       "requiresPlayers": 0
     },
     {
@@ -552,7 +552,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "rule",
       "level": 1,
-      "text": "Ngoại giao lịch lãm: trước khi hỏi hay đáp, ai cũng đặt tay lên ngực trái rồi gật nhẹ chào người đối diện.",
+      "text": "Trước khi nói, đặt tay lên ngực và cúi đầu như đại sứ vừa gặp nguyên thủ.",
       "requiresPlayers": 0,
       "durationTurns": 4
     },
@@ -561,7 +561,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "rule",
       "level": 1,
-      "text": "{A} giữ vai đồng hồ bấm giờ: trước mỗi lượt mới, {A} gõ mặt bàn nhẹ 3 nhịp 'tíc tắc' để ra hiệu bắt đầu.",
+      "text": "{A} làm đồng hồ đếm ngược, trước mỗi lượt gõ ba tiếng «tích tắc tích».",
       "requiresPlayers": 1,
       "durationTurns": 4
     },
@@ -570,7 +570,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "rule",
       "level": 1,
-      "text": "{B} trở thành chiếc gương biểu cảm của {A}: {A} nhướng mày hay mỉm cười thế nào, {B} lặp lại y chang trong 2 giây.",
+      "text": "{B} làm chiếc gương của {A}: nhướng mày hay cười thì bắt chước trong hai giây.",
       "requiresPlayers": 2,
       "durationTurns": 4
     },
@@ -579,7 +579,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "rule",
       "level": 1,
-      "text": "Cặp đồng minh {A} và {B} luôn đồng thuận: bất cứ khi nào cả bàn bình chọn, hai người phải chỉ cùng một hướng.",
+      "text": "{A} và {B} thử đoán người kia sẽ bầu chọn ai; đoán trùng thì tự ăn mừng.",
       "requiresPlayers": 2,
       "durationTurns": 5
     },
@@ -588,7 +588,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "rule",
       "level": 1,
-      "text": "Ai muốn đồng tình không được nói 'đúng' hay 'chuẩn', mà phải hô 'Chuẩn không cần chỉnh!' kèm gật đầu.",
+      "text": "Thay vì «đúng» hoặc «chuẩn», chỉ được đáp «Điểm mười khỏi bàn!».",
       "requiresPlayers": 0,
       "durationTurns": 4
     },
@@ -597,7 +597,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "rule",
       "level": 1,
-      "text": "Sau mỗi lượt hoàn thành, cả bàn giơ tay vẫy chào nhau giữa không trung thay cho cái đập tay từ xa thật lịch sự.",
+      "text": "Sau mỗi lượt, cả bàn vẫy tay chào nhau như vừa xong show diễn.",
       "requiresPlayers": 0,
       "durationTurns": 4
     },
@@ -606,7 +606,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "rule",
       "level": 1,
-      "text": "Mọi người chọn nhanh tên một con vật dễ thương làm tên mới; ai gọi nhầm tên thật phải kêu tiếng con vật mình chọn.",
+      "text": "Mỗi người chọn tên con vật làm nickname. Lỡ gọi tên thật thì tự bắt chước tiếng con đã chọn.",
       "requiresPlayers": 0,
       "durationTurns": 4
     },
@@ -615,7 +615,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "action",
       "level": 1,
-      "text": "Phản xạ tức thì: đếm tới ba, cả bàn đồng loạt giơ từ 1 đến 5 ngón tay; ai trùng số với người bên trái thì chào nhau kiểu quân đội.",
+      "text": "Đếm tới ba, mọi người giơ một đến năm ngón. Trùng số với bạn bên trái thì chào nhau kiểu đặc vụ.",
       "requiresPlayers": 0
     },
     {
@@ -623,7 +623,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "rule",
       "level": 1,
-      "text": "Cả bàn kéo dài âm cuối của mỗi câu nghe thật ngân nga dễ thương; ai quên kéo dài thì tự ngân thêm 'àaaa' một nhịp.",
+      "text": "Kéo dài tiếng cuối mỗi câu một nhịp. Nói chuyện mà như đang hát karaoke.",
       "requiresPlayers": 0,
       "durationTurns": 4
     },
@@ -632,7 +632,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "action",
       "level": 1,
-      "text": "Đếm số ăn ý: cả bàn tự chia nhau đếm từ 1 đến 10 không theo vòng; hễ hai người nói trùng số thì cười một nhịp rồi thử lại.",
+      "text": "Cùng đếm 1 đến 10 không theo vòng, hai tiếng trùng nhau thì reset một lần rồi tiếp tục game.",
       "requiresPlayers": 0
     },
     {
@@ -640,7 +640,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "action",
       "level": 1,
-      "text": "{A} giới thiệu lần lượt từng người trong bàn trong 15 giây như đang đọc đội hình ra sân của một đội bóng siêu sao.",
+      "text": "{A} có 15 giây giới thiệu cả hội như danh sách cầu thủ bước vào trận chung kết.",
       "requiresPlayers": 1
     },
     {
@@ -648,7 +648,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "rule",
       "level": 1,
-      "text": "Luật chuyển gậy tiếp sức: sau khi xong lượt, người vừa chơi đọc to tên người kế tiếp kèm câu 'Tới lượt bạn tỏa sáng!'.",
+      "text": "Xong lượt, gọi người tiếp theo và thêm câu «Mic thuộc về bạn rồi đó!».",
       "requiresPlayers": 0,
       "durationTurns": 4
     },
@@ -657,7 +657,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "action",
       "level": 1,
-      "text": "Làn sóng biểu cảm: người tới lượt làm một gương mặt hài hước, người kế tiếp bắt chước rồi truyền tiếp một vòng quanh bàn.",
+      "text": "Mỗi người bắt chước một biểu cảm vui mà người bên cạnh vừa làm, chuyền hết một vòng.",
       "requiresPlayers": 0
     },
     {
@@ -665,7 +665,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "action",
       "level": 1,
-      "text": "{A} và {B} có 10 giây tự sáng tạo màn chào nhau từ xa thật ngầu rồi biểu diễn ngay cho cả bàn chấm điểm.",
+      "text": "{A} với {B} có 10 giây nghĩ ra màn chào riêng không chạm nhau rồi diễn luôn.",
       "requiresPlayers": 2
     },
     {
@@ -673,7 +673,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "rule",
       "level": 1,
-      "text": "{A} chỉ được đáp lời bằng câu hỏi ngược lại; lỡ nói câu khẳng định thì nháy mắt một cái để sửa sai.",
+      "text": "{A} chỉ đáp bằng câu hỏi. Lỡ khẳng định thì biến câu đó thành câu hỏi ngay.",
       "requiresPlayers": 1,
       "durationTurns": 2
     },
@@ -682,7 +682,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "rule",
       "level": 1,
-      "text": "Trước khi rút thẻ mới, người tới lượt phải gõ mặt bàn 3 nhịp đều như trống khai hội cho cả bàn tập trung.",
+      "text": "Trước khi bốc, gõ bàn ba nhịp như tiếng trống báo mở màn liveshow.",
       "requiresPlayers": 0,
       "durationTurns": 4
     },
@@ -691,7 +691,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "action",
       "level": 1,
-      "text": "Mỗi người quay sang bạn bên trái tặng ngay một biệt danh dễ thương lấy cảm hứng từ đồ ăn vặt quen thuộc.",
+      "text": "Quay sang trái và tặng nhau một nickname món ăn vặt thật dễ thương, ai thích thì giữ.",
       "requiresPlayers": 0
     },
     {
@@ -699,7 +699,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "action",
       "level": 1,
-      "text": "Oẳn tù tì siêu tốc: cả bàn bắt cặp với người ngồi cạnh đấu đúng 1 ván, ai thua gửi ngay một lời chúc cuối tuần cho người thắng.",
+      "text": "Oẳn tù tì với người cạnh mình đúng một ván. Người thua chúc người thắng cuối tuần vui.",
       "requiresPlayers": 0
     },
     {
@@ -707,7 +707,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "rule",
       "level": 1,
-      "text": "Mọi người nói chuyện bằng giọng lồng tiếng phim xưa cực kỳ truyền cảm; ai nói bình thường sẽ phải diễn lại câu vừa rồi.",
+      "text": "Bật giọng lồng tiếng phim ngày xưa. Ai lỡ nói bình thường thì thử lại câu đó.",
       "requiresPlayers": 0,
       "durationTurns": 4
     },
@@ -716,7 +716,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "action",
       "level": 1,
-      "text": "Chuyền câu chuyện 1 vòng: mỗi người thêm đúng 4 chữ về chuyến đi Đà Lạt trong mơ để ghép thành câu chuyện hoàn chỉnh.",
+      "text": "Sáng tác kịch bản đi Đà Lạt: mỗi người thêm đúng bốn tiếng, hết một vòng thì chốt.",
       "requiresPlayers": 0
     },
     {
@@ -724,7 +724,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "rule",
       "level": 2,
-      "text": "Chào kiểu họp báo điện ảnh: trước khi trả lời, người chơi vẫy tay hai bên như trước ống kính rồi mới phát biểu.",
+      "text": "Trước lượt chơi, vẫy chào hai phía như diễn viên bước lên thảm đỏ.",
       "requiresPlayers": 0,
       "durationTurns": 4
     },
@@ -733,7 +733,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "action",
       "level": 2,
-      "text": "Đường một chiều vừa đổi biển báo! Vòng lượt lập tức quay ngược hướng để tạo cú bất ngờ cho cả bàn.",
+      "text": "Bản đồ vừa cập nhật! Đổi hướng vòng chơi từ lá tiếp theo.",
       "requiresPlayers": 0,
       "actionEffect": "reverse_direction"
     },
@@ -742,7 +742,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "rule",
       "level": 2,
-      "text": "Luật bàn tay dính bàn: khi đang nói, cả hai bàn tay phải đặt yên trên mặt bàn; nhấc tay lên diễn tả là phải nói lại câu đó.",
+      "text": "Tay đặt trên bàn khi nói, thử diễn đạt bằng nét mặt thay cho tay.",
       "requiresPlayers": 0,
       "durationTurns": 4
     },
@@ -751,7 +751,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "rule",
       "level": 2,
-      "text": "{A} và {B} thành cặp dẫn chuyện ăn ý: hễ {A} cần ví dụ minh họa, {B} nhanh trí bịa ngay một tình huống vui để phụ họa.",
+      "text": "{A} kể chuyện, {B} chuyên bịa ví dụ tưởng tượng cho đoạn cần minh họa.",
       "requiresPlayers": 2,
       "durationTurns": 6
     },
@@ -760,7 +760,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "rule",
       "level": 2,
-      "text": "Cấm dùng đại từ 'tôi', 'mình', 'tao'; muốn tự xưng phải gọi chính tên mình nghe như nhân vật hoạt hình.",
+      "text": "Cấm xưng «tôi», «mình», «tao». Tự gọi bằng tên như nhân vật trong anime.",
       "requiresPlayers": 0,
       "durationTurns": 4
     },
@@ -769,7 +769,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "rule",
       "level": 2,
-      "text": "Nghi thức trao cúp vô hình: cuối mỗi lượt, người ngồi bên trái vờ trao chiếc cúp lấp lánh cho người vừa hoàn thành thử thách.",
+      "text": "Xong lá bài, người bên trái trao chiếc cúp tưởng tượng kiểu trao giải cuối năm.",
       "requiresPlayers": 0,
       "durationTurns": 4
     },
@@ -778,7 +778,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "rule",
       "level": 2,
-      "text": "Cả bàn hóa thành phi hành đoàn: người ít tuổi nhất là 'Cơ trưởng', mọi người còn lại đồng loạt gọi nhau là 'Phi hành gia'.",
+      "text": "Mọi người tự gọi mình là phi hành gia, riêng người nhỏ tuổi nhất giữ chức cơ trưởng.",
       "requiresPlayers": 0,
       "durationTurns": 6
     },
@@ -787,7 +787,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "rule",
       "level": 2,
-      "text": "Bất kỳ khi nào {A} khoanh tay trước ngực, cả bàn lập tức giơ hai tay ngang vai; người phản xạ chậm nhất hô 'Đầu hàng!'.",
+      "text": "{A} khoanh tay là cả bàn giơ hai tay ngang vai. Chậm thì hô «Não chưa load!».",
       "requiresPlayers": 1,
       "durationTurns": 4
     },
@@ -796,7 +796,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "rule",
       "level": 2,
-      "text": "Chế độ phim tài liệu thiên nhiên: cả bàn nhận xét hành động của nhau bằng giọng trầm ấm đầy cảm thán như thuyết minh thế giới động vật.",
+      "text": "Thuyết minh hành động của nhau bằng giọng phim tài liệu về một loài sinh vật cực ham ăn.",
       "requiresPlayers": 0,
       "durationTurns": 4
     },
@@ -805,7 +805,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "rule",
       "level": 2,
-      "text": "Luật cài màu bí mật: người vừa xong lượt phải khéo léo gài tên một màu sắc vào câu chốt để cả bàn thử tài phát hiện.",
+      "text": "Xong lượt phải cài tên một màu vào câu chốt, ai phát hiện thì gọi tên màu đó.",
       "requiresPlayers": 0,
       "durationTurns": 4
     },
@@ -814,7 +814,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "rule",
       "level": 2,
-      "text": "Mở đầu mỗi lượt bằng câu báo cáo thời tiết cảm xúc, kiểu 'Tâm trạng hôm nay đang nắng đẹp, không mưa...'.",
+      "text": "Mở đầu lượt bằng bản tin dự báo mood: nắng, mưa hay mây đen deadline kéo đến.",
       "requiresPlayers": 0,
       "durationTurns": 5
     },
@@ -823,7 +823,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "action",
       "level": 2,
-      "text": "{A} và {B} cùng vỗ tay chốt lệnh bẻ cua! Chiều vòng lượt trên bàn chính thức đảo ngược ngay từ bây giờ.",
+      "text": "{A} và {B} đồng thanh «quay xe!», lượt kế tiếp đảo chiều.",
       "requiresPlayers": 2,
       "actionEffect": "reverse_direction"
     },
@@ -832,7 +832,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "rule",
       "level": 2,
-      "text": "Diễn bằng đôi mắt: khi ai đó đang kể chuyện, cả bàn mở to mắt hào hứng hết cỡ như đang nghe tin chấn động.",
+      "text": "Nghe kể chuyện, cả bàn tròn mắt như đang hóng plot phim nhưng không nói chen.",
       "requiresPlayers": 0,
       "durationTurns": 4
     },
@@ -841,7 +841,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "rule",
       "level": 2,
-      "text": "Luật đỡ lời đồng đội: nếu {A} lỡ vấp hay quên luật đang chạy, {B} được phép lên tiếng chữa cháy giùm bằng một câu thật mượt.",
+      "text": "Nếu {A} quên luật, {B} làm trợ lý nhắc lại quy tắc bằng một câu siêu ngắn.",
       "requiresPlayers": 2,
       "durationTurns": 4
     },
@@ -850,7 +850,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "rule",
       "level": 2,
-      "text": "Mọi câu trả lời phải lồng ghép khéo léo một con số bất kỳ; ai quên cài số sẽ tự đếm to 'một hai ba' rồi cười trừ.",
+      "text": "Nhét một con số bất kỳ vào câu trả lời; lỡ thiếu thì đếm «1, 2, 3» rồi nói tiếp.",
       "requiresPlayers": 0,
       "durationTurns": 4
     },
@@ -859,7 +859,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "rule",
       "level": 2,
-      "text": "Khúc nhạc chiến thắng: mỗi khi ai đó làm cả bàn bật cười, tất cả đồng thanh ngân nhanh giai điệu 'tèn ten tén ten!'.",
+      "text": "Ai chọc cả bàn bật cười thì mọi người ngân một đoạn nhạc chiến thắng tự bịa.",
       "requiresPlayers": 0,
       "durationTurns": 6
     },
@@ -868,7 +868,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "rule",
       "level": 2,
-      "text": "{A} nhận danh hiệu 'Cố vấn tối cao'; muốn hỏi ý kiến {A}, ai cũng phải mở lời bằng 'Xin thỉnh giáo Cố vấn...'.",
+      "text": "{A} phong làm «Cố vấn chọn quán». Trước khi hỏi ý kiến nhớ gọi đúng chức vụ.",
       "requiresPlayers": 1,
       "durationTurns": 4
     },
@@ -877,7 +877,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "rule",
       "level": 2,
-      "text": "Cứ nghe ai nhắc tới số 1, 2 hoặc 3, cả bàn lập tức vỗ tay đúng số nhịp đó; ai vỗ dư sẽ tự cười xòa chỉnh lại.",
+      "text": "Nghe số một, hai, ba là vỗ tay đúng số nhịp ấy, nghe nhầm thì vui vẻ sửa.",
       "requiresPlayers": 0,
       "durationTurns": 4
     },
@@ -886,7 +886,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "rule",
       "level": 2,
-      "text": "Giọng loa phường buổi sáng: cả bàn nói rõ từng chữ, nhấn nhá rành mạch như đang phát thông báo tổ dân phố.",
+      "text": "Đọc mọi câu như loa phát tin buổi sáng, rõ từng chữ mà không cần hét.",
       "requiresPlayers": 0,
       "durationTurns": 4
     },
@@ -895,7 +895,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "rule",
       "level": 2,
-      "text": "Trò chơi né bội số 3: bất cứ con số nào chia hết cho 3 xuất hiện trong lúc nói chuyện phải được đọc thay bằng từ 'Bùm!'.",
+      "text": "Gặp số chia hết cho ba trong lời nói, thay luôn bằng «Bùm!».",
       "requiresPlayers": 0,
       "durationTurns": 5
     },
@@ -904,7 +904,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "rule",
       "level": 2,
-      "text": "Trước khi {A} lên tiếng, cả bàn đồng thanh tung hô 'Xin mời chuyên gia!' kèm hai nhịp vỗ tay rộn ràng.",
+      "text": "Trước khi {A} phát biểu, cả bàn hô «Ê chuyên gia lên sóng!» và vỗ tay hai cái.",
       "requiresPlayers": 1,
       "durationTurns": 4
     },
@@ -913,7 +913,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "action",
       "level": 2,
-      "text": "Giải lao mini 10 giây: cả bàn tạm buông thẻ, mỗi người kể nhanh một niềm vui nhỏ xíu trong ngày rồi vào lại đường đua.",
+      "text": "Nghỉ 10 giây. Mỗi người kể nhanh một chuyện vui tí xíu trong ngày rồi chơi tiếp.",
       "requiresPlayers": 0
     },
     {
@@ -921,7 +921,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "rule",
       "level": 2,
-      "text": "Khi nhấn mạnh ý quan trọng, ai đang nói cũng phải vung tay chỉ huy như nhạc trưởng dàn giao hưởng; quên khua tay thì lặp lại ý đó.",
+      "text": "Đoạn nào muốn nhấn mạnh, phải vung tay như chỉ huy dàn nhạc giao hưởng.",
       "requiresPlayers": 0,
       "durationTurns": 4
     },
@@ -930,7 +930,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "rule",
       "level": 2,
-      "text": "{A} làm đạo diễn còn {B} làm diễn viên: trước mỗi lượt của {B}, {A} chọn nhanh một cảm xúc như 'hào hứng' hay 'bí ẩn' để {B} nhập vai.",
+      "text": "{A} đạo diễn, {B} diễn viên: mỗi lượt {B} chọn một mood vui trong các gợi ý của {A}.",
       "requiresPlayers": 2,
       "durationTurns": 4
     },
@@ -939,7 +939,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "rule",
       "level": 2,
-      "text": "Luật cấm chữ 'mà' và 'nhưng': muốn nối ý thì đổi sang 'thế nên' hoặc 'ngoài ra'; lỡ nói nhầm phải gõ bàn 2 nhịp.",
+      "text": "Cấm dùng «mà» và «nhưng». Ai lỡ miệng thì đổi từ nối sau hai nhịp gõ bàn.",
       "requiresPlayers": 0,
       "durationTurns": 5
     },
@@ -948,7 +948,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "rule",
       "level": 2,
-      "text": "{A} giữ vai phóng viên hiện trường, đặt thêm một câu hỏi chớp nhoáng 'Cảm xúc của bạn lúc này thế nào?' sau mỗi lượt.",
+      "text": "{A} làm phóng viên hiện trường, hỏi «Mood lúc này thế nào?» sau khi người khác xong lượt.",
       "requiresPlayers": 1,
       "durationTurns": 4
     },
@@ -957,7 +957,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "rule",
       "level": 2,
-      "text": "Đặt tên theo sở thích: mỗi khi gọi ai trên bàn, phải gắn thêm chữ 'trùm' cùng một đam mê của họ phía trước tên.",
+      "text": "Gọi ai cũng thêm «trùm» và một sở thích dễ thương của họ, ví dụ trùm mì cay.",
       "requiresPlayers": 0,
       "durationTurns": 4
     },
@@ -966,7 +966,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "rule",
       "level": 2,
-      "text": "{A} có quyền đặt hai khuỷu tay lên mặt bàn bất ngờ; người cuối cùng bắt chước động tác đó phải khen người bên phải một câu mượt.",
+      "text": "{A} chống hai khuỷu tay lên bàn, cả nhóm làm theo. Chậm thì khen bạn bên phải một câu.",
       "requiresPlayers": 1,
       "durationTurns": 5
     },
@@ -975,7 +975,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "rule",
       "level": 2,
-      "text": "{A} hóa thân thành bình luận viên bóng đá, tường thuật mọi phản ứng trên bàn nghe gay cấn như phút bù giờ chung kết.",
+      "text": "{A} bình luận mọi lượt như thể cả lớp đang xem pha đá phạt phút 90.",
       "requiresPlayers": 1,
       "durationTurns": 4
     },
@@ -984,7 +984,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "rule",
       "level": 2,
-      "text": "{A} giữ vai trạm kiểm soát tiếng cười: ai cười to hơn {A} trong một lượt sẽ nhận nhiệm vụ mở đầu lượt sau bằng một câu khen duyên dáng.",
+      "text": "Ai cười to hơn {A} được mở đầu lượt sau bằng lời khen hội mình.",
       "requiresPlayers": 1,
       "durationTurns": 4
     },
@@ -993,7 +993,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "rule",
       "level": 2,
-      "text": "Xong lượt của mình, người chơi giới thiệu người kế tiếp như trao giải: 'Và gương mặt sáng giá tiếp theo là...'.",
+      "text": "Giới thiệu người kế tiếp như đang đọc tên người đoạt cúp: «Và giải tiếp theo thuộc về...».",
       "requiresPlayers": 0,
       "durationTurns": 4
     },
@@ -1002,7 +1002,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "rule",
       "level": 2,
-      "text": "Nhịp nói hai tốc độ: nửa đầu câu nói thật thong thả, nửa sau câu tăng tốc đọc thật nhanh cho tới hết ý.",
+      "text": "Nửa đầu câu nói thong thả, nửa sau tăng tốc như nhạc gặp beat drop.",
       "requiresPlayers": 0,
       "durationTurns": 4
     },
@@ -1011,7 +1011,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "rule",
       "level": 2,
-      "text": "Ai muốn đồng ý với ý kiến trên bàn không được gật đầu mà phải nháy mắt hai cái thật duyên dáng.",
+      "text": "Đồng ý thì nháy mắt hai lần, không gật đầu.",
       "requiresPlayers": 0,
       "durationTurns": 5
     },
@@ -1020,7 +1020,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "rule",
       "level": 2,
-      "text": "Cặp đôi nhịp điệu: mỗi khi {B} bắt đầu câu nói, {A} gõ nhịp thật nhẹ trên bàn làm nhạc nền podcast cho tới lúc {B} nói xong.",
+      "text": "{B} lên tiếng thì {A} gõ nhịp nhẹ làm nhạc nền podcast cho tới khi bạn nói xong.",
       "requiresPlayers": 2,
       "durationTurns": 5
     },
@@ -1029,7 +1029,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "rule",
       "level": 2,
-      "text": "{A} bị khóa toàn bộ từ liên quan đến thời gian như 'hôm nay', 'sớm', 'muộn'; hễ lỡ lời phải đổi cách diễn đạt khác.",
+      "text": "{A} bị khóa từ về thời gian như «sớm», «muộn», «hôm nay». Nói sao cho cả bàn vẫn hiểu ý!",
       "requiresPlayers": 1,
       "durationTurns": 4
     },
@@ -1038,7 +1038,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "rule",
       "level": 2,
-      "text": "Nghi lễ bấm nút vàng: hễ câu trả lời nào quá duyên dáng, cả bàn cùng đập nhẹ hai tay lên mặt bàn như nhấn nút chọn tài năng.",
+      "text": "Câu trả lời nào cuốn quá thì cả bàn giả bấm nút vàng trên mặt bàn.",
       "requiresPlayers": 0,
       "durationTurns": 4
     },
@@ -1047,7 +1047,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "rule",
       "level": 2,
-      "text": "{A} mang mật danh 'Điệp viên 001' còn {B} là 'Điệp viên 002'; mỗi lần gọi nhau, hai người giả động tác bấm bộ đàm trên vai.",
+      "text": "{A} với {B} thành hai đặc vụ; gọi nhau bằng mã 001, 002 và giả bộ đàm đang kết nối.",
       "requiresPlayers": 2,
       "durationTurns": 6
     },
@@ -1056,7 +1056,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "rule",
       "level": 2,
-      "text": "Hễ ai vô tình vuốt tóc hay gãi đầu, người đầu tiên phát hiện hô 'Sóng não đang chạy!' sẽ nhận ngay tràng vỗ tay cổ vũ.",
+      "text": "Thấy ai vuốt tóc, hô «Đang load ý tưởng!» rồi để người đó tiếp tục nói.",
       "requiresPlayers": 0,
       "durationTurns": 4
     },
@@ -1065,7 +1065,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "rule",
       "level": 2,
-      "text": "Phong cách phỏng vấn tuyển dụng: ai trả lời cũng đệm cụm 'Theo kinh nghiệm cá nhân tôi...' nghe cực kỳ chuyên nghiệp.",
+      "text": "Trả lời câu nào cũng mở đầu «Theo nhiều năm nghiên cứu của tôi...».",
       "requiresPlayers": 0,
       "durationTurns": 5
     },
@@ -1074,7 +1074,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "rule",
       "level": 2,
-      "text": "Chuyền sóng âm thanh: sau mỗi câu trả lời hay, người ngồi bên trái tạo một tiếng 'Ồoo' rồi truyền dần thành vòng tròn quanh bàn.",
+      "text": "Người đầu tiên nghe câu hay tạo tiếng «Ồ!», tiếng ồ chạy theo vòng tới hết bàn.",
       "requiresPlayers": 0,
       "durationTurns": 4
     },
@@ -1083,7 +1083,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "rule",
       "level": 2,
-      "text": "Kiểu chào cổ trang: trước khi cất lời, ai cũng chắp tay trước ngực kèm câu 'Đa tạ chư vị đã lắng nghe!'.",
+      "text": "Chắp tay chào cả hội trước khi nói: «Các vị đồng môn xin lắng nghe!».",
       "requiresPlayers": 0,
       "durationTurns": 4
     },
@@ -1092,7 +1092,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "rule",
       "level": 2,
-      "text": "{A} đóng vai DJ bàn tiệc: trước khi người kế tiếp trả lời, {A} chọn nhanh chế độ 'nhanh như chớp' hay 'chill hết nấc'.",
+      "text": "{A} làm DJ chọn mode nhanh hoặc chill cho người sắp trả lời, miễn ai cũng thấy thoải mái.",
       "requiresPlayers": 1,
       "durationTurns": 4
     },
@@ -1101,7 +1101,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "rule",
       "level": 2,
-      "text": "Quay chậm gấp đôi: mọi cử chỉ giơ tay, vẫy chào hay quay đầu trên bàn đều thực hiện chậm rãi như hiệu ứng điện ảnh.",
+      "text": "Mọi cử chỉ đều diễn slow motion như MV quay 120 FPS.",
       "requiresPlayers": 0,
       "durationTurns": 4
     },
@@ -1110,7 +1110,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "rule",
       "level": 2,
-      "text": "Hễ một trong hai người {A} hoặc {B} được gọi tên, người còn lại lập tức giơ tay thay mặt hô 'Có mặt ngay!' trước tiên.",
+      "text": "{A} được nhắc tên thì {B} giơ tay hô «Có mặt!», và đổi vai khi {B} được gọi.",
       "requiresPlayers": 2,
       "durationTurns": 4
     },
@@ -1119,7 +1119,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "rule",
       "level": 2,
-      "text": "Ai cài được từ láy như 'nho nhỏ' hay 'xinh xinh' vào câu nói sẽ lập tức được cả bàn khen 'Văn hay chữ tốt!'.",
+      "text": "Ai nhét được một từ láy vào câu tự nhiên sẽ được cả bàn chấm «Văn 10 điểm!».",
       "requiresPlayers": 0,
       "durationTurns": 4
     },
@@ -1128,7 +1128,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "rule",
       "level": 2,
-      "text": "Vòng tròn tri ân: trước khi sang thẻ tiếp theo, người vừa chơi gửi một lời khen ngắn chân thành tới một bạn bất kỳ trên bàn.",
+      "text": "Trước khi sang lá mới, gửi một lời khen có thật tới bạn bất kỳ trong bàn.",
       "requiresPlayers": 0,
       "durationTurns": 4
     },
@@ -1137,7 +1137,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "rule",
       "level": 2,
-      "text": "Cả bàn gọi {A} bằng chức danh 'Chuyên gia giải sầu'; hễ ai gọi lệch tên sẽ phải kể nhanh một tin tốt trong tuần.",
+      "text": "Phong {A} làm «Trùm chữa mood». Gọi nhầm tên thì chia sẻ một tin vui tuần này.",
       "requiresPlayers": 1,
       "durationTurns": 4
     },
@@ -1146,7 +1146,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "rule",
       "level": 2,
-      "text": "Khi {A} gõ một nhịp xuống bàn, {B} lập tức đáp lại hai nhịp thật chuẩn; lệch tốc độ thì cả hai cùng cúi chào vui vẻ.",
+      "text": "{A} gõ một nhịp, {B} đáp hai nhịp. Lỗi beat thì cả hai cúi chào như nghệ sĩ.",
       "requiresPlayers": 2,
       "durationTurns": 4
     },
@@ -1155,7 +1155,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "rule",
       "level": 2,
-      "text": "Kể chuyện bí ẩn: cả bàn hạ giọng huyền bí, nhấn nhá mấy chi tiết bình thường nghe như sắp có cú ngoặt lớn.",
+      "text": "Kể chuyện bình thường bằng giọng bí ẩn như chuẩn bị tung twist cuối phim.",
       "requiresPlayers": 0,
       "durationTurns": 4
     },
@@ -1164,7 +1164,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "rule",
       "level": 2,
-      "text": "Luật không lặp mở bài: ai bắt đầu câu nói trùng từ đầu tiên với người ngay trước đó sẽ phải đổi ngay câu mở đầu khác.",
+      "text": "Từ mở đầu câu của mình không được trùng với từ mở đầu câu vừa nghe.",
       "requiresPlayers": 0,
       "durationTurns": 4
     },
@@ -1173,7 +1173,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "rule",
       "level": 2,
-      "text": "{A} đóng vai lễ tân khách sạn 5 sao, gửi một lời chào mừng thật trang trọng tới từng người ngay trước lượt của họ.",
+      "text": "{A} vào vai lễ tân khách sạn tưởng tượng, đón từng người với một câu chào đặc biệt.",
       "requiresPlayers": 1,
       "durationTurns": 4
     },
@@ -1182,7 +1182,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "rule",
       "level": 2,
-      "text": "Luật khoảng lặng vàng: sau khi người chơi đọc xong thẻ bài, cả bàn im lặng tròn 2 giây đầy kịch tính rồi mới được phản ứng.",
+      "text": "Đọc xong lá mới, im lặng đúng hai giây như chờ trailer công bố nội dung.",
       "requiresPlayers": 0,
       "durationTurns": 4
     },
@@ -1191,7 +1191,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "rule",
       "level": 2,
-      "text": "Mỗi khi {A} bật cười, cả bàn lập tức chuyển sang gương mặt cực kỳ trầm ngâm như vừa nghe triết lý sâu xa.",
+      "text": "Hễ {A} cười, cả bàn chuyển gương mặt cực suy tư như đang giải đề triết học.",
       "requiresPlayers": 1,
       "durationTurns": 4
     },
@@ -1200,7 +1200,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "rule",
       "level": 2,
-      "text": "{A} và {B} chia sẻ góc nhìn: sau khi {A} phát biểu xong, {B} phải tóm tắt lại ý của {A} trong đúng 5 chữ cho cả bàn dễ nhớ.",
+      "text": "Nghe {A} nói xong, {B} làm cap tóm tắt đúng năm tiếng cho mọi người.",
       "requiresPlayers": 2,
       "durationTurns": 4
     },
@@ -1209,7 +1209,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "rule",
       "level": 2,
-      "text": "Thử thách bắt vần nhẹ: người trước chốt câu bằng chữ gì, người kế tiếp cố gắng mở đầu bằng một từ gần vần với chữ đó.",
+      "text": "Người sau cố mở đầu bằng một tiếng có vần giống chữ người trước vừa chốt.",
       "requiresPlayers": 0,
       "durationTurns": 2
     },
@@ -1218,7 +1218,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "rule",
       "level": 2,
-      "text": "{A} làm người giữ nhịp chúc mừng: mỗi khi {A} hô 'Một hai ba!', cả bàn đồng thanh đáp 'Quá xuất sắc!' kèm một tiếng vỗ tay.",
+      "text": "{A} hô «Một hai ba», cả bàn đáp «Đề nghị trao cúp!» cùng một nhịp vỗ tay.",
       "requiresPlayers": 1,
       "durationTurns": 4
     },
@@ -1227,7 +1227,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "rule",
       "level": 2,
-      "text": "Ai cũng tự phong một chức vụ hài kiểu 'Giám đốc cười mỉm' hay 'Trưởng phòng trà đào' và chỉ đáp lời khi nghe đúng chức vụ.",
+      "text": "Tự phong chức vụ kỳ quặc kiểu «Giám đốc ngủ nướng» rồi chỉ đáp khi nghe đúng tên ấy.",
       "requiresPlayers": 0,
       "durationTurns": 4
     },
@@ -1236,7 +1236,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "action",
       "level": 2,
-      "text": "Đua tay ngược chiều: người tới lượt hô 'Trái' thì cả bàn giơ tay phải, hô 'Phải' thì giơ tay trái liên tiếp 3 nhịp thật nhanh!",
+      "text": "Người tới lượt hô trái thì giơ tay phải, hô phải thì giơ tay trái, chơi ba nhịp liên tiếp.",
       "requiresPlayers": 0
     },
     {
@@ -1244,7 +1244,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "rule",
       "level": 2,
-      "text": "{A} trả lời mọi câu hỏi bằng giọng cực kỳ kinh ngạc như thể vừa khám phá ra chân lý mới của vũ trụ.",
+      "text": "{A} trả lời với giọng ngạc nhiên như vừa thấy đề thi có câu mình ôn trúng.",
       "requiresPlayers": 1,
       "durationTurns": 2
     },
@@ -1253,7 +1253,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "action",
       "level": 2,
-      "text": "Vòng địa danh siêu tốc: lần lượt quanh bàn kể tên một tỉnh thành Việt Nam không trùng nhau trong 3 giây mỗi người; ai bí sẽ cổ vũ cả nhóm.",
+      "text": "Một vòng kể tên tỉnh thành Việt Nam, mỗi người có ba giây. Bí thì chuyền cho bạn.",
       "requiresPlayers": 0
     },
     {
@@ -1261,7 +1261,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "action",
       "level": 2,
-      "text": "Giới thiệu chéo siêu tốc: mỗi người có 5 giây giới thiệu bạn ngồi bên phải như đang thuyết minh tiểu sử nhân vật nổi tiếng.",
+      "text": "Mỗi người có năm giây giới thiệu bạn bên phải như idol vừa debut. Chỉ dùng điểm tốt.",
       "requiresPlayers": 0
     },
     {
@@ -1269,7 +1269,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "rule",
       "level": 2,
-      "text": "Chuyển lượt không kẽ hở: ngay khi người trước dứt lời, người kế tiếp phải cất tiếng trong 2 giây để giữ nhịp cuộc vui.",
+      "text": "Ngay khi người trước dứt lời, người kế tiếp chào một câu trong hai giây để giữ nhịp.",
       "requiresPlayers": 0,
       "durationTurns": 2
     },
@@ -1278,7 +1278,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "action",
       "level": 2,
-      "text": "Chuỗi cảm xúc 3 giây: lần lượt theo vòng, mỗi người chuyển nhanh từ mặt 'đang đói bụng' sang mặt 'thấy đồ ăn tới' để cả bàn chấm điểm.",
+      "text": "Mỗi người diễn hai biểu cảm «đói muốn xỉu» và «đồ ăn tới rồi» trong ba giây.",
       "requiresPlayers": 0
     },
     {
@@ -1286,7 +1286,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "action",
       "level": 2,
-      "text": "{A} và {B} đồng thanh đọc đáp án cho câu 'Đi ăn khuya thì chọn món nào?' sau tiếng đếm ba; trùng khớp là cả bàn vỗ tay rần rần!",
+      "text": "{A} và {B} cùng hô món muốn ăn khuya lúc đếm ba. Trùng thì chốt kèo tưởng tượng.",
       "requiresPlayers": 2
     },
     {
@@ -1294,7 +1294,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "rule",
       "level": 2,
-      "text": "Hễ {A} bày tỏ ý kiến, câu nói phải chứa một từ thuộc chủ đề thời tiết như 'nắng', 'gió' hay 'mây trôi'.",
+      "text": "{A} nhét một từ về thời tiết vào mỗi phát biểu, kể cả khi nói về đồ ăn.",
       "requiresPlayers": 1,
       "durationTurns": 4
     },
@@ -1303,7 +1303,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "rule",
       "level": 2,
-      "text": "Nghi thức ký tên trên không: sau khi trả lời xong, người chơi dùng ngón trỏ ký một chữ ký thật bay bổng giữa không trung để chốt lượt.",
+      "text": "Chốt lượt bằng việc ký tên tưởng tượng giữa không trung như idol ký album.",
       "requiresPlayers": 0,
       "durationTurns": 4
     },
@@ -1312,7 +1312,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "action",
       "level": 2,
-      "text": "{A} đặt cho mỗi người trong bàn một danh hiệu siêu anh hùng đời thường kiểu 'Người luôn đúng giờ' trong 15 giây.",
+      "text": "{A} có 15 giây phong danh hiệu siêu anh hùng vui vẻ cho từng bạn.",
       "requiresPlayers": 1
     },
     {
@@ -1320,7 +1320,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "action",
       "level": 2,
-      "text": "Thử thách gật đầu đồng bộ: cả bàn nhìn nhau 3 giây rồi cùng gật đầu đúng lúc hô 'Chốt!'; ai lệch nhịp sẽ đọc một câu chơi chữ vui.",
+      "text": "Nhìn quanh bàn ba giây rồi cùng gật đầu ở chữ «Chốt!». Lệch nhịp thì chế một câu vui.",
       "requiresPlayers": 0
     },
     {
@@ -1328,7 +1328,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "rule",
       "level": 2,
-      "text": "Phong cách shipper nhiệt tình: kết thúc câu trả lời, người chơi chốt thêm câu 'Chúc cả nhà nhận hàng vui vẻ nha!'.",
+      "text": "Kết câu trả lời bằng «Đơn đã tới, chúc quý khách vui vẻ!».",
       "requiresPlayers": 0,
       "durationTurns": 4
     },
@@ -1337,7 +1337,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "action",
       "level": 2,
-      "text": "Trò chơi 'Tôi đi cắm trại': mỗi người kể một món mang theo có chữ cái đầu trùng với tên mình, chạy đủ một vòng không ai bị vấp.",
+      "text": "Đi cắm trại tưởng tượng! Mỗi người kể món đồ bắt đầu bằng chữ cái đầu tên mình, đủ một vòng.",
       "requiresPlayers": 0
     },
     {
@@ -1345,7 +1345,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "rule",
       "level": 3,
-      "text": "Chào kiểu nhà thám hiểm: trước khi nói, ai cũng giả động tác nhìn ống nhòm quanh bàn rồi hô 'Phát hiện tín hiệu mới!'.",
+      "text": "Mở miệng là giơ ống nhòm tưởng tượng: «Radar phát hiện một thông tin mới!».",
       "requiresPlayers": 0,
       "durationTurns": 4
     },
@@ -1354,7 +1354,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "action",
       "level": 3,
-      "text": "Pha bẻ lái phút 90! Chiều vòng lượt trên bàn lập tức xoay ngược lại khiến ai cũng trở tay không kịp.",
+      "text": "Cú bẻ lái khét lẹt: bắt đầu từ lượt tới, vòng chơi đi chiều ngược lại.",
       "requiresPlayers": 0,
       "actionEffect": "reverse_direction"
     },
@@ -1363,7 +1363,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "rule",
       "level": 3,
-      "text": "Thử thách ánh mắt tập trung: trong 3 giây đầu mỗi lần mở lời, ai cũng cố gắng không chớp mắt để tạo thần thái bí ẩn.",
+      "text": "Mỗi lần mở lời hãy nhìn xa xăm ba giây như đang chuẩn bị phát biểu một chân lý.",
       "requiresPlayers": 0,
       "durationTurns": 4
     },
@@ -1372,7 +1372,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "rule",
       "level": 3,
-      "text": "{A} và {B} dùng chung một bộ não: mỗi khi tới lượt một trong hai, cả hai nói xen kẽ từng cụm từ để ghép thành câu trả lời hoàn chỉnh.",
+      "text": "{A} với {B} chung một CPU: tới lượt một người thì cả hai nối xen kẽ từng cụm để trả lời.",
       "requiresPlayers": 2,
       "durationTurns": 6
     },
@@ -1381,7 +1381,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "rule",
       "level": 3,
-      "text": "Xoắn lưỡi cực đại: cấm tuyệt đối các từ bắt đầu bằng chữ C khi phát biểu; hễ lỡ miệng thì gõ bàn 2 nhịp rồi đổi từ khác.",
+      "text": "Cấm từ bắt đầu bằng C. Lỡ nói thì gõ bàn hai cái và thử tìm từ khác.",
       "requiresPlayers": 0,
       "durationTurns": 4
     },
@@ -1390,7 +1390,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "rule",
       "level": 3,
-      "text": "Nghi thức duyệt kịch bản: sau khi người tới lượt trả lời xong, cả bàn đồng loạt giơ ngón cái hoặc lắc tay ngang như hội đồng thẩm định.",
+      "text": "Nghe hết một lá bài, cả bàn đồng loạt làm dấu OK hoặc suy tư như hội đồng duyệt kịch bản.",
       "requiresPlayers": 0,
       "durationTurns": 5
     },
@@ -1399,7 +1399,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "rule",
       "level": 3,
-      "text": "Luật hoán đổi danh tính: ai cũng tạm mượn tên của người ngồi bên trái mình; gọi nhầm tên cũ thì tự nhận 'Hôm nay tôi lú quá!'.",
+      "text": "Mượn tên người ngồi bên trái làm nickname tạm thời, lỡ gọi sai thì tự sửa.",
       "requiresPlayers": 0,
       "durationTurns": 6
     },
@@ -1408,7 +1408,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "rule",
       "level": 3,
-      "text": "{A} là người giữ lệnh ẩn: hễ {A} đặt hai tay lên đỉnh đầu, cả bàn lập tức chạm nhẹ vành tai; ai chậm nhất làm mặt ngạc nhiên 3 giây.",
+      "text": "{A} chạm đầu, cả bàn chạm vành tai mình. Ai chậm thì diễn nét mặt mất sóng ba giây.",
       "requiresPlayers": 1,
       "durationTurns": 5
     },
@@ -1417,7 +1417,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "rule",
       "level": 3,
-      "text": "Phiên tòa hài hước: ai phát biểu cũng nhập vai luật sư tranh luận, đưa ra lý lẽ chặt chẽ cho những chuyện cực kỳ cỏn con.",
+      "text": "Mọi lập luận đều theo phong cách luật sư bào chữa, dù chuyện chỉ là chọn trà sữa hay cà phê.",
       "requiresPlayers": 0,
       "durationTurns": 4
     },
@@ -1426,7 +1426,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "rule",
       "level": 3,
-      "text": "Điệp viên ẩn danh: người tới lượt tự nghĩ một từ như 'quán' hay 'nhạc' rồi lồng vào câu nói 2 lần sao cho cả bàn không phát hiện.",
+      "text": "Giấu một từ mình tự chọn trong câu nói hai lần; cả bàn thử đoán từ khóa.",
       "requiresPlayers": 0,
       "durationTurns": 5
     },
@@ -1435,7 +1435,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "rule",
       "level": 3,
-      "text": "Giới thiệu theo ngôi thứ ba: trước lượt của mình, ai cũng phải tự mô tả bản thân như một nhân vật huyền thoại vừa xuất hiện.",
+      "text": "Tự giới thiệu theo ngôi thứ ba như trailer giới thiệu nhân vật chính.",
       "requiresPlayers": 0,
       "durationTurns": 5
     },
@@ -1444,7 +1444,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "action",
       "level": 3,
-      "text": "{A} kích hoạt chế độ tua ngược! Vòng chơi đảo chiều ngay lập tức, lượt tiếp theo quay về phía đối diện.",
+      "text": "{A} hô «Undo!» và toàn bộ thứ tự chơi đảo chiều từ lượt tiếp.",
       "requiresPlayers": 1,
       "actionEffect": "reverse_direction"
     },
@@ -1453,7 +1453,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "rule",
       "level": 3,
-      "text": "Thử thách mặt poker cả bàn: không ai được để lộ cảm xúc khi nghe thẻ mới; người đầu tiên nhếch mép cười phải tự vỗ tay 3 nhịp thú nhận.",
+      "text": "Nghe lá mới với mặt poker. Ai không nhịn cười được thì tự vỗ tay ba lần.",
       "requiresPlayers": 0,
       "durationTurns": 4
     },
@@ -1462,7 +1462,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "rule",
       "level": 3,
-      "text": "Hợp đồng đồng thanh: mỗi khi {A} chuẩn bị chốt câu cuối, {B} phải đoán ý và cố nói trùng từ cuối cùng với {A} cho thật ăn ý.",
+      "text": "{A} chuẩn bị chốt, {B} đoán đúng chữ cuối trước khi nghe rõ. Trúng thì ăn mừng.",
       "requiresPlayers": 2,
       "durationTurns": 4
     },
@@ -1471,7 +1471,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "rule",
       "level": 3,
-      "text": "Luật đảo vị từ: muốn nói 'có' phải đáp 'chắc chắn không sai', muốn nói 'không' phải đáp 'chưa hẳn là đúng nha'.",
+      "text": "Nói «có» phải đổi thành «chắc chắn không sai», nói «không» thành «chưa hẳn là đúng».",
       "requiresPlayers": 0,
       "durationTurns": 4
     },
@@ -1480,7 +1480,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "rule",
       "level": 3,
-      "text": "Lễ trao micro hoàng gia: người vừa xong lượt dùng hai tay trịnh trọng chuyền chiếc micro vô hình sang cho người kế tiếp rồi mới ngồi thẳng lại.",
+      "text": "Xong lượt, trao chiếc micro tưởng tượng bằng hai tay như đang trao vật phẩm huyền thoại.",
       "requiresPlayers": 0,
       "durationTurns": 4
     },
@@ -1489,7 +1489,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "rule",
       "level": 3,
-      "text": "{A} nhận tước hiệu siêu dài 'Đại tổng quản niềm vui bàn tròn'; ai gọi tắt hay đọc thiếu chữ nào phải đọc lại cho tròn vành rõ chữ.",
+      "text": "Mọi người phải gọi {A} bằng «Đại tổng quản vũ trụ ăn vặt». Quên chữ nào tự đọc lại.",
       "requiresPlayers": 1,
       "durationTurns": 4
     },
@@ -1498,7 +1498,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "rule",
       "level": 3,
-      "text": "Phản xạ bắt lỗi siêu nhanh: hễ ai buột miệng 'thật sự' hay 'chắc chắn', người đầu tiên gõ bàn hô 'Bắt bài!' nhận ngay tràng vỗ tay.",
+      "text": "Nghe chữ «thật sự» hoặc «chắc chắn», ai hô «Check var!» trước thì được cả bàn vỗ tay.",
       "requiresPlayers": 0,
       "durationTurns": 4
     },
@@ -1507,7 +1507,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "rule",
       "level": 3,
-      "text": "Phong cách văn thơ cổ điển: cuối mỗi câu trả lời, người chơi phải chốt bằng một câu thành ngữ Việt Nam bất kỳ nghe cho thật sâu sắc.",
+      "text": "Mỗi câu trả lời chốt bằng một thành ngữ hoặc câu ví von tự chế nghe có vẻ thâm sâu.",
       "requiresPlayers": 0,
       "durationTurns": 4
     },
@@ -1516,7 +1516,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "rule",
       "level": 3,
-      "text": "Luật né chữ cái mở đầu: câu nói của bạn không được bắt đầu bằng cùng chữ cái đầu tiên với câu của người vừa nói xong.",
+      "text": "Chữ cái mở đầu câu phải khác chữ cái mở đầu câu người trước.",
       "requiresPlayers": 0,
       "durationTurns": 4
     },
@@ -1525,7 +1525,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "rule",
       "level": 3,
-      "text": "Trước mỗi lần ai đó phát biểu, cả bàn đồng thanh hỏi 'Ai đấy?' để người tới lượt hô một câu mật mã hài mới được vào bài.",
+      "text": "Cả bàn hỏi «Ai đang online?», người tới lượt đáp bằng một câu mật hiệu tự bịa.",
       "requiresPlayers": 0,
       "durationTurns": 4
     },
@@ -1534,7 +1534,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "rule",
       "level": 3,
-      "text": "Chế độ tăng tốc leo thang: mỗi lượt sau phải đọc và trả lời nhanh hơn lượt trước một chút cho tới khi cả bàn nói như chạy nước rút.",
+      "text": "Tăng nhẹ tốc độ qua mỗi lượt, nhưng ai cần thêm thời gian cứ nói nhé.",
       "requiresPlayers": 0,
       "durationTurns": 4
     },
@@ -1543,7 +1543,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "rule",
       "level": 3,
-      "text": "{A} chỉ được phép diễn đạt cử chỉ bằng tay trái còn tay phải đặt yên sau lưng; quên quy tắc thì vẫy tay trái chào cả bàn.",
+      "text": "{A} minh họa câu nói bằng tay trái, lỡ dùng tay phải thì vẫy tay trái để reset.",
       "requiresPlayers": 1,
       "durationTurns": 4
     },
@@ -1552,7 +1552,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "rule",
       "level": 3,
-      "text": "Luật phiên dịch văn hoa: {A} chỉ được nói thật ngắn gọn lạnh lùng, còn {B} lập tức dịch lại câu đó thành phiên bản bay bổng dài gấp đôi.",
+      "text": "{A} nói thật ngắn, {B} dịch sang kiểu văn nghị luận dài gấp đôi.",
       "requiresPlayers": 2,
       "durationTurns": 4
     },
@@ -1561,7 +1561,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "rule",
       "level": 3,
-      "text": "{A} chỉ được nói những câu có đúng 5 tiếng cho mỗi lần mở miệng; nói thiếu hay dư đều bị cả bàn đếm ngón tay nhắc khéo.",
+      "text": "{A} trả lời bằng câu đúng năm tiếng. Cả bàn đếm hộ trong im lặng bằng ngón tay.",
       "requiresPlayers": 1,
       "durationTurns": 2
     },
@@ -1570,7 +1570,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "rule",
       "level": 3,
-      "text": "{A} giữ chức người thổi kèn nghi lễ: trước mỗi thẻ mới, {A} tạo tiếng kèn miệng 'tò te tí te!' để chính thức khai mạc lượt chơi.",
+      "text": "{A} tạo tiếng kèn miệng «tò te tí te» trước lá mới như nhạc mở màn game.",
       "requiresPlayers": 1,
       "durationTurns": 4
     },
@@ -1579,7 +1579,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "rule",
       "level": 3,
-      "text": "Hệ thống mã số mật vụ: đếm theo vòng từ 1 trở đi, cả bàn chỉ gọi nhau là 'Đặc vụ số...'; ai lỡ gọi tên thật tự chào kiểu mật vụ.",
+      "text": "Đánh số theo vòng và gọi nhau «Đặc vụ số 01», «Đặc vụ số 02» thay tên thật.",
       "requiresPlayers": 0,
       "durationTurns": 4
     },
@@ -1588,7 +1588,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "rule",
       "level": 3,
-      "text": "Ánh nhìn bất thình lình: khi {A} bất ngờ nhìn thẳng vào ai đó và nhướng mày, người kia phải đáp lại 'Tôi vô tội!' trong 2 giây.",
+      "text": "{A} nhướng mày với người bất kỳ, người đó đáp «Tôi vô tội!» trong hai giây.",
       "requiresPlayers": 1,
       "durationTurns": 4
     },
@@ -1597,7 +1597,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "rule",
       "level": 3,
-      "text": "{A} nói chuyện như trợ lý ảo đang xử lý dữ liệu, thi thoảng đệm thêm âm thanh 'tít tít, đang tải câu trả lời...' cực kỳ máy móc.",
+      "text": "{A} nói kiểu chatbot đang tải dữ liệu, thêm «tít tít» lúc tìm ý tưởng.",
       "requiresPlayers": 1,
       "durationTurns": 4
     },
@@ -1606,7 +1606,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "rule",
       "level": 3,
-      "text": "{A} giữ vai máy phát hiện văn chương: hễ ai dùng một từ nghe quá bay bổng hoa mỹ, {A} hô 'Ting!' để cả bàn vỗ tay 2 nhịp.",
+      "text": "Ai buông một từ quá văn chương, {A} báo «Thi học kỳ tới rồi!» rồi cả bàn vỗ tay.",
       "requiresPlayers": 1,
       "durationTurns": 4
     },
@@ -1615,7 +1615,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "rule",
       "level": 3,
-      "text": "Nghi thức chào nối vần: người vào lượt phải gửi lời chào tới người vừa chơi xong bằng một câu ngắn có vần với tên của họ.",
+      "text": "Chào người vừa chơi xong bằng một câu vần vui với tên của họ, biến tấu nếu khó.",
       "requiresPlayers": 0,
       "durationTurns": 4
     },
@@ -1624,7 +1624,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "rule",
       "level": 3,
-      "text": "{A} cầm nút 'Tạm dừng': một lần trong lượt của người khác, {A} hô 'Đứng hình!' khiến họ dừng đúng 2 giây rồi nói tiếp trọn mạch.",
+      "text": "{A} hô «Pause!» một lần mỗi lượt để mọi người đứng hình hai giây rồi nói tiếp.",
       "requiresPlayers": 1,
       "durationTurns": 4
     },
@@ -1633,7 +1633,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "rule",
       "level": 3,
-      "text": "Biểu cảm lệch pha: khi nói chuyện vui thì làm mặt trầm tư suy ngẫm, khi kể chuyện nghiêm túc thì cười thật tươi tắn.",
+      "text": "Kể chuyện hài với vẻ mặt suy tư; chuyện nhẹ nhàng thì biểu cảm tươi rói.",
       "requiresPlayers": 0,
       "durationTurns": 4
     },
@@ -1642,7 +1642,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "rule",
       "level": 3,
-      "text": "{A} làm người đặt luật phụ cho {B}: trước mỗi lượt của {B}, {A} ra một yêu cầu nhỏ vui như 'nói giọng trầm' hay 'cười mỉm' để {B} diễn theo.",
+      "text": "{A} đề xuất một giọng diễn kỳ quặc cho {B}, người diễn được đổi sang mood mình thích.",
       "requiresPlayers": 2,
       "durationTurns": 5
     },
@@ -1651,7 +1651,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "rule",
       "level": 3,
-      "text": "Thử thách né dấu hỏi và dấu ngã: cả bàn nói chuyện tránh từ mang thanh hỏi, ngã; ai lỡ vấp thì bật cười đổi sang từ thay thế.",
+      "text": "Né từ có dấu hỏi và dấu ngã trong câu nói. Vấp thì đổi từ chứ không tính thua.",
       "requiresPlayers": 0,
       "durationTurns": 4
     },
@@ -1660,7 +1660,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "rule",
       "level": 3,
-      "text": "Nghi thức tung pháo giấy vô hình: hễ ai hoàn thành thử thách cực mượt, cả bàn đồng loạt vung tay rải hoa tưởng tượng chúc mừng.",
+      "text": "Ai làm thử thách mượt, cả hội tung confetti tưởng tượng lên không trung.",
       "requiresPlayers": 0,
       "durationTurns": 4
     },
@@ -1669,7 +1669,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "rule",
       "level": 3,
-      "text": "{A} và {B} đổi tên cho nhau trong suốt hiệu lực luật này; ai trên bàn gọi đúng tên gốc mà quên đổi phải khen cả hai một câu.",
+      "text": "{A} và {B} đổi nickname cho nhau. Gọi lộn thì khen cả hai một câu.",
       "requiresPlayers": 2,
       "durationTurns": 6
     },
@@ -1678,7 +1678,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "rule",
       "level": 3,
-      "text": "Phản xạ nghịch chiều: khi người đang nói gật đầu thì cả bàn lắc đầu nhẹ, khi họ lắc đầu thì cả bàn gật gù đồng loạt.",
+      "text": "Người nói gật đầu thì cả bàn lắc đầu nhẹ, người nói lắc thì cả bàn gật.",
       "requiresPlayers": 0,
       "durationTurns": 4
     },
@@ -1687,7 +1687,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "rule",
       "level": 3,
-      "text": "Luật nói chuyện toàn ẩn dụ: thay vì trả lời thẳng, cả bàn phải ví von mọi thứ với đồ ăn, thời tiết hoặc giao thông giờ cao điểm.",
+      "text": "Trả lời bằng ví von đồ ăn, giao thông hoặc thời tiết như nhà thơ hệ căn tin.",
       "requiresPlayers": 0,
       "durationTurns": 5
     },
@@ -1696,7 +1696,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "action",
       "level": 3,
-      "text": "Đếm nhịp xoắn não: vòng quanh bàn đếm từ 1 tới 14, gặp số có chữ số 4 thì vỗ tay, số chia hết cho 5 thì gõ bàn, ai vấp cả bàn cổ vũ đếm tiếp!",
+      "text": "Đếm 1–14 quanh bàn: gặp chữ số 4 thì vỗ tay, bội số 5 thì gõ bàn. Vấp thì cả bàn cổ vũ.",
       "requiresPlayers": 0
     },
     {
@@ -1704,7 +1704,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "action",
       "level": 3,
-      "text": "{A} và {B} có 15 giây thay nhau giới thiệu đối phương như hai ứng cử viên tranh giải 'Bạn tụ tập xuất sắc của năm' cực kỳ trang trọng.",
+      "text": "{A} và {B} có 15 giây giới thiệu điểm đáng quý của nhau như nhà vô địch giải bạn bè.",
       "requiresPlayers": 2
     },
     {
@@ -1712,7 +1712,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "rule",
       "level": 3,
-      "text": "Luật đổi tông giữa câu: nửa câu đầu nói nhỏ thì thầm đầy bí mật, nửa câu sau bật sang giọng hào hứng rạng rỡ như đang mở quà.",
+      "text": "Nửa câu đầu thì thầm như bật mí, nửa sau hào hứng như vừa mở quà.",
       "requiresPlayers": 0,
       "durationTurns": 2
     },
@@ -1721,7 +1721,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "rule",
       "level": 3,
-      "text": "{A} và {B} bị khóa ánh nhìn: hễ một người phát biểu, người kia phải nhìn đầy ngưỡng mộ và gật đầu liên tục như người hâm mộ cuồng nhiệt.",
+      "text": "{A} nói thì {B} làm gương mặt fan đang xem concert, đổi vai mỗi lúc {B} có lượt.",
       "requiresPlayers": 2,
       "durationTurns": 5
     },
@@ -1730,7 +1730,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "rule",
       "level": 3,
-      "text": "Cặp đôi đối lập hài hước: hễ {A} tỏ vẻ rất đồng tình với chuyện trên bàn, {B} lập tức nhíu mày giả vờ nghi ngờ kiểu thám tử điều tra.",
+      "text": "{A} gật gù thì {B} nhíu mày như thám tử vừa nghi ngờ một manh mối ngớ ngẩn.",
       "requiresPlayers": 2,
       "durationTurns": 4
     },
@@ -1739,7 +1739,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "rule",
       "level": 3,
-      "text": "Luật nói toàn bộ bằng câu hỏi tu từ: thay vì khẳng định, câu nào cũng phải uốn giọng thành câu hỏi đầy ẩn ý.",
+      "text": "Nói câu nào cũng uốn giọng thành câu hỏi: ngay cả khi mọi người đều biết đáp án rồi?",
       "requiresPlayers": 0,
       "durationTurns": 2
     },
@@ -1748,7 +1748,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "action",
       "level": 3,
-      "text": "Màn hòa âm kết nối: mỗi người chọn một từ tả không khí hiện tại, đếm 1-2-3 rồi đồng thanh hô to tạo bản giao hưởng độc nhất vô nhị!",
+      "text": "Tự chọn một từ mô tả mood cả bàn, đếm 1-2-3 rồi nói cùng lúc.",
       "requiresPlayers": 0
     },
     {
@@ -1756,7 +1756,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "rule",
       "level": 3,
-      "text": "Biệt danh nối dài: mỗi lần một người được nhắc tới, người nói phải gắn thêm một tính từ tích cực mới vào trước tên người đó.",
+      "text": "Mỗi lần gọi một người, thêm một tính từ tích cực mới trước tên họ.",
       "requiresPlayers": 0,
       "durationTurns": 4
     },
@@ -1765,7 +1765,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "action",
       "level": 3,
-      "text": "Phản xạ 'Đất - Trời - Biển': lần lượt chỉ một người kèm một từ khóa để họ nêu tên loài vật tương ứng trong 3 giây, chơi đủ 4 lượt!",
+      "text": "Chơi bốn lượt «Đất - Trời - Biển»: gọi tên bạn và từ khóa, họ có ba giây kể con vật tương ứng.",
       "requiresPlayers": 0
     },
     {
@@ -1773,7 +1773,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "rule",
       "level": 3,
-      "text": "{A} đóng vai nhà phê bình nghệ thuật khó tính nhưng dễ thương, đánh giá mọi câu trả lời trên bàn như đang xem tranh triển lãm.",
+      "text": "{A} làm nhà phê bình nghệ thuật, nhận xét từng câu trả lời như vừa xem triển lãm.",
       "requiresPlayers": 1,
       "durationTurns": 3
     },
@@ -1782,7 +1782,7 @@ export const WILDCARDS_DECK: Deck = {
       "deckId": "wildcards_vn",
       "type": "action",
       "level": 3,
-      "text": "Nối chuyện 'Chuyến du lịch bất ổn': lần lượt quanh bàn, mỗi người nói đúng 2 chữ nối tiếp nhau không nghỉ quá 3 giây cho hết 2 vòng!",
+      "text": "Chuyện chuyến du lịch bất ổn: mỗi người thêm đúng hai tiếng vào câu chuyện, tối đa ba giây, đủ hai vòng.",
       "requiresPlayers": 0
     }
   ]

@@ -393,7 +393,7 @@ export function TableScreen({
                 className="inline-flex min-h-[54px] flex-1 items-center justify-center gap-2 rounded-2xl border border-rose-400/40 bg-rose-500/15 px-4 py-3 text-sm font-bold text-rose-100 transition hover:bg-rose-500/25 active:scale-[0.98]"
               >
                 <Smile className="h-5 w-5 text-rose-300" aria-hidden="true" />
-                Chọn phạt vui
+                Xin thua
               </button>
               <button
                 type="button"
@@ -402,7 +402,7 @@ export function TableScreen({
                 className="inline-flex min-h-[54px] flex-[1.3] items-center justify-center gap-2 rounded-2xl bg-white px-5 py-3 text-base font-extrabold text-zinc-950 shadow-lg transition hover:bg-slate-200 active:scale-[0.98]"
               >
                 <Check className="h-5 w-5 stroke-[2.75]" aria-hidden="true" />
-                Đã làm
+                Xong kèo!
               </button>
             </>
           )}
@@ -459,7 +459,7 @@ export function TableScreen({
                 className="inline-flex min-h-[54px] w-full items-center justify-center gap-2 rounded-2xl bg-white px-5 py-3 text-base font-extrabold text-zinc-950 shadow-lg transition hover:bg-slate-200 active:scale-[0.98]"
               >
                 <Check className="h-5 w-5 stroke-[2.75]" aria-hidden="true" />
-                Đã hoàn thành kịp giờ
+                Kịp giờ rồi!
               </button>
             ))}
 
@@ -472,7 +472,7 @@ export function TableScreen({
               data-testid="truth-next-btn"
               className="inline-flex min-h-[54px] flex-[1.3] items-center justify-center gap-2 rounded-2xl bg-white px-5 py-3 text-base font-extrabold text-zinc-950 shadow-lg transition hover:bg-slate-200 active:scale-[0.98]"
             >
-              Đã trả lời
+              Khai xong!
               <ArrowRight className="h-5 w-5" aria-hidden="true" />
             </button>
             </>

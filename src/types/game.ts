@@ -209,9 +209,9 @@ export const FALLBACK_NO_PLAYER_B = 'Người ngồi bên trái';
 export const FALLBACK_SINGLE_PLAYER_B = 'Người ngồi kế bên';
 
 export const HARMLESS_FUN_PENALTIES: readonly string[] = [
-  'Tạo dáng siêu anh hùng trong 5 giây cho cả bàn chấm điểm',
-  'Kể nhanh một câu đùa nhạt hoặc chơi chữ tự nghĩ',
-  'Đọc một câu khen chân thành dành cho người ngồi bên phải',
-  'Hát ngân nga một đoạn nhạc bất kỳ trong 5 giây',
-  'Nhường quyền chọn nhạc hoặc gọi món tiếp theo cho cả bàn',
+  'Tạo dáng như ảnh bìa album solo đầu tay trong 5 giây',
+  'Kể một câu joke nhạt với vẻ mặt cực kỳ nghiêm túc',
+  'Khen người bên phải như đang trao cúp MVP',
+  'Hát ngân nga 5 giây như đang diễn concert cháy vé',
+  'Nhường quyền làm DJ hoặc chốt món cho cả hội',
 ] as const;

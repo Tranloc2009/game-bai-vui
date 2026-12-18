@@ -31,7 +31,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 1,
-      "text": "{A} đứng dậy trao một chiếc cúp tưởng tượng cực kỳ trang trọng cho người ngồi bên phải, kèm bài phát biểu vinh danh dài 15 giây thật ấm áp.",
+      "text": "{A} đứng dậy trao một chiếc cúp tưởng tượng cực trang trọng cho người ngồi bên phải, kèm bài nói vinh danh dài 15 giây thật ấm áp.",
       "requiresPlayers": 1
     },
     {
@@ -39,7 +39,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 1,
-      "text": "Bằng chất giọng phát thanh viên bản tin 19 giờ, {A} đọc bản tường thuật cực kỳ nghiêm túc về việc hôm nay cả nhóm chọn quán mất cả nửa tiếng.",
+      "text": "Bằng chất giọng MC thời sự bản tin 19 giờ, {A} đọc bản tường thuật cực nghiêm túc về việc hôm nay cả nhóm chọn quán mất cả nửa tiếng.",
       "requiresPlayers": 1
     },
     {
@@ -47,8 +47,8 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 1,
-      "text": "{A} tái hiện lại điệu bộ kinh điển hồi đi học mỗi lần thầy cô bất ngờ gọi lên bảng trong lúc mình chưa kịp xem lại bài cũ.",
-      "subtext": "Đoạn ngước mắt nhìn trần nhà tìm đáp án luôn là điểm nhấn.",
+      "text": "{A} diễn lại cử chỉ kinh điển hồi đi học mỗi lần thầy cô bất ngờ gọi lên bảng trong lúc mình chưa kịp xem lại bài cũ.",
+      "subtext": "Đoạn ngước mắt nhìn trần nhà tìm đáp án là điểm cộng.",
       "requiresPlayers": 1
     },
     {
@@ -80,7 +80,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 1,
-      "text": "{A} mấp máy miệng diễn một bài phát biểu không phát tiếng, còn {B} ngồi đối diện lồng tiếng trực tiếp thật khớp cảm xúc trong 20 giây.",
+      "text": "{A} mấp máy miệng diễn một bài phát biểu không phát tiếng, còn {B} ngồi đối diện lồng tiếng trực tiếp khớp mood trong 20 giây.",
       "subtext": "Mạnh dạn thêm biểu cảm tay để người lồng tiếng dễ bắt ý.",
       "requiresPlayers": 2
     },
@@ -89,7 +89,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 1,
-      "text": "{A} lấy một tờ khăn giấy sạch trên bàn gấp nhanh trong 25 giây thành hình con vật hoặc đồ vật bất kỳ, rồi đặt một cái tên nghệ thuật thật kêu cho tác phẩm.",
+      "text": "{A} lấy một tờ khăn giấy sạch trên bàn gấp trong 25 giây thành hình con vật hoặc đồ vật bất kỳ, rồi đặt một cái tên nghệ thuật thật chất cho tác phẩm.",
       "requiresPlayers": 1
     },
     {
@@ -97,7 +97,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 1,
-      "text": "{A} đọc trôi chảy câu Lúa nếp là lúa nếp làng, lúa lên lớp lớp lòng nàng lâng lâng hai lần liên tiếp với tốc độ tăng dần mà không vấp chữ.",
+      "text": "{A} đọc mượt câu Lúa nếp là lúa nếp làng, lúa lên lớp lớp lòng nàng lâng lâng hai lần liền với tốc độ tăng dần mà không vấp chữ.",
       "requiresPlayers": 1
     },
     {
@@ -105,7 +105,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 1,
-      "text": "Nhập vai nhân viên tiệm trà sữa siêu tận tâm, {A} hỏi kỹ từng mức đường, mức đá và gợi ý năm loại topping tưởng tượng cho người đối diện.",
+      "text": "Nhập vai nhân viên tiệm trà sữa siêu tận tâm, {A} hỏi kỹ từng mức đường, mức đá và gợi ý năm loại topping tưởng tượng cho bạn ngồi đối diện.",
       "requiresPlayers": 1
     },
     {
@@ -138,7 +138,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 1,
-      "text": "Dùng giọng thuyết minh phim tài liệu thiên nhiên nhẹ nhàng, {A} tường thuật lại dáng ngồi thư giãn hiện tại của người đối diện trong 20 giây.",
+      "text": "Dùng giọng thuyết minh phim tài liệu thiên nhiên nhẹ nhàng, {A} tường thuật lại dáng ngồi thư giãn hiện tại của bạn ngồi đối diện trong 20 giây.",
       "subtext": "Giữ giọng thật trầm ấm như đang quan sát sinh vật quý hiếm.",
       "requiresPlayers": 1
     },
@@ -147,7 +147,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 1,
-      "text": "Nhớ lại những buổi tối mùa hè cúp điện ngày bé, {A} kể nhanh trong 20 giây ba trò tiêu khiển từng bày ra cùng bạn bè hoặc người nhà.",
+      "text": "Nhớ lại những buổi tối mùa hè cúp điện ngày bé, {A} kể trong 20 giây ba trò tiêu khiển từng bày ra cùng bạn bè hoặc người nhà.",
       "requiresPlayers": 1
     },
     {
@@ -164,7 +164,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 1,
-      "text": "Chọn một câu hát ai cũng thuộc lòng, {A} đọc lời bài hát đó thật chậm rãi và sâu lắng như đang ngâm một bài thơ cổ điển.",
+      "text": "Chọn một câu hát ai cũng thuộc lòng, {A} nói lời bài hát đó thật chậm rãi và sâu lắng như đang ngâm một bài thơ cổ điển.",
       "subtext": "Nhấn nhá ngắt nghỉ thật chậm để nghe ra chất thi sĩ.",
       "requiresPlayers": 1
     },
@@ -173,7 +173,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 1,
-      "text": "{A} hô bất ngờ ba màu sắc nối tiếp nhau; ngay khi nghe mỗi màu, tất cả mọi người trên bàn phải lập tức chỉ tay về một đồ vật mang màu ấy trong tầm nhìn.",
+      "text": "{A} hô bất kỳ ba màu sắc nối tiếp nhau; ngay khi nghe mỗi màu, tất cả mọi người trên bàn phải chỉ ngay tay về một món đồ mang màu ấy trong tầm nhìn.",
       "requiresPlayers": 1
     },
     {
@@ -181,7 +181,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 1,
-      "text": "{A} cùng {B} thi đếm xen kẽ từ 1 đến 12 mà không bàn trước thứ tự; nếu lỡ đọc trùng cùng một số thì cả hai cùng cười xòa bắt đầu lại một lượt mới.",
+      "text": "{A} nói thử câu “Để tui tính”, {B} sáng tác lời nhạc nền giống game show hồi hộp.",
       "requiresPlayers": 2
     },
     {
@@ -189,7 +189,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 1,
-      "text": "Cầm một chiếc thìa hoặc chiếc muỗng làm micro chuyên nghiệp, {A} thực hiện màn phỏng vấn chớp nhoáng 20 giây với người đối diện về món ngon nhất hôm nay.",
+      "text": "Cầm một chiếc thìa hoặc chiếc muỗng làm micro chuyên nghiệp, {A} thực hiện màn phỏng vấn chớp nhoáng 20 giây với bạn ngồi đối diện về món ngon nhất hôm nay.",
       "requiresPlayers": 1
     },
     {
@@ -197,7 +197,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 1,
-      "text": "Trong 25 giây, {A} kể lại lịch trình từ sáng tới giờ của mình nhưng tuyệt đối không được dùng hai từ quen miệng là rồi và xong.",
+      "text": "Trong 25 giây, {A} kể lại lịch trình từ sáng tới giờ của mình nhưng nhất quyết cấm dùng hai từ quen miệng “rồi” và “xong”.",
       "subtext": "Cả bàn làm trọng tài đếm xem có lỡ buột miệng từ cấm nào không.",
       "requiresPlayers": 1
     },
@@ -206,7 +206,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 1,
-      "text": "{A} hóa thân thành hướng dẫn viên du lịch nhiệt huyết, cầm lá cờ tưởng tượng thuyết minh về chiếc bàn này như một di tích nghìn năm tuổi.",
+      "text": "{A} nhập vai hướng dẫn viên du lịch nhiệt huyết, cầm lá cờ tưởng tượng thuyết minh về chiếc bàn này như một di tích nghìn năm tuổi.",
       "subtext": "Đừng quên mời đoàn khách tưởng tượng giữ trật tự khi tham quan.",
       "requiresPlayers": 1
     },
@@ -232,7 +232,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 1,
-      "text": "Với phong thái nhà phê bình thời trang uyên bác, {A} dành 20 giây khen ngợi cách phối màu trang phục hoặc phụ kiện hôm nay của người đối diện.",
+      "text": "Với thần thái nhà phê bình thời trang uyên bác, {A} dành 20 giây khen ngợi cách phối màu trang phục hoặc phụ kiện hôm nay của bạn ngồi đối diện.",
       "requiresPlayers": 1
     },
     {
@@ -240,7 +240,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 1,
-      "text": "{A} hóa thân thành bình luận viên bóng đá cực máu lửa, tường thuật cảnh một người đi từ cửa quán vào chỗ ngồi như pha ghi bàn phút bù giờ.",
+      "text": "{A} nhập vai bình luận viên bóng đá cực máu lửa, tường thuật cảnh một người đi từ cửa quán vào chỗ ngồi như pha ghi bàn phút bù giờ.",
       "requiresPlayers": 1
     },
     {
@@ -256,7 +256,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 1,
-      "text": "Tưởng tượng mình là nhà khảo cổ ở năm 3026 vừa phát hiện một đôi dép tổ ong, {A} thuyết trình nghiêm túc về công dụng thần kỳ của cổ vật này.",
+      "text": "Giả làm nhà khảo cổ ở năm 3026 vừa phát hiện một đôi dép tổ ong, {A} thuyết trình nghiêm túc về công dụng thần kỳ của cổ vật này.",
       "requiresPlayers": 1
     },
     {
@@ -272,7 +272,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 1,
-      "text": "Trong vai nhạc trưởng điều khiển giọng nói, {A} nâng tay cao thì cả bàn đồng thanh hô Ồ, hạ tay thấp thì hô À, đổi nhịp bất ngờ năm lần liên tiếp.",
+      "text": "Trong vai nhạc trưởng điều khiển giọng, {A} nâng tay cao thì cả bàn đồng thanh hô Ồ, hạ tay thấp thì hô À, đổi nhịp bất ngờ năm lần liền.",
       "subtext": "Đổi tốc độ từ chậm sang siêu nhanh sẽ khiến cả bàn cười nghiêng ngả.",
       "requiresPlayers": 1
     },
@@ -281,7 +281,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 1,
-      "text": "Khi cả bàn đếm 3-2-1, {A} và {B} đồng thanh nói tên một món ăn đường phố Việt Nam; cả hai có tối đa ba lượt để thử ăn ý trùng đáp án.",
+      "text": "{A} và {B} mỗi người kể một món đồ nên mang khi đi dã ngoại nhưng thường bị quên.",
       "requiresPlayers": 2
     },
     {
@@ -298,7 +298,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 1,
-      "text": "{A} có 20 giây thuyết trình hùng hồn để bảo vệ quan điểm rằng tô phở ngon nhất thế giới bắt buộc phải có thật nhiều hành lá.",
+      "text": "{A} có 20 giây thuyết trình cực nhiệt để bảo vệ quan điểm rằng tô phở ngon nhất thế giới bắt buộc phải có thật nhiều hành lá.",
       "requiresPlayers": 1
     },
     {
@@ -322,7 +322,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 1,
-      "text": "Âm thầm chọn một nghề nghiệp đời thường, {A} diễn ba thao tác đặc trưng nhất của công việc đó mà không nói một lời nào để cả bàn đoán.",
+      "text": "Âm thầm chọn một nghề nghiệp đời thường, {A} diễn ba thao tác đặc trưng nhất của công việc đó mà không nói một câu nào để cả bàn đoán.",
       "requiresPlayers": 1
     },
     {
@@ -330,7 +330,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 1,
-      "text": "{A} đọc lời giới thiệu bìa sau dài ba câu cho cuốn tự truyện tương lai của người ngồi bên trái, sao cho nghe thật truyền cảm hứng và duyên dáng.",
+      "text": "{A} nói lời giới thiệu bìa sau dài ba câu cho cuốn tự truyện tương lai của người ngồi bên trái, sao cho nghe thật truyền cảm hứng và duyên dáng.",
       "requiresPlayers": 1
     },
     {
@@ -338,7 +338,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 1,
-      "text": "Bằng giọng thì thầm êm ái kiểu video thư giãn, {A} miêu tả món ăn vặt khoái khẩu sao cho cả bàn vừa thấy buồn cười vừa thấy đói bụng.",
+      "text": "Bằng giọng thì thầm êm ái kiểu video thư giãn, {A} tả món ăn vặt khoái khẩu sao cho cả bàn vừa thấy buồn cười vừa thấy đói bụng.",
       "requiresPlayers": 1
     },
     {
@@ -346,7 +346,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 1,
-      "text": "Với giọng tự hào như vừa đoạt huy chương vàng, {A} kể lại một pha lách luật cực nhẹ nhàng và vô hại hồi còn ngồi ghế nhà trường.",
+      "text": "Dùng giọng tự hào như vừa giành huy chương vàng, {A} kể lại một pha lách luật cực nhẹ nhàng và vô hại hồi đi học.",
       "requiresPlayers": 1
     },
     {
@@ -354,7 +354,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 1,
-      "text": "Mở đầu bằng câu Sáng nay chiếc xe máy của tôi bỗng biết nói tiếng người, {A} kể tiếp hành trình hài hước kéo dài 20 giây có cái kết bất ngờ.",
+      "text": "Mở đầu bằng câu Sáng nay chiếc xe máy của tôi bỗng biết nói tiếng người, {A} kể tiếp hành trình lầy kéo dài 20 giây có cái kết bất ngờ.",
       "requiresPlayers": 1
     },
     {
@@ -362,7 +362,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 1,
-      "text": "Chỉ dùng hai bàn tay gõ nhịp nhẹ lên mặt bàn, {A} tạo ra một đoạn tiết tấu vui tai kéo dài 10 giây rồi mời người bên cạnh gõ lại cho thật khớp.",
+      "text": "Chỉ dùng hai bàn tay gõ nhịp nhẹ lên mặt bàn, {A} chế ra một đoạn tiết tấu vui tai kéo dài 10 giây rồi mời người bên cạnh gõ lại cho thật khớp.",
       "requiresPlayers": 1
     },
     {
@@ -378,7 +378,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 1,
-      "text": "Đóng vai một chuyên gia hai đầu, {A} và {B} cùng trả lời câu hỏi Làm sao hết buồn ngủ chiều thứ Hai bằng cách luân phiên nói đúng từng từ một.",
+      "text": "{A} kể tên một ứng dụng tưởng tượng, {B} review app đó trong 5 giây.",
       "requiresPlayers": 2
     },
     {
@@ -394,7 +394,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 1,
-      "text": "Không được nói hai chữ có và không, {A} trả lời thật tự nhiên năm câu hỏi bất ngờ liên tiếp do những người cùng bàn thay nhau đặt ra.",
+      "text": "Cấm nói hai chữ có và không, {A} trả lời thật tự nhiên năm câu hỏi bất ngờ liền do những người cùng bàn thay nhau đặt ra.",
       "requiresPlayers": 1
     },
     {
@@ -402,7 +402,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 1,
-      "text": "{A} biến thành giám khảo ẩm thực cầu toàn trên truyền hình, nếm thử một miếng đồ ăn tưởng tượng rồi đưa ra lời bình luận hoa mỹ đầy bất ngờ.",
+      "text": "{A} biến thành giám khảo ẩm thực cầu toàn trên truyền hình, nếm thử một miếng đồ ăn tưởng tượng rồi bịa bình luận hoa mỹ đầy bất ngờ.",
       "requiresPlayers": 1
     },
     {
@@ -410,7 +410,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 1,
-      "text": "Tưởng tượng đang đứng trên chuyến xe buýt đông kín giờ tan tầm, {A} giữ thăng bằng qua ba cú phanh gấp liên tiếp mà vẫn cố tỏ ra điềm tĩnh.",
+      "text": "Giả bộ đang đứng trên chuyến xe buýt đông kín giờ tan tầm, {A} giữ thăng bằng qua ba cú phanh gấp liền mà vẫn ráng tỏ ra bình tĩnh.",
       "requiresPlayers": 1
     },
     {
@@ -418,7 +418,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 1,
-      "text": "{A} nghĩ thầm một món đồ quen thuộc trong căn bếp Việt rồi dùng hai tay mô tả hình dáng và cách sử dụng cho mọi người đoán ra.",
+      "text": "{A} nghĩ thầm một món đồ quen thuộc trong căn bếp Việt rồi dùng hai tay tả hình dáng và cách sử dụng cho mọi người đoán ra.",
       "requiresPlayers": 1
     },
     {
@@ -450,7 +450,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 1,
-      "text": "{A} sáng tác một truyền thuyết cổ tích hoàn toàn mới giải thích sự ra đời của ổ bánh mì kẹp thập cẩm vỉa hè Việt Nam.",
+      "text": "{A} chế một truyền thuyết cổ tích hoàn toàn mới giải thích sự ra đời của ổ bánh mì kẹp thập cẩm vỉa hè Việt Nam.",
       "requiresPlayers": 1
     },
     {
@@ -498,7 +498,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 1,
-      "text": "Nhập vai ông đồ vui tính ở hội xuân, {A} quan sát dáng ngồi của người bên trái rồi tặng một lời dự đoán siêu tích cực cho tuần sắp tới.",
+      "text": "Nhập vai ông đồ vui tính ở hội xuân, {A} quan sát dáng ngồi của người bên trái rồi tặng một câu dự đoán siêu tích cực cho tuần sắp tới.",
       "requiresPlayers": 1
     },
     {
@@ -523,7 +523,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 1,
-      "text": "Đóng vai người hâm mộ tình cờ gặp thần tượng ngoài quán cà phê, {A} bày tỏ sự ngưỡng mộ cực dễ thương với người vừa cười tươi nhất trên bàn.",
+      "text": "Đóng vai người hâm mộ vô tình gặp thần tượng ngoài quán cafe, {A} bày tỏ sự ngưỡng mộ cực dễ thương với người vừa cười tươi nhất trên bàn.",
       "requiresPlayers": 1
     },
     {
@@ -531,7 +531,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 1,
-      "text": "Nhập vai phát thanh viên siêu thị, {A} đọc một thông báo tìm đồ thất lạc phiên bản hài hước dành cho chiếc áo khoác hay bị để quên.",
+      "text": "Nhập vai MC thời sự siêu thị, {A} đọc một thông báo tìm đồ thất lạc phiên bản lầy dành cho chiếc áo khoác hay bị để quên.",
       "requiresPlayers": 1
     },
     {
@@ -547,7 +547,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 1,
-      "text": "Trong vai nhân chứng duy nhất ngoài phố, {A} tường thuật lại vụ việc khó tin khi một chú chó hàng xóm tự đi xếp hàng mua bánh bao buổi sáng.",
+      "text": "Trong vai nhân chứng duy nhất ngoài phố, {A} tường thuật lại vụ việc khó tin khi một con chó hàng xóm tự đi xếp hàng mua bánh bao buổi sáng.",
       "requiresPlayers": 1
     },
     {
@@ -571,7 +571,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 1,
-      "text": "Ngồi đối diện nhau, {A} hỏi nhanh năm câu đời thường liên tiếp, còn {B} trả lời tức thì nhưng đáp án luôn phải khớp với câu hỏi ngay trước đó.",
+      "text": "Ngồi đối diện nhau, {A} hỏi nhanh năm câu đời thường liền, còn {B} trả lời tức thì nhưng đáp án luôn phải khớp với câu hỏi ngay trước đó.",
       "subtext": "Câu đầu tiên cứ đáp bất kỳ câu gì nghe thật tự nhiên nhé.",
       "requiresPlayers": 2
     },
@@ -604,7 +604,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 1,
-      "text": "Hóa thân thành chú mèo đang phơi nắng bỗng thấy chiếc lá bay ngang, {A} diễn trọn vẻ tò mò chồm tới rồi giả vờ lạnh lùng như chưa có chuyện gì.",
+      "text": "Nhập vai con mèo đang phơi nắng bỗng thấy chiếc lá bay ngang, {A} diễn trọn vẻ tò mò chồm tới rồi giả bộ lạnh lùng như chưa có chuyện gì.",
       "requiresPlayers": 1
     },
     {
@@ -612,7 +612,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 1,
-      "text": "{A} tự chọn một phương tiện di chuyển bất kỳ và dùng cử chỉ mô phỏng hành trình di chuyển để cả bàn đoán trúng trong 20 giây.",
+      "text": "{A} tự chọn một phương tiện di chuyển bất kỳ và dùng cử chỉ bắt chước hành trình di chuyển để cả bàn đoán trúng trong 20 giây.",
       "requiresPlayers": 1
     },
     {
@@ -620,7 +620,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 1,
-      "text": "Giả sử cả nhóm sắp lập một ban nhạc lưu diễn, {A} phân công vị trí sáng giá nhất cho ba người ngồi gần mình nhất kèm lời khen thật thuyết phục.",
+      "text": "Giả sử cả nhóm sắp lập một ban nhạc lưu diễn, {A} phân công vị trí sáng giá nhất cho ba người ngồi gần mình nhất kèm lời khen nghe cho lọt tai.",
       "requiresPlayers": 1
     },
     {
@@ -628,7 +628,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 1,
-      "text": "{A} mô phỏng bằng giọng ba âm thanh đặc trưng của buổi sáng Việt Nam như tiếng rao bánh mì, tiếng gà gáy hay tiếng ấm nước sôi để cả bàn chấm điểm.",
+      "text": "{A} bắt chước bằng giọng ba âm thanh đặc trưng của buổi sáng Việt Nam như tiếng rao bánh mì, tiếng gà gáy hay tiếng ấm nước sôi để cả bàn chấm điểm.",
       "requiresPlayers": 1
     },
     {
@@ -636,7 +636,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 1,
-      "text": "{A} giới thiệu món quà vặt cổng trường từng khiến mình nhớ mãi, kèm động tác diễn tả cách thưởng thức món ấy thật điệu nghệ.",
+      "text": "{A} giới thiệu món quà vặt cổng trường từng khiến mình nhớ mãi, kèm động tác diễn cách thưởng thức món ấy thật điệu nghệ.",
       "requiresPlayers": 1
     },
     {
@@ -644,7 +644,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 1,
-      "text": "{A} lồng ghép khéo léo cả ba cụm từ kẹt xe, trà chanh và đĩa bay vào một câu chuyện ngắn đúng ba câu nghe vẫn hoàn toàn mạch lạc.",
+      "text": "{A} lồng ghép khéo léo cả ba cụm từ kẹt xe, trà chanh và đĩa bay vào một chuyện ngắn đúng ba câu nghe vẫn hoàn toàn mạch lạc.",
       "subtext": "Cả bàn có quyền kiểm tra đủ cả ba cụm từ nhé.",
       "requiresPlayers": 1
     },
@@ -653,7 +653,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 1,
-      "text": "{A} đọc lời một bài hát nhẹ nhàng quen thuộc nhưng biến tấu sang phong cách đọc rap nhấn nhịp đầy khí thế kèm cử chỉ tay thật ngầu.",
+      "text": "{A} nói lời một bài hát nhẹ nhàng quen thuộc nhưng biến tấu sang phong cách đọc rap nhấn nhịp cực sung kèm cử chỉ tay thật ngầu.",
       "requiresPlayers": 1
     },
     {
@@ -669,7 +669,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 1,
-      "text": "{A} giới thiệu một chiếc quạt giấy tưởng tượng siêu hiện đại, còn {B} phụ trách tạo toàn bộ âm thanh gió thổi, tiếng nhạc nền và tiếng vỗ tay minh họa.",
+      "text": "{A} diễn một đứa sắp được về, {B} thêm lời thoại của cô vừa nhắc bài tập cuối giờ.",
       "requiresPlayers": 2
     },
     {
@@ -685,7 +685,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 1,
-      "text": "{A} miêu tả món ăn yêu thích nhất của mình suốt 20 giây nhưng không được nhắc tên món lẫn bất kỳ nguyên liệu nào bên trong.",
+      "text": "{A} tả món ăn yêu thích nhất của mình suốt 20 giây nhưng cấm nhắc tên món lẫn bất kỳ nguyên liệu nào bên trong.",
       "requiresPlayers": 1
     },
     {
@@ -693,7 +693,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 1,
-      "text": "Hóa thân thành giáo sư phát minh lập dị, {A} ra mắt sáng chế mới mang tên Chiếc gối tự động nhớ hết bài học với phong thái đầy tự hào trong 20 giây.",
+      "text": "Nhập vai giáo sư phát minh lập dị, {A} ra mắt sáng chế mới mang tên Cái gối tự động nhớ hết bài học với thần thái đầy tự hào trong 20 giây.",
       "requiresPlayers": 1
     },
     {
@@ -701,7 +701,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 1,
-      "text": "{A} tái hiện cảnh thức khuya ôn bài buồn ngủ ríu mắt, gật gà ba nhịp rồi giật mình ngồi thẳng lưng giả vờ chăm chú khi nghe tiếng bước chân.",
+      "text": "{A} diễn lại cảnh thức khuya ôn bài buồn ngủ ríu mắt, gật gà ba nhịp rồi giật mình ngồi thẳng lưng giả bộ chăm chú khi nghe tiếng bước chân.",
       "requiresPlayers": 1
     },
     {
@@ -710,7 +710,7 @@ export const DRINKING_DECK: Deck = {
       "type": "dare",
       "level": 1,
       "text": "Chỉ được nói đúng năm từ khóa rời rạc kèm cử chỉ tay, {A} giúp cả nhóm đoán ra một điểm du lịch nổi tiếng tại Việt Nam mà mình tự chọn.",
-      "subtext": "Không được nhắc tên tỉnh thành hay tên món đặc sản có chữ trùng tên nơi đó.",
+      "subtext": "Cấm nhắc tên tỉnh thành hay tên món đặc sản có chữ trùng tên nơi đó.",
       "requiresPlayers": 1
     },
     {
@@ -736,8 +736,8 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 1,
-      "text": "Giả vờ đang làm bài kiểm tra 15 phút, {A} diễn trọn bốn khoảnh khắc: tự tin đọc đề, đứng hình ở câu khó, lóe sáng ý tưởng và viết thần tốc phút chót.",
-      "subtext": "Ánh mắt liếc đồng hồ tưởng tượng cuối giờ sẽ cực kỳ chân thật.",
+      "text": "Giả bộ đang làm bài kiểm tra 15 phút, {A} diễn trọn bốn pha: tự tin đọc đề, đứng hình ở câu khó, lóe sáng ý tưởng và viết nhanh như chớp phút cuối.",
+      "subtext": "Ánh mắt liếc đồng hồ tưởng tượng cuối giờ sẽ cực chân thật.",
       "requiresPlayers": 1
     },
     {
@@ -754,7 +754,7 @@ export const DRINKING_DECK: Deck = {
       "type": "dare",
       "level": 1,
       "text": "Tự nghĩ giai điệu ngẫu hứng cho câu Hôm nay trời đẹp quá mà chẳng muốn đi làm, {A} biểu diễn như đang đứng giữa sân khấu âm nhạc lớn.",
-      "subtext": "Thêm đoạn vẫy tay mời cả bàn hát bè sẽ cực kỳ bùng nổ.",
+      "subtext": "Thêm đoạn vẫy tay mời cả bàn hát bè sẽ cực bùng nổ.",
       "requiresPlayers": 1
     },
     {
@@ -770,7 +770,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 1,
-      "text": "Theo nhịp vỗ 1-2-3 của cả bàn, {A} và {B} cùng đưa ra một biểu cảm gương mặt bất kỳ trong bốn lượt, cố gắng trùng khớp sắc thái ít nhất hai lần.",
+      "text": "Theo nhịp vỗ 1-2-3 của cả bàn, {A} và {B} cùng nghĩ một biểu cảm gương mặt bất kỳ trong bốn lượt, cố gắng trùng khớp sắc thái ít nhất hai lần.",
       "requiresPlayers": 2
     },
     {
@@ -778,7 +778,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 1,
-      "text": "Gấp nhanh một tờ khăn giấy thành chiếc quạt xếp mini, {A} phẩy quạt kiểu quý tộc và đọc một lời mời dự tiệc trà chiều bằng giọng cổ điển cực duyên.",
+      "text": "Gấp nhanh một tờ khăn giấy thành cái quạt xếp mini, {A} phẩy quạt kiểu quý tộc và đọc một câu mời dự tiệc trà chiều bằng giọng cổ điển cực duyên.",
       "requiresPlayers": 1
     },
     {
@@ -803,7 +803,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 1,
-      "text": "Không phát ra tiếng nói, {A} diễn cảnh cắn một miếng cóc siêu chua nhưng vẫn cố giữ nét mặt thư thái như đang thưởng thức bánh ngọt.",
+      "text": "Không nói tiếng nào, {A} diễn cảnh cắn một miếng cóc siêu chua nhưng ráng giữ nét mặt thư thái như đang ăn bánh ngọt.",
       "requiresPlayers": 1
     },
     {
@@ -843,7 +843,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 1,
-      "text": "{A} kể một câu chuyện kỳ bí phiên bản hài hước về chiếc đồng hồ báo thức có cá tính riêng, chỉ thích reo vào ngày nghỉ cuối tuần.",
+      "text": "{A} kể một chuyện kỳ bí phiên bản lầy về chiếc đồng hồ báo thức có cá tính riêng, chỉ thích reo vào ngày nghỉ cuối tuần.",
       "requiresPlayers": 1
     },
     {
@@ -867,7 +867,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 1,
-      "text": "{A} đọc một bản tin thời tiết cuối tuần với giọng nghiêm túc, còn {B} ngồi bên cạnh phiên dịch trực tiếp bản tin đó bằng ngôn ngữ cơ thể thật khoa trương.",
+      "text": "{A} đọc bản tin thời tiết cuối tuần bằng giọng nghiêm túc, còn {B} ngồi bên cạnh phiên dịch trực tiếp bản tin đó bằng cử chỉ lố lên.",
       "requiresPlayers": 2
     },
     {
@@ -875,7 +875,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 1,
-      "text": "{A} cầm một đồ vật nhỏ bất kỳ trên bàn lên giới thiệu như thiết bị công nghệ tối tân năm 2050 kèm ít nhất ba công dụng hoàn toàn tự nghĩ ra.",
+      "text": "{A} cầm một món đồ nhỏ bất kỳ trên bàn lên giới thiệu như thiết bị công nghệ xịn năm 2050 kèm ít nhất ba công dụng hoàn toàn tự nghĩ.",
       "subtext": "Gắn thêm tên mã sản phẩm kiểu phiên bản siêu cấp càng nghe thật.",
       "requiresPlayers": 1
     },
@@ -909,7 +909,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 1,
-      "text": "Giữ hai tay đặt yên trên bàn, {A} chỉ dùng ánh mắt, cái đầu và biểu cảm gương mặt để diễn tả một kiểu thời tiết quen thuộc cho cả nhóm đoán.",
+      "text": "Giữ hai tay đặt yên trên bàn, {A} chỉ dùng ánh mắt, cái đầu và biểu cảm gương mặt để diễn một kiểu thời tiết quen thuộc cho cả nhóm đoán.",
       "requiresPlayers": 1
     },
     {
@@ -917,7 +917,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 1,
-      "text": "Bằng chất giọng đọc lời dẫn phim bom tấn, {A} giới thiệu màn xuất hiện rực rỡ của người ngồi cách mình hai ghế như nhân vật chính của năm.",
+      "text": "Bằng chất giọng lời dẫn phim bom tấn, {A} giới thiệu màn xuất hiện rực rỡ của người ngồi cách mình hai ghế như nhân vật chính của năm.",
       "requiresPlayers": 1
     },
     {
@@ -925,7 +925,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 1,
-      "text": "Biến thành người dẫn chương trình đố vui truyền hình, {A} đọc câu hỏi Hôm nay ăn gì theo ba cấp độ hồi hộp tăng dần đến kịch tính tột đỉnh.",
+      "text": "Biến thành MC đố vui truyền hình, {A} đọc câu hỏi Hôm nay ăn gì theo ba cấp độ hồi hộp tăng dần đến kịch tính tột đỉnh.",
       "requiresPlayers": 1
     },
     {
@@ -941,7 +941,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 1,
-      "text": "Nếu loài muỗi tổ chức hội nghị thượng đỉnh bàn về thực đơn mùa hè, {A} hãy diễn thuyết lại bài phát biểu khai mạc của chủ tọa trong 20 giây.",
+      "text": "Nếu loài muỗi tổ chức hội nghị thượng đỉnh bàn về thực đơn mùa hè, {A} hãy diễn thuyết lại bài nói khai mạc của chủ tọa trong 20 giây.",
       "requiresPlayers": 1
     },
     {
@@ -957,7 +957,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "action",
       "level": 1,
-      "text": "Phản xạ ngược lệnh: người vừa rút bài hô nhanh Nhìn lên, Nhìn xuống, Nghiêng trái, Nghiêng phải, cả bàn lập tức làm ngược hoàn toàn hướng vừa nghe.",
+      "text": "Phản xạ ngược lệnh: người vừa rút bài hô nhanh Nhìn lên, Nhìn xuống, Nghiêng trái, Nghiêng phải, cả bàn làm ngay ngược hoàn toàn hướng vừa nghe.",
       "subtext": "Hô thật đều nhịp để xem ai xoay đúng hướng ngược nhanh nhất.",
       "requiresPlayers": 0
     },
@@ -966,7 +966,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 1,
-      "text": "Đóng vai hai đầu bếp hướng dẫn món trứng chiên, {A} và {B} nối câu luân phiên với luật mỗi lượt sau đều mở đầu bằng cụm Và quan trọng hơn là.",
+      "text": "Đóng vai hai đầu bếp hướng dẫn món trứng chiên, {A} và {B} nối câu thay nhau với luật mỗi lượt sau đều mở đầu bằng cụm Và quan trọng hơn là.",
       "requiresPlayers": 2
     },
     {
@@ -982,7 +982,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 1,
-      "text": "Đọc nhanh cụm Buổi trưa ăn bưởi chua năm lần liên tiếp, {A} phải phát âm rõ dấu thanh và giữ gương mặt thật điềm tĩnh.",
+      "text": "Đọc nhanh cụm Buổi trưa ăn bưởi chua năm lần liền, {A} phải nói rõ dấu thanh và giữ gương mặt thật bình tĩnh.",
       "requiresPlayers": 1
     },
     {
@@ -998,7 +998,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 1,
-      "text": "Giả vờ chuẩn bị bước ra cửa đi chơi, {A} chỉnh tóc tự tin, khóa cửa tưởng tượng rồi sực nhớ mình quên tắt quạt nên quay ngoắt lại.",
+      "text": "Giả bộ chuẩn bị bước ra cửa đi chơi, {A} chỉnh tóc tự tin, khóa cửa tưởng tượng rồi sực nhớ mình quên tắt quạt nên quay ngoắt lại.",
       "requiresPlayers": 1
     },
     {
@@ -1014,7 +1014,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 1,
-      "text": "Thi đấu Khen nhanh 15 giây: {A} và {B} quay mặt nhìn nhau rồi luân phiên tung ra những lời khen sáng tạo cho đối phương mà không ngập ngừng quá 2 giây.",
+      "text": "Thi đấu Khen nhanh 15 giây: {A} và {B} quay mặt nhìn nhau rồi thay nhau tung ra những lời khen sáng tạo cho đối phương mà không ngập ngừng quá 2 giây.",
       "subtext": "Trùng lời khen trước đó thì nhanh trí nghĩ ngay điểm cộng khác nhé.",
       "requiresPlayers": 2
     },
@@ -1023,7 +1023,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 1,
-      "text": "{A} đọc một câu chúc cuối tuần thật vui bằng ba sắc thái giọng liên tiếp: siêu buồn ngủ, cực hào hứng và thật bí ẩn như đang giấu kho báu.",
+      "text": "{A} đọc một câu chúc cuối tuần thật vui bằng ba sắc thái giọng liền: siêu buồn ngủ, cực hào hứng và thật bí ẩn như đang giấu kho báu.",
       "requiresPlayers": 1
     },
     {
@@ -1087,7 +1087,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 1,
-      "text": "Đứng trước bản đồ vô hình, {A} nhập vai người dẫn chương trình dự báo thời tiết để dự báo nhiệt độ vui vẻ cho từng góc bàn trong 20 giây.",
+      "text": "Đứng trước bản đồ vô hình, {A} nhập vai MC dự báo thời tiết để dự báo nhiệt độ vui vẻ cho từng góc bàn trong 20 giây.",
       "requiresPlayers": 1
     },
     {
@@ -1127,7 +1127,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 1,
-      "text": "Tái hiện không khí buổi sinh hoạt đầu tuần dưới sân trường, {A} nhập vai lớp trưởng nghiêm nghị hô khẩu lệnh chỉnh đốn đội hình trong 15 giây.",
+      "text": "Diễn lại không khí buổi sinh hoạt đầu tuần dưới sân trường, {A} nhập vai lớp trưởng nghiêm nghị hô khẩu lệnh chỉnh đốn đội hình trong 15 giây.",
       "requiresPlayers": 1
     },
     {
@@ -1135,7 +1135,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 1,
-      "text": "{A} mở đầu câu chuyện đi du lịch Đà Lạt gặp một sự cố nhỏ, còn {B} lập tức nối tiếp bằng một bước ngoặt siêu phi lý nhưng vẫn có cái kết ấm áp.",
+      "text": "{A} mở đầu câu chuyện đi du lịch Đà Lạt gặp một sự cố nhỏ, còn {B} nối ngay tiếp bằng một bước ngoặt siêu phi lý nhưng vẫn có cái kết ấm áp.",
       "requiresPlayers": 2
     },
     {
@@ -1152,7 +1152,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "action",
       "level": 1,
-      "text": "Đổi sắc mặt thần tốc: người bên phải vỗ một tiếng thì cả bàn giữ mặt nghiêm nghị, vỗ hai tiếng thì nở nụ cười rạng rỡ, lặp lại nhanh năm lượt.",
+      "text": "Đổi sắc mặt nhanh như chớp: người bên phải vỗ một tiếng thì cả bàn giữ mặt nghiêm nghị, vỗ hai tiếng thì nở nụ cười rạng rỡ, lặp lại nhanh năm lượt.",
       "requiresPlayers": 0
     },
     {
@@ -1177,7 +1177,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 1,
-      "text": "Tuyệt đối không dùng bất kỳ từ tiếng Anh nào, {A} kể lại một buổi đi cà phê làm việc hoặc tụ tập hiện đại trong trọn vẹn 25 giây.",
+      "text": "Nhất quyết không dùng bất kỳ từ tiếng Anh nào, {A} kể lại một buổi đi cà phê làm việc hoặc tụ tập hiện đại trong trọn 25 giây.",
       "requiresPlayers": 1
     },
     {
@@ -1185,7 +1185,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 1,
-      "text": "{A} đóng vai người bán hàng hội chợ cuối tuần cực kỳ hoạt ngôn, mời chào liên thanh cho một chiếc hộp đựng không khí trong lành Đà Lạt trong 20 giây.",
+      "text": "{A} đóng vai người bán hàng hội chợ cuối tuần cực hoạt ngôn, mời chào liên thanh cho một chiếc hộp đựng không khí trong lành Đà Lạt trong 20 giây.",
       "requiresPlayers": 1
     },
     {
@@ -1202,7 +1202,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 1,
-      "text": "{A} nói thầm tên một loài vật bất kỳ cho {B}, sau đó {B} chỉ dùng đúng ba cử chỉ ngắn gọn không lời để cả bàn đoán trúng con vật ấy.",
+      "text": "{A} nói thầm tên một loài vật bất kỳ cho {B} sau đó {B} chỉ chỉ dùng ba cử chỉ ngắn gọn không lời để cả bàn đoán trúng con vật ấy.",
       "requiresPlayers": 2
     },
     {
@@ -1210,7 +1210,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 1,
-      "text": "{A} trao cho {B} một tấm bằng khen tưởng tượng với hạng mục siêu hài hước, rồi {B} lập tức đọc bài phát biểu nhận giải đầy xúc động trong 10 giây.",
+      "text": "{A} phát bản tin “Mai nghỉ học vì lý do kỳ lạ”, {B} bịa lý do vui để cả bàn nghe.",
       "requiresPlayers": 2
     },
     {
@@ -1234,7 +1234,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 1,
-      "text": "{A} nêu ngẫu nhiên ba từ khóa chẳng liên quan gì nhau, và {B} có 25 giây dệt thành một câu chuyện cổ tích thời hiện đại chứa đủ cả ba từ ấy.",
+      "text": "{A} nêu bất kỳ ba từ khóa chẳng liên quan gì nhau, và {B} có 25 giây dệt thành một chuyện cổ tích thời hiện đại chứa đủ cả ba từ ấy.",
       "subtext": "Đừng chọn từ quá hiểm, vui là chính nha.",
       "requiresPlayers": 2
     },
@@ -1243,7 +1243,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 1,
-      "text": "{A} ngân nga năm giây đầu của một bài hát tự chọn, sau đó {B} lập tức hát tiếp lời thật hoặc tự bịa năm giây giai điệu nối đuôi thật mượt.",
+      "text": "{A} ngân nga năm giây đầu của một bài hát tự chọn, sau đó {B} ngay hát tiếp lời thật hoặc tự bịa năm giây giai điệu nối đuôi mượt.",
       "requiresPlayers": 2
     },
     {
@@ -1259,7 +1259,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 1,
-      "text": "{A} vẽ chậm rãi một đồ vật đơn giản trên không trung bằng ngón trỏ, còn {B} quan sát thật kỹ rồi đoán ra hình vẽ đó trong tối đa hai lượt trả lời.",
+      "text": "{A} vẽ chậm rãi một món đồ đơn giản trên không trung bằng ngón trỏ, còn {B} quan sát kỹ rồi đoán ra hình vẽ đó 2 lần đoán.",
       "requiresPlayers": 2
     },
     {
@@ -1267,7 +1267,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 1,
-      "text": "{A} dùng hai chiếc thìa hoặc hai gói đường nhỏ làm bộ gõ mini, tự sáng tác một đoạn nhịp cổ vũ vui tai dài 10 giây tặng cả nhóm.",
+      "text": "{A} dùng hai chiếc thìa hoặc hai gói đường nhỏ làm bộ gõ mini, tự chế một đoạn nhịp cổ vũ vui tai dài 10 giây tặng cả nhóm.",
       "requiresPlayers": 1
     },
     {
@@ -1275,7 +1275,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 1,
-      "text": "{A} đặt ba câu hỏi bình thường về thời tiết hay đồ ăn, còn {B} đáp bằng ba câu lạc đề hoàn toàn nhưng với giọng điệu siêu chắc chắn.",
+      "text": "{A} đặt ba câu hỏi bình thường về thời tiết hay đồ ăn, còn {B} đáp bằng ba câu lạc đề hoàn toàn nhưng bằng giọng điệu siêu chắc chắn.",
       "requiresPlayers": 2
     },
     {
@@ -1308,7 +1308,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 1,
-      "text": "Đóng vai phóng viên thảm đỏ, {A} phỏng vấn {B} về bí quyết giữ năng lượng tích cực mỗi ngày, còn {B} trả lời cực duyên dáng trong 20 giây.",
+      "text": "{A} và {B} chỉ dùng ánh mắt diễn khoảnh khắc hai đứa cùng nhận ra vừa vào nhầm phòng.",
       "requiresPlayers": 2
     },
     {
@@ -1316,7 +1316,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 1,
-      "text": "Giả giọng phát thanh viên trên chuyến bay chuẩn bị cất cánh, {A} đọc bản hướng dẫn thư giãn vui nhộn dành riêng cho buổi tụ tập hôm nay.",
+      "text": "Giả giọng MC thời sự trên chuyến bay chuẩn bị cất cánh, {A} đọc bản hướng dẫn thư giãn vui nhộn dành riêng cho buổi tụ tập hôm nay.",
       "requiresPlayers": 1
     },
     {
@@ -1333,7 +1333,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 1,
-      "text": "{A} và {B} luân phiên kể lại một chuyến đi cắm trại nhớ đời theo luật mỗi người chỉ nói đúng một câu, khép lại câu chuyện gọn gàng sau sáu lượt.",
+      "text": "{A} và {B} thay nhau kể lại một chuyến đi cắm trại nhớ đời theo luật mỗi người chỉ nói đúng một câu, khép lại câu chuyện gọn gàng sau sáu lượt.",
       "requiresPlayers": 2
     },
     {
@@ -1341,7 +1341,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 1,
-      "text": "{A} cùng {B} song ca một đoạn ngắn bài Một con vịt nhưng trình diễn bằng sắc thái cực kỳ trang trọng và sâu lắng như bản tình ca kinh điển.",
+      "text": "{A} cùng {B} song ca một đoạn ngắn bài Một con vịt nhưng trình diễn bằng sắc thái cực trang trọng và sâu lắng như bản tình ca kinh điển.",
       "requiresPlayers": 2
     },
     {
@@ -1357,7 +1357,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 1,
-      "text": "{A} cùng {B} diễn cảnh hai người bạn cũ tình cờ gặp nhau ở quán cà phê nhưng cả hai đều cố giấu việc mình quên tên đối phương suốt 25 giây.",
+      "text": "{A} cùng {B} diễn cảnh hai người bạn cũ vô tình gặp nhau ở quán cafe nhưng cả hai đều cố giấu việc mình quên tên đối phương suốt 25 giây.",
       "requiresPlayers": 2
     },
     {
@@ -1413,8 +1413,8 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 1,
-      "text": "{A} và {B} diễn quảng cáo phát thanh 20 giây cho dịch vụ Nhắc ngủ sớm chuyên nghiệp: một người đọc lời bình, người kia lồng tiếng khách hàng.",
-      "subtext": "Thêm một câu khẩu hiệu chốt đoạn nghe thật kêu ở giây cuối.",
+      "text": "{A} và {B} diễn quảng cáo phát thanh 20 giây cho dịch vụ Nhắc ngủ sớm chuyên nghiệp: một người nói bình luận, người kia lồng tiếng khách hàng.",
+      "subtext": "Thêm một câu khẩu hiệu chốt đoạn nghe thật chất ở giây cuối.",
       "requiresPlayers": 2
     },
     {
@@ -1422,7 +1422,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 1,
-      "text": "{A} đóng người rủ đi chơi xa phút chót đầy ngẫu hứng, còn {B} nhập vai người bạn lên lịch trình chi tiết từng giờ để tung hứng đối đáp 20 giây.",
+      "text": "{A} đóng người rủ đi chơi xa phút cuối đầy ngẫu hứng, còn {B} nhập vai người bạn lên lịch trình chi tiết từng giờ để tung hứng đối đáp 20 giây.",
       "requiresPlayers": 2
     },
     {
@@ -1430,7 +1430,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 1,
-      "text": "Cả bàn cùng sáng tác câu chuyện viễn tưởng về tiệm phở đầu tiên khai trương trên Mặt Trăng; mỗi người góp đúng một câu theo chiều kim đồng hồ hết một vòng.",
+      "text": "Cả bàn cùng chế câu chuyện viễn tưởng về tiệm phở đầu tiên khai trương trên Mặt Trăng; mỗi người góp đúng một câu theo chiều kim đồng hồ hết một vòng.",
       "requiresPlayers": 0
     },
     {
@@ -1454,7 +1454,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 1,
-      "text": "{A} đặt ra một rắc rối hài hước khi đi du lịch, {B} lập tức hiến một kế sách bá đạo nhất rồi {A} phải hết lời ca ngợi ý tưởng ấy như phát minh thiên tài.",
+      "text": "{A} bịa một rắc rối lầy khi đi du lịch, {B} ngay bày một kế bá đạo rồi {A} phải hết lời ca ngợi ý tưởng ấy như phát minh thiên tài.",
       "requiresPlayers": 2
     },
     {
@@ -1471,7 +1471,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 1,
-      "text": "Vòng nối từ tiếng Việt khởi động từ chữ Cà phê: từng người theo chiều kim đồng hồ nối tiếp trong tối đa 4 giây để hoàn thành trọn hai vòng mượt mà.",
+      "text": "Vòng nối từ tiếng Việt khởi động từ chữ Cà phê: từng người theo chiều kim đồng hồ nối tiếp tối đa 4 giây để hoàn thành trọn hai vòng mượt mà.",
       "requiresPlayers": 0
     },
     {
@@ -1479,7 +1479,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 1,
-      "text": "{A} đóng nhà thiết kế thời trang trình bày bộ sưu tập Đồ mặc ở nhà quý tộc, còn {B} vào vai phóng viên đặt hai câu hỏi nghe cực kỳ trang trọng.",
+      "text": "{A} đóng nhà thiết kế thời trang trình bày bộ sưu tập Đồ mặc ở nhà quý tộc, còn {B} vào vai phóng viên đặt hai câu hỏi nghe cực trang trọng.",
       "subtext": "Đừng quên đặt một cái tên thật kiêu cho bộ sưu tập nhé.",
       "requiresPlayers": 2
     },
@@ -1520,7 +1520,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 1,
-      "text": "{A} nêu tên ba món đồ gắn bó nhất với tuổi học trò của mình, rồi {B} chọn lấy một món và diễn tả lại cách dùng món đó đúng chất ngày xưa.",
+      "text": "{A} nêu tên ba món đồ gắn bó nhất với tuổi học trò của mình, rồi {B} chọn lấy một món và diễn lại cách dùng món đó đúng chất ngày xưa.",
       "requiresPlayers": 2
     },
     {
@@ -1528,7 +1528,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 1,
-      "text": "Người bên trái đặt ngay một tựa phim nghe thật kêu, rồi cả nhóm nối tiếp từng chi tiết để tóm tắt trọn kịch bản bộ phim ấy trong một vòng bàn.",
+      "text": "Người bên trái đặt ngay một tựa phim nghe thật chất, rồi cả nhóm nối tiếp từng chi tiết để tóm tắt trọn kịch bản bộ phim ấy trong một vòng bàn.",
       "requiresPlayers": 0
     },
     {
@@ -1577,7 +1577,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 1,
-      "text": "{A} hóa thân thành nhân viên tư vấn chuyến du lịch sao Hỏa, còn {B} đóng khách hàng kỹ tính liên tục hỏi về chỗ bán phở và thời tiết trên hành tinh ấy.",
+      "text": "{A} nghĩ ra tên lớp, {B} đặt một biệt hiệu dễ thương cho linh vật lớp đó.",
       "requiresPlayers": 2
     },
     {
@@ -1609,7 +1609,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 1,
-      "text": "Dàn hợp xướng rao hàng phố phường: từng người trên bàn lần lượt nghĩ ra một câu rao vui cho một món đồ gần mình nhất bằng âm điệu kéo dài đặc trưng.",
+      "text": "Dàn hợp xướng rao hàng phố phường: từng người trên bàn lần lượt nghĩ một câu rao vui cho một món đồ gần mình nhất bằng âm điệu kéo dài đặc trưng.",
       "requiresPlayers": 0
     },
     {
@@ -1625,8 +1625,8 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "action",
       "level": 1,
-      "text": "Nối chuyện một từ: khởi đầu bằng từ Chiều nay, cả bàn truyền lượt thật nhanh theo vòng tròn, mỗi người chỉ ghép thêm đúng một từ suốt hai vòng liên tiếp.",
-      "subtext": "Cứ nói theo phản xạ đầu tiên để câu chuyện tự rẽ hướng hài hước.",
+      "text": "Nối chuyện một từ: khởi đầu bằng từ Chiều nay, cả bàn truyền lượt thật nhanh theo vòng tròn, mỗi người chỉ ghép thêm đúng một từ suốt hai vòng liền.",
+      "subtext": "Cứ nói theo phản xạ đầu tiên để câu chuyện tự rẽ hướng lầy.",
       "requiresPlayers": 0
     },
     {
@@ -1650,8 +1650,8 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 2,
-      "text": "Giả làm khách đi cắt tóc bị thợ tỉa lố tay, {A} diễn không lời ba pha: háo hức soi gương, sững người ba giây rồi gượng cười khen đẹp và vội đội mũ.",
-      "subtext": "Ánh mắt cố tỏ ra ổn nhưng lòng dậy sóng là điểm ăn tiền nhất.",
+      "text": "Giả làm khách đi cắt tóc bị thợ tỉa lố tay, {A} diễn không lời ba pha: háo hức soi gương, đứng hình ba giây rồi gượng cười khen đẹp và vội đội mũ.",
+      "subtext": "Ánh mắt ráng tỏ ra ổn nhưng lòng dậy sóng là điểm ăn tiền nhất.",
       "requiresPlayers": 1
     },
     {
@@ -1667,7 +1667,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 2,
-      "text": "{A}, làm MC trao giải Oscar trao danh hiệu 'Ngôi sao năng lượng tích cực' cho {B} bằng bài phát biểu 15 giây.",
+      "text": "{A} làm MC trao giải Oscar trao danh hiệu 'Ngôi sao năng lượng tích cực' cho {B} bằng bài nói 15 giây.",
       "requiresPlayers": 2
     },
     {
@@ -1684,7 +1684,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 2,
-      "text": "{A}, diễn lại dáng đi rón rén khi lỡ trễ giờ chào cờ đầu tuần mà vẫn cố giữ vẻ mặt cực kỳ bình thản.",
+      "text": "{A} diễn lại dáng đi rón rén khi lỡ trễ giờ chào cờ đầu tuần mà ráng giữ vẻ mặt cực bình thản.",
       "requiresPlayers": 1
     },
     {
@@ -1692,7 +1692,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 2,
-      "text": "{A} bắt đầu kể chuyện đi mua trà sữa thật bình thường, nhưng hễ người đối diện vỗ một tiếng thì đổi sang giọng kiếm hiệp, vỗ hai tiếng chuyển sang trinh thám suốt 30 giây.",
+      "text": "{A} bắt đầu kể chuyện đi mua trà sữa thật bình thường, nhưng hễ bạn ngồi đối diện vỗ một tiếng thì đổi sang giọng kiếm hiệp, vỗ hai tiếng chuyển sang trinh thám suốt 30 giây.",
       "subtext": "Đừng dừng lại suy nghĩ quá lâu, cứ theo phản xạ là câu chuyện tự hài.",
       "requiresPlayers": 1
     },
@@ -1701,7 +1701,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 2,
-      "text": "{A}, ngân nga giai điệu một bản hit V-Pop chỉ bằng âm 'tè-te-tè' trong 10 giây để cả bàn đoán trúng tên bài.",
+      "text": "{A} ngân nga giai điệu một bản hit V-Pop chỉ bằng âm 'tè-te-tè' trong 10 giây để cả bàn đoán trúng tên bài.",
       "requiresPlayers": 1
     },
     {
@@ -1709,7 +1709,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "action",
       "level": 2,
-      "text": "Cả bàn đếm 1-2-3 rồi đồng loạt giơ từ 1 đến 5 ngón tay; những ai giơ cùng số ngón sẽ cùng nghĩ ra một câu chào riêng.",
+      "text": "Cả bàn đếm 1-2-3 rồi đồng loạt giơ từ 1 đến 5 ngón tay; những ai giơ cùng số ngón sẽ cùng nghĩ một câu chào riêng.",
       "requiresPlayers": 0
     },
     {
@@ -1717,7 +1717,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 2,
-      "text": "Tiểu phẩm Chuyên gia ngoại quốc: {A} phát biểu 20 giây bằng thứ ngôn ngữ tự bịa đầy khí thế, còn {B} làm phiên dịch viên nghiêm túc dịch lại thành bí quyết chống ngủ gật.",
+      "text": "Tiểu phẩm Chuyên gia ngoại quốc: {A} nói 20 giây bằng thứ ngôn ngữ tự bịa cực sung, còn {B} làm phiên dịch viên nghiêm túc dịch lại thành bí quyết chống ngủ gật.",
       "subtext": "Người nói cứ vung tay thật kịch tính để phiên dịch viên có đất diễn.",
       "requiresPlayers": 2
     },
@@ -1726,7 +1726,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 2,
-      "text": "{A}, dùng một tờ khăn giấy gấp nhanh hình gì đó bất kỳ trong 10 giây rồi thuyết trình ý nghĩa nghệ thuật của tác phẩm.",
+      "text": "{A} dùng một tờ khăn giấy gấp nhanh hình gì đó bất kỳ trong 10 giây rồi thuyết trình ý nghĩa nghệ thuật của tác phẩm.",
       "requiresPlayers": 1
     },
     {
@@ -1734,7 +1734,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 2,
-      "text": "{A} đọc trơn tru hai lần liên tiếp câu Con cá đối bỏ trong cối đá, con mèo cái nằm trên mái kèo với tốc độ tăng dần mà không lộn vần hay ngắt quãng.",
+      "text": "{A} đọc trơn tru hai lần liền câu Con cá đối bỏ trong cối đá, con mèo cái nằm trên mái kèo với tốc độ tăng dần mà không lộn vần hay ngắt quãng.",
       "requiresPlayers": 1
     },
     {
@@ -1742,7 +1742,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 2,
-      "text": "{A}, nhập vai hướng dẫn viên du lịch đang thuyết minh say sưa về khung cảnh chiếc bàn trước mặt như kỳ quan thế giới.",
+      "text": "{A} nhập vai hướng dẫn viên du lịch đang thuyết minh say sưa về khung cảnh chiếc bàn trước mặt như kỳ quan thế giới.",
       "requiresPlayers": 1
     },
     {
@@ -1759,7 +1759,7 @@ export const DRINKING_DECK: Deck = {
       "type": "dare",
       "level": 2,
       "text": "Ép chặt hai khuỷu tay sát hông như chú khủng long tay ngắn, {A} chọn thầm một việc nhà quen thuộc rồi diễn không lời cho cả nhóm gọi đúng tên trong 30 giây.",
-      "subtext": "Càng giữ nguyên dáng tay ngắn khi diễn càng tạo ra loạt động tác khó đỡ.",
+      "subtext": "Càng giữ nguyên dáng tay ngắn khi diễn càng chế ra loạt động tác khó đỡ.",
       "requiresPlayers": 1
     },
     {
@@ -1767,7 +1767,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 2,
-      "text": "{A}, chọn một điểm sáng rất tinh tế ở từng người ngồi bên cạnh mình rồi khen thật tự nhiên không trùng tính từ.",
+      "text": "{A} chọn một điểm sáng rất tinh tế ở từng người ngồi bên cạnh mình rồi khen thật tự nhiên không trùng tính từ.",
       "requiresPlayers": 1
     },
     {
@@ -1775,7 +1775,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 2,
-      "text": "Hóa thân thành người bán hàng phát sóng trực tiếp siêu năng lượng, {A} chốt đơn liên thanh cho một chiếc quạt giấy tưởng tượng kèm ba quà tặng chấn động trong 20 giây.",
+      "text": "Nhập vai người bán hàng phát sóng trực tiếp siêu năng lượng, {A} chốt đơn liên thanh cho một cái quạt giấy tưởng tượng kèm ba quà tặng chấn động trong 20 giây.",
       "requiresPlayers": 1
     },
     {
@@ -1783,7 +1783,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 2,
-      "text": "{A}, giả làm thầy cô chủ nhiệm gọi tên kiểm tra bài cũ bất ngờ rồi mời {B} ứng biến trả lời một câu siêu ngây ngô.",
+      "text": "{A} giả làm thầy cô chủ nhiệm gọi tên kiểm tra bài cũ bất ngờ rồi mời {B} ứng biến trả lời một câu siêu ngây ngô.",
       "requiresPlayers": 2
     },
     {
@@ -1791,7 +1791,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 2,
-      "text": "Giả sử sáng nay toàn bộ cây xanh ngoài phố đồng loạt xin nghỉ phép một ngày, {A} tường thuật lại khung cảnh náo nhiệt và hài hước trên đường đi làm trong 25 giây.",
+      "text": "Giả sử sáng nay toàn bộ cây xanh ngoài phố đồng loạt xin nghỉ phép một ngày, {A} tường thuật lại khung cảnh náo nhiệt và lầy trên đường đi làm trong 25 giây.",
       "requiresPlayers": 1
     },
     {
@@ -1799,7 +1799,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 2,
-      "text": "{A}, gõ nhịp điệu của một bài hát quen thuộc lên mặt bàn bằng hai ngón tay cho {B} đoán tên trong 3 lượt thử.",
+      "text": "{A} gõ nhịp điệu của một bài hát quen thuộc lên mặt bàn bằng hai ngón tay cho {B} đoán tên trong 3 lượt thử.",
       "requiresPlayers": 2
     },
     {
@@ -1807,7 +1807,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "action",
       "level": 2,
-      "text": "Ai chạm tay vào một đồ vật màu đen trên bàn hoặc quanh ghế chậm nhất sẽ diễn lại tiếng kêu của một loài vật.",
+      "text": "Ai chạm tay vào một món đồ màu đen trên bàn hoặc quanh ghế chậm nhất sẽ diễn lại tiếng kêu của một loài vật.",
       "requiresPlayers": 0
     },
     {
@@ -1815,7 +1815,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 2,
-      "text": "{A} và {B} đóng cặp đồng đội cùng đi xin nghỉ sớm nhưng phải đồng thanh trả lời ba câu hỏi nhanh từ cả bàn; lỡ lệch ý thì lập tức tự bịa lý do chữa cháy cho khớp.",
+      "text": "{A} và {B} đóng cặp đồng đội cùng đi xin nghỉ sớm nhưng phải đồng thanh trả lời ba câu hỏi nhanh từ cả bàn; lỡ lệch ý thì ngay tự bịa lý do chữa cháy cho khớp.",
       "requiresPlayers": 2
     },
     {
@@ -1823,7 +1823,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 2,
-      "text": "{A}, chọn một món đồ nhỏ trên bàn làm micro phỏng vấn {B} như ngôi sao vừa bước ra khỏi sân khấu concert.",
+      "text": "{A} và {B} đóng vai hai người bạn lên kế hoạch đi chơi với đúng một tờ bản đồ trắng, vẫn phải chốt 2 điểm đến.",
       "requiresPlayers": 2
     },
     {
@@ -1831,7 +1831,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 2,
-      "text": "Trong 25 giây, {A} kể về kế hoạch cuối tuần mơ ước của mình nhưng tuyệt đối không được phát âm bất kỳ chữ nào mang dấu hỏi hoặc dấu ngã.",
+      "text": "Trong 25 giây, {A} kể về kế hoạch cuối tuần mơ ước của mình nhưng nhất quyết cấm nói bất kỳ chữ nào mang dấu hỏi hoặc dấu ngã.",
       "subtext": "Những từ quen miệng như ngủ, nghỉ, rủ hay rảnh đều là bẫy lớn đó nhé.",
       "requiresPlayers": 1
     },
@@ -1840,7 +1840,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 2,
-      "text": "{A}, đóng vai tài xế xe công nghệ cực kỳ nhiệt tình đang gợi ý quán ăn ngon cho hành khách {B} lần đầu tới thành phố.",
+      "text": "{A} đóng vai tài xế xe công nghệ cực nhiệt tình đang gợi ý quán ăn ngon cho hành khách {B} lần đầu tới thành phố.",
       "requiresPlayers": 2
     },
     {
@@ -1848,7 +1848,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 2,
-      "text": "Diễn không lời cảnh săn vé đêm nhạc trực tuyến: {A} gõ phím tốc độ ánh sáng, đứng hình lúc màn hình quay vòng rồi vỡ òa ăn mừng cực êm tại chỗ.",
+      "text": "Diễn không lời cảnh săn vé đêm nhạc trực tuyến: {A} gõ phím tốc độ x4, đứng hình lúc màn hình quay vòng rồi vỡ òa ăn mừng cực êm tại chỗ.",
       "requiresPlayers": 1
     },
     {
@@ -1856,7 +1856,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 2,
-      "text": "Nghĩ thầm tên một truyện cổ tích Việt Nam ai cũng biết, {A} chỉ dùng đúng bốn tư thế tượng đứng yên nối tiếp nhau để cả bàn giải mã chính xác tên truyện.",
+      "text": "Nghĩ thầm tên một truyện cổ tích Việt Nam ai cũng biết, {A} chỉ chỉ dùng bốn tư thế tượng đứng yên nối tiếp nhau để cả bàn giải mã chính xác tên truyện.",
       "requiresPlayers": 1
     },
     {
@@ -1864,7 +1864,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 2,
-      "text": "{A}, viết nhẩm và đọc to một đoạn review 5 sao như trên app đặt món dành riêng cho tính cách đáng mến của {B}.",
+      "text": "{A} viết nhẩm và đọc to một đoạn review 5 sao như trên app đặt món dành riêng cho tính cách đáng mến của {B}.",
       "requiresPlayers": 2
     },
     {
@@ -1872,7 +1872,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 2,
-      "text": "Trong 20 giây, {A} đọc một bản tin thời tiết ngắn nhưng chuyển mượt qua ba chất giọng nối tiếp nhau: biên tập viên nghiêm túc, cao thủ cổ trang rồi giọng em bé háo hức.",
+      "text": "Trong 20 giây, {A} đọc bản tin thời tiết ngắn nhưng chuyển mượt qua ba chất giọng nối tiếp nhau: biên tập viên nghiêm túc, cao thủ cổ trang rồi giọng em bé háo hức.",
       "requiresPlayers": 1
     },
     {
@@ -1880,7 +1880,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 2,
-      "text": "{A}, miêu tả lại món đồ ăn vặt cổng trường hồi cấp hai ngon tới mức khiến cả bàn nghe xong muốn đi tìm mua ngay.",
+      "text": "{A} tả lại món đồ ăn vặt cổng trường hồi cấp hai ngon tới mức khiến cả bàn nghe xong muốn đi tìm mua ngay.",
       "requiresPlayers": 1
     },
     {
@@ -1888,7 +1888,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 2,
-      "text": "Trong vai chiếc ghế nhựa vỉa hè đã chứng kiến trăm chuyện phố phường, {A} tâm sự dài 25 giây về cuộc trò chuyện khó đỡ nhất mình từng nghe lỏm tối qua.",
+      "text": "Trong vai cái ghế nhựa vỉa hè đã chứng kiến trăm chuyện phố phường, {A} tâm sự dài 25 giây về cuộc trò chuyện khó đỡ nhất mình từng nghe lỏm tối qua.",
       "requiresPlayers": 1
     },
     {
@@ -1896,7 +1896,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 2,
-      "text": "{A}, hát một đoạn điệp khúc nhạc buồn nhưng biểu cảm gương mặt phải tươi rói như đang trúng vé đi du lịch.",
+      "text": "{A} hát một đoạn điệp khúc nhạc buồn nhưng biểu cảm gương mặt phải tươi rói như đang trúng vé đi du lịch.",
       "requiresPlayers": 1
     },
     {
@@ -1912,7 +1912,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 2,
-      "text": "Phỏng vấn ứng tuyển vị trí Chuyên viên Thử Đồ Ăn Vặt: {A} đóng giám đốc hỏi ba câu hóc búa, còn {B} phải lồng từ đam mê vào mọi câu đáp thật thuyết phục.",
+      "text": "{A} đặt tên một công ty sản xuất gối ngủ trưa, {B} trình bày kế hoạch tuyển tester cực chuyên nghiệp.",
       "requiresPlayers": 2
     },
     {
@@ -1920,7 +1920,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 2,
-      "text": "{A}, cầm chiếc đế lót ly hoặc nắp ly tưởng tượng đó là vô-lăng xe đua F1 và diễn cảnh cua gắt cực ngầu trong 6 giây.",
+      "text": "{A} cầm chiếc đế lót ly hoặc nắp ly tưởng tượng đó là vô-lăng xe đua F1 và diễn cảnh cua gắt cực ngầu trong 6 giây.",
       "requiresPlayers": 1
     },
     {
@@ -1936,7 +1936,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 2,
-      "text": "{A}, hóa thân thành đầu bếp truyền hình đang chỉ dạy cách pha một ly trà đá hoàn hảo với giọng điệu đầy đam mê.",
+      "text": "{A} nhập vai đầu bếp truyền hình đang chỉ dạy cách pha một ly trà đá hoàn hảo bằng giọng điệu đầy đam mê.",
       "requiresPlayers": 1
     },
     {
@@ -1960,7 +1960,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 2,
-      "text": "{A}, giới thiệu {B} với cả bàn theo phong cách siêu anh hùng có siêu năng lực đời thường cực kỳ hữu ích.",
+      "text": "{A} giới thiệu {B} với cả bàn theo phong cách siêu anh hùng có siêu năng lực đời thường cực hữu ích.",
       "requiresPlayers": 2
     },
     {
@@ -1976,7 +1976,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 2,
-      "text": "{A}, tái hiện điệu bộ chép bài tốc độ ánh sáng trước khi chuông vào lớp vang lên trong đúng 8 giây.",
+      "text": "{A} diễn lại cử chỉ chép bài tốc độ x4 trước khi chuông vào lớp vang lên đúng 8 giây.",
       "requiresPlayers": 1
     },
     {
@@ -1984,7 +1984,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 2,
-      "text": "Mở đầu bằng câu Tôi khẳng định chú mèo nhà hàng xóm đang lập hội kín, {A} trình bày ngay ba bằng chứng nghe vừa nghiêm túc vừa vô lý trong 25 giây.",
+      "text": "Mở đầu bằng câu Tôi khẳng định con mèo nhà hàng xóm đang lập hội kín, {A} trình bày ngay ba bằng chứng nghe vừa nghiêm túc vừa vô lý trong 25 giây.",
       "requiresPlayers": 1
     },
     {
@@ -1992,7 +1992,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 2,
-      "text": "{A} và {B}, chọn một bài hát thiếu nhi quen thuộc rồi hát lại theo phong cách nhạc opera kịch tính đầy nội lực.",
+      "text": "{A} và {B} chọn một bài hát thiếu nhi quen thuộc rồi hát lại theo phong cách nhạc opera kịch tính đầy nội lực.",
       "requiresPlayers": 2
     },
     {
@@ -2016,7 +2016,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 2,
-      "text": "{A}, đặt một chiếc bút hoặc ống hút lên mu bàn tay rồi cố giữ thăng bằng trong 7 giây mà không để rơi xuống bàn.",
+      "text": "{A} đặt một cây bút hoặc ống hút lên mu bàn tay rồi cố giữ thăng bằng trong 7 giây mà không để rơi xuống bàn.",
       "requiresPlayers": 1
     },
     {
@@ -2032,7 +2032,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 2,
-      "text": "{A} và {B}, đóng vai hai người hàng xóm đứng trước ngõ bàn tán đầy kịch tính về một con mèo vừa chạy ngang sân.",
+      "text": "{A} và {B} đóng vai hai người hàng xóm đứng trước ngõ bàn tán đầy kịch tính về một con mèo vừa chạy ngang sân.",
       "requiresPlayers": 2
     },
     {
@@ -2040,7 +2040,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 2,
-      "text": "{A} diễn cảnh thưởng thức tô bún bò siêu cay theo ba tốc độ cả bàn hô bất ngờ: nhịp bình thường, tua nhanh gấp đôi rồi quay chậm đầy kịch tính.",
+      "text": "{A} diễn cảnh thưởng thức tô bún bò siêu cay theo ba tốc độ cả bàn hô bất kỳ: nhịp bình thường, tua nhanh gấp đôi rồi quay chậm đầy kịch tính.",
       "subtext": "Cả bàn cứ thoải mái đổi lệnh tốc độ để thử độ nhập vai.",
       "requiresPlayers": 1
     },
@@ -2049,7 +2049,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 2,
-      "text": "Chỉ dùng năm cử chỉ tay rời rạc kèm biểu cảm mặt, {A} diễn tả một loại bánh truyền thống Việt Nam tự chọn để cả bàn gọi trúng tên món trong 25 giây.",
+      "text": "Chỉ dùng năm cử chỉ tay rời rạc kèm biểu cảm mặt, {A} diễn một loại bánh truyền thống Việt Nam tự chọn để cả bàn gọi trúng tên món trong 25 giây.",
       "requiresPlayers": 1
     },
     {
@@ -2057,7 +2057,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 2,
-      "text": "{A}, đọc một câu thơ lục bát tự chế thật duyên dáng để chúc cả bàn tuần mới suôn sẻ không vướng deadline.",
+      "text": "{A} đọc một câu thơ lục bát tự chế thật duyên dáng để chúc cả bàn tuần mới suôn sẻ không vướng deadline.",
       "requiresPlayers": 1
     },
     {
@@ -2073,7 +2073,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 2,
-      "text": "{A} và {B}, đóng lại cảnh hai đứa bạn cùng bàn thì thầm chia nhau bịch bánh tráng trộn mà không để giáo viên phát hiện.",
+      "text": "{A} và {B} đóng lại cảnh hai đứa bạn cùng bàn thì thầm chia nhau bịch bánh tráng trộn mà không để giáo viên phát hiện.",
       "requiresPlayers": 2
     },
     {
@@ -2081,7 +2081,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 2,
-      "text": "Hai người ngồi sát hai bên mỗi người nêu ngẫu nhiên một đồ vật bình thường; {A} có 25 giây bịa chuyện hai món đó từng hợp sức giải cứu cả thành phố khỏi cơn buồn ngủ.",
+      "text": "Hai người ngồi sát hai bên mỗi người nêu bất kỳ một món đồ bình thường; {A} có 25 giây bịa chuyện hai món đó từng hợp sức giải cứu cả thành phố khỏi cơn buồn ngủ.",
       "requiresPlayers": 1
     },
     {
@@ -2089,7 +2089,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 2,
-      "text": "{A}, sáng tác nhanh 2 câu jingle quảng cáo vui tai cho quán cà phê hoặc địa điểm cả nhóm đang ngồi ngay lúc này.",
+      "text": "{A} sáng tác nhanh 2 câu jingle quảng cáo vui tai cho quán cafe hoặc địa điểm cả nhóm đang ngồi ngay lúc này.",
       "requiresPlayers": 1
     },
     {
@@ -2105,7 +2105,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 2,
-      "text": "{A} cùng {B} hóa thân hai người hàng xóm thi nhau khoe chiếc nồi cơm điện nhà mình tối tân hơn đối phương với phong thái căng thẳng như phim hành động trong 25 giây.",
+      "text": "{A} và {B} hỏi đáp trong vai hai MC lễ tổng kết giả tưởng, không một câu nào được quá 6 từ.",
       "requiresPlayers": 2
     },
     {
@@ -2113,7 +2113,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 2,
-      "text": "{A}, sáng tạo 3 công dụng mới toanh cực kỳ bất ngờ cho chiếc ly nhựa hoặc cốc sứ đang đặt ngay trước mặt bạn.",
+      "text": "{A} sáng tạo 3 công dụng mới toanh cực bất ngờ cho cái ly nhựa hoặc cốc sứ đang đặt ngay trước mặt bạn.",
       "requiresPlayers": 1
     },
     {
@@ -2129,7 +2129,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 2,
-      "text": "{A}, diễn vai trợ lý ảo thông minh nhưng hơi lầy khi trả lời 2 câu hỏi bất kỳ về thời tiết và ăn tối của cả bàn.",
+      "text": "{A} diễn vai trợ lý ảo thông minh nhưng hơi lầy khi trả lời 2 câu hỏi bất kỳ về thời tiết và ăn tối của cả bàn.",
       "requiresPlayers": 1
     },
     {
@@ -2137,7 +2137,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 2,
-      "text": "Hóa thân thành chú robot mới sạc đầy năng lượng nhưng bị kẹt khớp cổ, {A} đứng dậy bước gọn ba bước ngay bên ghế rồi cúi chào cả bàn thật trang trọng.",
+      "text": "Nhập vai chú robot mới sạc đầy năng lượng nhưng bị kẹt khớp cổ, {A} đứng dậy bước gọn ba bước ngay bên ghế rồi cúi chào cả bàn thật trang trọng.",
       "requiresPlayers": 1
     },
     {
@@ -2145,7 +2145,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 2,
-      "text": "Âm thầm chọn một bộ phim điện ảnh nổi tiếng, {A} tái hiện phân cảnh biểu tượng nhất trong 30 giây không phát tiếng để mọi người giải mã đúng tựa phim.",
+      "text": "Âm thầm chọn một bộ phim điện ảnh nổi tiếng, {A} diễn lại phân cảnh biểu tượng nhất trong 30 giây không phát tiếng để mọi người giải mã đúng tựa phim.",
       "requiresPlayers": 1
     },
     {
@@ -2153,7 +2153,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 2,
-      "text": "{A} và {B}, thi nhau khen đối phương xen kẽ mỗi người 3 lượt mà không ai được ngập ngừng hay lặp lại ý cũ.",
+      "text": "{A} và {B} thi nhau khen đối phương xen kẽ mỗi người 3 lượt mà không ai được ngập ngừng hay lặp lại ý cũ.",
       "requiresPlayers": 2
     },
     {
@@ -2161,7 +2161,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 2,
-      "text": "Với giọng đọc lời giới thiệu phim chiếu rạp cực trầm hùng, {A} quảng bá cho tác phẩm bom tấn giả tưởng mang tên Chiều Thứ Sáu Và Cuộc Chiến Kẹt Xe trong 20 giây.",
+      "text": "Dùng giọng lời giới thiệu phim chiếu rạp cực trầm hùng, {A} quảng bá cho tác phẩm bom tấn giả tưởng mang tên Chiều Thứ Sáu Và Cuộc Chiến Kẹt Xe trong 20 giây.",
       "requiresPlayers": 1
     },
     {
@@ -2169,7 +2169,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 2,
-      "text": "{A}, kể lại một câu nói cửa miệng bất hủ của thầy cô hồi đi học kèm đúng thần thái và nhịp tay ngày xưa.",
+      "text": "{A} kể lại một câu nói cửa miệng bất hủ của thầy cô kèm đúng thần thái và nhịp tay ngày xưa.",
       "requiresPlayers": 1
     },
     {
@@ -2185,7 +2185,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 2,
-      "text": "{A}, đọc lời một bài hát nổi tiếng theo kiểu ngâm thơ truyền cảm thật chậm rãi để cả bàn nhận ra bản gốc.",
+      "text": "{A} nói lời một bài hát nổi tiếng theo kiểu ngâm thơ truyền cảm thật chậm rãi để cả bàn nhận ra bản gốc.",
       "requiresPlayers": 1
     },
     {
@@ -2209,7 +2209,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 2,
-      "text": "{A} và {B}, dùng 3 vật dụng an toàn trên bàn xếp thành một 'tác phẩm kiến trúc tương lai' rồi đặt tên thật kêu cho nó.",
+      "text": "{A} và {B} dùng 3 đồ dùng an toàn trên bàn xếp thành một 'tác phẩm kiến trúc tương lai' rồi đặt tên thật chất cho nó.",
       "requiresPlayers": 2
     },
     {
@@ -2217,7 +2217,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 2,
-      "text": "Giữ gương mặt thật điềm tĩnh, {A} đọc nhanh ba lần liên tiếp câu Đầu làng Bông băm măng bát mắm, cuối làng Bông bát mắm băm măng sao cho rõ dấu từng chữ.",
+      "text": "Giữ gương mặt thật bình tĩnh, {A} đọc nhanh ba lần liền câu Đầu làng Bông băm măng bát mắm, cuối làng Bông bát mắm băm măng sao cho rõ dấu từng chữ.",
       "requiresPlayers": 1
     },
     {
@@ -2225,7 +2225,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 2,
-      "text": "{A}, nhập vai giám khảo chương trình tài năng đưa ra nhận xét cực kỳ chuyên môn về tư thế ngồi hiện tại của {B}.",
+      "text": "{A} nhập vai giám khảo chương trình tài năng nghĩ nhận xét cực chuyên môn về tư thế ngồi hiện tại của {B}.",
       "requiresPlayers": 2
     },
     {
@@ -2233,7 +2233,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 2,
-      "text": "Tưởng tượng đang bê hộp bánh kem ba tầng đi qua hành lang hẹp, {A} diễn cảnh né chướng ngại vật, chao đảo suýt nghiêng rồi thở phào đặt xuống an toàn.",
+      "text": "Giả bộ đang bê hộp bánh kem ba tầng đi qua hành lang hẹp, {A} diễn cảnh né chướng ngại vật, chao đảo suýt nghiêng rồi thở phào đặt xuống an toàn.",
       "requiresPlayers": 1
     },
     {
@@ -2241,7 +2241,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 2,
-      "text": "Giữ nét mặt hoàn toàn phẳng lặng không biểu cảm, {A} chỉ dùng chuyển động vai và bàn tay để diễn tả một tâm trạng mạnh như hồi hộp, phấn khích hay tiếc nuối cho bàn đoán.",
+      "text": "Giữ nét mặt hoàn toàn phẳng lặng không biểu cảm, {A} chỉ dùng chuyển động vai và bàn tay để diễn một tâm trạng mạnh như hồi hộp, phấn khích hay tiếc nuối cho bàn đoán.",
       "requiresPlayers": 1
     },
     {
@@ -2249,7 +2249,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 2,
-      "text": "{A}, nghĩ ngay một câu slogan quảng cáo cực bắt tai để mô tả sức hút riêng biệt của người ngồi đối diện.",
+      "text": "{A} nghĩ ngay một câu slogan quảng cáo cực bắt tai để tả sức hút riêng biệt của người ngồi đối diện.",
       "requiresPlayers": 1
     },
     {
@@ -2258,7 +2258,7 @@ export const DRINKING_DECK: Deck = {
       "type": "dare",
       "level": 2,
       "text": "{A} nhập vai nhân vật phản diện phim hoạt hình cười đầy âm mưu nhưng lại dõng dạc tuyên bố kế hoạch tối nay sẽ đi ngủ đúng mười giờ và sáng mai dậy chạy bộ.",
-      "subtext": "Tương phản giữa giọng siêu nguy hiểm và kế hoạch sống lành mạnh cực kỳ buồn cười.",
+      "subtext": "Tương phản giữa giọng siêu nguy hiểm và kế hoạch sống lành mạnh cực buồn cười.",
       "requiresPlayers": 1
     },
     {
@@ -2266,7 +2266,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 2,
-      "text": "{A}, đóng vai trưởng nhóm thuyết trình đang gánh phần slide phút chót trước hội đồng giám khảo là cả bàn.",
+      "text": "{A} đóng vai trưởng nhóm thuyết trình đang gánh phần slide phút cuối trước hội đồng giám khảo là cả bàn.",
       "requiresPlayers": 1
     },
     {
@@ -2274,7 +2274,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 2,
-      "text": "{A} kể lại truyện cổ tích Tấm Cám trong 25 giây nhưng hoàn toàn dưới góc nhìn đầy uất ức và hài hước của chiếc hài bị đánh rơi giữa lễ hội.",
+      "text": "{A} kể lại truyện cổ tích Tấm Cám trong 25 giây nhưng hoàn toàn dưới góc nhìn đầy uất ức và lầy của chiếc hài bị đánh rơi giữa lễ hội.",
       "requiresPlayers": 1
     },
     {
@@ -2282,7 +2282,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 2,
-      "text": "{A}, beatbox hoặc tạo âm thanh nhạc cụ bằng miệng trong 6 giây để làm nền cho {B} đọc một câu rap tự nghĩ.",
+      "text": "{A} beatbox hoặc tạo âm thanh nhạc cụ bằng miệng trong 6 giây để làm nền cho {B} đọc một câu rap tự nghĩ.",
       "requiresPlayers": 2
     },
     {
@@ -2298,8 +2298,8 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 2,
-      "text": "Hai bình luận viên tường thuật trận cờ caro đỉnh cao: {A} phụ trách hô hào kịch tính từng nước đi, còn {B} chen vào phân tích chiến thuật siêu hàn lâm trong 25 giây.",
-      "subtext": "Đặt thêm biệt danh thật kêu cho hai kỳ thủ tưởng tượng là chuẩn bài.",
+      "text": "Hai bình luận viên tường thuật trận cờ caro đỉnh cao: {A} phụ trách hô hào kịch tính từng nước đi, còn {B} chen vào phân tích chiến thuật nghe cực học thuật trong 25 giây.",
+      "subtext": "Đặt thêm biệt danh thật chất cho hai kỳ thủ tưởng tượng là chuẩn bài.",
       "requiresPlayers": 2
     },
     {
@@ -2307,7 +2307,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 2,
-      "text": "{A}, giả bộ chiếc thực đơn hoặc cuốn sổ gần nhất là bí kíp võ công thất truyền và đọc trang đầu bằng giọng cổ trang.",
+      "text": "{A} giả bộ chiếc thực đơn hoặc cuốn sổ gần nhất là bí kíp võ công thất truyền và đọc trang đầu bằng giọng cổ trang.",
       "requiresPlayers": 1
     },
     {
@@ -2315,7 +2315,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 2,
-      "text": "Thử thách Nói Ngược Sự Thật: cả bàn đặt bốn câu hỏi nhanh về thói quen của {A}, và {A} phải trả lời trái ngược hoàn toàn thực tế bằng vẻ mặt siêu chân thành.",
+      "text": "Thử thách Nói Ngược Sự Thật: cả bàn đặt bốn câu hỏi nhanh về thói quen của {A} và {A} phải trả lời trái ngược hoàn toàn thực tế bằng vẻ mặt siêu chân thành.",
       "requiresPlayers": 1
     },
     {
@@ -2323,7 +2323,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 2,
-      "text": "{A}, đóng vai nhân viên rạp phim siêu tận tâm đang thuyết phục cả bàn chọn bắp rang vị phô mai thay vì vị ngọt.",
+      "text": "{A} đóng vai nhân viên rạp phim siêu tận tâm đang thuyết phục cả bàn chọn bắp rang vị phô mai thay vì vị ngọt.",
       "requiresPlayers": 1
     },
     {
@@ -2347,7 +2347,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 2,
-      "text": "{A}, đóng vai phóng viên phỏng vấn {B} về bí quyết giữ nụ cười thân thiện và phong thái điềm tĩnh mỗi ngày.",
+      "text": "{A} đóng vai phóng viên phỏng vấn {B} về bí quyết giữ nụ cười vui vẻ và thần thái bình tĩnh mỗi ngày.",
       "requiresPlayers": 2
     },
     {
@@ -2355,7 +2355,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 2,
-      "text": "Giả giọng cô chủ quán quen cực kỳ thẳng tính nhưng dễ mến, {A} dặn dò cả bàn ba điều cần nhớ để buổi tụ tập hôm nay trọn vẹn niềm vui trong 20 giây.",
+      "text": "Giả giọng cô chủ quán quen cực thẳng tính nhưng dễ mến, {A} dặn dò cả bàn ba điều cần nhớ để buổi tụ tập hôm nay trọn niềm vui trong 20 giây.",
       "requiresPlayers": 1
     },
     {
@@ -2363,7 +2363,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 2,
-      "text": "{A}, diễn lại cảnh buổi sáng dậy muộn chỉ còn 7 phút để chuẩn bị đi làm mà vẫn tỏ ra rất chuyên nghiệp.",
+      "text": "{A} diễn lại cảnh buổi sáng dậy muộn chỉ còn 7 phút để chuẩn bị đi học mà vẫn tỏ ra rất pro.",
       "requiresPlayers": 1
     },
     {
@@ -2380,7 +2380,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 2,
-      "text": "{A}, giả lập âm thanh chuông báo thức buổi sáng phiền nhất thế giới rồi chuyển ngay sang điệu nhạc thư giãn spa.",
+      "text": "{A} giả lập âm thanh chuông báo thức buổi sáng phiền nhất thế giới rồi chuyển ngay sang điệu nhạc thư giãn spa.",
       "requiresPlayers": 1
     },
     {
@@ -2388,7 +2388,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "action",
       "level": 2,
-      "text": "Thi nhịn cười 8 giây: cả bàn nhìn thẳng vào người ngồi đối diện giữ mặt nghiêm nghị tuyệt đối; ai bật cười trước sẽ khen người kia.",
+      "text": "Thi nhịn cười 8 giây: cả bàn nhìn thẳng vào người ngồi đối diện giữ mặt nghiêm nghị nhất quyết; ai bật cười trước sẽ khen người kia.",
       "requiresPlayers": 0
     },
     {
@@ -2404,7 +2404,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 2,
-      "text": "{A}, dùng hai ngón tay đi bộ trên mặt bàn như vận động viên vượt chướng ngại vật né qua ly nước để chạm tới phía {B}.",
+      "text": "{A} dùng hai ngón tay đi bộ trên mặt bàn như vận động viên vượt chướng ngại vật né qua ly nước để chạm tới phía {B}.",
       "requiresPlayers": 2
     },
     {
@@ -2412,7 +2412,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 2,
-      "text": "{A} khen ngợi món ăn khoái khẩu nhất của mình suốt 25 giây nhưng tuyệt đối không được thốt ra bốn từ quen miệng là ngon, thích, thơm và tuyệt vời.",
+      "text": "{A} khen ngợi món ăn khoái khẩu nhất của mình suốt 25 giây nhưng nhất quyết không được thốt ra bốn từ quen miệng là ngon, thích, thơm và tuyệt vời.",
       "requiresPlayers": 1
     },
     {
@@ -2420,7 +2420,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 2,
-      "text": "{A}, vào vai nhà khảo cổ học vừa phát hiện một chiếc chìa khóa cổ đại từ năm 2026 và mô tả nó thật trang trọng.",
+      "text": "{A} vào vai nhà khảo cổ học vừa phát hiện một chiếc chìa khóa cổ đại từ năm 2026 và tả nó thật trang trọng.",
       "requiresPlayers": 1
     },
     {
@@ -2436,7 +2436,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 2,
-      "text": "Để yên hai tay trên đùi và không nói thành lời, {A} chỉ dùng âm thanh mô phỏng để cả bàn đoán ra một thiết bị quen thuộc trong nhà trong vòng 25 giây.",
+      "text": "Để yên hai tay trên đùi và không nói thành lời, {A} chỉ dùng âm thanh bắt chước để cả bàn đoán ra một thiết bị quen thuộc trong nhà trong vòng 25 giây.",
       "subtext": "Những tiếng tít tít, vù vù hay cạch cạch lúc này chính là vũ khí bí mật.",
       "requiresPlayers": 1
     },
@@ -2445,7 +2445,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 2,
-      "text": "{A}, đặt cho mỗi người trên bàn một biệt danh nghe như nhân vật trong tiểu thuyết kiếm hiệp đầy khí chất.",
+      "text": "{A} đặt cho mỗi người trên bàn một biệt danh nghe như nhân vật trong tiểu thuyết kiếm hiệp đầy khí chất.",
       "requiresPlayers": 1
     },
     {
@@ -2461,7 +2461,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 2,
-      "text": "{A} và {B}, diễn lại tình huống gặp lại bạn cũ ngoài siêu thị nhưng cả hai đều đang cố nhớ xem tên nhau là gì.",
+      "text": "{A} và {B} diễn lại tình huống gặp lại bạn cũ ngoài siêu thị nhưng cả hai đều đang cố nhớ xem tên nhau là gì.",
       "requiresPlayers": 2
     },
     {
@@ -2469,7 +2469,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 2,
-      "text": "{A} sáng tác một truyền thuyết đô thị nghe cực kỳ có lý để giải thích vì sao hễ vừa rửa xe sạch bóng thì chưa đầy hai tiếng sau trời lại đổ mưa rào.",
+      "text": "{A} chế một truyền thuyết đô thị nghe cực có lý để giải thích vì sao hễ vừa rửa xe sạch bóng thì chưa đầy hai tiếng sau trời lại đổ mưa rào.",
       "requiresPlayers": 1
     },
     {
@@ -2477,7 +2477,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 2,
-      "text": "{A}, chọn một từ ngẫu nhiên do cả bàn đưa ra rồi hát ngay một câu hát tiếng Việt có chứa đúng từ khóa đó.",
+      "text": "{A} chọn một từ bất kỳ do cả bàn nghĩ rồi hát ngay một câu hát tiếng Việt có chứa đúng từ khóa đó.",
       "requiresPlayers": 1
     },
     {
@@ -2485,7 +2485,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "action",
       "level": 2,
-      "text": "Mọi người đặt khuỷu tay xuống bàn; khi người rút thẻ hô 'Mưa!', tất cả phải che đầu; ai chậm nhịp nhất cười thật tươi.",
+      "text": "Mọi người đặt khuỷu tay xuống bàn; khi người rút thẻ hô 'Mưa!', tất cả phải che đầu; ai chậm nhịp nhất cười tươi.",
       "requiresPlayers": 0
     },
     {
@@ -2501,7 +2501,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 2,
-      "text": "{A}, chọn một đồ vật có màu sắc nổi bật nhất trên bàn và định giá đấu giá nó lên hàng triệu đô bằng giọng siêu thuyết phục.",
+      "text": "{A} chọn một món đồ có màu sắc nổi bật nhất trên bàn và định giá đấu giá nó lên hàng triệu đô bằng giọng siêu thuyết phục.",
       "requiresPlayers": 1
     },
     {
@@ -2510,7 +2510,7 @@ export const DRINKING_DECK: Deck = {
       "type": "dare",
       "level": 2,
       "text": "Trong 20 giây, {A} đọc bài diễn văn tranh cử chức Trưởng ban Chọn Quán Ăn của nhóm kèm ba lời hứa táo bạo khiến cả bàn muốn gật đầu bầu chọn ngay.",
-      "subtext": "Lời hứa chấm dứt cảnh cả nhóm hỏi ăn gì cũng được sẽ cực kỳ ghi điểm.",
+      "subtext": "Lời hứa chấm dứt cảnh cả nhóm hỏi ăn gì cũng được sẽ cực ghi điểm.",
       "requiresPlayers": 1
     },
     {
@@ -2518,7 +2518,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 2,
-      "text": "{A} và {B}, diễn cảnh người bán hoa quả chợ đêm và vị khách siêu dẻo miệng đang mặc cả mua một ký chôm chôm.",
+      "text": "{A} và {B} diễn cảnh người bán hoa quả chợ đêm và vị khách siêu dẻo miệng đang mặc cả mua một ký chôm chôm.",
       "requiresPlayers": 2
     },
     {
@@ -2542,7 +2542,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 2,
-      "text": "{A}, gửi một lời chúc mừng năm mới sớm nghe vừa sang trọng vừa hài hước như biên tập viên đài truyền hình.",
+      "text": "{A} gửi một câu chúc mừng năm mới sớm nghe vừa sang trọng vừa lầy như biên tập viên đài truyền hình.",
       "requiresPlayers": 1
     },
     {
@@ -2558,7 +2558,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 2,
-      "text": "{A}, đọc một bản kiểm điểm hài hước dài 3 câu xin nhận lỗi vì tội hay thức khuya cày phim tới tận 2 giờ sáng.",
+      "text": "{A} đọc một bản kiểm điểm lầy dài 3 câu xin nhận lỗi vì tội hay thức khuya cày phim tới tận 2 giờ sáng.",
       "requiresPlayers": 1
     },
     {
@@ -2566,7 +2566,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 2,
-      "text": "Nhập vai du khách từ năm 2150 tình cờ ghé vào quán hôm nay, {A} đọc báo cáo miệng dài 25 giây kể về ba thói quen kỳ lạ nhất của cư dân thời hiện đại.",
+      "text": "Nhập vai du khách từ năm 2150 vô tình ghé vào quán hôm nay, {A} đọc báo cáo miệng dài 25 giây kể về ba thói quen khác thường nhất của cư dân thời hiện đại.",
       "requiresPlayers": 1
     },
     {
@@ -2574,7 +2574,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 2,
-      "text": "{A}, diễn lại điệu nhảy hoặc động tác tay đặc trưng của một MV đình đám trong 6 giây không cần bật nhạc.",
+      "text": "{A} diễn lại điệu nhảy hoặc động tác tay đặc trưng của một MV đình đám trong 6 giây không cần bật nhạc.",
       "requiresPlayers": 1
     },
     {
@@ -2590,7 +2590,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 2,
-      "text": "Đối thoại theo bảng chữ cái: {A} và {B} diễn cảnh lên kèo đi Đà Lạt gồm sáu câu ngắn nối tiếp nhau, câu đầu mở bằng chữ A, rồi lần lượt B, C, D, Đ và E thật mượt.",
+      "text": "Đối thoại theo bảng chữ cái: {A} và {B} diễn cảnh lên kèo đi Đà Lạt gồm sáu câu ngắn nối tiếp nhau, câu đầu mở bằng chữ A, rồi lần lượt B, C, D, Đ và E mượt.",
       "requiresPlayers": 2
     },
     {
@@ -2598,7 +2598,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 2,
-      "text": "{A}, biến hộp khăn giấy hoặc chiếc ví trên bàn thành chiếc máy ảnh cơ rồi chỉ đạo cả bàn tạo dáng chụp ảnh bìa tạp chí.",
+      "text": "{A} biến hộp khăn giấy hoặc chiếc ví trên bàn thành chiếc máy ảnh cơ rồi chỉ đạo cả bàn tạo dáng chụp ảnh bìa tạp chí.",
       "requiresPlayers": 1
     },
     {
@@ -2614,7 +2614,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 2,
-      "text": "{A}, nhập vai huấn luyện viên bóng đá đang truyền lửa quyết tâm cho cả bàn trước trận đấu 'chọn quán ăn tối'.",
+      "text": "{A} nhập vai huấn luyện viên bóng đá đang truyền lửa quyết tâm cho cả bàn trước trận đấu 'chọn quán ăn tối'.",
       "requiresPlayers": 1
     },
     {
@@ -2638,7 +2638,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 2,
-      "text": "{A}, tưởng tượng {B} vừa khai trương tiệm bánh riêng và hãy đọc lời chúc khai trương vang dội nhất có thể.",
+      "text": "{A} tưởng tượng {B} vừa khai trương tiệm bánh riêng và hãy nói lời chúc khai trương vang dội nhất có thể.",
       "requiresPlayers": 2
     },
     {
@@ -2646,7 +2646,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 2,
-      "text": "Nhập vai phát thanh viên nhà ga ngày lễ, {A} đọc thông báo vang dội mời hành khách mang tên Cơn Buồn Ngủ vui lòng rời ngay khỏi toa tàu tụ tập tối nay.",
+      "text": "Nhập vai MC thời sự nhà ga ngày lễ, {A} đọc thông báo vang dội mời hành khách mang tên Cơn Buồn Ngủ vui lòng rời ngay khỏi toa tàu tụ tập tối nay.",
       "requiresPlayers": 1
     },
     {
@@ -2654,7 +2654,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 2,
-      "text": "{A}, tái hiện khoảnh khắc đứng đợi thang máy giờ cao điểm sáng thứ Hai mà tầng nào cũng dừng lại.",
+      "text": "{A} diễn lại pha đứng đợi thang máy giờ cao điểm sáng thứ Hai mà tầng nào cũng dừng lại.",
       "requiresPlayers": 1
     },
     {
@@ -2662,7 +2662,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 2,
-      "text": "Dùng giọng hào hùng như kể sử thi cổ đại, {A} thuật lại trận đại chiến giành chiếc ổ cắm điện cuối cùng ở quán cà phê chiều cuối tuần trong 25 giây.",
+      "text": "Dùng giọng hào hùng như kể sử thi cổ đại, {A} thuật lại trận đại chiến giành chiếc ổ cắm điện cuối cùng ở quán cafe chiều cuối tuần trong 25 giây.",
       "requiresPlayers": 1
     },
     {
@@ -2670,7 +2670,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 2,
-      "text": "{A} và {B}, một người làm ca sĩ hát nhép đầy cảm xúc còn người kia lồng tiếng hát một giai điệu hoàn toàn khác.",
+      "text": "{A} và {B} một người làm ca sĩ hát nhép đầy cảm xúc còn người kia lồng tiếng hát một giai điệu hoàn toàn khác.",
       "requiresPlayers": 2
     },
     {
@@ -2686,7 +2686,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 2,
-      "text": "{A} đóng đạo diễn khó tính liên tục hô đổi tâm trạng như vui sướng, bi kịch, bí mật và hài hước, còn {B} diễn lại đúng câu Cho em thêm ít đá theo từng lệnh trong 20 giây.",
+      "text": "{A} đóng đạo diễn khó tính liên tục hô đổi tâm trạng như vui sướng, bi kịch, bí mật và lầy, còn {B} diễn lại đúng câu Cho em thêm ít đá theo từng lệnh trong 20 giây.",
       "requiresPlayers": 2
     },
     {
@@ -2694,7 +2694,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 2,
-      "text": "{A}, bịt mắt trong 3 giây để {B} đặt một đồ vật quen thuộc trên bàn gần tay bạn rồi đoán xem đó là món gì.",
+      "text": "{A} bịt mắt trong 3 giây để {B} đặt một món đồ quen thuộc trên bàn gần tay bạn rồi đoán xem đó là món gì.",
       "subtext": "Chỉ chọn đồ vật khô ráo, sạch sẽ và an toàn trên bàn.",
       "requiresPlayers": 2
     },
@@ -2703,7 +2703,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 2,
-      "text": "{A} đọc dứt khoát ba lần liên tiếp câu Một ông sư sãi sải bước sang sông, sờ sừng sư tử với tốc độ nhanh dần đều mà không bị líu âm s và x.",
+      "text": "{A} đọc dứt khoát ba lần liền câu Một ông sư sãi sải bước sang sông, sờ sừng sư tử với tốc độ nhanh dần đều mà không bị líu âm s và x.",
       "requiresPlayers": 1
     },
     {
@@ -2711,7 +2711,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 2,
-      "text": "{A}, đóng vai tiếp viên hàng không thông báo lịch trình chuyến bay 'Thư giãn cuối tuần' với điệu bộ chỉ lối thoát hiểm.",
+      "text": "{A} đóng vai tiếp viên hàng không thông báo lịch trình chuyến bay 'Thư giãn cuối tuần' với cử chỉ chỉ lối thoát hiểm.",
       "requiresPlayers": 1
     },
     {
@@ -2719,7 +2719,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 2,
-      "text": "Màn múa rối không dây: {A} thả lỏng vai làm con rối sống, còn {B} dùng đôi tay giả vờ giật dây vô hình điều khiển {A} pha một ấm trà nóng trong 20 giây.",
+      "text": "Màn múa rối không dây: {A} thả lỏng vai làm con rối sống, còn {B} dùng đôi tay giả bộ giật dây vô hình điều khiển {A} pha một ấm trà nóng trong 20 giây.",
       "subtext": "Động tác càng khớp nhịp dây kéo càng dễ khiến cả bàn cười nghiêng ngả.",
       "requiresPlayers": 2
     },
@@ -2728,7 +2728,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 2,
-      "text": "{A} nghĩ thầm một món ăn cầu kỳ rồi chỉ dùng lời mô tả các bước chế biến không nêu nguyên liệu, còn {B} vừa nghe vừa diễn động tác theo cho cả bàn đoán tên món.",
+      "text": "{A} nghĩ thầm một món ăn cầu kỳ rồi chỉ dùng lời tả các bước chế biến không nêu nguyên liệu, còn {B} vừa nghe vừa diễn động tác theo cho cả bàn đoán tên món.",
       "requiresPlayers": 2
     },
     {
@@ -2736,7 +2736,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 2,
-      "text": "{A}, chọn một bài hát có giai điệu vui tươi hợp nhất với khí chất của {B} và giải thích lý do trong 2 câu.",
+      "text": "{A} chọn một bài hát có giai điệu vui tươi hợp nhất với khí chất của {B} và giải thích lý do trong 2 câu.",
       "requiresPlayers": 2
     },
     {
@@ -2752,7 +2752,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 2,
-      "text": "{A}, đóng vai bác bảo vệ trường học thân thiện đang nhắc học sinh gửi xe gọn gàng trước giờ tan tầm.",
+      "text": "{A} đóng vai bác bảo vệ trường học vui vẻ đang nhắc học sinh gửi xe gọn gàng trước giờ tan tầm.",
       "requiresPlayers": 1
     },
     {
@@ -2760,7 +2760,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 2,
-      "text": "{A} kể một chuyến du lịch ngẫu hứng siêu êm đẹp, nhưng sau mỗi câu {B} lập tức quăng vào một biến cố oái oăm bắt {A} phải bẻ lái câu chuyện thật mượt suốt bốn lượt.",
+      "text": "{A} kể một chuyến du lịch ngẫu hứng siêu êm đẹp, nhưng sau mỗi câu {B} ngay quăng vào một biến cố oái oăm bắt {A} phải bẻ lái câu chuyện mượt suốt bốn lượt.",
       "requiresPlayers": 2
     },
     {
@@ -2768,7 +2768,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 2,
-      "text": "{A}, hát nối 3 câu từ 3 bài hát khác nhau thành một bản mashup liền mạch nghe cho hợp tai trong 12 giây.",
+      "text": "{A} hát nối 3 câu từ 3 bài hát khác nhau thành một bản mashup liền mạch nghe cho hợp tai trong 12 giây.",
       "requiresPlayers": 1
     },
     {
@@ -2776,7 +2776,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "action",
       "level": 2,
-      "text": "Ai có sinh nhật gần hôm nay nhất được quyền chọn một điệu vỗ tay ngắn 4 nhịp để cả bàn lập tức bắt chước đồng đều.",
+      "text": "Ai có sinh nhật gần hôm nay nhất được quyền chọn một điệu vỗ tay ngắn 4 nhịp để cả bàn ngay bắt chước đồng đều.",
       "requiresPlayers": 0
     },
     {
@@ -2784,7 +2784,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 2,
-      "text": "Nối đuôi quảng cáo: {A} và {B} luân phiên giới thiệu quán cà phê trên nóc mây trong 25 giây, với luật câu của người sau phải bắt đầu bằng đúng hai chữ cuối người trước vừa nói.",
+      "text": "Nối đuôi quảng cáo: {A} và {B} thay nhau giới thiệu quán cafe trên nóc mây trong 25 giây, với luật câu của người sau phải bắt đầu bằng đúng hai chữ cuối người trước vừa nói.",
       "requiresPlayers": 2
     },
     {
@@ -2792,7 +2792,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 2,
-      "text": "{A}, cầm chiếc thìa hoặc ống hút làm đũa phép phù thủy đọc một câu thần chú tự chế để chúc bàn mình tối nay toàn tiếng cười.",
+      "text": "{A} cầm chiếc thìa hoặc ống hút làm đũa phép phù thủy đọc một câu thần chú tự chế để chúc bàn mình tối nay toàn tiếng cười.",
       "requiresPlayers": 1
     },
     {
@@ -2800,7 +2800,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 2,
-      "text": "Bậc thầy đánh trống lảng: cả bàn hỏi thẳng {A} câu Tối nay ăn món gì ba lần liên tiếp, còn {A} phải trả lời hoa mỹ dài dòng mà tuyệt đối không chốt ra tên món nào.",
+      "text": "Bậc thầy đánh trống lảng: cả bàn hỏi thẳng {A} câu Tối nay ăn món gì ba lần liền, còn {A} phải trả lời hoa mỹ dài dòng mà nhất quyết không chốt ra tên món nào.",
       "requiresPlayers": 1
     },
     {
@@ -2808,7 +2808,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 2,
-      "text": "{A}, hóa thân thành chuyên gia phong thủy nhìn nhanh cách bày ly nước trên bàn rồi phán một câu chúc siêu hài hước.",
+      "text": "{A} nhập vai chuyên gia phong thủy nhìn nhanh cách bày ly nước trên bàn rồi phán một câu chúc siêu lầy.",
       "requiresPlayers": 1
     },
     {
@@ -2816,7 +2816,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 2,
-      "text": "{A} vào vai người mẫu tạo dáng giữa bờ biển gió thổi rối tung tóc, còn {B} đóng thợ ảnh có tâm liên tục đổi ba góc bấm máy không lời cực nhập tâm.",
+      "text": "{A} vào vai người mẫu tạo dáng giữa bờ biển gió thổi rối tung tóc, còn {B} đóng thợ ảnh có tâm liên tục đổi ba góc bấm máy không lời đúng mood.",
       "requiresPlayers": 2
     },
     {
@@ -2824,7 +2824,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 2,
-      "text": "{A} nói thầm cho {B} một rắc rối hài hước khi đi du lịch, sau đó cả hai phối hợp diễn một cảnh câm có mở đầu và cái kết trong 30 giây để mọi người giải mã.",
+      "text": "{A} nói thầm cho {B} một rắc rối lầy khi đi du lịch, sau đó cả hai phối hợp diễn một cảnh câm có mở đầu và cái kết trong 30 giây để mọi người giải mã.",
       "requiresPlayers": 2
     },
     {
@@ -2848,7 +2848,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 2,
-      "text": "{A} và {B}, mỗi người kể một trò nghịch ngầm vô hại hồi nhỏ rồi để cả bàn chấm xem pha nào lầy hơn.",
+      "text": "{A} và {B} mỗi người kể một trò nghịch ngầm vô hại hồi nhỏ rồi để cả bàn chấm xem pha nào lầy hơn.",
       "requiresPlayers": 2
     },
     {
@@ -2856,7 +2856,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 2,
-      "text": "Trong phiên tòa hài hước điều tra vụ mất tích miếng bánh cuối trong tủ lạnh, {A} và {B} đóng hai nhân chứng kể hai kịch bản hoàn toàn đối nghịch nhưng đầy cao trào trong 30 giây.",
+      "text": "Trong phiên tòa lầy điều tra vụ mất tích miếng bánh cuối trong tủ lạnh, {A} và {B} đóng hai nhân chứng kể hai kịch bản hoàn toàn đối nghịch nhưng đầy cao trào trong 30 giây.",
       "requiresPlayers": 2
     },
     {
@@ -2888,7 +2888,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 2,
-      "text": "{A}, dùng tay tạo bóng hoặc khung hình chữ nhật quanh một góc bàn rồi giới thiệu đó là bối cảnh phim điện ảnh kinh điển.",
+      "text": "{A} dùng tay tạo bóng hoặc khung hình chữ nhật quanh một góc bàn rồi giới thiệu đó là bối cảnh phim điện ảnh kinh điển.",
       "requiresPlayers": 1
     },
     {
@@ -2896,7 +2896,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 2,
-      "text": "Tranh biện đổi phe về chủ đề Đi biển hay lên núi vui hơn: {A} và {B} mỗi người trình bày 10 giây, sau đó lập tức hoán đổi lập trường bảo vệ quan điểm của đối phương.",
+      "text": "Tranh biện đổi phe về chủ đề Đi biển hay lên núi vui hơn: {A} và {B} mỗi người trình bày 10 giây, sau đó ngay hoán đổi lập trường bảo vệ quan điểm của đối phương.",
       "requiresPlayers": 2
     },
     {
@@ -2904,7 +2904,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 2,
-      "text": "{A} và {B}, đóng vai đạo diễn khó tính và diễn viên siêu nhập tâm đang tập diễn cảnh bất ngờ nhận được trà sữa miễn phí.",
+      "text": "{A} và {B} đóng vai đạo diễn khó tính và diễn viên siêu nhập tâm đang tập diễn cảnh bất ngờ nhận được trà sữa miễn phí.",
       "requiresPlayers": 2
     },
     {
@@ -2929,7 +2929,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 2,
-      "text": "{A}, đóng vai bình luận viên thời trang khen trang phục hoặc phụ kiện hôm nay của {B} như đang ở sàn diễn Paris.",
+      "text": "{A} đóng vai bình luận viên thời trang khen trang phục hoặc phụ kiện hôm nay của {B} như đang ở sàn diễn Paris.",
       "requiresPlayers": 2
     },
     {
@@ -2945,7 +2945,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 2,
-      "text": "{A}, diễn lại phản ứng khi đang tự tin làm bài kiểm tra môn Toán thì lật sang mặt sau thấy thêm 4 câu tự luận.",
+      "text": "{A} diễn lại phản ứng khi đang tự tin làm bài kiểm tra môn Toán thì lật sang mặt sau thấy thêm 4 câu tự luận.",
       "requiresPlayers": 1
     },
     {
@@ -2962,7 +2962,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 2,
-      "text": "{A}, hát câu 'Chúc mừng sinh nhật' theo 3 sắc thái liên tiếp: buồn ngủ, siêu hào hứng và bí ẩn như phim trinh thám.",
+      "text": "{A} hát câu 'Chúc mừng sinh nhật' theo 3 sắc thái liền: buồn ngủ, siêu hào hứng và bí ẩn như phim trinh thám.",
       "requiresPlayers": 1
     },
     {
@@ -2970,7 +2970,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "action",
       "level": 2,
-      "text": "Thử thách gương đôi: {A} làm liên tiếp 3 biểu cảm gương mặt bất kỳ, cả bàn phải bắt chước chính xác trong vòng 2 giây.",
+      "text": "Thử thách gương đôi: {A} làm liền 3 biểu cảm gương mặt bất kỳ, cả bàn phải bắt chước chính xác trong vòng 2 giây.",
       "requiresPlayers": 1
     },
     {
@@ -2987,7 +2987,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 2,
-      "text": "{A}, viết nhanh bằng ngón tay lên không trung tên một món ăn yêu thích để {B} nhìn theo nét vẽ và đoán đúng.",
+      "text": "{A} viết nhanh bằng ngón tay lên không trung tên một món ăn yêu thích để {B} nhìn theo nét vẽ và đoán đúng.",
       "requiresPlayers": 2
     },
     {
@@ -2995,7 +2995,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 2,
-      "text": "{A} đặt liên tiếp bốn câu hỏi về đời sống thường ngày, còn {B} phải bật đáp ngay lập tức với luật mỗi câu trả lời chỉ được gói gọn đúng ba từ duy nhất.",
+      "text": "{A} đặt liền bốn câu hỏi về đời sống thường ngày, còn {B} phải bật đáp ngay ngay với luật mỗi câu trả lời chỉ được gói gọn đúng ba từ duy nhất.",
       "requiresPlayers": 2
     },
     {
@@ -3003,7 +3003,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 2,
-      "text": "{A}, vào vai người dẫn bản tin dự báo thời tiết mô tả tâm trạng hôm nay của cả nhóm như mây nắng thất thường.",
+      "text": "{A} vào vai người dẫn bản tin dự báo thời tiết tả tâm trạng hôm nay của cả nhóm như mây nắng thất thường.",
       "requiresPlayers": 1
     },
     {
@@ -3027,7 +3027,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 2,
-      "text": "{A}, kể tên một tài lẻ hoặc thói quen tốt của chính bản thân bạn bằng giọng tự hào mà không hề ngại ngùng.",
+      "text": "{A} kể tên một tài lẻ hoặc thói quen tốt của chính bản thân bạn bằng giọng tự hào mà không hề ngại ngùng.",
       "requiresPlayers": 1
     },
     {
@@ -3043,7 +3043,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 2,
-      "text": "{A}, thuyết minh lại cảnh cả lớp ùa xuống căng-tin giờ ra chơi như đang bình luận giải chạy điền kinh Olympic.",
+      "text": "{A} thuyết minh lại cảnh cả lớp ùa xuống căng-tin giờ ra chơi như đang bình luận giải chạy điền kinh Olympic.",
       "requiresPlayers": 1
     },
     {
@@ -3051,7 +3051,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 2,
-      "text": "Kể chuyện Nút Thắt Đảo Ngược: người rút bài mở đầu chuyến đi homestay cực kỳ suôn sẻ, các người sau lần lượt nối tiếp bằng cụm Nhưng không ngờ rằng cho trọn một vòng bàn.",
+      "text": "Kể chuyện Nút Thắt Đảo Ngược: người rút bài mở đầu chuyến đi homestay cực suôn sẻ, các người sau lần lượt nối tiếp bằng cụm Nhưng không ngờ rằng cho trọn một vòng bàn.",
       "requiresPlayers": 0
     },
     {
@@ -3059,7 +3059,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 2,
-      "text": "{A}, diễn vai nhạc trưởng chỉ huy cả bàn cùng vỗ tay tăng tốc dần từ cực chậm cho đến siêu nhanh rồi dừng đột ngột.",
+      "text": "{A} diễn vai nhạc trưởng chỉ huy cả bàn cùng vỗ tay tăng tốc dần từ cực chậm cho đến siêu nhanh rồi dừng đột ngột.",
       "requiresPlayers": 1
     },
     {
@@ -3067,7 +3067,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "action",
       "level": 2,
-      "text": "Cả bàn đồng loạt chỉ lên trần nhà khi nghe chữ 'trời', chỉ xuống sàn khi nghe chữ 'đất'; {A} đọc nhanh 5 lệnh liên tiếp.",
+      "text": "Cả bàn đồng loạt chỉ lên trần nhà khi nghe chữ 'trời', chỉ xuống sàn khi nghe chữ 'đất'; {A} đọc nhanh 5 lệnh liền.",
       "requiresPlayers": 1
     },
     {
@@ -3083,7 +3083,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 2,
-      "text": "{A}, tưởng tượng chiếc ghế mình đang ngồi là ngai vàng và ban bố một sắc lệnh siêu dễ thương cho cả bàn trong 10 giây.",
+      "text": "{A} tưởng tượng cái ghế mình đang ngồi là ngai vàng và ban bố một sắc lệnh siêu dễ thương cho cả bàn trong 10 giây.",
       "requiresPlayers": 1
     },
     {
@@ -3091,7 +3091,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 2,
-      "text": "Vòng cấm từ Tôi và Mình: lần lượt theo chiều kim đồng hồ, mỗi người kể một tài lẻ nho nhỏ trong 10 giây mà tuyệt đối không dùng hai chữ tôi hay mình.",
+      "text": "Vòng cấm từ Tôi và Mình: lần lượt theo chiều kim đồng hồ, mỗi người kể một tài lẻ nho nhỏ trong 10 giây mà nhất quyết không dùng hai chữ tôi hay mình.",
       "requiresPlayers": 0
     },
     {
@@ -3099,7 +3099,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 2,
-      "text": "{A}, nhập vai thám tử suy luận cực kỳ nghiêm túc để đoán xem món ăn trưa hôm nay của {B} có vị cay hay không.",
+      "text": "{A} nhập vai thám tử suy luận cực nghiêm túc để đoán xem món ăn trưa hôm nay của {B} có vị cay hay không.",
       "requiresPlayers": 2
     },
     {
@@ -3108,7 +3108,7 @@ export const DRINKING_DECK: Deck = {
       "type": "dare",
       "level": 3,
       "text": "Catwalk trên sàn diễn tưởng tượng trơn như bôi xà phòng: {A} vừa lảo đảo suýt ngã ba lần vừa giữ mặt lạnh tanh tạo dáng chụp hình.",
-      "subtext": "Ngã trong tâm trí nhưng khí chất tuyệt đối không được lung lay.",
+      "subtext": "Ngã trong tâm trí nhưng khí chất nhất quyết không được lung lay.",
       "requiresPlayers": 1
     },
     {
@@ -3124,7 +3124,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 3,
-      "text": "MC thảm đỏ Oscar: {A} đọc bài phát biểu trang trọng 25 giây vinh danh một người trên bàn ở giải Nhân Vật Truyền Năng Lượng Xuất Sắc Nhất Năm.",
+      "text": "MC thảm đỏ Oscar: {A} đọc bài nói trang trọng 25 giây vinh danh một người trên bàn ở giải Nhân Vật Truyền Năng Lượng Xuất Sắc Nhất Năm.",
       "subtext": "Nhớ dừng hai giây nhường chỗ cho tiếng vỗ tay tưởng tượng của khán phòng.",
       "requiresPlayers": 1
     },
@@ -3133,7 +3133,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 3,
-      "text": "Giọng trailer phim bom tấn cực trầm: {A} đọc lời giới thiệu 20 giây đầy hào hùng cho siêu phẩm mang tên Hành Trình Đi Đổ Rác Lúc Nửa Đêm.",
+      "text": "Giọng trailer phim bom tấn cực trầm: {A} nói lời giới thiệu 20 giây đầy hào hùng cho siêu phẩm mang tên Hành Trình Đi Đổ Rác Lúc Nửa Đêm.",
       "subtext": "Nhớ nhấn nhá câu Trong một thế giới đầy hiểm nguy cho chuẩn rạp chiếu.",
       "requiresPlayers": 1
     },
@@ -3142,7 +3142,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 3,
-      "text": "Ám ảnh sổ đầu bài: {A} diễn 20 giây bốn cung bậc khi giáo viên dò sổ gọi kiểm tra miệng, từ giả vờ cúi nhặt bút, khấn thầm đến khoảnh khắc thoát nạn.",
+      "text": "Ám ảnh sổ đầu bài: {A} diễn 20 giây bốn cung bậc khi giáo viên dò sổ gọi kiểm tra miệng, từ giả bộ cúi nhặt bút, khấn thầm đến pha thoát nạn.",
       "requiresPlayers": 1
     },
     {
@@ -3186,7 +3186,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 3,
-      "text": "Khăn giấy vạn năng: {A} cầm một tờ khăn giấy sạch trên bàn diễn liên tiếp năm công dụng khác hẳn nhau trong 20 giây như áo choàng, cờ đua hay thảm bay.",
+      "text": "Khăn giấy vạn năng: {A} cầm một tờ khăn giấy sạch trên bàn diễn liền năm công dụng khác hẳn nhau trong 20 giây như áo choàng, cờ đua hay thảm bay.",
       "subtext": "Không lặp ý tưởng nào và mỗi món phải có động tác minh họa rõ ràng.",
       "requiresPlayers": 1
     },
@@ -3212,7 +3212,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 3,
-      "text": "Cả bàn hô ngẫu nhiên siêu chậm, bình thường hoặc tua nhanh x4; {A} diễn cảnh chen thang máy rồi chợt nhớ quên khóa cửa theo đúng nhịp.",
+      "text": "Cả bàn hô bất kỳ siêu chậm, bình thường hoặc tua nhanh x4; {A} diễn cảnh chen thang máy rồi chợt nhớ quên khóa cửa theo đúng nhịp.",
       "requiresPlayers": 1
     },
     {
@@ -3220,7 +3220,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 3,
-      "text": "Khóa cứng khuôn mặt ở vẻ buồn ngủ rũ rượi, {A} chỉ dùng hai bàn tay diễn tả trọn cảnh đi tàu lượn siêu tốc trong 20 giây cho cả nhóm đoán.",
+      "text": "Khóa cứng khuôn mặt ở vẻ buồn ngủ rũ rượi, {A} chỉ dùng hai bàn tay diễn trọn cảnh đi tàu lượn siêu tốc trong 20 giây cho cả nhóm đoán.",
       "requiresPlayers": 1
     },
     {
@@ -3228,7 +3228,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 3,
-      "text": "Nhà phê bình bảo tàng Paris: {A} đứng dậy phân tích 20 giây bộ trang phục hôm nay của người đối diện như một kiệt tác thời trang vượt thời đại.",
+      "text": "Nhà phê bình bảo tàng Paris: {A} đứng dậy phân tích 20 giây bộ trang phục hôm nay của bạn ngồi đối diện như một kiệt tác thời trang vượt thời đại.",
       "requiresPlayers": 1
     },
     {
@@ -3236,7 +3236,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 3,
-      "text": "Thì thầm ASMR êm ái như dẫn thiền, {A} đọc bản chiến thuật cực kỳ căng thẳng về cách giành chiếc ổ cắm điện cuối cùng ở quán cà phê.",
+      "text": "Thì thầm ASMR êm ái như dẫn thiền, {A} đọc bản chiến thuật cực căng thẳng về cách giành chiếc ổ cắm điện cuối cùng ở quán cafe.",
       "requiresPlayers": 1
     },
     {
@@ -3245,7 +3245,7 @@ export const DRINKING_DECK: Deck = {
       "type": "dare",
       "level": 3,
       "text": "Diễn giả hội thảo quốc tế: {A} chia sẻ 25 giây về một pha tự tin thái quá hồi đi học hoặc mới đi làm mà giờ nhớ lại vẫn thấy buồn cười nhất.",
-      "subtext": "Kể càng điềm tĩnh như bài học kinh doanh đắt giá càng dễ bùng tiếng cười.",
+      "subtext": "Kể càng bình tĩnh như bài học kinh doanh đắt giá càng dễ bùng tiếng cười.",
       "requiresPlayers": 1
     },
     {
@@ -3277,7 +3277,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 3,
-      "text": "Dùng chung một bộ não: {A} và {B} cùng trả lời câu Cuối tuần hoàn hảo gồm những gì bằng cách luân phiên mỗi người chỉ nói đúng một từ trong 20 giây.",
+      "text": "Dùng chung một bộ não: {A} và {B} cùng trả lời câu Cuối tuần hoàn hảo gồm những gì bằng cách thay nhau mỗi người chỉ nói đúng một từ trong 20 giây.",
       "requiresPlayers": 2
     },
     {
@@ -3293,7 +3293,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 3,
-      "text": "Lệnh cấm nguyên âm: trong 20 giây liên tục, {A} tả bữa ăn ngon nhất mình từng thưởng thức mà tuyệt đối không dùng tiếng nào có chữ Ă hoặc Â.",
+      "text": "Lệnh cấm nguyên âm: trong 20 giây liên tục, {A} tả bữa ăn ngon nhất mình từng thưởng thức mà nhất quyết không dùng tiếng nào có chữ Ă hoặc Â.",
       "subtext": "Cả bàn làm giám khảo dỏng tai soi từng âm tiết một.",
       "requiresPlayers": 1
     },
@@ -3318,7 +3318,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 3,
-      "text": "Ba nghề nghiệp trong 25 giây câm lặng: người bên phải ghé tai chọn nhanh ba nghề, {A} diễn không lời liên tiếp cho tới khi cả bàn đoán sạch cả ba.",
+      "text": "Ba nghề nghiệp trong 25 giây câm lặng: người bên phải ghé tai chọn nhanh ba nghề, {A} diễn không lời liền cho tới khi cả bàn đoán sạch cả ba.",
       "subtext": "Mẹo nhỏ: chọn nghề có động tác rõ nét như cắt tóc, sửa xe hoặc nướng bún chả.",
       "requiresPlayers": 1
     },
@@ -3335,7 +3335,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 3,
-      "text": "Chuyển tông ba miền liên hoàn: {A} quảng bá món khoái khẩu trong 20 giây, cứ mỗi tiếng búng tay từ người bên trái phải lập tức đổi giọng vùng miền khác.",
+      "text": "Chuyển tông ba miền liên hoàn: {A} quảng bá món khoái khẩu trong 20 giây, cứ mỗi tiếng búng tay từ người bên trái phải ngay đổi giọng vùng miền khác.",
       "requiresPlayers": 1
     },
     {
@@ -3416,7 +3416,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 3,
-      "text": "Mật mã ba cử chỉ: {A} chỉ dùng đúng ba động tác dứt khoát diễn tên một bộ phim nổi tiếng tự nghĩ; đoán sai mới được thêm một cử chỉ cứu nguy.",
+      "text": "Mật mã ba cử chỉ: {A} chỉ chỉ dùng ba động tác dứt khoát diễn tên một bộ phim nổi tiếng tự nghĩ; đoán sai mới được thêm một cử chỉ cứu nguy.",
       "requiresPlayers": 1
     },
     {
@@ -3424,7 +3424,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 3,
-      "text": "Thư tiến cử chức Tổng Giám Đốc vũ trụ: {A} phát biểu 20 giây đầy khí thế khẳng định vì sao người ngồi bên trái là ứng viên duy nhất xứng đáng.",
+      "text": "Thư tiến cử chức Tổng Giám Đốc vũ trụ: {A} nói 20 giây cực sung khẳng định vì sao người ngồi bên trái là ứng viên duy nhất xứng đáng.",
       "requiresPlayers": 1
     },
     {
@@ -3440,7 +3440,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 3,
-      "text": "Cảnh kinh điển ở quán vỉa hè: {A} gọi món trôi chảy cho năm người tưởng tượng đủ kiểu không hành, ít cay, thêm nước rồi đứng hình quên mình ăn gì.",
+      "text": "Cảnh kinh điển ở quán vỉa hè: {A} gọi món mượt cho năm người tưởng tượng đủ kiểu không hành, ít cay, thêm nước rồi đứng hình quên mình ăn gì.",
       "requiresPlayers": 1
     },
     {
@@ -3464,7 +3464,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 3,
-      "text": "Sóng truyền biểu cảm: người mở đầu làm một nét mặt cực lố gửi người bên trái, người đó nhại y hệt rồi lập tức đổi mặt mới truyền hết vòng trong 15 giây.",
+      "text": "Sóng truyền biểu cảm: người mở đầu làm một nét mặt cực lố gửi người bên trái, người đó nhại y hệt rồi ngay đổi mặt mới truyền hết vòng trong 15 giây.",
       "requiresPlayers": 0
     },
     {
@@ -3568,7 +3568,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 3,
-      "text": "Đấu mắt ca tụng cổ trang: {A} và {B} nhìn thẳng nhau luân phiên tuôn lời khen hoa mỹ kiểu cung đình trong 20 giây, ai phì cười trước coi như thua.",
+      "text": "Đấu mắt ca tụng cổ trang: {A} và {B} nhìn thẳng nhau thay nhau tuôn lời khen hoa mỹ kiểu cung đình trong 20 giây, ai phì cười trước coi như thua.",
       "requiresPlayers": 2
     },
     {
@@ -3576,7 +3576,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 3,
-      "text": "Đũa phép huyền thoại: {A} vẩy chiếc đũa sạch đọc ba câu thần chú tự chế thật kêu để ban cho cả bàn ba siêu năng lực hài hước ngay trong hôm nay.",
+      "text": "Đũa phép huyền thoại: {A} vẩy chiếc đũa sạch đọc ba câu thần chú tự chế thật chất để ban cho cả bàn ba siêu năng lực lầy ngay trong hôm nay.",
       "requiresPlayers": 1
     },
     {
@@ -3584,7 +3584,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 3,
-      "text": "Hùng biện sạch từ đệm 25 giây: {A} thuyết phục cả bàn rằng ngủ nướng cuối tuần xứng đáng là môn Olympic mà tuyệt đối không nói Ờ, À, Thì, Là.",
+      "text": "Hùng biện sạch từ đệm 25 giây: {A} thuyết phục cả bàn rằng ngủ nướng cuối tuần xứng đáng là môn Olympic mà nhất quyết không nói Ờ, À, Thì, Là.",
       "requiresPlayers": 1
     },
     {
@@ -3592,7 +3592,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 3,
-      "text": "Luật sư biện hộ trước tòa: {A} bảo vệ thân chủ tưởng tượng bị tố Hát karaoke lệch tông mà vẫn giữ micro hai tiếng bằng ba lý lẽ cực kỳ thuyết phục.",
+      "text": "Luật sư biện hộ trước tòa: {A} bảo vệ thân chủ tưởng tượng bị tố Hát karaoke lệch tông mà vẫn giữ micro hai tiếng bằng ba lý lẽ cực thuyết phục.",
       "requiresPlayers": 1
     },
     {
@@ -3608,7 +3608,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 3,
-      "text": "Cấm nói lời lẫn múa tay, {A} chỉ dùng tiếng động giả lập bằng miệng tái hiện một thói quen buổi sáng quen thuộc để cả bàn đoán trong 15 giây.",
+      "text": "Cấm nói lời lẫn múa tay, {A} chỉ dùng tiếng động giả lập bằng miệng diễn lại một thói quen buổi sáng quen thuộc để cả bàn đoán trong 15 giây.",
       "requiresPlayers": 1
     },
     {
@@ -3658,7 +3658,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 3,
-      "text": "Nghiêm túc 15 giây: cả bàn đồng loạt nhìn thẳng người đối diện với gương mặt lạnh như chụp ảnh thẻ, ai bật cười trước vỗ tay khen người làm mình thua.",
+      "text": "Nghiêm túc 15 giây: cả bàn đồng loạt nhìn thẳng bạn ngồi đối diện với gương mặt lạnh như chụp ảnh thẻ, ai bật cười trước vỗ tay khen người làm mình thua.",
       "requiresPlayers": 0
     },
     {
@@ -3666,7 +3666,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 3,
-      "text": "Kịch quán cà phê cấm từ Không: {A} đóng khách siêu khó tính, {B} đóng nhân viên quá nhiệt tình; hai người đối đáp 25 giây mà không ai được nói từ Không.",
+      "text": "Kịch quán cafe cấm từ Không: {A} đóng khách siêu khó tính, {B} đóng nhân viên quá nhiệt tình; hai người đối đáp 25 giây mà không ai được nói từ Không.",
       "subtext": "Lỡ nói từ Không phải cúi chào kiểu quản gia rồi diễn tiếp ngay.",
       "requiresPlayers": 2
     },
@@ -3683,7 +3683,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 3,
-      "text": "Cấm hoàn toàn từ chỉ màu sắc và kích thước, {A} miêu tả chiếc bàn cả nhóm đang ngồi trong 20 giây nghe sang chảnh như bài giới thiệu biệt thự triệu đô.",
+      "text": "Cấm hoàn toàn từ chỉ màu sắc và kích thước, {A} tả chiếc bàn cả nhóm đang ngồi trong 20 giây nghe sang chảnh như bài giới thiệu biệt thự triệu đô.",
       "requiresPlayers": 1
     },
     {
@@ -3699,7 +3699,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 3,
-      "text": "Như tượng sáp bảo tàng bỗng tỉnh giấc, {A} lập tức đổi năm tư thế phim hành động cực ngầu mỗi khi người đối diện vỗ tay một nhịp.",
+      "text": "Như tượng sáp bảo tàng bỗng tỉnh giấc, {A} ngay đổi năm tư thế phim hành động cực ngầu mỗi khi bạn ngồi đối diện vỗ tay một nhịp.",
       "requiresPlayers": 1
     },
     {
@@ -3707,7 +3707,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 3,
-      "text": "Ảnh GIF bốn nhịp: {A} chỉ được lặp đi lặp lại đúng chuỗi bốn động tác ngắn để diễn một loài vật kỳ lạ tự chọn đến khi cả bàn gọi trúng tên.",
+      "text": "Ảnh GIF bốn nhịp: {A} chỉ được lặp đi lặp lại đúng chuỗi bốn động tác ngắn để diễn một loài vật khác thường tự chọn đến khi cả bàn gọi trúng tên.",
       "requiresPlayers": 1
     },
     {
@@ -3715,7 +3715,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 3,
-      "text": "Cuộc chiến tâng bốc: {A} và {B} luân phiên ném lời khen hoa mỹ về nhau trong 20 giây; ai lặp ý cũ hay khựng quá 2 giây phải cúi chào đối phương kiểu quý tộc.",
+      "text": "Cuộc chiến tâng bốc: {A} và {B} thay nhau ném lời khen hoa mỹ về nhau trong 20 giây; ai lặp ý cũ hay khựng quá 2 giây phải cúi chào đối phương kiểu quý tộc.",
       "requiresPlayers": 2
     },
     {
@@ -3723,7 +3723,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 3,
-      "text": "Bằng giọng kể chuyện cổ tích ngọt ngào cho thiếu nhi, {A} kể 20 giây cảnh chạy deadline lúc 11 giờ 58 đêm mà tuyệt đối không được lên giọng cuống quýt.",
+      "text": "Bằng giọng kể chuyện cổ tích ngọt ngào cho thiếu nhi, {A} kể 20 giây cảnh chạy deadline lúc 11 giờ 58 đêm mà nhất quyết không được lên giọng cuống quýt.",
       "subtext": "Giọng càng êm đềm lúc kể máy tính treo càng khiến cả bàn cười xỉu.",
       "requiresPlayers": 1
     },
@@ -3749,7 +3749,7 @@ export const DRINKING_DECK: Deck = {
       "type": "dare",
       "level": 3,
       "text": "Jingle thực đơn 15 giây: {A} chọn ba món ăn hoặc món nước quanh bàn rồi ghép thành đoạn nhạc quảng cáo bắt tai như nhạc hiệu phát trên tivi.",
-      "subtext": "Cuối bài nhớ chốt bằng một câu slogan thật kêu kèm cái nháy mắt.",
+      "subtext": "Cuối bài nhớ chốt bằng một câu slogan thật chất kèm cái nháy mắt.",
       "requiresPlayers": 1
     },
     {
@@ -3782,7 +3782,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 3,
-      "text": "Gieo vần bắt buộc 20 giây: {A} tường thuật bầu không khí buổi tụ tập hôm nay nhưng cuối mỗi câu bắt buộc gieo vần ƠI hoặc ANH thật trôi chảy.",
+      "text": "Gieo vần bắt buộc 20 giây: {A} tường thuật bầu không khí buổi tụ tập hôm nay nhưng cuối mỗi câu bắt buộc gieo vần ƠI hoặc ANH mượt.",
       "subtext": "Bí vần quá 3 giây là cả bàn đồng thanh hô Hết giờ.",
       "requiresPlayers": 1
     },
@@ -3808,7 +3808,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 3,
-      "text": "Hai người một thân thể: {A} chỉ diễn biểu cảm mặt còn {B} đứng cạnh múa tay cùng mô tả cảnh Làm vỡ đĩa rồi giấu mẹ cho cả bàn giải mã.",
+      "text": "Hai người một thân thể: {A} chỉ diễn biểu cảm mặt còn {B} đứng cạnh múa tay cùng tả cảnh Làm vỡ đĩa rồi giấu mẹ cho cả bàn giải mã.",
       "requiresPlayers": 2
     },
     {
@@ -3824,7 +3824,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 3,
-      "text": "Loa phát thanh siêu thị thông báo khẩn: {A} đọc tin tìm người đi lạc tả một thành viên trên bàn bằng ba đặc điểm vừa hài hước vừa đáng yêu.",
+      "text": "Loa phát thanh siêu thị thông báo khẩn: {A} đọc tin tìm người đi lạc tả một thành viên trên bàn bằng ba đặc điểm vừa lầy vừa đáng yêu.",
       "requiresPlayers": 1
     },
     {
@@ -3849,7 +3849,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 3,
-      "text": "Tua băng cát-sét sống: {A} hát một đoạn nhạc quen, người đối diện vẩy tay phải thì hát nhanh gấp đôi, vẩy tay trái thì hát chậm rì méo tiếng như sắp hết pin.",
+      "text": "Tua băng cát-sét sống: {A} hát một đoạn nhạc quen, bạn ngồi đối diện vẩy tay phải thì hát nhanh gấp đôi, vẩy tay trái thì hát chậm rì méo tiếng như sắp hết pin.",
       "requiresPlayers": 1
     },
     {
@@ -3908,7 +3908,7 @@ export const DRINKING_DECK: Deck = {
       "type": "dare",
       "level": 3,
       "text": "Giải mã thành ngữ: {A} nghĩ một câu thành ngữ Việt Nam rồi diễn hoàn toàn không lời 20 giây; chỉ riêng {B} được quyền chốt đáp án cho đội.",
-      "subtext": "Mọi người xung quanh chỉ được cười cổ vũ, tuyệt đối không nhắc bài.",
+      "subtext": "Mọi người xung quanh chỉ được cười cổ vũ, nhất quyết không nhắc bài.",
       "requiresPlayers": 2
     },
     {
@@ -3964,7 +3964,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 3,
-      "text": "Cabin bình luận chung kết: {A} tường thuật sôi nổi từng cử chỉ nhỏ của người đối diện như trận bóng nảy lửa, {B} phân tích chiến thuật đầy nghiêm túc.",
+      "text": "Cabin bình luận chung kết: {A} tường thuật sôi nổi từng cử chỉ nhỏ của bạn ngồi đối diện như trận bóng nảy lửa, {B} phân tích chiến thuật đầy nghiêm túc.",
       "requiresPlayers": 2
     },
     {
@@ -3972,7 +3972,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 3,
-      "text": "Ảo thuật gia đường phố tự tin tuyệt đối: {A} diễn màn biến hóa hoành tráng với chiếc ống hút hoặc chiếc muỗng rồi cúi chào kiêu hãnh dù ai cũng thấy mánh.",
+      "text": "Ảo thuật gia đường phố tự tin nhất quyết: {A} diễn màn biến hóa hoành tráng với chiếc ống hút hoặc chiếc muỗng rồi cúi chào kiêu hãnh dù ai cũng thấy mánh.",
       "requiresPlayers": 1
     },
     {
@@ -3988,7 +3988,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 3,
-      "text": "Đạo diễn khó tính tuyển vai chính: {A} trực tiếp chỉ đạo người đối diện chỉnh góc mặt và ánh mắt trong 20 giây cho cảnh quay Thấy Đồ Ăn Vừa Bưng Ra.",
+      "text": "Đạo diễn khó tính tuyển vai chính: {A} trực tiếp chỉ đạo bạn ngồi đối diện chỉnh góc mặt và ánh mắt trong 20 giây cho cảnh quay Thấy Đồ Ăn Vừa Bưng Ra.",
       "requiresPlayers": 1
     },
     {
@@ -4012,7 +4012,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 3,
-      "text": "Học viện khen mượt: {A} ném ba từ khóa chẳng liên quan như viên gạch, bầu trời, cà phê sữa; {B} lập tức ghép cả ba thành một lời khen cực ngọt tặng {A}.",
+      "text": "Học viện khen mượt: {A} ném ba từ khóa chẳng liên quan như viên gạch, bầu trời, cà phê sữa; {B} ngay ghép cả ba thành một câu khen cực ngọt tặng {A}.",
       "requiresPlayers": 2
     },
     {
@@ -4020,7 +4020,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 3,
-      "text": "Đài phát thanh nhiễu sóng: {A} và {B} cùng đọc quảng cáo kem đánh răng tự bịa, một người giọng siêu trầm, người kia siêu cao kèm tiếng rè bất chợt.",
+      "text": "Đài phát thanh nhiễu sóng: {A} và {B} cùng đọc quảng cáo kem đánh răng tự bịa, một người giọng trầm hết cỡ, người kia siêu cao kèm tiếng rè bất ngờ.",
       "requiresPlayers": 2
     },
     {
@@ -4028,7 +4028,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 3,
-      "text": "Rủ ăn trưa công sở: {A} và {B} diễn 25 giây màn đùn đẩy Hôm nay ăn gì cũng được nhưng đề xuất món nào cũng viện lý do sáng tạo để gạt phắt.",
+      "text": "Rủ ăn trưa hội bạn: {A} và {B} diễn 25 giây màn chốt kèo Hôm nay ăn gì cũng được nhưng đề xuất món nào cũng viện lý do sáng tạo để gạt phắt.",
       "requiresPlayers": 2
     },
     {
@@ -4052,7 +4052,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "action",
       "level": 3,
-      "text": "Đèn đỏ đèn xanh tại ghế: người vừa rút bài quay đi rồi thình lình ngoảnh lại hô Đứng hình; cả bàn lập tức bất động như tượng đồng suốt 6 giây.",
+      "text": "Đèn đỏ đèn xanh tại ghế: người vừa rút bài quay đi rồi thình lình ngoảnh lại hô Đứng hình; cả bàn ngay bất động như tượng đồng suốt 6 giây.",
       "requiresPlayers": 0
     },
     {
@@ -4068,7 +4068,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 3,
-      "text": "Phát minh thế kỷ: {A} ghép hai món đồ trên bàn thành siêu thiết bị tương lai, còn {B} lập tức hóa CEO công nghệ lên sân khấu ra mắt sản phẩm trong 25 giây.",
+      "text": "Phát minh thế kỷ: {A} ghép hai món đồ trên bàn thành siêu thiết bị tương lai, còn {B} ngay hóa CEO công nghệ lên sân khấu ra mắt sản phẩm trong 25 giây.",
       "requiresPlayers": 2
     },
     {
@@ -4076,7 +4076,7 @@ export const DRINKING_DECK: Deck = {
       "deckId": "drinking_vn",
       "type": "dare",
       "level": 3,
-      "text": "Đối thoại bảng chữ cái: {A} và {B} thương lượng chia miếng pizza cuối, câu đầu mở bằng chữ A, câu kế chữ B, cứ nối liên tiếp ít nhất tới chữ H.",
+      "text": "Đối thoại bảng chữ cái: {A} và {B} thương lượng chia miếng pizza cuối, câu đầu mở bằng chữ A, câu kế chữ B, cứ nối liền ít nhất tới chữ H.",
       "requiresPlayers": 2
     },
     {

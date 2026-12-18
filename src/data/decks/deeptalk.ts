@@ -2,8 +2,8 @@ import type { Deck } from '../../types/game';
 
 export const DEEPTALK_DECK: Deck = {
   "id": "deeptalk_vn",
-  "name": "Tâm Sự Sâu",
-  "subtitle": "Hỏi chuyện và hiểu nhau theo cấp độ",
+  "name": "Tâm Sự",
+  "subtitle": "Lúc bớt quậy, nói thật lòng chút nha!",
   "category": "deeptalk",
   "themeColor": "#8B5CF6",
   "accentGradient": "from-violet-600 to-indigo-600",
@@ -14,7 +14,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 1,
-      "text": "Một hành động tử tế nho nhỏ của người lạ ngoài phố từng khiến ngày hôm đó của {A} sáng bừng lên ra sao?",
+      "text": "Một việc tử tế nhỏ của người lạ ngoài phố từng khiến hôm đó của {A} sáng bừng lên ra sao?",
       "requiresPlayers": 1
     },
     {
@@ -30,7 +30,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 1,
-      "text": "Phần việc nào trong công việc hoặc ngành học hiện tại vẫn mang lại cho {A} cảm giác hào hứng nhất?",
+      "text": "Lúc nhạc vừa tắt và cả đám chuẩn bị về, điều gì khiến {A} thấy hôm nay đi chơi thật đáng?",
       "requiresPlayers": 1
     },
     {
@@ -38,7 +38,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 1,
-      "text": "Nguyên tắc sinh hoạt nhỏ nào trong ngày mà {A} luôn cố duy trì kể cả những tuần quay cuồng nhất?",
+      "text": "Thói quen nhỏ nào trong ngày mà {A} luôn cố giữ kể cả những tuần quay cuồng nhất?",
       "requiresPlayers": 1
     },
     {
@@ -46,7 +46,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 1,
-      "text": "{A} thích đi du lịch kiểu ghé thật nhiều điểm nổi tiếng hay chỉ ở yên một chỗ tận hưởng không khí bản địa?",
+      "text": "{A} thích đi du lịch kiểu ghé thật nhiều điểm nổi tiếng hay chỉ ở yên một chỗ tận hưởng không khí ở đó?",
       "requiresPlayers": 1
     },
     {
@@ -54,7 +54,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 1,
-      "text": "Nếu viết một tấm bưu thiếp gửi cho chính mình đúng một năm sau, câu mở đầu của {A} sẽ là gì?",
+      "text": "Gặp một người bán hàng nhớ món mình hay gọi, {A} có vui không?",
       "requiresPlayers": 1
     },
     {
@@ -62,7 +62,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 1,
-      "text": "Tỉnh thành hay vùng đất nào ở Việt Nam mà {A} nhất định muốn ghé thăm trong hai năm tới?",
+      "text": "Câu nói nào của thầy cô nghe tưởng bình thường mà {A} lại nhớ mãi?",
       "requiresPlayers": 1
     },
     {
@@ -78,7 +78,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 1,
-      "text": "Nghi thức buổi sáng nho nhỏ nào như mở cửa sổ đón gió hay pha tách trà giúp {A} khởi đầu ngày mới êm ái?",
+      "text": "Thói quen mỗi sáng nho nhỏ nào như mở cửa sổ đón gió hay pha tách trà giúp {A} bắt đầu ngày dễ chịu?",
       "requiresPlayers": 1
     },
     {
@@ -86,7 +86,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 1,
-      "text": "Hoạt động tụ tập nào khiến {A} cảm thấy dễ bắt chuyện và thân nhanh nhất với những người bạn mới quen?",
+      "text": "Một thói quen từ hồi tiểu học {A} nhận ra vẫn chưa bỏ?",
       "requiresPlayers": 1
     },
     {
@@ -94,7 +94,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 1,
-      "text": "{A} cảm thấy đầu óc mình minh mẫn nhất vào sáng tinh mơ, buổi chiều mát hay lúc phố lên đèn về đêm?",
+      "text": "Nếu có một giờ tự do không phải làm bài hay lo chuyện gì, {A} muốn dùng nó ra sao?",
       "requiresPlayers": 1
     },
     {
@@ -118,7 +118,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 1,
-      "text": "Món ăn nào hồi nhỏ {A} nhất quyết không chịu đụng đũa nhưng lớn lên lại bỗng thấy ngon miệng bất ngờ?",
+      "text": "Nếu được nghe một bài nhạc ngồi cạnh cửa sổ lúc tan học, {A} chọn bài nào?",
       "requiresPlayers": 1
     },
     {
@@ -126,7 +126,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 1,
-      "text": "Hồi còn đi học, môn học nào {A} thích tới tiết nhất nhờ không khí lớp học hoặc cách giảng sinh động?",
+      "text": "Một món ăn gắn liền với hồi nhỏ mà cứ gặp là {A} muốn ăn?",
       "requiresPlayers": 1
     },
     {
@@ -150,7 +150,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 1,
-      "text": "Thói quen dễ thương nào ở hiện tại mà {A} mong phiên bản năm năm tới của mình vẫn giữ nguyên?",
+      "text": "{A} nghĩ cái gì làm một buổi học nhóm vui mà vẫn hiệu quả?",
       "requiresPlayers": 1
     },
     {
@@ -158,7 +158,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 1,
-      "text": "{A}, kỹ năng đời thường nào như nấu một món cầu kỳ, bơi lội hay sửa đồ mà bạn muốn học cho thật thạo?",
+      "text": "Nếu cuộc đời có album ảnh nổi bật, chuyện gì của {A} sẽ nằm ở ảnh bìa tháng này?",
       "requiresPlayers": 1
     },
     {
@@ -174,7 +174,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 1,
-      "text": "Khi đầu óc hơi căng sau giờ học hay giờ làm, cách nhanh nhất giúp {A} xả hơi và nhẹ đầu lại là gì?",
+      "text": "Nếu có một chỗ để treo ảnh của cả hội, {A} muốn treo ở đâu?",
       "requiresPlayers": 1
     },
     {
@@ -190,7 +190,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 1,
-      "text": "Sau một tuần làm việc dày đặc, {A} nạp lại sức bằng cách ở nhà nghỉ ngơi, đi dạo một mình hay tụ tập hội bạn?",
+      "text": "{A} mong có thêm chút thời gian làm chuyện gì trong tuần?",
       "requiresPlayers": 1
     },
     {
@@ -206,7 +206,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 1,
-      "text": "{A}, có thầy cô cũ nào từng nói một câu nhận xét hay bài học khiến bạn nhớ và trân trọng mãi tới giờ?",
+      "text": "{A}, có thầy cô cũ nào từng nói một câu nhận xét hay bài học khiến bạn nhớ và quý đến giờ?",
       "requiresPlayers": 1
     },
     {
@@ -214,7 +214,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 1,
-      "text": "Lần đầu tự đi làm thêm, tự đi chơi xa hay tự xoay xở cuộc sống riêng để lại cho {A} kỷ niệm vui nào?",
+      "text": "Có trò chơi nào {A} thích vì ngồi cạnh nhau cười nhiều hơn là thắng thua?",
       "requiresPlayers": 1
     },
     {
@@ -230,7 +230,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 1,
-      "text": "Chi tiết nào trong căn phòng khiến {A} bước vào là thấy đúng cảm giác ấm cúng của nhà mình?",
+      "text": "Lúc gặp một người lạ tử tế, {A} có hay nhớ mãi chuyện đó không?",
       "requiresPlayers": 1
     },
     {
@@ -238,7 +238,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 1,
-      "text": "Với {A}, độ ngon của một bữa ăn phụ thuộc nhiều hơn vào tay nghề đầu bếp hay vào không khí người ngồi cùng?",
+      "text": "{A} nhớ buổi sáng hồi bé nhất qua tiếng rao, tiếng xe hay âm thanh nào khác?",
       "requiresPlayers": 1
     },
     {
@@ -262,7 +262,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 1,
-      "text": "{A} có sở thích sưu tầm món đồ xinh xắn nào như cốc gốm, sách cũ, nến thơm hay chậu cây mini không?",
+      "text": "Đi đâu {A} thường cảm thấy “à, tới đây là được nghỉ đầu rồi”?",
       "requiresPlayers": 1
     },
     {
@@ -270,7 +270,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 1,
-      "text": "{A} có một danh sách nhạc riêng chuyên bật lên lúc muốn thư giãn đầu óc hoặc chạy xe hóng gió chiều không?",
+      "text": "{A} có một playlist riêng chuyên bật lên lúc muốn thư giãn đầu óc hoặc chạy xe hóng gió chiều không?",
       "requiresPlayers": 1
     },
     {
@@ -278,7 +278,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 1,
-      "text": "Trong hội bạn, {A} thường đóng vai người khởi xướng cuộc hẹn, người tìm quán ngon hay người giữ đúng giờ?",
+      "text": "Một việc đơn giản mà ai đó làm cho {A} khiến cả ngày tự nhiên vui hơn?",
       "requiresPlayers": 1
     },
     {
@@ -294,7 +294,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 1,
-      "text": "Bộ truyện tranh hay phim hoạt hình nào thuở nhỏ khiến {A} chiều nào cũng canh đúng giờ để xem?",
+      "text": "{A} muốn thử một hoạt động gì cùng hội bạn mà trước giờ toàn chỉ nói cho vui?",
       "requiresPlayers": 1
     },
     {
@@ -302,7 +302,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 1,
-      "text": "Khoảnh khắc thời tiết nào trong năm hễ vừa bước ra khỏi cửa là {A} thấy dễ chịu vô cùng?",
+      "text": "Khoảnh khắc thời tiết nào trong năm hễ vừa bước ra khỏi cửa là {A} thấy dễ chịu rất?",
       "requiresPlayers": 1
     },
     {
@@ -310,7 +310,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 1,
-      "text": "Chuyện gì hồi mười tám tuổi {A} từng thấy to tát vô cùng nhưng giờ ngoảnh lại chỉ thấy nhẹ tênh?",
+      "text": "Chuyện gì hồi mười tám tuổi {A} từng thấy to tát rất nhưng giờ ngoảnh lại chỉ thấy nhẹ tênh?",
       "requiresPlayers": 1
     },
     {
@@ -318,7 +318,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 1,
-      "text": "Khi làm việc nhóm, {A} thấy mình phát huy tốt nhất ở vai lên ý tưởng, kiểm tra chi tiết hay đứng thuyết trình?",
+      "text": "Nếu chuyến đi sắp tới được thêm một điểm đến bất ngờ, {A} chọn kiểu nơi nào?",
       "requiresPlayers": 1
     },
     {
@@ -326,7 +326,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 1,
-      "text": "Giữa sống nhanh để trải nghiệm nhiều và sống chậm để tận hưởng kỹ, {A} thấy mình đang hợp nhịp nào hơn?",
+      "text": "Một khoảnh khắc ở trường {A} từng thấy may vì mình có mặt?",
       "requiresPlayers": 1
     },
     {
@@ -334,7 +334,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 1,
-      "text": "Giữa đô thị nhộn nhịp tiện nghi và thị trấn yên bình gần thiên nhiên, {A} thấy nơi nào hợp gắn bó lâu dài hơn?",
+      "text": "Giữa đô thị nhộn nhịp tiện nghi và thị trấn yên bình gần thiên nhiên, {A} thấy nơi nào hợp ở lâu dài hơn?",
       "requiresPlayers": 1
     },
     {
@@ -358,7 +358,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 1,
-      "text": "Khi bước vào quán cà phê mới, {A} hay chọn bàn sát cửa sổ, khu thoáng ngoài trời hay góc yên tĩnh bên trong?",
+      "text": "{A} muốn có tấm ảnh chung với mọi người theo phong cách gì để sau này xem lại?",
       "requiresPlayers": 1
     },
     {
@@ -366,7 +366,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 1,
-      "text": "Thói quen nhẹ nhàng nào trước giờ đi ngủ thường giúp {A} thả lỏng và ngủ sâu giấc hơn hẳn?",
+      "text": "{A} muốn đổi góc học bài thành không gian như thế nào để thấy dễ chịu?",
       "requiresPlayers": 1
     },
     {
@@ -374,7 +374,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 1,
-      "text": "Dấu hiệu nhỏ nào trong cuộc trò chuyện khiến {A} biết ngay mình cực kỳ hợp sóng với một người bạn?",
+      "text": "Dấu hiệu nhỏ nào trong cuộc trò chuyện khiến {A} biết ngay mình cực hợp sóng với một người bạn?",
       "requiresPlayers": 1
     },
     {
@@ -390,7 +390,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 1,
-      "text": "Hồi bé, điều gì ở kỳ nghỉ hè luôn làm {A} háo hức đếm ngược từ lúc chưa thi xong học kỳ?",
+      "text": "Mỗi khi mở cửa bước vào nhà, thứ gì khiến {A} thấy nhẹ nhõm nhất?",
       "requiresPlayers": 1
     },
     {
@@ -398,7 +398,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 1,
-      "text": "Bữa ăn bình dân nào từng khiến {A} thấy ngon miệng và ấm bụng hơn cả những bữa tiệc cầu kỳ?",
+      "text": "Bữa ăn bình dân nào từng khiến {A} thấy ngon miệng và ấm bụng hơn cả tiệc linh đình?",
       "requiresPlayers": 1
     },
     {
@@ -414,7 +414,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 1,
-      "text": "Một dự án, bài tập lớn hay sản phẩm nào đã hoàn thành khiến {A} nhắc tới vẫn thấy rất tự hào?",
+      "text": "Một người kể chuyện có kiểu nói gì khiến {A} muốn nghe tiếp?",
       "requiresPlayers": 1
     },
     {
@@ -430,7 +430,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 1,
-      "text": "{A} có tin những cuộc gặp gỡ tình cờ trong đời thường hay mang tới một điều thú vị bất ngờ không?",
+      "text": "Có một ngày nào {A} nhớ như in vì mọi việc cứ ngẫu nhiên suôn sẻ?",
       "requiresPlayers": 1
     },
     {
@@ -438,7 +438,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 1,
-      "text": "{A} muốn nhắn điều gì cho chính mình của mười năm sau về hội bạn đang ngồi cùng bàn hôm nay?",
+      "text": "{A} muốn thử cùng bạn một món ăn mới ở quán lạ hay tự làm món đó ở nhà?",
       "requiresPlayers": 1
     },
     {
@@ -462,7 +462,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 1,
-      "text": "Có góc quen nào quanh nơi ở như công viên, bờ hồ hay tiệm trà yên tĩnh mà {A} hay ghé để hít thở gió trời?",
+      "text": "{A} nghĩ mình sẽ vẫn còn thích hoạt động nào khi lớn hơn mười tuổi?",
       "requiresPlayers": 1
     },
     {
@@ -470,7 +470,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 1,
-      "text": "Món quà nhỏ hoặc sự quan tâm bất ngờ nào từ bạn bè từng khiến {A} nhớ mãi tới tận bây giờ?",
+      "text": "Có chuyện nhỏ tuần này {A} mong được kể cho người khác nghe ngay khi có dịp?",
       "requiresPlayers": 1
     },
     {
@@ -486,7 +486,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 1,
-      "text": "{A}, kể lại một pha nghịch ngợm thời đi học mà giờ nhắc tới chỉ thấy buồn cười chứ không ngại nữa.",
+      "text": "Một hoạt động hồi cấp dưới mà {A} chưa chơi lại lần nào nhưng vẫn thấy muốn thử?",
       "requiresPlayers": 1
     },
     {
@@ -494,7 +494,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 1,
-      "text": "Trong gia đình, ai thường âm thầm lo những việc nhỏ nhặt khiến {A} càng trưởng thành càng thấy biết ơn?",
+      "text": "Nếu được làm một cuốn lưu bút kiểu mới, {A} muốn ghi gì ở trang đầu?",
       "requiresPlayers": 1
     },
     {
@@ -518,7 +518,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 1,
-      "text": "Khi chọn mua một món đồ dùng lâu dài, {A} đặt tiêu chí bền bỉ, đẹp mắt hay tiện dụng lên hàng đầu?",
+      "text": "{A} thích đi thư viện để đọc thật hay chỉ để ngắm cả không gian yên?",
       "requiresPlayers": 1
     },
     {
@@ -526,7 +526,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 1,
-      "text": "Khi tới một cảnh đẹp, {A} ưu tiên chụp thật nhiều ảnh giữ kỷ niệm hay cất máy để ngắm trọn bằng mắt trước?",
+      "text": "Cảnh nào {A} muốn quay thật chậm nếu tự dựng video về một ngày gần đây?",
       "requiresPlayers": 1
     },
     {
@@ -534,7 +534,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 1,
-      "text": "Trải nghiệm giản dị nào {A} hy vọng bản thân vẫn luôn thấy háo hức như lần đầu dù nhiều năm trôi qua?",
+      "text": "Trải nghiệm giản dị nào {A} hy vọng bản thân luôn thấy háo hức như lần đầu dù nhiều năm trôi qua?",
       "requiresPlayers": 1
     },
     {
@@ -550,7 +550,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 1,
-      "text": "Chủ đề nào {A} có thể hào hứng kể liền mười lăm phút không nghỉ nếu gặp đúng người thích nghe?",
+      "text": "Nếu có một chiều lang thang qua phố quen, {A} ghé chỗ nào đầu tiên?",
       "requiresPlayers": 1
     },
     {
@@ -558,7 +558,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 1,
-      "text": "Vào một ngày âm u dễ tụt tâm trạng, món ăn hay hoạt động nào gần như luôn kéo tinh thần {A} vui lại ngay?",
+      "text": "Một món quà rất đơn giản mà {A} có thể tặng bạn bè để họ vui?",
       "requiresPlayers": 1
     },
     {
@@ -582,7 +582,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 1,
-      "text": "Món quà sinh nhật hoặc phần thưởng học tập nào hồi nhỏ từng được {A} nâng niu giữ rất kỹ?",
+      "text": "{A} thấy thú vị nhất khi một người kể về gia đình, sở thích hay chuyện họ làm hằng ngày?",
       "requiresPlayers": 1
     },
     {
@@ -590,7 +590,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 1,
-      "text": "Kỹ năng nhỏ nào học được từ hồi đi làm thêm hay sinh hoạt câu lạc bộ mà tới giờ {A} vẫn thấy cực kỳ hữu ích?",
+      "text": "Kỹ năng nhỏ nào học được khi đi làm thêm hay sinh hoạt câu lạc bộ mà tới giờ {A} vẫn thấy cực hữu ích?",
       "requiresPlayers": 1
     },
     {
@@ -598,7 +598,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 1,
-      "text": "Thói quen nào của người lớn xưa kia {A} từng thấy khó hiểu như mê trồng cây hay thích ngủ sớm mà giờ lại giống hệt?",
+      "text": "{A} có thói quen gì làm một mình nhưng sẽ vui hơn nếu có bạn cùng làm?",
       "requiresPlayers": 1
     },
     {
@@ -622,7 +622,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 1,
-      "text": "Lúc xem phim hoặc đọc tiểu thuyết, {A} chuộng cái kết rõ ràng trọn vẹn hay kết mở để tự tưởng tượng thêm?",
+      "text": "Một điều {A} học được nhờ làm đồ thủ công hoặc tự sửa món đồ?",
       "requiresPlayers": 1
     },
     {
@@ -630,7 +630,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 1,
-      "text": "Nếu bỏ một món đồ tượng trưng cho năm nay vào chiếc hộp thời gian để năm năm nữa mở ra, {A} chọn món gì?",
+      "text": "Một điều {A} biết về quê nhà mà muốn kể cho bạn ở nơi khác?",
       "requiresPlayers": 1
     },
     {
@@ -646,7 +646,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 1,
-      "text": "Giữa đọc sách giấy, xem phim tài liệu và nghe kể chuyện âm thanh, cách giải trí nào hợp nhịp của {A} nhất?",
+      "text": "{A} thường thấy đầu óc nhẹ nhất sau khi tắm, nghe nhạc hay dọn bàn học?",
       "requiresPlayers": 1
     },
     {
@@ -654,7 +654,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 1,
-      "text": "{A} đã từng thử viết vài dòng nhật ký, ghi chú tổng kết ngày hay vẽ nguệch ngoạc để sắp xếp suy nghĩ chưa?",
+      "text": "{A} từng thử viết vài dòng nhật ký, ghi chú tổng kết ngày hay vẽ linh tinh để gỡ rối trong đầu chưa?",
       "requiresPlayers": 1
     },
     {
@@ -662,7 +662,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 1,
-      "text": "Mỗi lần đi ăn đông người, việc lặt vặt nào trên bàn mà {A} hay tự giác làm giúp mọi người nhất?",
+      "text": "Nếu {A} được mời lên sân khấu kể về một sở thích, sẽ nói về điều gì?",
       "requiresPlayers": 1
     },
     {
@@ -686,7 +686,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 1,
-      "text": "Điểm dễ thương nào ở khu phố hoặc thành phố đang sống khiến {A} thấy gắn bó dù đôi khi cũng kẹt xe?",
+      "text": "Một phần việc trong buổi sinh hoạt lớp mà {A} luôn muốn tham gia?",
       "requiresPlayers": 1
     },
     {
@@ -694,7 +694,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 1,
-      "text": "Môi trường mới nào như đại học, câu lạc bộ hay nơi ở mới từng giúp {A} mở mang góc nhìn rõ rệt nhất?",
+      "text": "{A} hay thấy vui vì những tin nhắn bất ngờ vào lúc nào?",
       "requiresPlayers": 1
     },
     {
@@ -710,7 +710,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 1,
-      "text": "Điều tưởng nhỏ nhặt nào trên bàn ăn chung lại khiến {A} thấy được tôn trọng và thoải mái nhất?",
+      "text": "Cứ nhắc đến kỳ nghỉ hè, {A} liên tưởng tới nơi nào ngay lập tức?",
       "requiresPlayers": 1
     },
     {
@@ -718,7 +718,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 1,
-      "text": "Giữa việc thử một quán ăn mới mở và quay lại quán ruột quen mặt, {A} thường chọn phương án nào nhiều hơn?",
+      "text": "Giữa việc thử một quán ăn mới mở và quay lại quán ruột quen mặt, {A} thường chọn cách nào nhiều hơn?",
       "requiresPlayers": 1
     },
     {
@@ -726,7 +726,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 1,
-      "text": "Trong năm tới, {A} mong mình sẽ ưu tiên dành thêm nhiều thời gian chất lượng cho điều gì hay cho ai nhất?",
+      "text": "Món đồ nào {A} dù cũ vẫn muốn xài tiếp vì quá nhiều kỷ niệm?",
       "requiresPlayers": 1
     },
     {
@@ -750,7 +750,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 1,
-      "text": "Chuyện dọn gọn lại bàn làm việc hay sắp xếp góc phòng có giúp tinh thần {A} thấy mới mẻ hẳn lên không?",
+      "text": "{A} có muốn thử tổ chức một bữa ăn mà mỗi người mang một món tự làm không?",
       "requiresPlayers": 1
     },
     {
@@ -758,7 +758,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 1,
-      "text": "{A} thấy thoải mái hơn ở buổi gặp rôm rả đông người hay cuộc trò chuyện rủ rỉ nhóm hai ba người?",
+      "text": "Nếu được tự chọn địa điểm cho một chiều thứ bảy thật chill, {A} chọn chỗ nào?",
       "requiresPlayers": 1
     },
     {
@@ -774,7 +774,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 1,
-      "text": "Món đồ dùng học tập nào hồi tiểu học từng khiến {A} tự hào muốn khoe ngay với cả lớp?",
+      "text": "Món đồ dùng học tập nào {A} muốn mua lại phiên bản ngày xưa cho vui?",
       "requiresPlayers": 1
     },
     {
@@ -798,7 +798,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 1,
-      "text": "Kiểu đồng đội hay bạn học cùng nhóm nào chỉ cần biết được xếp chung đội là {A} thấy yên tâm ngay?",
+      "text": "Một trò hồi nhỏ {A} muốn tổ chức lại cho hội bạn chơi?",
       "requiresPlayers": 1
     },
     {
@@ -806,7 +806,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 1,
-      "text": "Nếu phải chọn giữa không gian gọn gàng tối giản và căn phòng nhiều đồ kỷ niệm, {A} nghiêng về bên nào?",
+      "text": "Nếu phải chọn giữa không gian gọn gàng tối giản và căn phòng nhiều đồ kỷ niệm, {A} chọn cái nào?",
       "requiresPlayers": 1
     },
     {
@@ -814,7 +814,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 1,
-      "text": "Theo {A}, gặp mặt trò chuyện trực tiếp có điểm ấm áp nào mà nhắn chữ qua mạng khó thể thay thế được?",
+      "text": "Nếu nhà có một góc nhỏ để đọc sách, {A} muốn đặt thêm thứ gì?",
       "requiresPlayers": 1
     },
     {
@@ -830,7 +830,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 1,
-      "text": "Ngôi nhà hay căn hộ mơ ước trong tương lai của {A} nhất định phải có một góc đặc biệt như thế nào?",
+      "text": "Khoảng thời gian nào {A} thấy mình sáng tạo nhất trong ngày?",
       "requiresPlayers": 1
     },
     {
@@ -846,7 +846,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 1,
-      "text": "Hình thức vận động nhẹ nhàng nào như đi bộ, giãn cơ hay đạp xe giúp {A} vừa khỏe người vừa thoáng đầu nhất?",
+      "text": "{A} mong hội bạn có một cuộc hẹn ở nơi yên tĩnh hay nơi đông vui?",
       "requiresPlayers": 1
     },
     {
@@ -854,7 +854,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 1,
-      "text": "Có câu đùa riêng hoặc biệt danh dễ thương nào từ nhóm bạn cũ mà {A} nhớ lại vẫn tủm tỉm cười?",
+      "text": "Có câu đùa riêng hoặc biệt danh dễ thương nào từ hội bạn cũ mà {A} nhớ lại vẫn tủm tỉm cười?",
       "requiresPlayers": 1
     },
     {
@@ -862,7 +862,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 1,
-      "text": "Nguồn cảm hứng của {A} hay đến nhanh nhất từ thiên nhiên, âm nhạc, sách báo hay những cuộc trò chuyện?",
+      "text": "Có chi tiết nào trong phòng của {A} thể hiện rõ gu của mình?",
       "requiresPlayers": 1
     },
     {
@@ -878,7 +878,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 1,
-      "text": "Bản nhạc hoặc kênh podcast nào từng làm bạn đồng hành giúp {A} thấy những chặng đường dài bớt mệt hẳn?",
+      "text": "Một điều thú vị {A} biết nhờ người lớn tuổi trong gia đình kể lại?",
       "requiresPlayers": 1
     },
     {
@@ -894,7 +894,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 1,
-      "text": "Một kiến thức mới hoặc kỹ năng hay ho nào {A} vừa học được dạo gần đây và rất háo hức muốn ứng dụng?",
+      "text": "Nếu phải đặt tên cho ngày gần đây thấy vui nhất, {A} gọi nó là gì?",
       "requiresPlayers": 1
     },
     {
@@ -910,7 +910,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 1,
-      "text": "Trời nắng trong xanh hay chiều mưa rả rích se lạnh dễ để lại nhiều kỷ niệm đẹp hơn trong mắt {A}?",
+      "text": "Lúc có khách đến chơi, {A} thích bày đồ ăn hay đứng kể chuyện?",
       "requiresPlayers": 1
     },
     {
@@ -926,7 +926,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 1,
-      "text": "{A}, trước khi năm nay khép lại, có cột mốc vui vẻ nào bạn muốn tự mình hoàn thành cho trọn vẹn?",
+      "text": "{A} thích cái cảm giác trước chuyến đi hay lúc xem lại hình sau chuyến đi hơn?",
       "requiresPlayers": 1
     },
     {
@@ -934,7 +934,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 1,
-      "text": "{A}, nếu cuối tuần chọn một hoạt động giải trí cùng hội bạn như cầu lông, hát hò hay boardgame, bạn chọn gì?",
+      "text": "Một người bạn có thói quen chia sẻ thứ gì khiến {A} thấy rất dễ thương?",
       "requiresPlayers": 1
     },
     {
@@ -958,7 +958,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 1,
-      "text": "Có nét tính cách hơi trái ngược nhau ở bản thân mà {A} thỉnh thoảng nghĩ tới lại tự bật cười không?",
+      "text": "Bạn hỏi làm gì để vui lên nhanh, {A} trả lời gì?",
       "requiresPlayers": 1
     },
     {
@@ -966,7 +966,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 1,
-      "text": "Món cơm nhà nào do người thân nấu hồi bé mà lớn lên {A} khó tìm được hàng quán nào nấu giống hệt?",
+      "text": "{A} có nhớ những lần cả đám đi học về rồi đứng lại tám chuyện ở cổng không?",
       "requiresPlayers": 1
     },
     {
@@ -982,7 +982,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 1,
-      "text": "Nhìn lại vài năm gần đây, quyết định thử nghiệm nhỏ nào khiến {A} vui nhất vì hồi đó đã mạnh dạn làm?",
+      "text": "Nhìn lại vài năm dạo này, quyết định thử nghiệm nhỏ nào khiến {A} vui nhất vì hồi đó đã mạnh dạn làm?",
       "requiresPlayers": 1
     },
     {
@@ -990,7 +990,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 1,
-      "text": "{A} thuộc kiểu giải quyết gọn việc từ sớm cho nhẹ đầu hay hay nảy ra ý tưởng đột phá lúc gần tới hạn?",
+      "text": "Một nơi {A} muốn ghé qua lúc có tâm trạng vui để tận hưởng trọn vẹn?",
       "requiresPlayers": 1
     },
     {
@@ -998,7 +998,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 1,
-      "text": "Kiểu lắng nghe nào từ người đối diện làm {A} muốn mở lòng chia sẻ nhiều hơn ngay trong lần đầu trò chuyện?",
+      "text": "Một sở thích của gia đình mà {A} vô tình học theo lúc nào không biết?",
       "requiresPlayers": 1
     },
     {
@@ -1022,7 +1022,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 1,
-      "text": "Đêm nhạc, lễ hội hay sự kiện văn hóa nào khiến {A} ao ước được đứng hòa mình trực tiếp ít nhất một lần?",
+      "text": "Thứ gì khiến {A} nhớ một thành phố dù đã lâu không đến?",
       "requiresPlayers": 1
     },
     {
@@ -1030,7 +1030,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 1,
-      "text": "Có thú vui nào ngày xưa {A} nghĩ mình sẽ chẳng bao giờ thích nhưng thử rồi lại thấy mê bất ngờ?",
+      "text": "Ngày mà {A} không có mạng internet, làm gì vẫn vui?",
       "requiresPlayers": 1
     },
     {
@@ -1038,7 +1038,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 1,
-      "text": "Mùi hương dễ chịu nào như cà phê mới pha, tinh dầu sả chanh hay mùi giấy sách mới giúp {A} thư thái ngay?",
+      "text": "Mùi hương dễ chịu nào như cà phê mới pha, tinh dầu sả chanh hay mùi giấy sách mới giúp {A} dễ chịu ngay?",
       "requiresPlayers": 1
     },
     {
@@ -1062,7 +1062,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 1,
-      "text": "{A} còn nhớ chuyến đi chơi xa đầu tiên trong đời cùng gia đình hay lớp học không? Kể một chi tiết ấn tượng.",
+      "text": "{A} có thích những chuyến đi không có lịch trình quá chi tiết không? Vì sao?",
       "requiresPlayers": 1
     },
     {
@@ -1070,7 +1070,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 1,
-      "text": "Niềm vui bé xíu nào vào buổi sáng như gặp đèn xanh liên tiếp hay mua kịp ổ bánh mì nóng luôn làm {A} mỉm cười?",
+      "text": "Nếu có một buổi chỉ nghe mọi người kể chuyện, {A} muốn chủ đề nào nhất?",
       "requiresPlayers": 1
     },
     {
@@ -1086,7 +1086,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 1,
-      "text": "Có cuốn sổ tay, cách ghi chú hay thói quen sắp việc nào giúp {A} thấy tuần làm việc trôi chảy hơn hẳn?",
+      "text": "{A} thích hoàn thành một việc cùng nhiều người hay tự làm rồi cho mọi người xem?",
       "requiresPlayers": 1
     },
     {
@@ -1094,7 +1094,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 1,
-      "text": "Với {A}, một ngày cuối tuần đáng giá được đo bằng số việc làm xong hay cảm giác nghỉ ngơi trọn vẹn?",
+      "text": "Khi học hoặc làm việc gì một mình, {A} thích có nhạc hay im lặng?",
       "requiresPlayers": 1
     },
     {
@@ -1118,7 +1118,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 1,
-      "text": "Nếu có dịp sống thử suốt một mùa ở vùng khí hậu khác hẳn nơi hiện tại, {A} muốn chọn điểm dừng chân nào?",
+      "text": "Một điều {A} muốn học từ bạn bè ngay vì thấy nó thú vị?",
       "requiresPlayers": 1
     },
     {
@@ -1126,7 +1126,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 1,
-      "text": "Mùa nào trong năm hợp với gu ăn mặc, đồ ăn và tâm trạng của {A} nhất?",
+      "text": "Một bài học {A} rút ra từ phim hoặc truyện mà thấy áp dụng được ngoài đời?",
       "requiresPlayers": 1
     },
     {
@@ -1134,7 +1134,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 1,
-      "text": "Khi gặp một ngày hơi trật nhịp, câu tự nhủ giản dị nào {A} hay dùng để lòng bớt vội vàng lại?",
+      "text": "Lúc gặp một ngày hơi trật nhịp, câu tự nhủ giản dị nào {A} hay dùng để lòng bớt vội vàng lại?",
       "requiresPlayers": 1
     },
     {
@@ -1150,7 +1150,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 1,
-      "text": "Màu sắc hoặc khung giờ nào trong ngày mà {A} thấy giống nhất với nguồn năng lượng tự nhiên của bản thân?",
+      "text": "Khi có một khoảnh khắc đẹp, {A} thích giữ nguyên cảm xúc hay ghi lại bằng vài dòng?",
       "requiresPlayers": 1
     },
     {
@@ -1158,7 +1158,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 1,
-      "text": "Ngoài tiền lì xì, việc gì trong những ngày cận Tết hồi nhỏ luôn khiến {A} mong chờ nhất?",
+      "text": "Nếu ngày mai được tự xếp hết thời gian, {A} sẽ dành khoảng nào cho bạn bè?",
       "requiresPlayers": 1
     },
     {
@@ -1230,7 +1230,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 1,
-      "text": "Chiều Chủ nhật, {A} thường làm gì để chuẩn bị tinh thần thật êm ái trước khi bước vào tuần mới?",
+      "text": "Chiều Chủ nhật, {A} thường làm gì để chuẩn bị tinh thần thật dễ chịu trước khi bước vào tuần mới?",
       "requiresPlayers": 1
     },
     {
@@ -1238,7 +1238,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 1,
-      "text": "{A}, hãy kể một câu chuyện nhỏ hoặc sở thích của {B} mà bạn vẫn nhớ rõ dù nghe từ khá lâu rồi.",
+      "text": "{A}, kể thử một câu chuyện nhỏ hoặc sở thích của {B} mà bạn vẫn nhớ rõ dù nghe từ khá lâu rồi.",
       "requiresPlayers": 2
     },
     {
@@ -1270,7 +1270,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 1,
-      "text": "{A} và {B} mỗi người kể một dấu hiệu trưởng thành buồn cười mà bản thân mới phát hiện dạo gần đây.",
+      "text": "{A} và {B} mỗi người kể một dấu hiệu trưởng thành buồn cười mà bản thân mới phát hiện dạo này.",
       "requiresPlayers": 2
     },
     {
@@ -1358,7 +1358,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 1,
-      "text": "Trước lúc tới buổi tụ tập này, {A} và {B} có niềm vui nho nhỏ nào vừa xảy ra trong ngày hôm nay không?",
+      "text": "Trước lúc tới buổi đi chơi này, {A} và {B} có chuyện nhỏ mà vui nào vừa xảy ra trong hôm nay không?",
       "requiresPlayers": 2
     },
     {
@@ -1526,7 +1526,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 1,
-      "text": "Hội mình cùng ôn lại một khoảnh khắc vui chung gần đây khiến ai nhớ tới cũng bật cười.",
+      "text": "Hội mình cùng ôn lại một khoảnh khắc vui chung dạo này khiến ai nhớ tới cũng bật cười.",
       "requiresPlayers": 0
     },
     {
@@ -1582,7 +1582,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 1,
-      "text": "Giữa sắm sửa món đồ xịn dùng lâu và dành khoản đó cho một chuyến đi mới, mọi người nghiêng về bên nào hơn?",
+      "text": "Giữa sắm sửa món đồ xịn dùng lâu và dành khoản đó cho một chuyến đi mới, mọi người chọn cái nào hơn?",
       "requiresPlayers": 0
     },
     {
@@ -1622,7 +1622,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 2,
-      "text": "Có niềm tin nào thời trẻ {A} từng cho là đúng tuyệt đối, nhưng sau vài năm trải nghiệm lại nhìn nhận mềm mại và khác hẳn?",
+      "text": "{A} có từng nhận được sự giúp đỡ nhỏ mà người giúp chẳng nhớ, nhưng mình nhớ hoài không?",
       "requiresPlayers": 1
     },
     {
@@ -1630,7 +1630,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 2,
-      "text": "Yếu tố cốt lõi nào khiến {A} cảm thấy công việc hoặc việc học hiện tại thật sự có ý nghĩa chứ không chỉ là hoàn thành cho xong?",
+      "text": "Yếu tố cốt lõi nào khiến {A} cảm thấy công việc hoặc việc học hiện tại thật có ý nghĩa chứ không chỉ là hoàn thành cho xong?",
       "requiresPlayers": 1
     },
     {
@@ -1638,7 +1638,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 2,
-      "text": "Đâu là ranh giới cá nhân quan trọng nhất mà {A} luôn muốn người xung quanh tôn trọng để mối quan hệ được bền lâu?",
+      "text": "Đã bao giờ {A} thấy một bạn ít nói góp ý đúng trọng tâm làm cả nhóm bất ngờ?",
       "requiresPlayers": 1
     },
     {
@@ -1654,7 +1654,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 2,
-      "text": "Nếu gửi một lời dặn cho chính mình vào lần tới khi đứng trước một ngã rẽ lớn đầy băn khoăn, {A} sẽ nhắn điều gì?",
+      "text": "Trước một kỳ thi hoặc buổi thi đấu quan trọng, {A} thích được nhắn gì?",
       "requiresPlayers": 1
     },
     {
@@ -1662,7 +1662,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 2,
-      "text": "Có mục tiêu nào {A} từng theo đuổi rất hăng hái rồi chợt nhận ra đó là kỳ vọng của số đông chứ không phải điều mình thật sự cần?",
+      "text": "Có mục tiêu nào {A} từng theo đuổi rất hăng hái rồi chợt nhận ra đó là kỳ vọng của số đông chứ không phải điều mình thật cần?",
       "requiresPlayers": 1
     },
     {
@@ -1670,7 +1670,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 2,
-      "text": "Có thú vui cá nhân nào từng âm thầm nâng đỡ tinh thần {A} qua một chặng đường nhiều áp lực mà ít người biết không?",
+      "text": "{A} nghĩ người khác nên nhắc mình nghỉ lúc nào khi đang mải làm bài?",
       "requiresPlayers": 1
     },
     {
@@ -1686,7 +1686,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 2,
-      "text": "Khi mỗi người đều có lịch trình bận rộn và hướng đi riêng, điều gì giúp {A} biết một tình bạn vẫn bền chặt dù ít gặp?",
+      "text": "{A} có thấy đôi khi lịch trình bận đến mức quên mất mình đang mong điều gì không?",
       "requiresPlayers": 1
     },
     {
@@ -1694,7 +1694,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 2,
-      "text": "Dấu hiệu sớm nhất nào giúp {A} nhận ra pin tinh thần của mình sắp cạn và cần chậm lại trước khi quá tải?",
+      "text": "Nếu một việc vui trở thành áp lực thành tích, {A} muốn đổi cách làm thế nào?",
       "requiresPlayers": 1
     },
     {
@@ -1718,7 +1718,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 2,
-      "text": "Một lần kế hoạch lớn không diễn ra như ý từng để lại cho {A} bài học chín chắn và đáng giá nào?",
+      "text": "Một quyết định gần đây khiến {A} thấy “may quá, hồi đó mình dám làm”?",
       "requiresPlayers": 1
     },
     {
@@ -1726,7 +1726,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 2,
-      "text": "Khi có một ngày làm việc hoặc kỳ thi chưa đạt kết quả như mong đợi, {A} làm thế nào để không đánh đồng chuyện đó với giá trị bản thân?",
+      "text": "Lúc có một ngày làm việc hoặc kỳ thi chưa đạt kết quả như mong đợi, {A} làm thế nào để không đánh đồng chuyện đó với giá trị bản thân?",
       "requiresPlayers": 1
     },
     {
@@ -1734,7 +1734,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 2,
-      "text": "Với {A}, làm sao để giữ được sự tử tế và chu đáo với mọi người mà vẫn không khiến bản thân rơi vào cảnh cạn sức?",
+      "text": "Những hôm gia đình hỏi han nhiều, {A} thích được nghe họ hỏi chuyện gì hơn cả?",
       "requiresPlayers": 1
     },
     {
@@ -1742,7 +1742,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 2,
-      "text": "Với {A}, học cách tha thứ cho một chuyện đã qua mang ý nghĩa hàn gắn mối quan hệ hay cốt để lòng mình nhẹ nhàng bước tiếp?",
+      "text": "Với {A}, học cách tha thứ cho một chuyện đã qua mang ý nghĩa làm hòa hay để mình nhẹ lòng hơn?",
       "requiresPlayers": 1
     },
     {
@@ -1750,7 +1750,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 2,
-      "text": "Phẩm chất ấm áp hay sự nhạy cảm tốt đẹp nào mà {A} mong mình vẫn giữ trọn vẹn dù mười năm nữa cuộc sống nhiều áp lực hơn?",
+      "text": "Nếu một người bạn đang thiếu tự tin, {A} nghĩ mình làm gì để bạn đỡ ngại?",
       "requiresPlayers": 1
     },
     {
@@ -1758,7 +1758,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 2,
-      "text": "Đằng sau mục tiêu lớn nhất đang đặt ra hiện tại, cảm giác sâu xa mà {A} thật sự muốn chạm tới là gì?",
+      "text": "Đằng sau mục tiêu lớn nhất đang đặt ra hiện tại, cảm giác sâu xa mà {A} thật muốn chạm tới là gì?",
       "requiresPlayers": 1
     },
     {
@@ -1774,7 +1774,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 2,
-      "text": "Khi lỡ mắc một sai sót nhỏ, giọng nói nội tâm trong đầu {A} thường hay tự trách khắt khe hay dịu dàng động viên làm lại?",
+      "text": "Khi cuộc hẹn nhóm không thành, điều {A} mong nhất trong lần hẹn tiếp theo là gì?",
       "requiresPlayers": 1
     },
     {
@@ -1782,7 +1782,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 2,
-      "text": "Điều gì ở một người bạn khiến {A} cảm thấy đủ an toàn để chia sẻ cả những lúc chênh vênh chứ không chỉ khoe niềm vui?",
+      "text": "Có một niềm vui nào {A} từng bỏ qua vì quá bận chuẩn bị cho ngày mai?",
       "requiresPlayers": 1
     },
     {
@@ -1790,7 +1790,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 2,
-      "text": "Khi nhận một lời góp ý trái chiều, phản ứng tự nhiên đầu tiên trong lòng {A} là gì và thường mất bao lâu để nhìn nhận khách quan?",
+      "text": "Lúc nhận một lời góp ý trái chiều, phản ứng tự nhiên đầu tiên trong lòng {A} là gì và thường mất bao lâu để nhìn nhận khách quan?",
       "requiresPlayers": 1
     },
     {
@@ -1806,7 +1806,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 2,
-      "text": "Khi tự mình lo toan cuộc sống, sự chăm chút thầm lặng nào của bố mẹ ngày xưa mới thật sự khiến {A} thấy rưng rưng biết ơn?",
+      "text": "{A} cảm thấy mình tự tin lên từ lúc bắt đầu biết làm việc nào?",
       "requiresPlayers": 1
     },
     {
@@ -1814,7 +1814,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 2,
-      "text": "Khoảnh khắc nào khiến {A} nhận ra mình không cần phải chứng minh giá trị bản thân với tất cả mọi người nữa?",
+      "text": "{A} muốn thử chỉ dẫn cho bạn bè làm một việc mình từng học rất vất vả?",
       "requiresPlayers": 1
     },
     {
@@ -1822,7 +1822,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 2,
-      "text": "{A} có từng trải qua cảm giác tự nghi ngờ liệu mình đã đủ giỏi cho vai trò hiện tại chưa, và điều gì đã giúp vượt qua?",
+      "text": "{A} từng trải qua cảm giác tự nghi ngờ liệu mình đã đủ giỏi cho vai trò hiện tại chưa, và điều gì đã giúp vượt qua?",
       "requiresPlayers": 1
     },
     {
@@ -1838,7 +1838,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 2,
-      "text": "Trên hành trình dài, {A} thấy tố chất bẩm sinh hay sự bền bỉ lặng lẽ mỗi ngày mới là yếu tố tạo ra cách biệt lớn nhất?",
+      "text": "Một việc {A} muốn thử không vì thành tích mà chỉ vì thấy tò mò?",
       "requiresPlayers": 1
     },
     {
@@ -1854,7 +1854,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 2,
-      "text": "Khi đứng trước một ước mơ cần nhiều năm mới thấy kết quả, điều gì giúp {A} giữ kiên nhẫn mà không nản giữa chừng?",
+      "text": "Lúc có người khen điểm số hay kết quả, {A} có muốn họ nhớ cả công sức phía sau?",
       "requiresPlayers": 1
     },
     {
@@ -1870,7 +1870,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 2,
-      "text": "Sau một ngày nhiều chuyện rối rắm, {A} làm cách nào để bỏ lại sự bực dọc bên ngoài cửa trước khi về ngồi cạnh người thân?",
+      "text": "Khi cả lớp đều xôn xao về tương lai, {A} muốn được cho thêm thời gian suy nghĩ điều gì?",
       "requiresPlayers": 1
     },
     {
@@ -1878,7 +1878,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 2,
-      "text": "Lúc tâm sự chuyện khó xử với bạn thân, {A} thường cần người đó lắng nghe đồng cảm trước hay góp ý giải pháp thẳng thắn?",
+      "text": "Nếu tình cờ gặp lại thầy cô cũ, {A} muốn kể về thay đổi nào của mình?",
       "requiresPlayers": 1
     },
     {
@@ -1886,7 +1886,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 2,
-      "text": "Có nét cầu toàn hay điểm mù tính cách nào của bản thân mà mãi gần đây {A} mới gọi tên được rõ ràng?",
+      "text": "Có nét cầu toàn hay điểm mù tính cách nào của bản thân mà mãi dạo này {A} mới gọi tên được rõ ràng?",
       "requiresPlayers": 1
     },
     {
@@ -1902,7 +1902,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 2,
-      "text": "Nếu quay lại cảm ơn chính phiên bản bản thân ở một giai đoạn chật vật trước đây, {A} sẽ cảm ơn vì điều gì nhất?",
+      "text": "Nếu có thêm một ngày ở nơi từng sống hoặc học, {A} muốn ghé lại chỗ nào?",
       "requiresPlayers": 1
     },
     {
@@ -1910,7 +1910,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 2,
-      "text": "Từ lúc nào {A} bắt đầu cảm thấy mình có thể trò chuyện bình tĩnh và thấu hiểu bố mẹ như giữa những người trưởng thành với nhau?",
+      "text": "Từ lúc nào {A} bắt đầu thấy mình có thể trò chuyện bình tĩnh và thấu hiểu bố mẹ như giữa những người trưởng thành với nhau?",
       "requiresPlayers": 1
     },
     {
@@ -1918,7 +1918,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 2,
-      "text": "Khi công việc bước vào giai đoạn lặp đi lặp lại khá quen thuộc, {A} thường làm mới hứng thú học hỏi bằng cách nào?",
+      "text": "Một chuyện không thành kế hoạch mà {A} thấy đã học được điều hay?",
       "requiresPlayers": 1
     },
     {
@@ -1926,7 +1926,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 2,
-      "text": "Chuyện học cách nói từ chối một cách lịch sự nhưng rõ ràng với {A} hiện tại dễ hay vẫn còn đôi chút áy náy?",
+      "text": "{A} thích được ai đó nói mình tiến bộ ở điểm nào?",
       "requiresPlayers": 1
     },
     {
@@ -1934,7 +1934,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 2,
-      "text": "{A} nhìn nhận thế nào về khả năng tận hưởng thời gian ở một mình mà vẫn thấy đầy đặn, không hề trống trải?",
+      "text": "{A} nghĩ sao về khả năng tận hưởng thời gian ở một mình mà vẫn thấy đầy đặn, không hề trống trải?",
       "requiresPlayers": 1
     },
     {
@@ -1950,7 +1950,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 2,
-      "text": "Có điều gì {A} rất muốn tự tay làm cho gia đình hoặc người thân trong vài năm tới để sau này không phải tiếc nuối?",
+      "text": "Có điều gì {A} rất muốn tự làm cho gia đình hoặc người thân trong vài năm tới để sau này không phải tiếc nuối?",
       "requiresPlayers": 1
     },
     {
@@ -1958,7 +1958,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 2,
-      "text": "Có đam mê cũ nào mà {A} từng tạm cất vào ngăn kéo vì guồng quay công việc nhưng thỉnh thoảng nhớ lại vẫn thấy xốn xang?",
+      "text": "Những hôm thấy khó bắt nhịp với mọi người, {A} làm gì để lấy lại năng lượng?",
       "requiresPlayers": 1
     },
     {
@@ -1974,7 +1974,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 2,
-      "text": "Cách kết bạn ở tuổi trưởng thành đối với {A} đã đổi khác thế nào so với sự vô tư thời còn đi học?",
+      "text": "Khi một người bạn vui vì mình đạt được điều gì đó, {A} cảm thấy thế nào?",
       "requiresPlayers": 1
     },
     {
@@ -1990,7 +1990,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 2,
-      "text": "Lần đầu tiên được người lớn tin tưởng giao một việc quan trọng hồi nhỏ đã mang lại cho {A} cảm giác ra sao?",
+      "text": "{A} có cảm thấy hiếm khi được ở nhà mà không phải nghĩ đến bài vở hoặc việc sắp tới không?",
       "requiresPlayers": 1
     },
     {
@@ -1998,7 +1998,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 2,
-      "text": "Từng có một kế hoạch bất thành hay cánh cửa khép lại nào mà nhìn lại {A} lại thấy may mắn vì nhờ thế mình đi đúng hướng hơn?",
+      "text": "{A} có thấy một kèo đi chơi bình thường đôi khi cần thiết hơn một kế hoạch hoành tráng không?",
       "requiresPlayers": 1
     },
     {
@@ -2014,7 +2014,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 2,
-      "text": "Hình mẫu một người dẫn dắt hay người thầy có tâm mà {A} luôn tôn trọng cần có phẩm chất nào nổi bật nhất?",
+      "text": "Cách nào giúp {A} không ngại đặt câu hỏi khi mình chưa hiểu?",
       "requiresPlayers": 1
     },
     {
@@ -2022,7 +2022,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 2,
-      "text": "Định nghĩa về một cuộc sống đủ đầy của {A} ở tuổi này đã khác ra sao so với hình dung hồi mới ra trường?",
+      "text": "Một lần {A} đã bớt lo sau khi được người khác giải thích rằng chuyện đó không nghiêm trọng như mình nghĩ?",
       "requiresPlayers": 1
     },
     {
@@ -2046,7 +2046,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 2,
-      "text": "Giữa nỗi lo làm chưa tới và nỗi tiếc vì chưa từng thử, cảm giác nào hay thôi thúc {A} bước tiếp nhiều hơn?",
+      "text": "Nếu nhóm có một người bận hơn mọi người, {A} muốn cả hội điều chỉnh lịch thế nào?",
       "requiresPlayers": 1
     },
     {
@@ -2054,7 +2054,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 2,
-      "text": "Sở thích lớn nhất hiện tại của {A} đã rèn luyện cho bản thân phẩm chất nào, như sự kiên nhẫn, tinh tế hay khả năng quan sát?",
+      "text": "{A} muốn cùng nhóm bạn tạo ra truyền thống nhỏ nào trước lúc mỗi người bận một lịch?",
       "requiresPlayers": 1
     },
     {
@@ -2062,7 +2062,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 2,
-      "text": "Mỗi khi trải qua vài tuần hơi chênh vênh thiếu động lực, điểm tựa tinh thần nào thường giúp {A} đứng vững trở lại nhanh nhất?",
+      "text": "Mỗi lần trải qua vài tuần hơi chênh vênh thiếu động lực, điểm tựa tinh thần nào thường giúp {A} đứng vững trở lại nhanh nhất?",
       "requiresPlayers": 1
     },
     {
@@ -2070,7 +2070,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 2,
-      "text": "Khi một nhóm bạn thân cũ dần ít chung nhịp sống, {A} thường chọn cách gìn giữ kỷ niệm đó trong lòng như thế nào?",
+      "text": "Khi một hội bạn thân cũ dần ít chung nhịp sống, {A} thường chọn cách gìn giữ kỷ niệm đó trong lòng như thế nào?",
       "requiresPlayers": 1
     },
     {
@@ -2078,7 +2078,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 2,
-      "text": "Trong những lúc phải chờ đợi kết quả của chuyện ngoài tầm kiểm soát, {A} thường giữ vững tâm lý bằng cách nào?",
+      "text": "Có chuyện nào {A} muốn thử nói với người thân một cách dễ nghe hơn?",
       "requiresPlayers": 1
     },
     {
@@ -2094,7 +2094,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 2,
-      "text": "Ai là người đã từng đặt niềm tin vào năng lực của {A} vào đúng thời điểm ngay cả bản thân còn đang phân vân?",
+      "text": "Ai là người từng đặt niềm tin vào năng lực của {A} vào đúng thời điểm ngay cả bản thân còn đang phân vân?",
       "requiresPlayers": 1
     },
     {
@@ -2102,7 +2102,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 2,
-      "text": "Giai đoạn chuyển tiếp nào như đổi chỗ ở, đổi môi trường học hay công việc mới đã làm thế giới quan của {A} rộng mở rõ nhất?",
+      "text": "{A} muốn được ai đó giúp thử làm bước đầu hay cho biết đích đến rồi tự làm?",
       "requiresPlayers": 1
     },
     {
@@ -2110,7 +2110,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 2,
-      "text": "Một thử thách chuyên môn từng tưởng vượt quá khả năng lúc ban đầu nhưng sau cùng lại giúp {A} tiến bộ vượt bậc là gì?",
+      "text": "Điều gì giúp {A} chọn bạn đồng hành khi tham gia một hoạt động mới?",
       "requiresPlayers": 1
     },
     {
@@ -2118,7 +2118,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 2,
-      "text": "Điều gì ở một người xa lạ hay mới quen khiến {A} cảm nhận ngay được sự chân thành và đáng tin cậy của họ?",
+      "text": "Điều gì ở một người xa lạ hay mới quen khiến {A} cảm nhận ngay được thành thật và đáng tin cậy của họ?",
       "requiresPlayers": 1
     },
     {
@@ -2126,7 +2126,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 2,
-      "text": "Càng lớn, {A} thấy sự hài lòng với cuộc sống bị ảnh hưởng nhiều hơn bởi hoàn cảnh thật hay bởi thói quen so sánh với người khác?",
+      "text": "Càng lớn, {A} thấy cảm giác vui với cuộc sống bị ảnh hưởng nhiều hơn bởi hoàn cảnh thật hay bởi thói quen so sánh với người khác?",
       "requiresPlayers": 1
     },
     {
@@ -2142,7 +2142,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 2,
-      "text": "Nếu không tính những cột mốc vật chất, dấu ấn tinh thần nào {A} muốn tự hào nói mình đã đạt được sau ba năm nữa?",
+      "text": "Khi thấy ai đó làm được việc mình chưa làm nổi, {A} muốn học hỏi điều gì từ họ?",
       "requiresPlayers": 1
     },
     {
@@ -2150,7 +2150,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 2,
-      "text": "{A} có từng gặp cảm giác phải giỏi xuất sắc ngay cả trong thú vui thư giãn, hay đã học được cách tận hưởng dù làm chưa khéo?",
+      "text": "{A} từng gặp cảm giác phải giỏi xuất sắc ngay cả trong thú vui thư giãn, hay đã học được cách tận hưởng dù làm chưa khéo?",
       "requiresPlayers": 1
     },
     {
@@ -2158,7 +2158,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 2,
-      "text": "Khi cảm xúc chùng xuống, {A} thuộc kiểu cố gắng lấp đầy lịch trình để quên đi hay ngồi yên gọi tên cảm giác đó cho tới khi lắng lại?",
+      "text": "Một việc {A} đã làm để giữ cho hội bạn vui dù hôm đó mình mệt?",
       "requiresPlayers": 1
     },
     {
@@ -2174,7 +2174,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 2,
-      "text": "Giữa nhu cầu được lắng nghe, được tin tưởng và được tôn trọng khoảng riêng, điều nào với {A} quan trọng nhất lúc mệt mỏi?",
+      "text": "{A} có kỹ năng nào học hơi chậm nhưng vẫn không muốn bỏ?",
       "requiresPlayers": 1
     },
     {
@@ -2190,7 +2190,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 2,
-      "text": "Trong những năm tháng đã qua, sự bao dung hay lần bỏ qua lỗi nhỏ nào của người khác khiến {A} nhớ mãi không quên?",
+      "text": "Nhìn lại mấy năm qua, sự bao dung hay lần bỏ qua lỗi nhỏ nào của người khác khiến {A} nhớ hoài?",
       "requiresPlayers": 1
     },
     {
@@ -2198,7 +2198,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 2,
-      "text": "Điều gì giúp {A} chuyển từ tâm thế dễ sốt ruột trách hoàn cảnh sang thói quen chủ động tìm hướng giải quyết?",
+      "text": "Điều gì {A} muốn người mới quen biết trước khi đánh giá tính cách mình?",
       "requiresPlayers": 1
     },
     {
@@ -2206,7 +2206,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 2,
-      "text": "Trong quá trình hợp tác tập thể, khi nào {A} thấy cần kiên quyết bảo vệ quan điểm và khi nào nên lùi một bước để nghe ý chung?",
+      "text": "Có khi nào {A} thấy một lời “hôm nay nghỉ đi” quý hơn lời động viên phải cố thêm?",
       "requiresPlayers": 1
     },
     {
@@ -2214,7 +2214,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 2,
-      "text": "Khi nhận ra mình đã lỡ hiểu sai hoặc làm phiền ai đó, cách sửa sai nào khiến {A} thấy thanh thản và trưởng thành nhất?",
+      "text": "Lúc nhận ra mình đã lỡ hiểu sai hoặc làm phiền ai đó, cách sửa sai nào khiến {A} thấy thanh thản và trưởng thành nhất?",
       "requiresPlayers": 1
     },
     {
@@ -2230,7 +2230,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 2,
-      "text": "Về cách giữ gìn sự gắn bó với bố mẹ khi thời gian trôi nhanh hơn mỗi năm, {A} muốn nhắc nhở chính mình điều gì nhất?",
+      "text": "{A} thường kể với bạn thân thành công của mình trước hay chuyện thất bại trước?",
       "requiresPlayers": 1
     },
     {
@@ -2238,7 +2238,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 2,
-      "text": "Một dự định cũ mà {A} đã chọn điều chỉnh lại cho hợp với hiện tại đã dạy cho bản thân bài học chín chắn nào?",
+      "text": "Một mục tiêu rất nhỏ tháng này mà {A} muốn tự thưởng nếu đạt được?",
       "requiresPlayers": 1
     },
     {
@@ -2246,7 +2246,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 2,
-      "text": "Hoạt động nào khiến {A} cảm nhận rõ nhất mình đang thật sự sống trọn vẹn cho bản thân chứ không chỉ xoay theo bổn phận?",
+      "text": "Hoạt động nào khiến {A} cảm nhận rõ nhất mình đang thật sống trọn vẹn cho bản thân chứ không chỉ xoay theo bổn phận?",
       "requiresPlayers": 1
     },
     {
@@ -2254,7 +2254,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 2,
-      "text": "Có thói quen tinh thần nhỏ nào đã giúp {A} ngủ yên hơn và bớt xoay vòng suy nghĩ về chuyện chưa xảy ra mỗi đêm?",
+      "text": "Có thói quen tinh thần nhỏ nào đã giúp {A} ngủ yên hơn và bớt nghĩ đi nghĩ lại về chuyện chưa xảy ra mỗi đêm?",
       "requiresPlayers": 1
     },
     {
@@ -2262,7 +2262,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 2,
-      "text": "Khoảnh khắc ngồi im lặng cạnh ai đó mà vẫn thấy bình yên không hề gượng gạo từng mang lại cho {A} cảm giác thế nào?",
+      "text": "Một sở thích {A} muốn nghiêm túc theo đuổi hơn nếu không cần lo lời đánh giá?",
       "requiresPlayers": 1
     },
     {
@@ -2278,7 +2278,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 2,
-      "text": "Thuở nhỏ có quy định khắt khe nào trong nhà từng làm {A} thấy khó chịu, nhưng bây giờ lại thầm hiểu lý do đằng sau?",
+      "text": "Nếu quay lại ngày đầu cấp, {A} muốn cởi mở hơn với ai hoặc điều gì?",
       "requiresPlayers": 1
     },
     {
@@ -2294,7 +2294,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 2,
-      "text": "Càng trưởng thành, {A} thấy mình trở nên bao dung hơn với thiếu sót của người khác hay nghiêm khắc hơn với các tiêu chuẩn riêng?",
+      "text": "{A} muốn tập cách nào để bớt đặt mình vào cuộc đua với người khác?",
       "requiresPlayers": 1
     },
     {
@@ -2310,7 +2310,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 2,
-      "text": "Có nguyên tắc sống nào mà {A} kiên quyết giữ vững ngay cả khi biết làm vậy sẽ chậm hơn hoặc vất vả hơn một chút?",
+      "text": "{A} thấy việc nhận ra “mình cần giúp” dễ hay khó hơn việc thực sự đi hỏi?",
       "requiresPlayers": 1
     },
     {
@@ -2326,7 +2326,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 2,
-      "text": "Một bài học đắt giá của năm nay mà {A} muốn gói ghém thật kỹ để mang theo làm hành trang cho nhiều năm về sau là gì?",
+      "text": "Một lần {A} thay đổi suy nghĩ nhờ nghe người bạn có hoàn cảnh khác mình?",
       "requiresPlayers": 1
     },
     {
@@ -2334,7 +2334,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 2,
-      "text": "Điều gì đang cản bước nhẹ khiến {A} chần chừ trước một kế hoạch mình ấp ủ khá lâu, và bước nhỏ đầu tiên có thể là gì?",
+      "text": "Một thời gian {A} bận tới mức nghe một câu đùa cũng thấy bản thân nghỉ được chút?",
       "requiresPlayers": 1
     },
     {
@@ -2350,7 +2350,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 2,
-      "text": "Theo cảm nhận của {A}, đâu là khác biệt giữa cách giải trí giúp quên mệt tạm thời và cách nghỉ ngơi thật sự hồi phục tinh thần?",
+      "text": "Theo cảm nhận của {A}, đâu là khác biệt giữa cách giải trí giúp quên mệt tạm thời và cách nghỉ ngơi thật hồi phục tinh thần?",
       "requiresPlayers": 1
     },
     {
@@ -2358,7 +2358,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 2,
-      "text": "Trong một mối quan hệ bạn bè, hành động nhỏ nào thể hiện sự tinh tế và có tâm khiến {A} trân quý rất lâu?",
+      "text": "Nếu cả đám quyết định hợp tác làm một dự án vui, vai trò nào {A} thực sự muốn?",
       "requiresPlayers": 1
     },
     {
@@ -2366,7 +2366,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 2,
-      "text": "Làm sao để {A} phân biệt được giữa thứ mình thật lòng mong muốn và thứ mình chỉ đang chạy theo vì sợ bị tụt lại?",
+      "text": "Có điều gì {A} muốn cùng gia đình làm thường xuyên hơn chứ không chỉ dịp lễ?",
       "requiresPlayers": 1
     },
     {
@@ -2374,7 +2374,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 2,
-      "text": "Cách thể hiện sự quan tâm ở gia đình hồi bé đã ảnh hưởng thế nào đến cách {A} yêu thương mọi người ngày hôm nay?",
+      "text": "Cách cho thấy mình quan tâm ở gia đình hồi bé đã ảnh hưởng thế nào đến cách {A} yêu thương mọi người hôm nay?",
       "requiresPlayers": 1
     },
     {
@@ -2382,7 +2382,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 2,
-      "text": "Một cuộc gặp gỡ ngắn ngủi nhưng đúng lúc nào từng giúp {A} tháo gỡ được mối bận tâm kéo dài bấy lâu?",
+      "text": "Cuộc trò chuyện nào giúp {A} thấy mình không phải người duy nhất đang lo một chuyện?",
       "requiresPlayers": 1
     },
     {
@@ -2406,7 +2406,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 2,
-      "text": "Giữa việc được nhiều người yêu mến và việc sống nhất quán với quan điểm cá nhân, {A} thường chọn nghiêng về vế nào?",
+      "text": "{A} đã bao giờ thay đổi kế hoạch vì nhận ra mình cần thời gian riêng?",
       "requiresPlayers": 1
     },
     {
@@ -2414,7 +2414,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 2,
-      "text": "Giữa việc sống trọn vẹn cho hiện tại và việc chuẩn bị kỹ lưỡng cho tương lai xa, {A} đang tìm cách chia tỷ lệ thế nào?",
+      "text": "{A} thích cảm giác được giúp ngay hay được người ta hỏi ý trước khi giúp?",
       "requiresPlayers": 1
     },
     {
@@ -2430,7 +2430,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 2,
-      "text": "Nếu được đóng góp một giá trị thiết thực cho cộng đồng nhỏ quanh mình trong tương lai, {A} muốn bắt đầu từ lĩnh vực nào?",
+      "text": "Có lúc nào {A} tự hào vì một việc không ai chấm điểm hay trao giải?",
       "requiresPlayers": 1
     },
     {
@@ -2438,7 +2438,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 2,
-      "text": "Mỗi khi dành thời gian cho sở thích riêng, {A} thích chia sẻ thành quả với cộng đồng cùng gu hay chỉ lặng lẽ giữ cho riêng mình?",
+      "text": "Mỗi lần dành thời gian cho sở thích riêng, {A} thích chia sẻ thành quả với cộng đồng cùng gu hay chỉ lặng lẽ giữ cho riêng mình?",
       "requiresPlayers": 1
     },
     {
@@ -2446,7 +2446,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 2,
-      "text": "Vào những ngày năng lượng xuống thấp không đạt mức tốt nhất, {A} tự cho phép mình giảm bớt kỳ vọng xuống mức nào?",
+      "text": "Lúc thấy bản thân làm sai, {A} làm gì để sửa chứ không để chuyện đó ám ảnh cả ngày?",
       "requiresPlayers": 1
     },
     {
@@ -2462,7 +2462,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 2,
-      "text": "Điều gì ở bản thân khiến {A} thầm tự hào mỗi khi nhìn lại nhưng hiếm khi chủ động kể ra cho người khác nghe?",
+      "text": "{A} nghĩ điều gì giúp hai người khác gu vẫn chơi thân lâu dài?",
       "requiresPlayers": 1
     },
     {
@@ -2478,7 +2478,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 2,
-      "text": "Thói quen tốt nào mà {A} vô tình học được từ một người bạn hay anh chị đi trước và tới giờ vẫn thấy quý?",
+      "text": "Có món đồ hoặc bức ảnh nào gắn với một người {A} muốn gửi lời cảm ơn?",
       "requiresPlayers": 1
     },
     {
@@ -2494,7 +2494,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 2,
-      "text": "Giữa ranh giới tận tâm hết mình cho công việc và giữ trọn thời gian chất lượng cho đời sống riêng, {A} đang cân đối ra sao?",
+      "text": "Nếu một dự định phải bắt đầu lại từ đầu, {A} muốn giữ phần kinh nghiệm nào?",
       "requiresPlayers": 1
     },
     {
@@ -2510,7 +2510,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 2,
-      "text": "Trong cách nghĩ của {A}, yếu tố may mắn và sự chuẩn bị sẵn sàng đóng vai trò đan xen với nhau như thế nào?",
+      "text": "Nếu được xin một buổi nghỉ không phải giải thích lý do, {A} sẽ làm gì để hồi sức?",
       "requiresPlayers": 1
     },
     {
@@ -2518,7 +2518,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 2,
-      "text": "Nếu có một lời nhắn gửi lại cho phiên bản đã rất bận rộn và nhiều trách nhiệm sau này, {A} sẽ nhắc mình đừng quên niềm vui nào?",
+      "text": "Những ngày không có kết quả như mong đợi, {A} muốn ghi nhận chuyện gì đã làm được?",
       "requiresPlayers": 1
     },
     {
@@ -2534,7 +2534,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 2,
-      "text": "Gu thưởng thức âm nhạc, sách vở hay không gian sống hiện nay phản ánh phần tính cách nào sâu bên trong {A}?",
+      "text": "Một chuyện {A} từng đánh giá quá nghiêm túc mà sau này đã bớt lo?",
       "requiresPlayers": 1
     },
     {
@@ -2542,7 +2542,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 2,
-      "text": "Sự yên tĩnh hoàn toàn trong một căn phòng có làm đầu óc {A} thấy dễ chịu sâu lắng hay đôi khi lại khiến suy nghĩ chạy nhanh hơn?",
+      "text": "{A} thích được bạn dành thời gian chỉ đường hay để tự khám phá cùng nhau?",
       "requiresPlayers": 1
     },
     {
@@ -2550,7 +2550,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 2,
-      "text": "Bài học quý giá nhất về cách làm một người bạn tốt mà {A} rút ra được trong vài năm gần đây là gì?",
+      "text": "Bài học quý giá nhất về cách làm một người bạn tốt mà {A} rút ra được trong vài năm dạo này là gì?",
       "requiresPlayers": 1
     },
     {
@@ -2566,7 +2566,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 2,
-      "text": "Nếu có thể kể cho cậu bé hay cô bé mười tuổi ngày ấy nghe về cuộc sống hiện tại, {A} nghĩ điều gì sẽ làm nó bất ngờ nhất?",
+      "text": "{A} thấy mình trở nên tốt hơn phần nào từ khi chơi cùng những người hiện tại?",
       "requiresPlayers": 1
     },
     {
@@ -2574,7 +2574,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 2,
-      "text": "Cách {A} bày tỏ lòng biết ơn với những người thân gần gũi nhất thường qua lời nói trực tiếp hay qua hành động lặng lẽ?",
+      "text": "Cách {A} nói lời cảm ơn với những người thân gần gũi nhất thường qua lời nói trực tiếp hay qua hành động lặng lẽ?",
       "requiresPlayers": 1
     },
     {
@@ -2582,7 +2582,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 2,
-      "text": "Trong quá trình học cách vững vàng hơn, nét hồn nhiên nào của tuổi trẻ mà {A} vẫn luôn cố ý gìn giữ lại?",
+      "text": "Trong quá trình học cách vững vàng hơn, nét hồn nhiên nào của tuổi trẻ mà {A} luôn cố ý gìn giữ lại?",
       "requiresPlayers": 1
     },
     {
@@ -2598,7 +2598,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 2,
-      "text": "Nếu phải chọn ba ưu tiên lớn nhất cho thời gian và tâm sức của mình năm nay, {A} sẽ đặt điều gì lên trước tiên?",
+      "text": "Trước ngày đi xa, {A} muốn dành buổi cuối cùng ở nhà thế nào?",
       "requiresPlayers": 1
     },
     {
@@ -2606,7 +2606,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 2,
-      "text": "Làm thế nào để giữ vững chính kiến của mình nhưng vẫn đủ cởi mở tiếp thu khi người khác đưa ra góc nhìn thuyết phục hơn, theo {A}?",
+      "text": "Một thay đổi nhỏ mà {A} thấy làm cuộc sống dễ chịu hơn hẳn?",
       "requiresPlayers": 1
     },
     {
@@ -2622,7 +2622,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 2,
-      "text": "Giả sử hoàn toàn không có sự so sánh từ ánh nhìn xung quanh, nhịp sống và mục tiêu của {A} sẽ mang dáng vẻ ra sao?",
+      "text": "Khi phải chọn việc quan trọng nhất cho ngày mai, {A} ưu tiên theo thời gian hay cảm xúc?",
       "requiresPlayers": 1
     },
     {
@@ -2630,7 +2630,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 2,
-      "text": "Một chuyến đi hay trải nghiệm khám phá nào từng mở ra cho {A} một mối quan tâm hoàn toàn mới mẻ trong đời?",
+      "text": "Có mục tiêu nào {A} muốn giữ kín để từ từ làm, không phải do sợ ai cười?",
       "requiresPlayers": 1
     },
     {
@@ -2638,7 +2638,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 2,
-      "text": "Bao lâu một lần {A} chủ động dừng nhịp bận rộn lại để tự hỏi xem gần đây lòng mình có đang thật sự ổn hay không?",
+      "text": "Bao lâu một lần {A} chủ động dừng nhịp bận rộn lại để tự hỏi xem dạo này lòng mình có đang thật ổn hay không?",
       "requiresPlayers": 1
     },
     {
@@ -2654,7 +2654,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 2,
-      "text": "Khi đứng giữa tình huống cần ra quyết định nhanh, {A} thường tin vào trực giác nhiều hơn hay dựa vào phân tích rành mạch?",
+      "text": "{A} muốn việc gì ở trong nhóm trở thành chuyện mọi người tự nguyện làm thay vì chia lượt?",
       "requiresPlayers": 1
     },
     {
@@ -2662,7 +2662,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 2,
-      "text": "Một cuộc trò chuyện đáng nhớ với ông bà hoặc họ hàng lớn tuổi hồi nhỏ đã để lại trong {A} ấn tượng sâu sắc nào?",
+      "text": "Điều gì giúp {A} cảm thấy một nhóm bạn vẫn có chỗ cho cả người ít nói?",
       "requiresPlayers": 1
     },
     {
@@ -2670,7 +2670,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 2,
-      "text": "{A} hãy nói với {B} một năng lượng tích cực mà {B} thường mang lại cho người xung quanh nhưng có thể chính {B} ít để ý.",
+      "text": "{A} nói thử với {B} một năng lượng tích cực mà {B} thường mang lại cho người xung quanh nhưng có thể chính {B} ít để ý.",
       "requiresPlayers": 2
     },
     {
@@ -2702,7 +2702,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 2,
-      "text": "Đi xa lập nghiệp để mở mang tầm mắt hay ở gần chăm sóc gia đình đáng quý hơn? {A} và {B} cùng trao đổi góc nhìn nhé.",
+      "text": "Đi học hoặc đi làm xa để mở mang tầm mắt hay ở gần chăm sóc gia đình đáng quý hơn? {A} và {B} cùng bàn với nhau nhé.",
       "requiresPlayers": 2
     },
     {
@@ -2726,7 +2726,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 2,
-      "text": "{A} hãy kể với {B} một câu chuyện đằng sau sở thích gắn bó lâu nhất của mình, rồi nghe {B} kể về thú vui nuôi dưỡng tinh thần của {B}.",
+      "text": "{A} kể thử với {B} một câu chuyện đằng sau sở thích gắn bó lâu nhất của mình, rồi nghe {B} kể về thú vui nuôi dưỡng tinh thần của {B}.",
       "requiresPlayers": 2
     },
     {
@@ -2742,7 +2742,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 2,
-      "text": "{A} hãy chia sẻ một điểm ở {B} khiến việc ngồi trò chuyện cùng {B} trở nên dễ chịu và đáng tin cậy.",
+      "text": "{A} kể thử một điểm ở {B} khiến việc ngồi trò chuyện cùng {B} trở nên dễ chịu và đáng tin cậy.",
       "requiresPlayers": 2
     },
     {
@@ -2766,7 +2766,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 2,
-      "text": "Nhắc về người thầy hay anh chị đi trước từng nâng đỡ lúc mới vào đời, {A} và {B} thầm biết ơn ai nhất?",
+      "text": "Nhắc về người thầy hay anh chị đi trước từng nâng đỡ lúc mới tự lập, {A} và {B} thầm biết ơn ai nhất?",
       "requiresPlayers": 2
     },
     {
@@ -2814,7 +2814,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 2,
-      "text": "Nếu {A} và {B} đóng vai cố vấn cho nhau, mỗi người sẽ tặng đối phương một lời khuyên để tiến gần hơn tới kế hoạch sắp tới?",
+      "text": "Nếu {A} và {B} đóng vai cố vấn cho nhau, mỗi người sẽ tặng người kia một lời khuyên để tiến gần hơn tới kế hoạch sắp tới?",
       "requiresPlayers": 2
     },
     {
@@ -2830,7 +2830,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 2,
-      "text": "Thói quen chăm sóc sức khỏe tinh thần nào {B} đang muốn rèn thêm năm nay? {A} hãy gợi chuyện rồi gửi {B} một lời khuyên nhẹ.",
+      "text": "Thói quen chăm sóc tinh thần nào {B} đang muốn rèn thêm năm nay? {A} hãy gợi chuyện rồi gửi {B} một lời khuyên nhẹ.",
       "requiresPlayers": 2
     },
     {
@@ -2894,7 +2894,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 2,
-      "text": "Theo {A} và {B}, thế hệ trẻ Việt Nam ngày nay có lợi thế lớn nhất là gì và đang đối mặt với áp lực vô hình nào rõ rệt nhất?",
+      "text": "Theo {A} và {B}, thế hệ trẻ Việt Nam ngày nay có lợi thế lớn nhất là gì và đang gặp áp lực vô hình nào rõ rệt nhất?",
       "requiresPlayers": 2
     },
     {
@@ -2918,7 +2918,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 2,
-      "text": "Vì sao càng trưởng thành nhiều người lại dần quên mất mình từng thích làm gì chỉ vì niềm vui thuần túy? Cả bàn cùng gỡ nhé.",
+      "text": "Vì sao càng lớn nhiều người lại dần quên mất mình từng thích làm gì chỉ vì niềm vui thuần túy? Cả bàn cùng gỡ nhé.",
       "requiresPlayers": 0
     },
     {
@@ -2958,7 +2958,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 2,
-      "text": "Vòng quanh bàn, mỗi người tự ghi nhận và cảm ơn bản thân vì một nỗ lực thầm lặng đã cố gắng suốt thời gian qua.",
+      "text": "Vòng quanh bàn, mỗi người tự ghi nhận và cảm ơn bản thân vì một cố gắng thầm lặng đã cố gắng suốt thời gian qua.",
       "requiresPlayers": 0
     },
     {
@@ -2966,7 +2966,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 2,
-      "text": "Theo cả bàn, ranh giới rõ nhất giữa việc chỉ nhiều tuổi hơn và việc thật sự trưởng thành nằm ở điều gì?",
+      "text": "Theo cả bàn, ranh giới rõ nhất giữa việc chỉ nhiều tuổi hơn và việc thật trưởng thành nằm ở điều gì?",
       "requiresPlayers": 0
     },
     {
@@ -2982,7 +2982,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 2,
-      "text": "Cả bàn cùng bàn xem: sự bình yên thật sự đến từ việc mọi thứ xung quanh suôn sẻ hay từ tâm thế đón nhận bên trong?",
+      "text": "Cả bàn cùng bàn xem: sự bình yên thật đến từ việc mọi thứ xung quanh suôn sẻ hay từ tâm thế đón nhận bên trong?",
       "requiresPlayers": 0
     },
     {
@@ -3054,7 +3054,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 3,
-      "text": "Có sự hy sinh thầm lặng nào của người thân mà ngày xưa {A} xem là hiển nhiên, mãi đến khi tự lập mới giật mình thương?",
+      "text": "Nếu thời gian đi học qua rất nhanh, {A} muốn dành nhiều thêm buổi nào cho những người mình quý?",
       "requiresPlayers": 1
     },
     {
@@ -3062,7 +3062,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 3,
-      "text": "Cánh cửa nào từng đóng sập lại khiến {A} hụt hẫng rất lâu, nhưng đứng từ hôm nay ngoái nhìn lại mới thấy đó là sự bảo vệ?",
+      "text": "Khi bị hỏi “sau này định làm gì”, {A} muốn mọi người hiểu điều gì về việc mình vẫn đang tìm đường?",
       "requiresPlayers": 1
     },
     {
@@ -3070,7 +3070,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 3,
-      "text": "Khoảnh khắc nào trong học tập hoặc công việc khiến {A} cảm thấy công sức mình bỏ ra thật sự mang lại giá trị cho ai đó chứ không chỉ chạy deadline?",
+      "text": "Khoảnh khắc nào trong học tập hoặc công việc khiến {A} cảm thấy công sức mình bỏ ra thật mang lại giá trị cho ai đó chứ không chỉ chạy deadline?",
       "requiresPlayers": 1
     },
     {
@@ -3086,7 +3086,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 3,
-      "text": "Quan điểm nào {A} từng bảo vệ rất quyết liệt vài năm trước, nhưng trải nghiệm thực tế sau này đã khiến mình đổi ý hoàn toàn?",
+      "text": "{A} nghĩ sau này mình sẽ nhớ ai vì cách họ làm những ngày bình thường vui hơn?",
       "requiresPlayers": 1
     },
     {
@@ -3102,7 +3102,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 3,
-      "text": "Có ước mơ nào {A} từng cất vào ngăn kéo vì sợ không đủ thực tế, nhưng thỉnh thoảng giữa đêm khuya nó vẫn khẽ gõ cửa?",
+      "text": "Điều gì {A} từng mong đợi ở tuổi hiện tại nhưng tới đây thì thấy khác hẳn?",
       "requiresPlayers": 1
     },
     {
@@ -3110,7 +3110,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 3,
-      "text": "Hoạt động hay đam mê nào giúp {A} quên hẳn khái niệm thời gian và cảm thấy tâm trí mình đang thật sự thở?",
+      "text": "Hoạt động hay đam mê nào giúp {A} quên hẳn khái niệm thời gian và cảm thấy tâm trí mình đang thật thở?",
       "requiresPlayers": 1
     },
     {
@@ -3126,7 +3126,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 3,
-      "text": "Ở cạnh một người bạn như thế nào thì {A} mới thật sự tháo bỏ lớp vỏ gồng gánh để cho phép mình im lặng mà không thấy ngại?",
+      "text": "Ở cạnh một người bạn như thế nào thì {A} mới thật tháo bỏ lớp vỏ gồng gánh để cho phép mình im lặng mà không thấy ngại?",
       "requiresPlayers": 1
     },
     {
@@ -3134,7 +3134,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 3,
-      "text": "Nét tính cách nào của chính mình từng khiến {A} thấy mâu thuẫn nhất, ví dụ vừa thích kết nối sâu sắc lại vừa cần ở một mình?",
+      "text": "Nếu được quay lại một buổi chiều bình thường đã qua để sống lại đúng một lần, {A} chọn chiều nào?",
       "requiresPlayers": 1
     },
     {
@@ -3142,7 +3142,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 3,
-      "text": "Ký ức thời thơ ấu nào tưởng chừng rất nhỏ, nhưng càng lớn {A} càng nhận ra nó đã âm thầm định hình tính cách của mình hôm nay?",
+      "text": "Một lựa chọn từng làm {A} ngại nói ra, nhưng giờ nhận thấy mình có lý do hợp lý khi chọn như vậy?",
       "requiresPlayers": 1
     },
     {
@@ -3150,7 +3150,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 3,
-      "text": "Có ai từng kiên nhẫn bao dung cho sự non nớt hay nóng nảy trước đây của {A} khiến đến tận bây giờ nhớ lại vẫn thấy biết ơn không?",
+      "text": "Có ai từng kiên nhẫn bao dung cho sự non nớt hay nóng nảy hồi trước của {A} khiến tới giờ nhớ lại vẫn thấy biết ơn không?",
       "requiresPlayers": 1
     },
     {
@@ -3158,7 +3158,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 3,
-      "text": "{A} đã thật sự vượt qua một nỗi sợ lớn nào của tuổi trẻ, và khoảnh khắc nhận ra mình không còn sợ nó nữa diễn ra ra sao?",
+      "text": "Có chuyện nào {A} biết không nhất thiết phải làm thật giỏi mới đáng dành thời gian?",
       "requiresPlayers": 1
     },
     {
@@ -3166,7 +3166,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 3,
-      "text": "{A} đã từng trải qua cảm giác tự nghi ngờ năng lực bản thân ngay cả khi đang làm tốt chưa, và điều gì giúp mình vượt qua cảm giác đó?",
+      "text": "{A} từng trải qua cảm giác tự nghi ngờ năng lực bản thân ngay cả khi đang làm tốt chưa, và điều gì giúp mình vượt qua cảm giác đó?",
       "requiresPlayers": 1
     },
     {
@@ -3182,7 +3182,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 3,
-      "text": "Theo {A}, tha thứ cho một người đã làm mình thất vọng có nhất thiết phải quay lại thân thiết như cũ, hay chỉ cần buông bớt nặng lòng?",
+      "text": "Nếu không cần giải thích bản thân với ai, {A} muốn thử điều gì để biết rõ hơn mình thích gì?",
       "requiresPlayers": 1
     },
     {
@@ -3190,7 +3190,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 3,
-      "text": "Điều gì ở con người mình hiện tại mà {A} hy vọng dù thời gian trôi qua bao lâu và cuộc đời đổi thay thế nào cũng đừng đánh mất?",
+      "text": "{A} muốn thử một bước nhỏ nào để thấy mình đang tiến gần hơn đến cuộc sống mình thích?",
       "requiresPlayers": 1
     },
     {
@@ -3206,7 +3206,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 3,
-      "text": "Có sở thích nào ngày xưa mang lại cho {A} niềm vui thuần khiết, nhưng khi biến thành áp lực phải giỏi lại bỗng thấy xa lạ không?",
+      "text": "Có lúc nào {A} muốn bớt vội vàng đưa ra đáp án cho câu hỏi về tương lai?",
       "requiresPlayers": 1
     },
     {
@@ -3214,7 +3214,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 3,
-      "text": "Một nghi thức nhỏ hằng ngày hoặc cuối tuần nào giúp {A} dọn dẹp lại tinh thần sau những ngày dài chạy theo guồng quay?",
+      "text": "Một thói quen nhỏ hằng ngày hoặc cuối tuần nào giúp {A} dọn dẹp lại tinh thần sau những ngày dài chạy theo guồng quay?",
       "requiresPlayers": 1
     },
     {
@@ -3222,7 +3222,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 3,
-      "text": "{A} từng học được bài học sâu sắc nào từ một tình bạn đã nhạt dần theo năm tháng mà không hề có cuộc cãi vã nào?",
+      "text": "Nếu cả nhóm dần ít gặp, {A} muốn có một cách giữ tình bạn như thế nào?",
       "requiresPlayers": 1
     },
     {
@@ -3238,7 +3238,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 3,
-      "text": "Có khoảnh khắc nào hồi nhỏ khiến {A} lần đầu nhận ra người lớn cũng biết yếu lòng và đang tự học cách làm người lớn không?",
+      "text": "{A} mong người thân sẽ nói gì nếu một dự định của mình khác hẳn dự định của họ?",
       "requiresPlayers": 1
     },
     {
@@ -3246,7 +3246,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 3,
-      "text": "Một hành động tử tế rất nhỏ từ người lạ từng cứu rỗi tâm trạng của {A} trong một ngày tưởng như quá tải — chuyện ấy xảy ra thế nào?",
+      "text": "Có lời nhận xét nào từng khiến {A} tự nghi ngờ nhưng giờ không còn quá tin vào nó?",
       "requiresPlayers": 1
     },
     {
@@ -3262,7 +3262,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 3,
-      "text": "Một thất bại hoặc lần bị từ chối trong công việc, học hành nào từng làm {A} chùn bước, nhưng rốt cuộc lại dạy bài học đắt giá nhất?",
+      "text": "Khi một sở thích trở nên phổ biến, {A} có từng muốn giữ niềm vui ban đầu thay vì theo cuộc đua?",
       "requiresPlayers": 1
     },
     {
@@ -3270,7 +3270,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 3,
-      "text": "Giữa được nhiều người nể phục và được vài người thật sự hiểu mình, {A} nghiêng về phía nào và trải nghiệm nào dẫn đến lựa chọn đó?",
+      "text": "Giữa được nhiều người nể phục và được vài người thật hiểu mình, {A} nghiêng về phía nào và trải nghiệm nào dẫn đến chọn như vậy?",
       "requiresPlayers": 1
     },
     {
@@ -3278,7 +3278,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 3,
-      "text": "Với {A}, sự khác biệt lớn nhất giữa \"ở một mình\" và \"cô đơn\" nằm ở cảm giác nào?",
+      "text": "{A} mong khi bạn bè không đồng ý với mình, họ sẽ nói theo cách nào?",
       "requiresPlayers": 1
     },
     {
@@ -3294,7 +3294,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 3,
-      "text": "Mục tiêu nào trước đây {A} từng theo đuổi rất hăng hái, để rồi một ngày chợt nhận ra đó là giấc mơ vay mượn của người khác?",
+      "text": "Mục tiêu nào hồi trước {A} từng theo đuổi rất hăng hái, để rồi một ngày chợt nhận ra đó là giấc mơ vay mượn của người khác?",
       "requiresPlayers": 1
     },
     {
@@ -3302,7 +3302,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 3,
-      "text": "Một cuốn sách, bộ phim hay bản nhạc nào đã chạm đúng vào giai đoạn nhạy cảm của {A} đến mức xem xong thấy thế giới khác đi một chút?",
+      "text": "Điều gì {A} mong người khác nhớ trước khi đưa nhận xét chỉ dựa trên một hành động của mình?",
       "requiresPlayers": 1
     },
     {
@@ -3310,7 +3310,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 3,
-      "text": "{A} xử lý cảm giác ghen tị hoặc tự ti thoáng qua khi thấy người khác đi nhanh hơn mình theo cách nào để không biến nó thành cay đắng?",
+      "text": "Một chuyện {A} đang dần học cách chấp nhận dù hồi trước muốn mọi thứ đúng ý?",
       "requiresPlayers": 1
     },
     {
@@ -3318,7 +3318,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 3,
-      "text": "Khi đang chông chênh nhất, {A} thường muốn bạn thân ngồi nghe mình trút bầu tâm sự, góp ý thẳng thắn, hay chỉ cần rủ đi ăn một bữa?",
+      "text": "Nếu vừa gặp một thất bại, {A} thích được bạn hỏi gì để không cảm thấy bị giục phải vui ngay?",
       "requiresPlayers": 1
     },
     {
@@ -3334,7 +3334,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 3,
-      "text": "Nếu gặp lại phiên bản năm mười tuổi của chính mình ở một buổi chiều tan học, {A} muốn ôm đứa trẻ ấy và dặn điều gì trước tiên?",
+      "text": "{A} xem một lựa chọn là “đúng với mình” dựa vào kết quả hay cảm giác khi quyết định?",
       "requiresPlayers": 1
     },
     {
@@ -3342,7 +3342,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 3,
-      "text": "{A} muốn nhắc tên một người từng tin tưởng mình ngay cả khi bản thân còn đầy nghi ngờ — họ đã truyền động lực ấy bằng cách nào?",
+      "text": "{A} muốn tự nhìn nhận sự thay đổi của mình qua điều gì ngoài những thành tích?",
       "requiresPlayers": 1
     },
     {
@@ -3358,7 +3358,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 3,
-      "text": "Ngoài thu nhập và chức danh, yếu tố nào ở môi trường làm việc hoặc học tập đủ sức giữ {A} gắn bó bằng cả sự nhiệt thành?",
+      "text": "Có lần nào {A} học được cách xin lỗi nhờ nghe một người xin lỗi mình chân thành?",
       "requiresPlayers": 1
     },
     {
@@ -3366,7 +3366,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 3,
-      "text": "{A} từng tin vào một thước đo thành công rất quen thuộc của xã hội, nhưng rồi tự mình gạch bỏ nó — thước đo ấy là gì?",
+      "text": "Điều gì {A} muốn nhớ mỗi khi tự so sánh mình với bạn bè?",
       "requiresPlayers": 1
     },
     {
@@ -3382,7 +3382,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 3,
-      "text": "Có lời hứa thầm lặng nào với bản thân mà {A} nhất định muốn hoàn thành trước khi bước sang thập kỷ tiếp theo của cuộc đời?",
+      "text": "Khi lớn rồi, {A} muốn còn giữ được khả năng vui vì những chuyện giản dị nào?",
       "requiresPlayers": 1
     },
     {
@@ -3398,7 +3398,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 3,
-      "text": "Nếu cuộc sống cho {A} hẳn một năm chỉ để học sâu một bộ môn hoàn toàn không phục vụ việc kiếm tiền, lựa chọn ấy sẽ là gì?",
+      "text": "Nếu có một người chỉ cần đứng về phía mình khi gặp chuyện khó, {A} thấy hành động nào ý nghĩa nhất?",
       "requiresPlayers": 1
     },
     {
@@ -3406,7 +3406,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 3,
-      "text": "Cách chăm sóc sức khỏe tinh thần nào mà {A} ước giá như mình đã biết và thực hành sớm hơn từ thời còn đi học?",
+      "text": "Cách chăm sóc tinh thần nào mà {A} ước giá như mình đã biết và thực hành sớm hơn từ hồi đi học?",
       "requiresPlayers": 1
     },
     {
@@ -3414,7 +3414,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 3,
-      "text": "Có điều gì về cách yêu thương của bản thân mà {A} nhận ra đôi khi khá vụng về, nên người thân thiết phải tinh ý mới hiểu được?",
+      "text": "Một lần {A} nhận ra có thể quý ai đó và vẫn cần khoảng cách riêng?",
       "requiresPlayers": 1
     },
     {
@@ -3430,7 +3430,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 3,
-      "text": "Trong căn nhà thời bé của {A}, âm thanh hay mùi hương nào mỗi khi bất chợt bắt gặp lại lập tức kéo cả một trời ký ức ùa về?",
+      "text": "Có thời điểm nào {A} nhận ra rằng thay đổi sở thích không có nghĩa là mình đánh mất bản thân?",
       "requiresPlayers": 1
     },
     {
@@ -3438,7 +3438,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 3,
-      "text": "Giữa nhịp sống bận rộn, điều bình dị nào diễn ra mỗi ngày quanh {A} mà chỉ cần chậm lại một nhịp là thấy lòng dịu hẳn?",
+      "text": "Giữa nhịp sống bận rộn, điều giản dị nào diễn ra mỗi ngày quanh {A} mà chỉ cần chậm lại một nhịp là thấy lòng dịu hẳn?",
       "requiresPlayers": 1
     },
     {
@@ -3446,7 +3446,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 3,
-      "text": "Phải trải qua chuyện gì {A} mới thực sự thấm câu \"không phải lúc nào cố gắng hơn cũng tốt bằng biết dừng đúng lúc\"?",
+      "text": "{A} tin một người thực sự hiểu mình khi họ nhớ sở thích hay chấp nhận mình có thể đổi ý?",
       "requiresPlayers": 1
     },
     {
@@ -3454,7 +3454,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 3,
-      "text": "Có lúc nào {A} nhận ra mình đang gắn quá chặt giá trị bản thân vào thành tích công việc, để rồi phải học cách tách hai thứ đó ra không?",
+      "text": "Khi một người bạn kể chuyện làm họ buồn, {A} muốn họ biết gì trước khi mình đưa lời khuyên?",
       "requiresPlayers": 1
     },
     {
@@ -3462,7 +3462,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 3,
-      "text": "Trong một thế giới chuộng tốc độ và kết quả ngay lập tức, giá trị chậm rãi nào mà {A} vẫn kiên trì giữ lại cho riêng mình?",
+      "text": "Trong một thế giới chuộng tốc độ và kết quả ngay, giá trị chậm rãi nào mà {A} vẫn kiên trì giữ lại cho riêng mình?",
       "requiresPlayers": 1
     },
     {
@@ -3470,7 +3470,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 3,
-      "text": "Trước áp lực đồng trang lứa ngày càng rõ rệt trên mạng xã hội, {A} tự tạo cho mình góc nhìn nào để không bị cuốn vào cuộc đua ngầm ấy?",
+      "text": "Trước áp lực bạn cùng tuổi ngày càng rõ rệt trên mạng, {A} tự tạo cho mình cách nghĩ nào để không bị cuốn vào cuộc đua ngầm ấy?",
       "requiresPlayers": 1
     },
     {
@@ -3486,7 +3486,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 3,
-      "text": "Điều gì ở tương lai khiến {A} vừa háo hức mong chờ, lại vừa thấp thỏm lo mình chưa kịp chuẩn bị đủ?",
+      "text": "Giữa được người khác hiểu tất cả và được họ tôn trọng dù không hiểu hết, {A} chọn điều nào?",
       "requiresPlayers": 1
     },
     {
@@ -3494,7 +3494,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 3,
-      "text": "Nơi chốn nào — dù là góc phố quen, quán cà phê cũ hay vùng đất xa — luôn là trạm sạc tinh thần mỗi khi {A} cạn năng lượng?",
+      "text": "Chỗ nào — dù là góc phố quen, quán cà phê cũ hay vùng đất xa — luôn là trạm sạc tinh thần mỗi khi {A} cạn năng lượng?",
       "requiresPlayers": 1
     },
     {
@@ -3502,7 +3502,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 3,
-      "text": "Khi một ngày trôi qua với toàn chuyện không như ý, điều nhỏ nhất nào đủ sức giúp {A} khép lại buổi tối ấy một cách êm dịu?",
+      "text": "Nếu một quyết định quan trọng cần thêm thời gian, {A} muốn người thân tôn trọng điều gì?",
       "requiresPlayers": 1
     },
     {
@@ -3518,7 +3518,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 3,
-      "text": "{A} thường tự trách bản thân khắt khe nhất ở chuyện gì, dù nếu bạn thân rơi vào tình huống y hệt thì mình lại sẵn sàng cảm thông ngay?",
+      "text": "{A} nghĩ một lời xin lỗi chân thành cần thêm hành động gì để có ý nghĩa?",
       "requiresPlayers": 1
     },
     {
@@ -3526,7 +3526,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 3,
-      "text": "Hồi nhỏ {A} từng cố tỏ ra ngoan ngoãn hoặc mạnh mẽ vì điều gì, và thói quen ấy hiện giờ có còn theo mình nữa không?",
+      "text": "Có điều gì {A} mong được chia sẻ với bạn bè mà không cần lo người ta nghĩ phải có đáp án?",
       "requiresPlayers": 1
     },
     {
@@ -3534,7 +3534,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 3,
-      "text": "Có giai đoạn khó khăn nào trong quá khứ mà giờ nhìn lại, {A} lại bất ngờ thấy biết ơn vì nó đã rèn mình vững vàng hơn?",
+      "text": "Có thời gian khó khăn nào trong quá khứ mà giờ nhìn lại, {A} lại bất ngờ thấy biết ơn vì nó đã rèn mình vững vàng hơn?",
       "requiresPlayers": 1
     },
     {
@@ -3542,7 +3542,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 3,
-      "text": "Giai đoạn chênh vênh nào tưởng như kéo dài mãi, nhưng cuối cùng lại trở thành nền móng giúp {A} điềm tĩnh hơn trước sóng gió?",
+      "text": "Có khoảnh khắc nào khiến {A} muốn bớt quan tâm đến chuyện người khác nghĩ gì về mình?",
       "requiresPlayers": 1
     },
     {
@@ -3558,7 +3558,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 3,
-      "text": "Khi không có ai chứng kiến hay chấm điểm, điều nhỏ bé nào {A} vẫn làm đúng vì muốn giữ lòng mình ngay thẳng?",
+      "text": "{A} muốn người khác làm gì để các thành viên ít nói trong một nhóm có cơ hội tham gia?",
       "requiresPlayers": 1
     },
     {
@@ -3566,7 +3566,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 3,
-      "text": "Có chân lý tưởng như ngược đời nào trong cuộc sống mà càng trải qua nhiều chuyện {A} lại càng thấy đúng đến lạ không?",
+      "text": "Một bài học từ việc hợp tác mà {A} muốn dùng lâu dài trong những mối quan hệ sau này?",
       "requiresPlayers": 1
     },
     {
@@ -3582,7 +3582,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 3,
-      "text": "Trong những hoài bão lớn nhỏ từng đặt ra, có giấc mơ nào {A} đã lặng lẽ chạm tới mà quên dừng lại ăn mừng cho bản thân không?",
+      "text": "Nếu một dự định phải hoãn thật lâu, điều gì giúp {A} không ngừng thích nó?",
       "requiresPlayers": 1
     },
     {
@@ -3598,7 +3598,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 3,
-      "text": "{A} thường chọn đối diện trực tiếp với nỗi buồn cho qua hẳn, hay tìm cách chuyển hướng sự chú ý để thời gian tự làm dịu nó?",
+      "text": "{A} thường chọn đối diện với nỗi buồn cho qua hẳn, hay tìm cách làm mình phân tâm để thời gian tự làm dịu nó?",
       "requiresPlayers": 1
     },
     {
@@ -3606,7 +3606,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 3,
-      "text": "Trong tình bạn trưởng thành, {A} nghĩ điều gì khó giữ hơn: sự đồng hành lúc vui vẻ, hay sự chân thành khi phải nói lời góp ý khó nghe?",
+      "text": "Trong tình bạn trưởng thành, {A} nghĩ điều gì khó giữ hơn: sự đồng hành lúc vui vẻ, hay thành thật khi phải nói lời góp ý khó nghe?",
       "requiresPlayers": 1
     },
     {
@@ -3614,7 +3614,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 3,
-      "text": "Ranh giới cá nhân nào {A} mất khá nhiều năm mới học được cách nói \"không\" nhẹ nhàng mà không còn thấy áy náy?",
+      "text": "{A} muốn để lại một thói quen đẹp nào trong hội bạn sau khi mỗi người lớn thêm?",
       "requiresPlayers": 1
     },
     {
@@ -3622,7 +3622,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 3,
-      "text": "Một câu nói vô tình của thầy cô, ông bà hoặc cha mẹ năm xưa đã theo {A} suốt nhiều năm như chiếc la bàn — đó là câu gì?",
+      "text": "{A} có thích giữ lại vài dự định chỉ để làm khi thấy đúng lúc không? Vì sao?",
       "requiresPlayers": 1
     },
     {
@@ -3638,7 +3638,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 3,
-      "text": "Quyết định nào {A} từng phải cân nhắc đến mất ngủ vì không có đáp án hoàn hảo, và bài học lớn nhất rút ra sau đó là gì?",
+      "text": "Khi mất tự tin, {A} thường nghĩ mình cần một kết quả tốt hay một người đồng hành?",
       "requiresPlayers": 1
     },
     {
@@ -3646,7 +3646,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 3,
-      "text": "Người đồng nghiệp, sếp cũ hay người thầy nào đã định nghĩa lại cách {A} nhìn nhận về sự chuyên nghiệp và lòng tận tâm?",
+      "text": "Nếu phải kể về một lần mình thấy thật sự tự do, {A} chọn khoảnh khắc nào?",
       "requiresPlayers": 1
     },
     {
@@ -3654,7 +3654,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 3,
-      "text": "{A} cảm thấy mình đang sống đúng với bản chất nhất trong những hoàn cảnh thế nào, và điều gì dễ kéo mình lệch khỏi nhịp đó?",
+      "text": "{A} thấy mình đang sống đúng với bản chất nhất trong những hoàn cảnh thế nào, và điều gì dễ kéo mình lệch khỏi nhịp đó?",
       "requiresPlayers": 1
     },
     {
@@ -3662,7 +3662,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 3,
-      "text": "Nếu phải định nghĩa sự \"dũng cảm\" trong đời sống thường nhật chứ không phải chuyện phim ảnh, {A} sẽ mô tả nó bằng hành động nào?",
+      "text": "Nếu phải định nghĩa sự \"dũng cảm\" ngoài đời chứ không phải chuyện phim ảnh, {A} sẽ mô tả nó bằng hành động nào?",
       "requiresPlayers": 1
     },
     {
@@ -3670,7 +3670,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 3,
-      "text": "Điều quý giá nào không thể đo đếm bằng vật chất mà {A} muốn truyền lại cho những người mình thương yêu sau này?",
+      "text": "{A} thấy cách từ chối ai đó mà vẫn giữ được sự tôn trọng là gì?",
       "requiresPlayers": 1
     },
     {
@@ -3686,7 +3686,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 3,
-      "text": "Trong những lúc bận rộn nhất, {A} giữ ngọn lửa tò mò và niềm vui khám phá của mình không bị tắt đi bằng cách nào?",
+      "text": "Điều gì {A} muốn dặn bản thân khi sau này thấy quá bận để nhắn hỏi thăm người mình nhớ?",
       "requiresPlayers": 1
     },
     {
@@ -3694,7 +3694,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 3,
-      "text": "Giữa thành phố ồn ào và lịch trình dày đặc, {A} giữ cho mình một khoảng lặng thật sự thuộc về riêng bản thân vào lúc nào trong tuần?",
+      "text": "Giữa thành phố ồn ào và lịch trình dày đặc, {A} giữ cho mình một khoảng lặng thật thuộc về riêng bản thân vào lúc nào trong tuần?",
       "requiresPlayers": 1
     },
     {
@@ -3702,7 +3702,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 3,
-      "text": "Kỷ niệm nào với bạn bè khiến {A} tin chắc rằng những mối quan hệ bền lâu không cần gặp nhau mỗi ngày mới gọi là thân?",
+      "text": "Có giấc mơ tuổi nhỏ nào {A} không còn theo đuổi nhưng vẫn thấy vui vì từng có?",
       "requiresPlayers": 1
     },
     {
@@ -3718,7 +3718,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 3,
-      "text": "Điều hồn nhiên nào của tuổi thơ mà {A} từng đánh rơi khi mải miết lớn lên, nhưng dạo gần đây lại rất muốn tìm lại?",
+      "text": "Điều hồn nhiên nào của tuổi thơ mà {A} từng đánh rơi khi mải miết lớn lên, nhưng dạo này lại rất muốn tìm lại?",
       "requiresPlayers": 1
     },
     {
@@ -3726,7 +3726,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 3,
-      "text": "Khoảnh khắc bình dị nào bên gia đình — như bữa cơm chiều hay câu dặn dò quen miệng — mà {A} càng trưởng thành càng thấy quý hơn mọi thứ xa hoa?",
+      "text": "{A} muốn tự nhắc mình điều gì vào ngày nhìn thấy bạn bè tiến xa hơn?",
       "requiresPlayers": 1
     },
     {
@@ -3734,7 +3734,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 3,
-      "text": "{A} nhận ra mình đã trưởng thành rõ rệt nhất vào lúc nào: khi tự lo được cuộc sống, hay khi giữ được bình tĩnh lúc mọi thứ lệch kế hoạch?",
+      "text": "Có một nỗi lo tuổi nhỏ nào {A} bất ngờ thấy không còn đáng sợ nữa?",
       "requiresPlayers": 1
     },
     {
@@ -3750,7 +3750,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 3,
-      "text": "Nếu phải chọn ba giá trị cốt lõi làm nền móng cho mười năm tới, {A} sẽ đặt chữ nào lên vị trí đầu tiên và vì sao?",
+      "text": "{A} nghĩ điều gì làm một lời động viên nghe thật chứ không phải nói cho có?",
       "requiresPlayers": 1
     },
     {
@@ -3766,7 +3766,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 3,
-      "text": "Một lời cam kết dịu dàng nhưng nghiêm túc nào mà {A} muốn tự đặt ra cho cách mình đối xử với bản thân từ hôm nay trở đi?",
+      "text": "Vào những năm sau khi ra trường, {A} hy vọng bạn bè có thể kể lại câu chuyện nào về mình?",
       "requiresPlayers": 1
     },
     {
@@ -3782,7 +3782,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 3,
-      "text": "Có kỹ năng nghệ thuật hay thủ công nào {A} luôn ngưỡng mộ mỗi khi nhìn người khác làm, và muốn tự tay chạm tới ít nhất một lần?",
+      "text": "Khi bạn bè có một hướng đi rất khác mình, {A} muốn duy trì sự thân thiết bằng chuyện gì?",
       "requiresPlayers": 1
     },
     {
@@ -3806,7 +3806,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 3,
-      "text": "Trong lúc yếu lòng nhất, lời tự nhủ nào có sức kéo {A} đứng dậy tốt hơn bất kỳ lời khuyên sáo rỗng nào từ bên ngoài?",
+      "text": "{A} muốn dành lời cảm ơn cho điều gì trong tuổi trẻ của mình ngay bây giờ?",
       "requiresPlayers": 1
     },
     {
@@ -3814,7 +3814,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 3,
-      "text": "Nhớ lại hình ảnh rõ nhất về bản thân thuở nhỏ, {A} tin đứa trẻ năm ấy sẽ tự hào điều gì nhất khi nhìn thấy mình hôm nay?",
+      "text": "Điều gì {A} muốn chính mình tha thứ cho bản thân trong tương lai nếu mọi chuyện chưa kịp như ý?",
       "requiresPlayers": 1
     },
     {
@@ -3830,7 +3830,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 3,
-      "text": "{A} hãy chia sẻ một bước ngoặt từng khiến mình thay đổi nhiều nhất, rồi hỏi {B} rằng ở hoàn cảnh tương tự họ sẽ chọn phản ứng ra sao.",
+      "text": "{A} kể thử một bước ngoặt từng khiến mình thay đổi nhiều nhất, rồi hỏi {B} rằng ở hoàn cảnh tương tự họ sẽ chọn phản ứng ra sao.",
       "requiresPlayers": 2
     },
     {
@@ -3838,7 +3838,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 3,
-      "text": "{A} hãy kể một áp lực nghề nghiệp hoặc học tập âm thầm mình hay gặp, rồi xem {B} có từng đi qua cảm giác tương tự không.",
+      "text": "{A} kể thử một áp lực nghề nghiệp hoặc học tập âm thầm mình hay gặp, rồi xem {B} từng đi qua cảm giác tương tự không.",
       "requiresPlayers": 2
     },
     {
@@ -3854,7 +3854,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 3,
-      "text": "{A} đặt một câu hỏi triết lý đời thường mà mình vẫn còn bỏ ngỏ đáp án, rồi cùng {B} bàn xem có góc nhìn nào mới mẻ không.",
+      "text": "{A} đặt một câu hỏi triết lý đời thường mà mình vẫn còn bỏ ngỏ đáp án, rồi cùng {B} bàn xem có cách nghĩ nào mới mẻ không.",
       "requiresPlayers": 2
     },
     {
@@ -3870,7 +3870,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 3,
-      "text": "{A} hãy nói ra một dự định đang ấp ủ nhưng còn phân vân, rồi nghe {B} góp một góc nhìn thật lòng như người đứng ngoài sáng suốt.",
+      "text": "{A} nói thử ra một dự định đang ấp ủ nhưng còn phân vân, rồi nghe {B} góp một góc nhìn thật lòng như người đứng ngoài sáng suốt.",
       "requiresPlayers": 2
     },
     {
@@ -3878,7 +3878,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 3,
-      "text": "{A} hãy kể về một niềm say mê riêng khiến mắt mình sáng lên khi nhắc tới, rồi mời {B} chia sẻ điều cũng có sức hút tương tự với họ.",
+      "text": "{A} kể về một niềm say mê riêng khiến mắt mình sáng lên khi nhắc tới, rồi mời {B} chia sẻ điều cũng có sức hút tương tự với họ.",
       "requiresPlayers": 2
     },
     {
@@ -3918,7 +3918,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 3,
-      "text": "Giữa {A} và {B}, mỗi người hãy kể một điều tốt đẹp ở đối phương mà có thể chính họ cũng không nhận ra mình đang lan tỏa.",
+      "text": "Giữa {A} và {B}, mỗi người kể thử một điều tốt đẹp ở người kia mà có thể chính họ cũng không nhận ra mình đang lan tỏa.",
       "requiresPlayers": 2
     },
     {
@@ -3926,7 +3926,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 3,
-      "text": "Giữa {A} và {B}, thử kể cho nhau nghe một bài học trưởng thành mà cả hai đều phải tự vấp ngã mới thật sự tin, dù người lớn từng nhắc nhiều lần.",
+      "text": "Giữa {A} và {B}, thử kể cho nhau nghe một bài học trưởng thành mà cả hai đều phải tự vấp ngã mới thật tin, dù người lớn từng nhắc nhiều lần.",
       "requiresPlayers": 2
     },
     {
@@ -3934,7 +3934,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 3,
-      "text": "Nhìn cách {B} nỗ lực cho mục tiêu của họ, điều gì khiến {A} nể phục nhất và muốn học hỏi áp dụng cho hành trình của mình?",
+      "text": "Nhìn cách {B} cố gắng cho mục tiêu của họ, điều gì khiến {A} nể phục nhất và muốn học hỏi áp dụng cho hành trình của mình?",
       "requiresPlayers": 2
     },
     {
@@ -3950,7 +3950,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 3,
-      "text": "Một câu hỏi mở cho mọi người: liệu con người có thật sự thay đổi được bản tính, hay chỉ học cách điều chỉnh phản ứng của mình tốt hơn theo thời gian?",
+      "text": "Một câu hỏi mở cho mọi người: liệu con người có thật thay đổi được bản tính, hay chỉ học cách điều chỉnh phản ứng của mình tốt hơn theo thời gian?",
       "requiresPlayers": 0
     },
     {
@@ -3974,7 +3974,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 3,
-      "text": "Cả bàn lần lượt chia sẻ một tác phẩm — nhạc, phim hoặc sách — mà mỗi người tin rằng ai cũng nên trải nghiệm ít nhất một lần khi trưởng thành.",
+      "text": "Cả bàn lần lượt chia sẻ một tác phẩm — nhạc, phim hoặc sách — mà mỗi người tin rằng ai cũng nên trải nghiệm ít nhất một lần khi lớn lên.",
       "requiresPlayers": 0
     },
     {
@@ -3982,7 +3982,7 @@ export const DEEPTALK_DECK: Deck = {
       "deckId": "deeptalk_vn",
       "type": "truth",
       "level": 3,
-      "text": "Cả bàn lần lượt kể về một \"liều thuốc tinh thần\" không tốn tiền nhưng luôn phát huy tác dụng mỗi khi thấy lòng chênh vênh.",
+      "text": "Cả bàn lần lượt kể về một \"liều thuốc tinh thần\" không tốn tiền nhưng luôn có tác dụng mỗi khi thấy lòng chênh vênh.",
       "requiresPlayers": 0
     },
     {

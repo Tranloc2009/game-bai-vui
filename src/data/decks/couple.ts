@@ -14,7 +14,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "truth",
       "level": 1,
-      "text": "Nếu ví khí chất của {B} trong lần đầu gặp bằng một kiểu thời tiết, {A} sẽ chọn bầu trời như thế nào?",
+      "text": "Ấn tượng đầu tiên của {A} về {B} giống trời nắng rực, mây mù hay mưa rào bất ngờ? Sao vậy?",
       "requiresPlayers": 2
     },
     {
@@ -22,7 +22,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "truth",
       "level": 1,
-      "text": "{A}, những việc nhỏ như nhớ mức đường trà sữa hay chuẩn bị sẵn áo mưa có dễ làm bạn ấm lòng không?",
+      "text": "{A} thấy những việc nhỏ như nhớ mức đường trà sữa hay chuẩn bị sẵn áo mưa có dễ làm bạn ấm lòng không?",
       "requiresPlayers": 1
     },
     {
@@ -46,7 +46,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "truth",
       "level": 1,
-      "text": "Vào cuối ngày mưa nhẹ, âm thanh đời thường nào dễ đưa tâm trí {A} vào trạng thái thư giãn nhất?",
+      "text": "Vào cuối ngày mưa nhẹ, âm thanh đời thường nào dễ đưa đầu óc {A} vào chế độ chill nhất?",
       "requiresPlayers": 1
     },
     {
@@ -54,7 +54,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "truth",
       "level": 1,
-      "text": "{A}, buổi gặp gỡ hoặc chuyến đi nào cùng {B} đến giờ nhớ lại bạn vẫn bất giác mỉm cười?",
+      "text": "{A}, buổi đi chơi hoặc chuyến đi nào cùng {B} đến giờ nhớ lại bạn vẫn tự nhiên cười?",
       "requiresPlayers": 2
     },
     {
@@ -62,7 +62,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "truth",
       "level": 1,
-      "text": "{A}, khi kể chuyện hơi áp lực trong ngày, bạn cần người kia đồng cảm trước hay gợi ý giải pháp ngay?",
+      "text": "{A}, khi kể chuyện hơi áp lực trong ngày, bạn cần người kia hiểu cho mình trước hay bày cách xử lý ngay?",
       "requiresPlayers": 1
     },
     {
@@ -70,7 +70,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "truth",
       "level": 1,
-      "text": "{A}, mỗi tuần bạn thường cần khoảng bao nhiêu thời gian ở một mình để sạc lại năng lượng thoải mái nhất?",
+      "text": "{A}, mỗi tuần bạn thường cần khoảng bao nhiêu thời gian ở một mình để sạc lại vibe thoải mái nhất?",
       "requiresPlayers": 1
     },
     {
@@ -78,7 +78,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "truth",
       "level": 1,
-      "text": "Món ăn vặt vỉa hè nào khiến {A} sẵn sàng rủ người thương đi ăn ngay cả lúc trời sắp đổ mưa?",
+      "text": "Món ăn vặt vỉa hè nào khiến {A} sẵn sàng rủ người mình thích đi ăn ngay cả lúc trời sắp đổ mưa?",
       "requiresPlayers": 1
     },
     {
@@ -94,7 +94,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "dare",
       "level": 1,
-      "text": "{A} và {B}, nhìn vào mắt nhau 10 giây không bật cười; ai cười trước sẽ khen người kia một câu thật tự nhiên.",
+      "text": "{A} và {B} thi nói một món ăn yêu thích bằng mặt tỉnh bơ. Ai bật cười trước được chọn một chủ đề tán gẫu.",
       "requiresPlayers": 2
     },
     {
@@ -102,7 +102,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "truth",
       "level": 1,
-      "text": "{A}, kỹ năng đời thường thú vị nào bạn muốn học thêm trong năm nay, như pha cà phê ngon hay làm bánh ngọt?",
+      "text": "{A}, kỹ năng đời thường hay nào bạn muốn học thêm trong năm nay, như pha cà phê ngon hay làm bánh ngọt?",
       "requiresPlayers": 1
     },
     {
@@ -158,7 +158,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "truth",
       "level": 1,
-      "text": "Biểu hiện nào từ người đối diện giúp {A} cảm nhận rõ họ đang thật sự chú tâm vào câu chuyện của mình?",
+      "text": "Biểu hiện nào từ người ngồi đối diện giúp {A} cảm nhận rõ họ đang thật sự chú tâm vào câu chuyện của mình?",
       "requiresPlayers": 1
     },
     {
@@ -174,7 +174,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "truth",
       "level": 1,
-      "text": "{A}, gu nhạc buổi tối của bạn thiên về acoustic nhẹ nhàng, indie thư giãn hay nhạc xưa hoài niệm?",
+      "text": "Playlist đêm của {A} thường là nhạc chill, nhạc buồn hay bài nghe xong muốn nhún nhảy?",
       "requiresPlayers": 1
     },
     {
@@ -198,7 +198,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "truth",
       "level": 1,
-      "text": "Nếu cuối tuần này tự thưởng cho mình một ngày trọn vẹn không vội vã, {A} muốn ưu tiên làm điều gì nhất?",
+      "text": "Nếu cuối tuần này tự thưởng cho mình một ngày đến nơi đến chốn không vội vã, {A} muốn ưu tiên làm gì nhất?",
       "requiresPlayers": 1
     },
     {
@@ -214,7 +214,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "truth",
       "level": 1,
-      "text": "{A}, bạn vui hơn khi nhận món quà nhỏ bất ngờ hay khi người kia dành trọn buổi chiều rảnh ngồi cạnh mình?",
+      "text": "{A} vui hơn khi nhận món quà nhỏ bất ngờ hay khi người kia dành trọn buổi chiều rảnh ngồi cạnh mình?",
       "requiresPlayers": 1
     },
     {
@@ -222,7 +222,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "truth",
       "level": 1,
-      "text": "{A}, bạn thích đi workshop làm gốm, vẽ tranh cùng nhau hay dạo phố cổ ngắm nắng chiều hơn?",
+      "text": "{A} thích đi workshop làm gốm, vẽ tranh cùng nhau hay dạo phố cổ ngắm nắng chiều hơn?",
       "requiresPlayers": 1
     },
     {
@@ -230,7 +230,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "truth",
       "level": 1,
-      "text": "{A}, lúc phân vân trước lựa chọn nhỏ như ăn gì hay đi đâu, bạn thích người kia quyết giúp hay bàn chung?",
+      "text": "{A}, lúc phân vân trước chọn nhỏ như ăn gì hay đi đâu, bạn thích người kia quyết giúp hay bàn chung?",
       "requiresPlayers": 1
     },
     {
@@ -254,7 +254,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "truth",
       "level": 1,
-      "text": "Vào những ngày tâm trạng hơi trầm xuống, câu nói nhẹ nhàng nào dễ làm {A} thấy dịu lòng nhất?",
+      "text": "Lúc tụt mood, câu nói nào dễ khiến {A} vui lại nhất?",
       "requiresPlayers": 1
     },
     {
@@ -262,7 +262,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "truth",
       "level": 1,
-      "text": "{A}, có sở thích riêng nào bạn thích tự tận hưởng một mình nhưng vẫn mong người bên cạnh hiểu và ủng hộ?",
+      "text": "{A}, có sở thích riêng nào bạn thích tự chill một mình nhưng vẫn mong người bên cạnh hiểu và ủng hộ?",
       "requiresPlayers": 1
     },
     {
@@ -286,7 +286,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "dare",
       "level": 1,
-      "text": "{A}, dành cho {B} một lời khen tinh tế về gu thẩm mỹ hoặc phong thái hôm nay mà bạn thấy rất đúng.",
+      "text": "{A}, dành cho {B} một lời khen tinh tế về gu hoặc phong cách hôm nay mà bạn thấy rất đúng.",
       "requiresPlayers": 2
     },
     {
@@ -302,7 +302,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "truth",
       "level": 1,
-      "text": "Tín hiệu tự nhiên nào từ người đối diện giúp {A} thấy yên tâm mở lòng ngay từ những buổi gặp đầu?",
+      "text": "Tín hiệu tự nhiên nào từ người ngồi đối diện giúp {A} thấy yên tâm mở lòng ngay từ những buổi gặp đầu?",
       "requiresPlayers": 1
     },
     {
@@ -382,7 +382,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "dare",
       "level": 1,
-      "text": "{A} và {B}, chơi nhanh 3 lượt oẳn tù tì; người thắng được chọn chủ đề thú vị cho câu chuyện tiếp theo.",
+      "text": "{A} và {B}, chơi nhanh 3 lượt oẳn tù tì; người thắng được chọn chủ đề hay cho câu chuyện tiếp theo.",
       "requiresPlayers": 2
     },
     {
@@ -414,7 +414,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "truth",
       "level": 1,
-      "text": "Giữa buổi hẹn ngắm hoàng hôn trên đồi và dạo chợ đêm ăn vặt, {A} muốn thử lịch trình nào trước?",
+      "text": "Có buổi tối rảnh ở Đà Lạt, {A} chọn đồi ngắm hoàng hôn hay chợ đêm ăn cho no?",
       "requiresPlayers": 1
     },
     {
@@ -422,7 +422,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "truth",
       "level": 1,
-      "text": "Giữa kiểu trò chuyện đùa vui rôm rả và tâm sự chậm rãi, {A} thấy mình nạp năng lượng từ kiểu nào hơn?",
+      "text": "Giữa kiểu trò chuyện đùa vui rôm rả và tâm sự chậm rãi, {A} thấy mình nạp vibe từ kiểu nào hơn?",
       "requiresPlayers": 1
     },
     {
@@ -446,7 +446,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "truth",
       "level": 1,
-      "text": "{A}, bạn có dễ nhận ra tâm trạng người đối diện chỉ qua ánh mắt hoặc nhịp giọng nói của họ không?",
+      "text": "{A} có dễ nhận ra tâm trạng người ngồi đối diện chỉ qua ánh mắt hoặc nhịp giọng nói của họ không?",
       "requiresPlayers": 1
     },
     {
@@ -478,7 +478,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "dare",
       "level": 1,
-      "text": "{A}, thử đoán gam màu trang phục khiến {B} thấy tự tin nhất mỗi khi ra ngoài, rồi nghe đối phương chấm điểm.",
+      "text": "{A}, thử đoán gam màu trang phục khiến {B} thấy tự tin nhất mỗi khi ra ngoài, rồi nghe người kia chấm điểm.",
       "requiresPlayers": 2
     },
     {
@@ -494,7 +494,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "truth",
       "level": 1,
-      "text": "{A}, người mới gặp hay đoán nhầm bạn là kiểu người ra sao so với tính cách thật bên trong?",
+      "text": "Người mới gặp {A} hay tưởng tính cách của {A} ra sao, mà thân rồi mới biết khác hẳn?",
       "requiresPlayers": 1
     },
     {
@@ -526,7 +526,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "truth",
       "level": 1,
-      "text": "Vào sáng cuối tuần không phải vội vã, điều nhỏ bé nào giúp {A} tận hưởng trọn vẹn sự thảnh thơi?",
+      "text": "Vào sáng cuối tuần không phải vội vã, điều nhỏ bé nào giúp {A} chill đến nơi đến chốn sự thảnh thơi?",
       "requiresPlayers": 1
     },
     {
@@ -550,7 +550,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "truth",
       "level": 1,
-      "text": "Nếu hai người có hai gu giải trí khác hẳn nhau, {A} thấy cách tôn trọng sự khác biệt đẹp nhất là thế nào?",
+      "text": "Nếu hai người có hai gu xả stress khác hẳn nhau, {A} thấy cách tôn trọng sự khác biệt đẹp nhất là thế nào?",
       "requiresPlayers": 1
     },
     {
@@ -558,7 +558,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "truth",
       "level": 1,
-      "text": "{A}, bạn thuộc phe mê đồ ngọt tráng miệng hay phe trung thành với các món mặn đậm đà?",
+      "text": "{A} thuộc phe mê đồ ngọt tráng miệng hay phe trung thành với các món mặn đậm đà?",
       "requiresPlayers": 1
     },
     {
@@ -574,7 +574,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "dare",
       "level": 1,
-      "text": "{A}, hóa thân thành MC radio đêm khuya và giới thiệu {B} như vị khách mời đặc biệt trong 15 giây.",
+      "text": "{A} giả làm host podcast, giới thiệu {B} như khách mời số đặc biệt vừa xuất hiện ở buổi chơi này.",
       "requiresPlayers": 2
     },
     {
@@ -598,7 +598,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "truth",
       "level": 1,
-      "text": "{A}, bạn hay thể hiện sự quan tâm bằng lời hỏi thăm trực tiếp hay âm thầm để ý rồi lo giúp từng việc nhỏ?",
+      "text": "{A} hay thể hiện sự quan tâm bằng lời hỏi thăm trực tiếp hay âm thầm để ý rồi lo giúp từng việc nhỏ?",
       "requiresPlayers": 1
     },
     {
@@ -606,7 +606,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "truth",
       "level": 1,
-      "text": "Nếu lên một chuyến tàu hỏa đi qua vùng biển miền Trung, {A} sẽ muốn làm gì cùng người đồng hành suốt chặng?",
+      "text": "Nếu lên một chuyến tàu hỏa đi qua vùng biển miền Trung, {A} sẽ muốn làm gì cùng người đi cùng suốt chặng?",
       "requiresPlayers": 1
     },
     {
@@ -614,7 +614,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "truth",
       "level": 1,
-      "text": "{A}, bạn dễ mở lời khen người đối diện hay thường bày tỏ sự quý mến bằng hành động nhiều hơn?",
+      "text": "{A} dễ mở lời khen người ngồi đối diện hay thường nói ra sự quý mến bằng hành động nhiều hơn?",
       "requiresPlayers": 1
     },
     {
@@ -630,7 +630,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "truth",
       "level": 1,
-      "text": "{A}, bạn thường giữ kỷ niệm đẹp bằng cách nhớ trong lòng, viết sổ tay hay cất lại cuống vé phim nhỏ?",
+      "text": "{A} thường giữ kỷ niệm đẹp bằng cách nhớ trong lòng, viết sổ tay hay cất lại cuống vé phim nhỏ?",
       "requiresPlayers": 1
     },
     {
@@ -646,7 +646,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "truth",
       "level": 1,
-      "text": "Khi đi tụ tập cùng hội bạn của người đối diện, chi tiết nào giúp {A} thấy tự nhiên và được chào đón nhất?",
+      "text": "Khi đi tụ tập cùng hội bạn của người ngồi đối diện, chi tiết nào giúp {A} thấy tự nhiên và được chào đón nhất?",
       "requiresPlayers": 1
     },
     {
@@ -654,7 +654,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "truth",
       "level": 1,
-      "text": "Một hoạt động giải trí nhẹ nhàng nào {A} luôn muốn rủ người đồng hành cùng tham gia cho vui?",
+      "text": "Việc gì {A} hay muốn có một người bạn làm cùng để xả stress?",
       "requiresPlayers": 1
     },
     {
@@ -662,7 +662,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "truth",
       "level": 1,
-      "text": "{A}, bạn có thói quen ăn uống ngộ nghĩnh nào như để phần ngon nhất ăn sau cùng hay tách riêng topping không?",
+      "text": "{A} có thói quen ăn uống ngộ nghĩnh nào như để phần ngon nhất ăn sau cùng hay tách riêng topping không?",
       "requiresPlayers": 1
     },
     {
@@ -678,7 +678,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "truth",
       "level": 1,
-      "text": "Nếu có chuyến đi xa không lịch trình dày đặc, {A} thích vi vu xe máy ngắm cảnh hay ngồi tàu hỏa chậm rãi?",
+      "text": "Nếu có chuyến đi xa không lịch đi chơi dày đặc, {A} thích vi vu xe máy ngắm cảnh hay ngồi tàu hỏa chậm rãi?",
       "requiresPlayers": 1
     },
     {
@@ -686,7 +686,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "truth",
       "level": 1,
-      "text": "Khoảnh khắc nào khiến {A} nhận ra cuộc trò chuyện với {B} bắt đầu tự nhiên và hết ngại ngùng?",
+      "text": "Khoảnh khắc nào khiến {A} nhận ra cuộc nói chuyện với {B} bắt đầu tự nhiên và hết ngại ngùng?",
       "requiresPlayers": 2
     },
     {
@@ -726,7 +726,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "truth",
       "level": 1,
-      "text": "Theo {A}, điều gì khiến một buổi gặp tưởng bình thường bỗng hóa thành kỷ niệm khó quên?",
+      "text": "Theo {A}, điều gì khiến một kèo gặp nhau tưởng bình thường bỗng hóa thành kỷ niệm khó quên?",
       "requiresPlayers": 1
     },
     {
@@ -734,7 +734,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "truth",
       "level": 1,
-      "text": "Khi ai đó bất ngờ cảm ơn vì được lắng nghe trọn vẹn, cảm giác trong lòng {A} thường ra sao?",
+      "text": "Nếu một người bạn nói \"may có cậu chịu nghe tớ kể\", {A} sẽ cảm thấy sao?",
       "requiresPlayers": 1
     },
     {
@@ -742,7 +742,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "truth",
       "level": 1,
-      "text": "Một phép lịch sự nhỏ nào khi cùng ăn uống hay đi dạo khiến {A} trân quý sự tinh tế của đối phương?",
+      "text": "Một phép lịch sự nhỏ nào khi cùng ăn uống hay đi dạo khiến {A} trân quý sự tinh tế của người kia?",
       "requiresPlayers": 1
     },
     {
@@ -750,7 +750,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "truth",
       "level": 1,
-      "text": "{A}, điểm chung thú vị nhất trong gu ăn uống giữa bạn và {B} tính đến hôm nay là gì?",
+      "text": "{A}, điểm chung hay nhất trong gu ăn uống giữa bạn và {B} tính đến hôm nay là gì?",
       "requiresPlayers": 2
     },
     {
@@ -782,7 +782,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "truth",
       "level": 1,
-      "text": "{A}, bạn nghĩ ấn tượng đầu của {B} về mình hồi mới quen là trầm tính, hoạt bát hay hơi khó đoán?",
+      "text": "{A} nghĩ ấn tượng đầu của {B} về mình hồi mới quen là trầm tính, hoạt bát hay hơi khó đoán?",
       "requiresPlayers": 2
     },
     {
@@ -790,7 +790,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "truth",
       "level": 1,
-      "text": "{A}, lúc đang hơi tụt năng lượng, hành động đơn giản nào từ người ngồi cạnh giúp bạn thấy khá hơn liền?",
+      "text": "{A}, lúc đang hơi tụt vibe, hành động đơn giản nào từ người ngồi cạnh giúp bạn thấy khá hơn liền?",
       "requiresPlayers": 1
     },
     {
@@ -806,7 +806,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "truth",
       "level": 1,
-      "text": "{A}, khi cuộc trò chuyện chợt có vài giây im lặng, bạn thấy hơi ngại hay vẫn hoàn toàn thoải mái?",
+      "text": "{A}, khi cuộc nói chuyện chợt có vài giây im lặng, bạn thấy hơi ngại hay vẫn hoàn toàn thoải mái?",
       "requiresPlayers": 1
     },
     {
@@ -814,7 +814,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "truth",
       "level": 1,
-      "text": "{A}, khoảnh khắc bình yên gần nhất khiến bạn ước thời gian chậm thêm một chút diễn ra khi nào?",
+      "text": "Lần gần nhất {A} thấy vui đến mức ước hôm đó dài thêm một tiếng là hôm nào?",
       "requiresPlayers": 1
     },
     {
@@ -862,7 +862,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "dare",
       "level": 1,
-      "text": "{A}, đoán bộ phim hoạt hình hoặc truyện tranh tuổi thơ mà {B} từng mê nhất rồi nghe đối phương bật mí.",
+      "text": "{A}, đoán bộ phim hoạt hình hoặc truyện tranh tuổi thơ mà {B} từng mê nhất rồi nghe người kia bật mí.",
       "requiresPlayers": 2
     },
     {
@@ -870,7 +870,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "truth",
       "level": 1,
-      "text": "{A}, bạn có từng tưởng tượng một ngày sẽ nuôi một bé thú cưng hay tự tay chăm hẳn một góc vườn nhỏ không?",
+      "text": "{A} có từng tưởng tượng một ngày sẽ nuôi một bé thú cưng hay tự tay chăm hẳn một góc vườn nhỏ không?",
       "requiresPlayers": 1
     },
     {
@@ -886,7 +886,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "truth",
       "level": 1,
-      "text": "Cử chỉ quan tâm nhỏ nào của {B} từng khiến {A} thấy ấm áp mà có khi đối phương chẳng để ý?",
+      "text": "Cử chỉ quan tâm nhỏ nào của {B} từng khiến {A} thấy ấm áp mà có khi người kia chẳng để ý?",
       "requiresPlayers": 2
     },
     {
@@ -894,7 +894,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "truth",
       "level": 1,
-      "text": "Trong một buổi hẹn cùng đi siêu thị nấu ăn tại nhà, {A} sẽ giao cho {B} phụ trách khâu nào trong bếp?",
+      "text": "Hai đứa đi siêu thị mua đồ nấu mì, {A} chọn {B} lo nguyên liệu hay chế công thức?",
       "requiresPlayers": 2
     },
     {
@@ -950,7 +950,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "truth",
       "level": 1,
-      "text": "Thói quen đời thường nào của {B} khiến {A} thấy vừa gần gũi vừa có nét dễ thương riêng?",
+      "text": "Thói quen đời thường nào của {B} khiến {A} thấy vừa thân hơn vừa có nét dễ thương riêng?",
       "requiresPlayers": 2
     },
     {
@@ -958,7 +958,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "dare",
       "level": 1,
-      "text": "{A} và {B}, luân phiên nói từng từ nối tiếp nhau để ghép thành một câu chúc dễ thương cho ngày mai.",
+      "text": "{A} và {B}, thay phiên nói từng từ nối tiếp nhau để ghép thành một câu chúc dễ thương cho ngày mai.",
       "requiresPlayers": 2
     },
     {
@@ -1030,7 +1030,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "truth",
       "level": 1,
-      "text": "{A}, thói quen hay khoảng không gian riêng nào của {B} mà bạn luôn muốn trân trọng và giữ gìn cho đối phương?",
+      "text": "{A}, thói quen hay khoảng không gian riêng nào của {B} mà bạn luôn muốn trân trọng và giữ gìn cho người kia?",
       "requiresPlayers": 2
     },
     {
@@ -1038,7 +1038,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "truth",
       "level": 1,
-      "text": "{A}, trong những điểm khác biệt về sở thích giữa bạn và {B}, nét khác nào khiến bạn thấy thú vị nhất?",
+      "text": "{A}, trong những điểm khác biệt về sở thích giữa bạn và {B}, nét khác nào khiến bạn thấy hay nhất?",
       "requiresPlayers": 2
     },
     {
@@ -1054,7 +1054,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "dare",
       "level": 1,
-      "text": "{A}, chọn một nhân vật phim hoặc loài thú cưng nhỏ mang năng lượng giống {B} nhất rồi lý giải ngắn gọn.",
+      "text": "{A} chọn một nhân vật hoạt hình có vibe giống {B}, rồi giải thích cho cả bàn hiểu tại sao.",
       "requiresPlayers": 2
     },
     {
@@ -1062,7 +1062,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "truth",
       "level": 1,
-      "text": "Nếu vài tháng nữa cùng đi xem một đêm nhạc ngoài trời, {A} muốn được nghe nghệ sĩ nào cùng {B}?",
+      "text": "Nếu vài tháng nữa cùng đi xem một đêm nhạc ngoài trời, {A} muốn nghe nghệ sĩ nào cùng {B}?",
       "requiresPlayers": 2
     },
     {
@@ -1094,7 +1094,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "truth",
       "level": 1,
-      "text": "{A}, nếu hai bạn bất đồng ý kiến nhẹ về lịch đi chơi, bạn muốn cùng {B} chốt phương án theo cách nào?",
+      "text": "{A}, nếu hai bạn bất đồng ý kiến nhẹ về lịch đi chơi, bạn muốn cùng {B} chốt cách theo cách nào?",
       "requiresPlayers": 2
     },
     {
@@ -1110,7 +1110,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "truth",
       "level": 1,
-      "text": "{A}, trong các kỷ niệm đẹp đã qua, bạn thường thích những khoảnh khắc lên kế hoạch kỹ hay bất ngờ ngẫu hứng?",
+      "text": "{A}, trong các kỷ niệm đẹp đã qua, bạn thường thích những lúc lên lịch kỹ hay bất ngờ ngẫu hứng?",
       "requiresPlayers": 1
     },
     {
@@ -1142,7 +1142,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "truth",
       "level": 1,
-      "text": "{A}, bạn đoán buổi sáng lý tưởng của {B} bắt đầu bằng cà phê sữa, trà ấm hay một cốc nước mát?",
+      "text": "{A} đoán buổi sáng ưng ý nhất của {B} bắt đầu bằng cà phê sữa, trà ấm hay một cốc nước mát?",
       "requiresPlayers": 2
     },
     {
@@ -1150,7 +1150,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "dare",
       "level": 1,
-      "text": "{A}, tự sáng tạo một kiểu vẫy chào hoặc thả tim trên không thật duyên dáng gửi tới người ngồi đối diện.",
+      "text": "{A}, tự chế một kiểu vẫy chào hoặc thả tim trên không thật duyên dáng gửi tới người ngồi đối diện.",
       "requiresPlayers": 1
     },
     {
@@ -1214,7 +1214,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "truth",
       "level": 1,
-      "text": "Nếu hôm nay {B} đang có chuyện nhỏ hơi khó nghĩ, {A} muốn mở lời hỏi thăm bắt đầu bằng câu nào?",
+      "text": "Nếu nhìn thấy {B} hơi tụt mood, {A} mở câu hỏi thăm nào cho tự nhiên?",
       "requiresPlayers": 2
     },
     {
@@ -1246,7 +1246,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "dare",
       "level": 1,
-      "text": "{A}, trong 10 giây kể tên 3 món ngon bạn muốn cùng người đối diện ghé ăn nếu tuần sau rảnh cả chiều.",
+      "text": "{A}, trong 10 giây kể tên 3 món ngon bạn muốn cùng người ngồi đối diện ghé ăn nếu tuần sau rảnh cả chiều.",
       "requiresPlayers": 1
     },
     {
@@ -1270,7 +1270,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "truth",
       "level": 1,
-      "text": "Nếu chuẩn bị một túi đồ nhỏ mang đi chơi cùng {B}, món đồ đầu tiên {A} nhớ bỏ vào cho đối phương là gì?",
+      "text": "Nếu chuẩn bị một túi đồ nhỏ mang đi chơi cùng {B}, món đồ đầu tiên {A} nhớ bỏ vào cho người kia là gì?",
       "requiresPlayers": 2
     },
     {
@@ -1278,7 +1278,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "truth",
       "level": 1,
-      "text": "Cùng thiết kế một buổi hẹn 3 chặng: hai người luân phiên chọn quán ăn tối, nơi đi dạo và món tráng miệng.",
+      "text": "Cùng thiết kế một buổi hẹn 3 chặng: hai người thay phiên chọn quán ăn tối, nơi đi dạo và món tráng miệng.",
       "requiresPlayers": 0
     },
     {
@@ -1286,7 +1286,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "truth",
       "level": 1,
-      "text": "{A}, bạn thấy nhịp trò chuyện giữa mình và {B} giống bản nhạc vui tươi rộn ràng hay điệu chậm êm dịu?",
+      "text": "{A} thấy nhịp trò chuyện giữa mình và {B} giống bản nhạc vui tươi rộn ràng hay điệu chậm êm dịu?",
       "requiresPlayers": 2
     },
     {
@@ -1294,7 +1294,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "truth",
       "level": 1,
-      "text": "Mỗi người phác họa một buổi chiều hoàn hảo không cần kế hoạch cầu kỳ mà chỉ cần thấy thật nhẹ nhõm.",
+      "text": "Mỗi người nói một kèo đi chơi chiều không cần lên lịch trước nhưng chắc chắn vui.",
       "requiresPlayers": 0
     },
     {
@@ -1310,7 +1310,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "truth",
       "level": 1,
-      "text": "{A}, theo bạn cách nào giúp mình và {B} dễ đồng cảm hơn ngay cả khi mỗi người nhìn một việc theo hướng khác nhau?",
+      "text": "{A}, theo bạn cách nào giúp mình và {B} dễ hiểu cho mình hơn ngay cả khi mỗi người nhìn một việc theo hướng khác nhau?",
       "requiresPlayers": 2
     },
     {
@@ -1374,7 +1374,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "truth",
       "level": 1,
-      "text": "Nếu được dịch chuyển tức thời tới một thành phố ở Việt Nam chỉ để ăn tối rồi về, mỗi người sẽ chọn đâu?",
+      "text": "Nếu mỗi người được dịch chuyển tới một thành phố Việt Nam chỉ để ăn một món rồi về, mọi người chốt đâu, ăn gì?",
       "requiresPlayers": 0
     },
     {
@@ -1382,7 +1382,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "truth",
       "level": 1,
-      "text": "Trong mắt hai người, câu mở đầu nào giúp cuộc trò chuyện bớt ngại ngay cả khi lâu rồi chưa gặp?",
+      "text": "Trong mắt hai người, câu mở đầu nào giúp cuộc nói chuyện bớt ngại ngay cả khi lâu rồi chưa gặp?",
       "requiresPlayers": 0
     },
     {
@@ -1390,7 +1390,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "truth",
       "level": 1,
-      "text": "Hai người cùng kể một niềm vui nhỏ xíu tuần này từng làm một ngày bình thường bỗng trở nên dịu dàng hơn.",
+      "text": "Hai người cùng kể một niềm vui nhỏ xíu tuần này từng khiến một ngày bình thường bỗng trở nên dịu dàng hơn.",
       "requiresPlayers": 0
     },
     {
@@ -1406,7 +1406,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "truth",
       "level": 1,
-      "text": "Cùng nhớ lại một lần được ai đó lắng nghe trọn vẹn khiến lòng mình ấm áp mãi.",
+      "text": "Cùng nhớ lại một lần được ai đó lắng nghe đến nơi đến chốn khiến lòng mình ấm áp mãi.",
       "requiresPlayers": 0
     },
     {
@@ -1414,7 +1414,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "truth",
       "level": 1,
-      "text": "Hai người cùng bàn cách dung hòa khéo léo khi một bên thích đi chơi đông vui còn bên kia thích sự yên tĩnh.",
+      "text": "Hai người cùng bàn cách thỏa thuận khéo léo khi một bên thích đi chơi đông vui còn bên kia thích sự yên tĩnh.",
       "requiresPlayers": 0
     },
     {
@@ -1422,7 +1422,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "dare",
       "level": 1,
-      "text": "{A}, ngân nga 5 giây giai điệu một bài hát bạn hay nghe gần đây không có lời để người đối diện đoán.",
+      "text": "{A}, ngân nga 5 giây giai điệu một bài hát bạn hay nghe gần đây không có lời để người ngồi đối diện đoán.",
       "requiresPlayers": 1
     },
     {
@@ -1446,7 +1446,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "truth",
       "level": 1,
-      "text": "Trước khi hết tháng này, mỗi người kể một việc thật đơn giản mà mình muốn cùng làm với người đối diện.",
+      "text": "Trước khi hết tháng này, mỗi người kể một việc thật đơn giản mà mình muốn cùng làm với người ngồi đối diện.",
       "requiresPlayers": 0
     },
     {
@@ -1454,7 +1454,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "dare",
       "level": 1,
-      "text": "{A}, dùng 3 tính từ tả ấn tượng ngày đầu về {B} và 3 tính từ tả cảm nhận của bạn ở hiện tại.",
+      "text": "{A} chọn ba từ tả lần đầu thấy {B}, rồi ba từ khác tả cảm nhận hôm nay.",
       "requiresPlayers": 2
     },
     {
@@ -1462,7 +1462,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "truth",
       "level": 1,
-      "text": "Theo cả hai, giữa việc nhớ dịp đặc biệt và việc quan tâm đều đặn những ngày thường, điều nào dễ làm đối phương vui hơn?",
+      "text": "Theo cả hai, giữa việc nhớ dịp đặc biệt và việc quan tâm đều đặn những ngày thường, điều nào dễ làm người kia vui hơn?",
       "requiresPlayers": 0
     },
     {
@@ -1470,7 +1470,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "dare",
       "level": 1,
-      "text": "{A}, đọc đoạn giới thiệu 15 giây mời người đối diện tham gia buổi hẹn sáng thứ Bảy do bạn lên kịch bản.",
+      "text": "{A}, đọc đoạn giới thiệu 15 giây mời người ngồi đối diện tham gia buổi hẹn sáng thứ Bảy do bạn lên kịch bản.",
       "requiresPlayers": 1
     },
     {
@@ -1494,7 +1494,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "dare",
       "level": 1,
-      "text": "Đố {A} đoán trúng: khoảnh khắc nào trong các buổi gặp trước khiến {B} nhớ lâu nhất?",
+      "text": "Đố {A} đoán trúng: lúc nào trong các buổi gặp trước khiến {B} nhớ lâu nhất?",
       "requiresPlayers": 2
     },
     {
@@ -1510,7 +1510,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "truth",
       "level": 1,
-      "text": "Mỗi người nêu một nguyên tắc cư xử nhỏ mà bạn tin rằng đôi bạn hay cặp đôi nào cũng nên gìn giữ.",
+      "text": "Mỗi người nêu một nguyên tắc cư xử nhỏ mà bạn tin rằng đôi bạn hay hai người nào cũng nên gìn giữ.",
       "requiresPlayers": 0
     },
     {
@@ -1534,7 +1534,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "dare",
       "level": 1,
-      "text": "{A}, diễn trong 5 giây biểu cảm của người vừa bất ngờ nhận tin cuối tuần được nghỉ đi Đà Lạt.",
+      "text": "{A} diễn mặt lúc vừa biết cuối tuần được nghỉ nguyên hai ngày, không nói chữ nào.",
       "requiresPlayers": 1
     },
     {
@@ -1550,7 +1550,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "dare",
       "level": 1,
-      "text": "Thử xem {A} hiểu {B} đến đâu: đoán xem đối phương mất bao lâu mới thấy thật sự thoải mái khi trò chuyện cùng nhau.",
+      "text": "Thử xem {A} hiểu {B} đến đâu: đoán xem người kia mất bao lâu mới thấy thật sự thoải mái khi trò chuyện cùng nhau.",
       "requiresPlayers": 2
     },
     {
@@ -1558,7 +1558,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "dare",
       "level": 1,
-      "text": "{A}, gửi đến {B} một lời chúc thật cụ thể cho tuần tới mà nghe xong là thấy thêm năng lượng ngay.",
+      "text": "{A}, gửi đến {B} một lời chúc thật cụ thể cho tuần tới mà nghe xong là thấy thêm vibe ngay.",
       "requiresPlayers": 2
     },
     {
@@ -1606,7 +1606,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "dare",
       "level": 1,
-      "text": "{A}, nói một lời cảm ơn ngắn tới {B} về một lần đối phương đã cư xử thật tinh tế và tôn trọng bạn.",
+      "text": "{A}, nói một câu cảm ơn ngắn tới {B} về một lần người kia đã cư xử thật tinh tế và tôn trọng bạn.",
       "requiresPlayers": 2
     },
     {
@@ -1614,7 +1614,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "truth",
       "level": 2,
-      "text": "Có chi tiết rất nhỏ ở lần đầu gặp mà {A} vẫn nhớ như in dù chắc chắn {B} không nghĩ mình bị để ý không?",
+      "text": "Có chi tiết bé xíu nào lần đầu gặp {B} mà {A} vẫn nhớ, dù lúc đó chẳng nghĩ sẽ nhớ lâu không?",
       "requiresPlayers": 2
     },
     {
@@ -1630,7 +1630,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "truth",
       "level": 2,
-      "text": "Nếu cả hai có trọn một ngày trời se lạnh ở Đà Lạt mà không phải vội đi đâu, {A} sẽ vẽ lịch trình cùng {B} ra sao?",
+      "text": "Nếu cả hai có trọn một ngày trời se lạnh ở Đà Lạt mà không phải vội đi đâu, {A} sẽ vẽ lịch đi chơi cùng {B} ra sao?",
       "requiresPlayers": 2
     },
     {
@@ -1646,7 +1646,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "truth",
       "level": 2,
-      "text": "Với {A}, cảm giác bình yên trọn vẹn bên một người giống với âm thanh nào nhất: tiếng mưa rơi mái tôn, tiếng sóng biển hay bản nhạc chậm?",
+      "text": "Với {A}, cảm giác bình yên đến nơi đến chốn bên một người giống với âm thanh nào nhất: tiếng mưa rơi mái tôn, tiếng sóng biển hay bản nhạc chậm?",
       "requiresPlayers": 1
     },
     {
@@ -1654,7 +1654,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "truth",
       "level": 2,
-      "text": "Trong những lần gặp gỡ gần đây, có khoảnh khắc bình dị nào bên {B} mà {A} bỗng thấy vui âm ỉ đến tận lúc về nhà?",
+      "text": "Trong những lần gặp gỡ gần đây, có lúc đơn giản nào bên {B} mà {A} bỗng thấy vui âm ỉ đến tận lúc về nhà?",
       "requiresPlayers": 2
     },
     {
@@ -1662,7 +1662,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "truth",
       "level": 2,
-      "text": "Khi thấy người đối diện cố cười cho qua dù giọng hơi chùng xuống, {A} thường chọn hỏi han dịu dàng ngay hay khéo léo đổi sang không khí nhẹ hơn?",
+      "text": "Khi thấy người ngồi đối diện cố cười cho qua dù giọng hơi chùng xuống, {A} thường chọn hỏi han dịu dàng ngay hay khéo léo đổi sang không khí nhẹ hơn?",
       "requiresPlayers": 1
     },
     {
@@ -1670,7 +1670,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "truth",
       "level": 2,
-      "text": "Khi cần một buổi tối ở một mình để sạc lại tinh thần, {A} muốn báo với người thương theo cách nào để đối phương yên tâm không suy nghĩ nhiều?",
+      "text": "Khi cần một buổi tối ở một mình để sạc lại tinh thần, {A} muốn báo với người mình thích theo cách nào để người kia yên tâm không suy nghĩ nhiều?",
       "requiresPlayers": 1
     },
     {
@@ -1694,7 +1694,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "dare",
       "level": 2,
-      "text": "Nhìn thẳng vào mắt {B}, {A} kể ba điều khiến {B} trở nên đáng mến hơn những gì người ngoài thường thấy ở vẻ ngoài.",
+      "text": "{A} nói ba lý do quý một người như {B}, chỉ dựa vào hành động hay tính cách, không cần khen ngoại hình.",
       "requiresPlayers": 2
     },
     {
@@ -1702,7 +1702,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "truth",
       "level": 2,
-      "text": "Trong một năm tới, có trải nghiệm nhẹ nhàng nào như học nấu một món tủ hay đi một cung đường mới mà {A} rất muốn có người đồng hành?",
+      "text": "Trong một năm tới, có trải nghiệm nhẹ nhàng nào như học nấu một món tủ hay đi một cung đường mới mà {A} rất muốn có người đi cùng?",
       "requiresPlayers": 1
     },
     {
@@ -1710,7 +1710,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "truth",
       "level": 2,
-      "text": "Giữa cảm giác tò mò thú vị và sự ngại ngùng rụt rè, cảm xúc nào thường chiếm ưu thế khi {A} mới bắt đầu để ý ai đó?",
+      "text": "Giữa cảm giác tò mò hay và sự ngại ngùng rụt rè, cảm xúc nào thường chiếm ưu thế khi {A} mới bắt đầu để ý ai đó?",
       "requiresPlayers": 1
     },
     {
@@ -1726,7 +1726,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "truth",
       "level": 2,
-      "text": "Một buổi hẹn lý tưởng vào tối mưa rào đối với {A} sẽ diễn ra ở không gian như thế nào và có mùi hương gì đặc trưng?",
+      "text": "Một buổi hẹn ưng ý nhất vào tối mưa rào đối với {A} sẽ diễn ra ở không gian như thế nào và có mùi hương gì đặc trưng?",
       "requiresPlayers": 1
     },
     {
@@ -1750,7 +1750,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "truth",
       "level": 2,
-      "text": "Giữa việc nhắc lại một kỷ niệm vui cũ để cười nghiêng ngả và việc âm thầm tạo ra một kỷ niệm mới toanh, {A} hay chủ động làm điều nào hơn?",
+      "text": "Giữa việc nhắc lại một kỷ niệm vui cũ để cười nghiêng ngả và việc âm thầm nghĩ ra một kỷ niệm mới toanh, {A} hay chủ động làm điều nào hơn?",
       "requiresPlayers": 1
     },
     {
@@ -1758,7 +1758,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "truth",
       "level": 2,
-      "text": "Ánh mắt hoặc phản hồi nào từ {B} dễ khiến {A} cảm nhận rõ ràng rằng câu chuyện của mình đang được lắng nghe thật lòng?",
+      "text": "Ánh mắt hoặc phản hồi nào từ {B} dễ khiến {A} cảm nhận rõ ràng rằng câu chuyện của mình đang được nghe hết chuyện thật lòng?",
       "requiresPlayers": 2
     },
     {
@@ -1766,7 +1766,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "truth",
       "level": 2,
-      "text": "Theo {A}, sự tôn trọng tinh tế nhất mà {A} và {B} có thể dành cho nhau khi cả hai có quan điểm khác biệt là gì?",
+      "text": "Theo {A}, sự tôn trọng tinh tế nhất mà {A} và {B} có thể dành cho nhau khi cả hai có góc nhìn khác là gì?",
       "requiresPlayers": 2
     },
     {
@@ -1774,7 +1774,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "truth",
       "level": 2,
-      "text": "Giữa việc có cùng gu âm nhạc với cùng khẩu vị ăn đêm, {A} thấy điểm chung nào dễ giữ lửa hào hứng lâu hơn?",
+      "text": "Hợp gu nhạc hay hợp gu ăn đêm, theo {A} cái nào dễ khiến một kèo đi chơi kéo dài?",
       "requiresPlayers": 1
     },
     {
@@ -1790,7 +1790,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "dare",
       "level": 2,
-      "text": "{A} và {B} thử nói cùng lúc tên một món ăn cả hai nghĩ đối phương sẽ chọn ngay lúc này; nếu trùng nhau thì cả bàn vỗ tay chúc mừng.",
+      "text": "{A} và {B} thử nói cùng lúc tên một món ăn cả hai nghĩ người kia sẽ chọn ngay lúc này; nếu trùng nhau thì cả bàn vỗ tay chúc mừng.",
       "requiresPlayers": 2
     },
     {
@@ -1798,7 +1798,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "truth",
       "level": 2,
-      "text": "Nếu cuối năm nay {A} và {B} cùng lên kế hoạch cho một chuyến trốn phố hai ngày một đêm, {A} muốn chọn núi lạnh hay biển nắng?",
+      "text": "Nếu cuối năm nay {A} và {B} cùng lên lịch cho một chuyến trốn phố hai ngày một đêm, {A} muốn chọn núi lạnh hay biển nắng?",
       "requiresPlayers": 2
     },
     {
@@ -1822,7 +1822,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "truth",
       "level": 2,
-      "text": "Nếu bất ngờ được tặng hai vé tàu hỏa đi dọc miền Trung vào cuối tuần này, {A} muốn làm điều gì đầu tiên trên tàu cùng {B}?",
+      "text": "Nếu bất ngờ được tặng hai vé tàu hỏa đi dọc miền Trung cuối tuần này, {A} muốn làm điều gì đầu tiên trên tàu cùng {B}?",
       "requiresPlayers": 2
     },
     {
@@ -1830,7 +1830,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "truth",
       "level": 2,
-      "text": "Có kiểu câu nói đùa vô tư nào dễ khiến {A} chững lại một nhịp dù biết đối phương hoàn toàn không có ý xấu không?",
+      "text": "Có kiểu câu nói đùa vô tư nào dễ khiến {A} chững lại một nhịp dù biết người kia hoàn toàn không có ý xấu không?",
       "requiresPlayers": 1
     },
     {
@@ -1838,7 +1838,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "truth",
       "level": 2,
-      "text": "{A} thường thấy dễ chịu hơn khi được ngồi im lặng ngắm trời tối cùng người thương hay khi trò chuyện rủ rỉ bằng giọng nhỏ nhẹ?",
+      "text": "{A} thường thấy dễ chịu hơn khi được ngồi im lặng ngắm trời tối cùng người mình thích hay khi trò chuyện rủ rỉ bằng giọng nhỏ nhẹ?",
       "requiresPlayers": 1
     },
     {
@@ -1894,7 +1894,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "truth",
       "level": 2,
-      "text": "Khi hình dung về một góc sống lý tưởng vài năm nữa, chi tiết nhỏ nào như ban công nhiều cây hay kệ sách gỗ nhất định phải xuất hiện trong mắt {A}?",
+      "text": "Khi tưởng tượng về một góc sống ưng ý nhất vài năm nữa, chi tiết nhỏ nào như ban công nhiều cây hay kệ sách gỗ nhất định phải xuất hiện trong mắt {A}?",
       "requiresPlayers": 1
     },
     {
@@ -1934,7 +1934,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "truth",
       "level": 2,
-      "text": "Vì sao sự im lặng bên đúng người lại không hề ngượng ngùng mà còn giống như một khoảng nghỉ thật êm dịu?",
+      "text": "Cả bàn thấy thế nào khi ngồi cạnh một người quen mà không cần cố kiếm chuyện nói?",
       "requiresPlayers": 0
     },
     {
@@ -1958,7 +1958,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "truth",
       "level": 2,
-      "text": "Làm sao để bày tỏ ranh giới cá nhân một cách rõ ràng, thẳng thắn mà vẫn giữ được sự dịu dàng và không làm không khí căng thẳng?",
+      "text": "Làm sao để nói ra ranh giới cá nhân một cách rõ ràng, thẳng thắn mà vẫn giữ được sự dịu dàng và không làm không khí căng thẳng?",
       "requiresPlayers": 0
     },
     {
@@ -1974,7 +1974,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "truth",
       "level": 2,
-      "text": "Một thói quen sinh hoạt bình dị nào của người khác lại dễ khiến chúng ta cảm thấy họ thật ấm áp và tinh tế?",
+      "text": "Một thói quen sinh hoạt đơn giản nào của người khác lại dễ khiến chúng ta cảm thấy họ thật ấm áp và tinh tế?",
       "requiresPlayers": 0
     },
     {
@@ -2014,7 +2014,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "truth",
       "level": 2,
-      "text": "Điều gì biến một cuộc hẹn rất giản dị ở vỉa hè hoặc công viên trở nên đáng nhớ hơn cả những nhà hàng sang trọng?",
+      "text": "Theo cả bàn, một kèo ăn vỉa hè đáng nhớ hơn đi nhà hàng đắt tiền ở điểm nào?",
       "requiresPlayers": 0
     },
     {
@@ -2030,7 +2030,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "truth",
       "level": 2,
-      "text": "Nếu {A} và {B} có hai tiếng chiều Chủ nhật hoàn toàn rảnh rỗi không phải chạy đi đâu, khung cảnh bình yên nhất trong hình dung của {A} là gì?",
+      "text": "Nếu {A} và {B} có hai tiếng chiều Chủ nhật hoàn toàn rảnh rỗi không phải chạy đi đâu, khung cảnh bình yên nhất trong tưởng tượng của {A} là gì?",
       "requiresPlayers": 2
     },
     {
@@ -2046,7 +2046,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "truth",
       "level": 2,
-      "text": "Làm sao để phân biệt giữa việc lắng nghe cho xong chuyện với việc thật sự đặt mình vào cảm xúc của người đối diện?",
+      "text": "Làm sao để phân biệt giữa việc lắng nghe cho xong chuyện với việc thật sự đặt mình vào cảm xúc của người ngồi đối diện?",
       "requiresPlayers": 0
     },
     {
@@ -2094,7 +2094,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "truth",
       "level": 2,
-      "text": "Trong những buổi đầu tìm hiểu, cả bàn nghĩ sự chân thành mộc mạc hay khiếu hài hước duyên dáng dễ ghi điểm sâu hơn?",
+      "text": "Cả bàn vote: mới làm quen, người nói chuyện hài hay người biết lắng nghe dễ ghi điểm hơn?",
       "requiresPlayers": 0
     },
     {
@@ -2118,7 +2118,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "truth",
       "level": 2,
-      "text": "Lúc {A} nói câu 'không sao đâu' với giọng trầm hơn thường lệ, thực ra điều {A} mong đối phương hiểu hoặc hỏi thêm là gì?",
+      "text": "Lúc {A} nói câu 'không sao đâu' với giọng trầm hơn thường lệ, thực ra điều {A} mong người kia hiểu hoặc hỏi thêm là gì?",
       "requiresPlayers": 1
     },
     {
@@ -2158,7 +2158,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "truth",
       "level": 2,
-      "text": "Trong những gu giải trí khác nhau của hai người, {A} thấy mình sẵn sàng chiều theo sở thích nào của {B} nhất?",
+      "text": "Trong những gu xả stress khác nhau của hai người, {A} thấy mình sẵn sàng chiều theo sở thích nào của {B} nhất?",
       "requiresPlayers": 2
     },
     {
@@ -2166,7 +2166,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "truth",
       "level": 2,
-      "text": "Sau một ngày chạy deadline mệt nhoài, {A} cần khoảng bao lâu yên tĩnh để nạp lại năng lượng trước khi trò chuyện rôm rả?",
+      "text": "Sau một ngày chạy deadline mệt nhoài, {A} cần khoảng bao lâu yên tĩnh để nạp lại vibe trước khi trò chuyện rôm rả?",
       "requiresPlayers": 1
     },
     {
@@ -2174,7 +2174,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "dare",
       "level": 2,
-      "text": "Đổi sang tông giọng dịu dàng nhất, {A} đọc chậm câu: 'Hôm nay bạn đã vất vả rồi, ngồi xuống nghỉ một chút nhé.'",
+      "text": "{A} thử đọc một câu động viên kiểu nhân vật phim thanh xuân: \"Nay mệt rồi, nghỉ tí đi.\" Ba tông giọng khác nhau.",
       "requiresPlayers": 1
     },
     {
@@ -2222,7 +2222,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "truth",
       "level": 2,
-      "text": "Ở {B} có một năng lượng điềm tĩnh hoặc dịu dàng nào khiến {A} cảm thấy nhẹ lòng hơn mỗi khi gặp mặt?",
+      "text": "Ở {B} có một vibe điềm tĩnh hoặc dịu dàng nào khiến {A} cảm thấy nhẹ lòng hơn mỗi khi gặp mặt?",
       "requiresPlayers": 2
     },
     {
@@ -2230,7 +2230,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "truth",
       "level": 2,
-      "text": "Kỷ niệm thời đi học hoặc tuổi đôi mươi nào mà {A} cảm thấy rất thú vị khi kể lại cho người mình muốn hiểu mình sâu hơn?",
+      "text": "Kỷ niệm thời đi học hoặc tuổi đôi mươi nào mà {A} cảm thấy rất hay khi kể lại cho người mình muốn hiểu mình sâu hơn?",
       "requiresPlayers": 1
     },
     {
@@ -2238,7 +2238,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "truth",
       "level": 2,
-      "text": "{A} thấy bản thân dễ thấu hiểu khía cạnh cảm xúc nào của {B} nhất, và khía cạnh nào vẫn muốn học cách hiểu thêm?",
+      "text": "{A} thấy bản thân dễ hiểu khía cạnh cảm xúc nào của {B} nhất, và khía cạnh nào vẫn muốn học cách hiểu thêm?",
       "requiresPlayers": 2
     },
     {
@@ -2254,7 +2254,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "truth",
       "level": 2,
-      "text": "Buổi chiều cuối tuần không bận rộn, {A} nghiêng về kiểu dạo phố săn quán ăn ngon hay nằm nghe nhạc tại homestay yên tĩnh?",
+      "text": "Buổi chiều cuối tuần không bận rộn, {A} thích kiểu dạo phố săn quán ăn ngon hay nằm nghe nhạc tại homestay yên tĩnh?",
       "requiresPlayers": 1
     },
     {
@@ -2286,7 +2286,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "truth",
       "level": 2,
-      "text": "Nếu quay lại đúng buổi nói chuyện đầu tiên của hai người, {A} muốn giữ nguyên khoảnh khắc nào nhất bên {B}?",
+      "text": "Nếu quay lại đúng buổi nói chuyện đầu tiên của hai người, {A} muốn giữ nguyên lúc nào nhất bên {B}?",
       "requiresPlayers": 2
     },
     {
@@ -2302,7 +2302,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "truth",
       "level": 2,
-      "text": "Giả sử {A} và {B} bị lạc vào một thị trấn ven biển xa lạ không có kế hoạch trước, hai người sẽ tận hưởng buổi chiều đó thế nào?",
+      "text": "Giả sử {A} và {B} bị lạc vào một thị trấn ven biển xa lạ không có kế hoạch trước, hai người sẽ chill buổi chiều đó thế nào?",
       "requiresPlayers": 2
     },
     {
@@ -2310,7 +2310,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "truth",
       "level": 2,
-      "text": "{A} thường thấy dễ diễn đạt tình cảm hơn qua lời nói trực tiếp, qua hành động âm thầm hay qua một tờ giấy note viết tay?",
+      "text": "{A} thường thấy dễ diễn đạt tình cảm hơn qua câu nói trực tiếp, qua hành động âm thầm hay qua một tờ giấy note viết tay?",
       "requiresPlayers": 1
     },
     {
@@ -2326,7 +2326,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "truth",
       "level": 2,
-      "text": "Nếu được đóng khung một khoảnh khắc từ đầu buổi tụ tập hôm nay với {B} làm kỷ niệm riêng, {A} chọn đúng giây phút nào?",
+      "text": "Nếu được đóng khung một lúc từ đầu buổi tụ tập hôm nay với {B} làm kỷ niệm riêng, {A} chọn đúng giây phút nào?",
       "requiresPlayers": 2
     },
     {
@@ -2334,7 +2334,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "truth",
       "level": 2,
-      "text": "Khi một người kể lại nỗi lo của họ mà {A} chưa từng trải qua, bạn thường chọn cách đặt câu hỏi thế nào để giữ sự đồng cảm?",
+      "text": "Nếu bạn kể một vấn đề mà {A} chưa từng gặp, {A} sẽ hỏi thế nào để hiểu bạn đó hơn thay vì vội khuyên?",
       "requiresPlayers": 1
     },
     {
@@ -2342,7 +2342,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "truth",
       "level": 2,
-      "text": "Một giới hạn nhỏ trong cách đùa giỡn hoặc sinh hoạt hằng ngày mà {A} muốn chia sẻ nhẹ nhàng để {B} hiểu mình hơn là gì?",
+      "text": "Một giới hạn nhỏ trong cách đùa giỡn hoặc sinh hoạt mỗi ngày mà {A} muốn chia sẻ nhẹ nhàng để {B} hiểu mình hơn là gì?",
       "requiresPlayers": 2
     },
     {
@@ -2366,7 +2366,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "dare",
       "level": 2,
-      "text": "Bịa nhanh một tựa phim lãng mạn hài hước lấy cảm hứng từ buổi gặp hôm nay cùng {B}, rồi {A} giới thiệu nội dung trong hai câu.",
+      "text": "Bịa nhanh một tựa phim lãng mạn vui nhộn lấy cảm hứng từ buổi gặp hôm nay cùng {B}, rồi {A} giới thiệu nội dung trong hai câu.",
       "requiresPlayers": 2
     },
     {
@@ -2382,7 +2382,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "truth",
       "level": 2,
-      "text": "Với {A}, ranh giới nào phân biệt giữa cảm giác chỉ thấy một người thú vị với khoảnh khắc bắt đầu muốn tìm hiểu nghiêm túc?",
+      "text": "Với {A}, ranh giới nào phân biệt giữa cảm giác chỉ thấy một người hay với lúc bắt đầu muốn tìm hiểu nghiêm túc?",
       "requiresPlayers": 1
     },
     {
@@ -2406,7 +2406,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "truth",
       "level": 2,
-      "text": "Trong một cuộc trò chuyện sâu, điều gì quan trọng hơn: hỏi đúng câu hỏi chạm tâm lý hay biết cách im lặng đúng lúc?",
+      "text": "Trong một cuộc tám chuyện sâu, điều gì quan trọng hơn: hỏi đúng câu hỏi chạm tâm lý hay biết cách im lặng đúng lúc?",
       "requiresPlayers": 0
     },
     {
@@ -2414,7 +2414,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "truth",
       "level": 2,
-      "text": "Khoảnh khắc bình dị nào trong ngày khiến mọi người nhận ra hạnh phúc đôi khi chỉ gói gọn trong sự an yên bên người hợp ý?",
+      "text": "Mỗi người kể một niềm vui rất nhỏ trong ngày mà người khác có thể không để ý tới.",
       "requiresPlayers": 0
     },
     {
@@ -2438,7 +2438,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "truth",
       "level": 2,
-      "text": "Sự tin tưởng trong một cặp đôi nên được xây dựng từ việc chia sẻ mọi ngóc ngách hay từ sự nhất quán trong lời nói và hành động?",
+      "text": "Sự tin tưởng trong một hai người nên được xây dựng từ việc chia sẻ mọi ngóc ngách hay từ sự nhất quán trong câu nói và hành động?",
       "requiresPlayers": 0
     },
     {
@@ -2446,7 +2446,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "truth",
       "level": 2,
-      "text": "Nếu phải chọn một hoạt động chung cho cuối tuần mưa rả rích, mọi người chọn nấu nướng tại nhà hay trốn vào rạp chiếu phim?",
+      "text": "Nếu phải chọn một việc chung cho cuối tuần mưa rả rích, mọi người chọn nấu nướng tại nhà hay trốn vào rạp chiếu phim?",
       "requiresPlayers": 0
     },
     {
@@ -2462,7 +2462,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "dare",
       "level": 2,
-      "text": "Trổ tài diễn xuất: {A} tái hiện cảnh cố giữ vẻ mặt nghiêm túc dù nghe người thương kể một chuyện cực kỳ buồn cười.",
+      "text": "Trổ tài diễn xuất: {A} tái hiện cảnh cố giữ vẻ mặt nghiêm túc dù nghe người mình thích kể một chuyện cực kỳ buồn cười.",
       "requiresPlayers": 1
     },
     {
@@ -2542,7 +2542,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "truth",
       "level": 2,
-      "text": "Có một thú vui nho nhỏ hơi trái gu số đông nào mà {A} hy vọng người đồng hành sẽ không chê cười mà còn hùa theo?",
+      "text": "Có một thú vui nho nhỏ hơi trái gu số đông nào mà {A} hy vọng người đi cùng sẽ không chê cười mà còn hùa theo?",
       "requiresPlayers": 1
     },
     {
@@ -2566,7 +2566,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "truth",
       "level": 2,
-      "text": "{A} có mong ước nuôi một thú cưng nào cùng người đồng hành trong tương lai không, và bạn sẽ đặt tên cho bé là gì?",
+      "text": "{A} có mong ước nuôi một thú cưng nào cùng người đi cùng trong tương lai không, và bạn sẽ đặt tên cho bé là gì?",
       "requiresPlayers": 1
     },
     {
@@ -2574,7 +2574,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "truth",
       "level": 2,
-      "text": "Khi ấn tượng ban đầu của {A} về một người bị đảo ngược hoàn toàn theo hướng dễ thương, cảm giác ấy thường ra sao?",
+      "text": "{A} có khi nào tưởng một người lạnh lùng, thân rồi mới phát hiện người ta tấu hài hơn cả mình không?",
       "requiresPlayers": 1
     },
     {
@@ -2630,7 +2630,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "truth",
       "level": 2,
-      "text": "Giữa {A} và {B}, điểm nào ở sự tôn trọng của đối phương từng khiến {A} cảm thấy rất an toàn và được là chính mình?",
+      "text": "Giữa {A} và {B}, điểm nào ở sự tôn trọng của người kia từng khiến {A} cảm thấy rất an toàn và được là chính mình?",
       "requiresPlayers": 2
     },
     {
@@ -2638,7 +2638,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "truth",
       "level": 2,
-      "text": "Khi đi du lịch cùng người thương, {A} thuộc hệ lên lịch trình tỉ mỉ từng quán ăn hay thích lang thang tùy hứng theo cảm xúc?",
+      "text": "Khi đi du lịch cùng người mình thích, {A} thuộc hệ lên lịch đi chơi tỉ mỉ từng quán ăn hay thích lang thang tùy hứng theo cảm xúc?",
       "requiresPlayers": 1
     },
     {
@@ -2654,7 +2654,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "dare",
       "level": 2,
-      "text": "Chọn một món đồ bình thường đang đặt trên bàn, {A} thuyết minh về nó như đang trao một kỷ vật chứa đầy tình cảm.",
+      "text": "Chọn một món đồ bình thường đang đặt trên bàn, {A} thuyết minh về nó như đang trao đồ kỷ niệm chứa đầy tình cảm.",
       "requiresPlayers": 1
     },
     {
@@ -2670,7 +2670,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "truth",
       "level": 2,
-      "text": "{A} thường bị thu hút sớm hơn bởi cách người đối diện lắng nghe chăm chú hay bởi cách họ hào hứng kể về đam mê?",
+      "text": "{A} thường bị thu hút sớm hơn bởi cách người ngồi đối diện lắng nghe chăm chú hay bởi cách họ hào hứng kể về đam mê?",
       "requiresPlayers": 1
     },
     {
@@ -2694,7 +2694,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "truth",
       "level": 2,
-      "text": "Tín hiệu nào ở giọng nói hoặc ánh mắt cho thấy {A} đang thật sự hào hứng muốn kéo dài cuộc trò chuyện thêm nữa?",
+      "text": "Tín hiệu nào ở giọng nói hoặc ánh mắt cho thấy {A} đang thật sự hào hứng muốn kéo dài cuộc nói chuyện thêm nữa?",
       "requiresPlayers": 1
     },
     {
@@ -2718,7 +2718,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "truth",
       "level": 2,
-      "text": "{A} thường nhận ra tâm trạng người đối diện thay đổi qua nét mặt, qua nhịp nói hay qua cách họ chọn chủ đề trò chuyện?",
+      "text": "{A} thường nhận ra tâm trạng người ngồi đối diện thay đổi qua nét mặt, qua nhịp nói hay qua cách họ chọn chuyện để nói?",
       "requiresPlayers": 1
     },
     {
@@ -2734,7 +2734,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "truth",
       "level": 2,
-      "text": "Nếu {A} được chọn một ca khúc Việt làm nhạc nền cho những lần đi chơi cùng {B}, đó sẽ là giai điệu như thế nào?",
+      "text": "Nếu mỗi kèo đi chơi với {B} có nhạc nền, {A} sẽ chọn bài nào mở đầu?",
       "requiresPlayers": 2
     },
     {
@@ -2742,7 +2742,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "truth",
       "level": 2,
-      "text": "Trong chuyện ăn vặt và chọn món hằng ngày, {A} thuộc kiểu dễ tính sao cũng được hay luôn có vài nguyên tắc nhỏ khá rõ ràng?",
+      "text": "Trong chuyện ăn vặt và order món mỗi ngày, {A} thuộc kiểu dễ tính sao cũng được hay luôn có vài nguyên tắc nhỏ khá rõ ràng?",
       "requiresPlayers": 1
     },
     {
@@ -2758,7 +2758,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "truth",
       "level": 2,
-      "text": "Một lễ hội hoặc khoảnh khắc giao mùa nào trong năm mà {A} luôn muốn đón cùng một người thật sự hợp ý?",
+      "text": "Một lễ hội hoặc lúc giao mùa nào trong năm mà {A} luôn muốn đón cùng một người thật sự hợp ý?",
       "requiresPlayers": 1
     },
     {
@@ -2766,7 +2766,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "truth",
       "level": 2,
-      "text": "Kỷ niệm hài hước hoặc bối rối đáng yêu nhất mà mọi người từng trải qua trong những buổi hẹn đầu đời là gì?",
+      "text": "Kỷ niệm vui nhộn hoặc bối rối đáng yêu nhất mà mọi người từng trải qua trong những buổi hẹn đầu đời là gì?",
       "requiresPlayers": 0
     },
     {
@@ -2790,7 +2790,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "truth",
       "level": 2,
-      "text": "Vì sao đôi khi hai người càng thân lại càng dễ quên nói lời cảm ơn hoặc lời khen cho những điều tốt đẹp nhỏ bé?",
+      "text": "Vì sao đôi khi hai người càng thân lại càng dễ quên nói câu cảm ơn hoặc lời khen cho những điều tốt đẹp nhỏ bé?",
       "requiresPlayers": 0
     },
     {
@@ -2806,7 +2806,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "truth",
       "level": 2,
-      "text": "{A} thích tạo ra một truyền thống nhỏ riêng cho hai người như ghé cùng một quán mỗi dịp đặc biệt hay thích mỗi lần đổi một trải nghiệm mới?",
+      "text": "{A} thích nghĩ ra một truyền thống nhỏ riêng cho hai người như ghé cùng một quán mỗi dịp đặc biệt hay thích mỗi lần đổi một lần thử mới?",
       "requiresPlayers": 1
     },
     {
@@ -2814,7 +2814,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "truth",
       "level": 2,
-      "text": "Trong những cuộc trò chuyện từng có, lần nào {A} cảm thấy {B} thực sự bắt đúng tần số cảm xúc của mình?",
+      "text": "Lúc nào {A} từng thấy {B} hiểu ý mình chỉ nhờ một câu nói?",
       "requiresPlayers": 2
     },
     {
@@ -2830,7 +2830,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "truth",
       "level": 2,
-      "text": "Cảm giác thú vị nhất khi {A} giới thiệu một quán ruột cho người đặc biệt và thấy họ cũng khen ngon là gì?",
+      "text": "Cảm giác hay nhất khi {A} giới thiệu một quán ruột cho người đặc biệt và thấy họ cũng khen ngon là gì?",
       "requiresPlayers": 1
     },
     {
@@ -2862,7 +2862,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "truth",
       "level": 2,
-      "text": "Lần đầu muốn gây thiện cảm với ai đó, {A} từng chuẩn bị kỹ một chủ đề trò chuyện nhưng cuối cùng lại quên sạch chưa?",
+      "text": "Lần đầu muốn gây thiện cảm với ai đó, {A} từng chuẩn bị kỹ một chuyện để nói nhưng cuối cùng lại quên sạch chưa?",
       "requiresPlayers": 1
     },
     {
@@ -2878,7 +2878,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "dare",
       "level": 2,
-      "text": "Vào vai hướng dẫn viên du lịch, {A} giới thiệu gói lịch trình hẹn hò nửa ngày độc quyền dành riêng cho {B} trong 30 giây.",
+      "text": "Vào vai hướng dẫn viên du lịch, {A} giới thiệu gói lịch đi chơi hẹn hò nửa ngày độc quyền dành riêng cho {B} trong 30 giây.",
       "requiresPlayers": 2
     },
     {
@@ -2886,7 +2886,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "dare",
       "level": 2,
-      "text": "{A} hãy thử nói một câu góp ý rất nhỏ theo phiên bản thật ngọt ngào và tinh tế để {B} nghe xong chỉ muốn mỉm cười.",
+      "text": "{A} hãy thử nói một câu góp ý rất nhỏ theo phiên bản thật ngọt ngào và tinh tế để {B} nghe xong chỉ muốn cười.",
       "requiresPlayers": 2
     },
     {
@@ -2894,7 +2894,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "truth",
       "level": 2,
-      "text": "Giữa những chuyến đi rộn ràng đầy ắp lịch trình và một buổi tối yên ả ngồi cạnh nhau trò chuyện, điều nào dễ đọng lại sâu hơn?",
+      "text": "Giữa những chuyến đi rộn ràng kín mít lịch đi chơi và một buổi tối yên ả ngồi cạnh nhau trò chuyện, điều nào dễ nhớ lâu hơn?",
       "requiresPlayers": 0
     },
     {
@@ -2910,7 +2910,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "truth",
       "level": 2,
-      "text": "Điều khó nhất đối với {A} khi vừa muốn lắng nghe trọn vẹn vừa kiềm chế thói quen ngắt lời đưa ra lời khuyên là gì?",
+      "text": "Điều khó nhất đối với {A} khi vừa muốn lắng nghe đến nơi đến chốn vừa kiềm chế thói quen ngắt lời đưa ra lời khuyên là gì?",
       "requiresPlayers": 1
     },
     {
@@ -2918,7 +2918,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "truth",
       "level": 2,
-      "text": "Có thói quen nhỏ nào của bản thân mà {A} mong người đồng hành sẽ tôn trọng thay vì cố thay đổi ngay lập tức?",
+      "text": "Có thói quen nhỏ nào của bản thân mà {A} mong người đi cùng sẽ tôn trọng thay vì cố thay đổi ngay lập tức?",
       "requiresPlayers": 1
     },
     {
@@ -2998,7 +2998,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "dare",
       "level": 2,
-      "text": "Theo phong cách người dẫn chương trình radio đêm khuya, {A} kể lại một khoảnh khắc đáng nhớ gần đây có mặt {B}.",
+      "text": "Theo phong cách người dẫn chương trình radio đêm khuya, {A} kể lại một lúc đáng nhớ gần đây có mặt {B}.",
       "requiresPlayers": 2
     },
     {
@@ -3006,7 +3006,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "dare",
       "level": 2,
-      "text": "Lắng nghe {B} kể trong 20 giây về một chuyện hơi bận tâm gần đây, sau đó {A} đáp lại bằng đúng hai câu đồng cảm trọn vẹn không kèm lời khuyên.",
+      "text": "Lắng nghe {B} kể trong 20 giây về một chuyện hơi bận tâm gần đây, sau đó {A} đáp lại bằng đúng hai câu hiểu cho mình đến nơi đến chốn không kèm lời khuyên.",
       "requiresPlayers": 2
     },
     {
@@ -3014,7 +3014,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "truth",
       "level": 2,
-      "text": "Nếu vô tình chạm vào một chủ đề khiến {B} chưa sẵn sàng kể, {A} sẽ khéo léo chuyển mạch cuộc trò chuyện ra sao?",
+      "text": "Nếu vô tình chạm vào một chủ đề khiến {B} chưa sẵn sàng kể, {A} sẽ khéo léo chuyển mạch cuộc nói chuyện ra sao?",
       "requiresPlayers": 2
     },
     {
@@ -3054,7 +3054,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "truth",
       "level": 3,
-      "text": "Điều gì ở {B} từng làm {A} hơi dè chừng lúc mới quen, nhưng càng hiểu lại càng thấy đáng quý?",
+      "text": "Điều gì ở {B} từng khiến {A} hơi dè chừng lúc mới quen, nhưng càng hiểu lại càng thấy đáng quý?",
       "requiresPlayers": 2
     },
     {
@@ -3094,7 +3094,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "truth",
       "level": 3,
-      "text": "Một khoảnh khắc rất nhỏ giữa {A} và {B} mà đối phương có thể đã quên, nhưng trong lòng {A} lại nhớ rất rõ vì nó quá ấm áp là gì?",
+      "text": "Một lúc rất nhỏ giữa {A} và {B} mà người kia có thể đã quên, nhưng trong lòng {A} lại nhớ rất rõ vì nó quá ấm áp là gì?",
       "requiresPlayers": 2
     },
     {
@@ -3110,7 +3110,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "truth",
       "level": 3,
-      "text": "Khoảng không gian riêng tư nào mà {A} luôn cần giữ lại cho bản thân ngay cả khi đã rất gắn bó với người thương?",
+      "text": "Khoảng không gian riêng tư nào mà {A} luôn cần giữ lại cho bản thân ngay cả khi đã rất gắn bó với người mình thích?",
       "requiresPlayers": 1
     },
     {
@@ -3118,7 +3118,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "truth",
       "level": 3,
-      "text": "Một sở thích rất riêng mà {A} từng giấu kín vì sợ người đồng hành thấy lạ hoặc khó đồng cảm là gì?",
+      "text": "Một sở thích rất riêng mà {A} từng giấu kín vì sợ người đi cùng thấy lạ hoặc khó hiểu cho mình là gì?",
       "requiresPlayers": 1
     },
     {
@@ -3134,7 +3134,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "dare",
       "level": 3,
-      "text": "{A} và {B} nhìn vào mắt nhau thật dịu dàng trong 20 giây không nói lời nào, sau đó mỗi người nói đúng một từ mô tả cảm giác vừa dâng lên.",
+      "text": "{A} và {B} cùng nghĩ một từ mô tả mood buổi chơi hôm nay, đếm ba rồi nói đồng thanh. Được quyền chọn từ khác nếu muốn.",
       "requiresPlayers": 2
     },
     {
@@ -3142,7 +3142,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "truth",
       "level": 3,
-      "text": "Khi hình dung về một mối quan hệ gắn bó dài lâu, giá trị cốt lõi nào {A} tuyệt đối không muốn đánh đổi dù cuộc sống có bận rộn đến đâu?",
+      "text": "Khi tưởng tượng về một mối quan hệ gắn bó dài lâu, giá trị cốt lõi nào {A} tuyệt đối không muốn đánh đổi dù cuộc sống có bận rộn đến đâu?",
       "requiresPlayers": 1
     },
     {
@@ -3190,7 +3190,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "truth",
       "level": 3,
-      "text": "Bài học quý giá nhất từ một trải nghiệm tình cảm trong quá khứ đã giúp {A} biết yêu dịu dàng và trưởng thành hơn ở hiện tại là gì?",
+      "text": "Bài học quý giá nhất từ một lần thử tình cảm trong quá khứ đã giúp {A} biết yêu dịu dàng và trưởng thành hơn ở hiện tại là gì?",
       "requiresPlayers": 1
     },
     {
@@ -3206,7 +3206,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "truth",
       "level": 3,
-      "text": "Nếu một ngày {A} chỉ muốn ở một mình để sạc lại năng lượng, {A} mong {B} đón nhận câu nói đó thế nào để không ai thấy chạnh lòng?",
+      "text": "Nếu một ngày {A} chỉ muốn ở một mình để sạc lại vibe, {A} mong {B} đón nhận câu nói đó thế nào để không ai thấy chạnh lòng?",
       "requiresPlayers": 2
     },
     {
@@ -3214,7 +3214,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "truth",
       "level": 3,
-      "text": "Nếu gu tận hưởng cuối tuần của {A} và {B} hoàn toàn trái ngược, cả hai nên dung hòa ra sao để không ai thấy thiệt thòi?",
+      "text": "Nếu gu chill cuối tuần của {A} và {B} hoàn toàn trái ngược, cả hai nên thỏa thuận ra sao để không ai thấy thiệt thòi?",
       "requiresPlayers": 2
     },
     {
@@ -3294,7 +3294,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "truth",
       "level": 3,
-      "text": "Có khía cạnh yếu đuối nào của bản thân mà {A} từng sợ nếu bộc lộ ra thì người đồng hành sẽ thấy mình kém hấp dẫn đi?",
+      "text": "Điều gì {A} từng ngại cho người khác thấy ở mình mà giờ nghĩ cũng chẳng cần giấu nữa? Có thể bỏ qua nếu riêng tư.",
       "requiresPlayers": 1
     },
     {
@@ -3310,7 +3310,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "truth",
       "level": 3,
-      "text": "Đam mê hay thế giới nhỏ nào mà {A} mong người thương sẵn sàng ghé thăm ít nhất một lần dù bản thân họ không thật sự mê nó?",
+      "text": "Đam mê hay thế giới nhỏ nào mà {A} mong người mình thích sẵn sàng ghé thăm ít nhất một lần dù bản thân họ không thật sự mê nó?",
       "requiresPlayers": 1
     },
     {
@@ -3318,7 +3318,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "truth",
       "level": 3,
-      "text": "Điều gì trong sinh hoạt hằng ngày của bản thân mà {A} tự thấy hơi bướng bỉnh, nhưng vẫn mong người thương nhắc nhở thật nhẹ nhàng?",
+      "text": "Điều gì trong sinh hoạt mỗi ngày của bản thân mà {A} tự thấy hơi bướng bỉnh, nhưng vẫn mong người mình thích nhắc nhở thật nhẹ nhàng?",
       "requiresPlayers": 1
     },
     {
@@ -3358,7 +3358,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "truth",
       "level": 3,
-      "text": "Một buổi tối hẹn hò trọn vẹn với {A} cần kế hoạch chỉn chu từng bước, hay cần khoảng trống để hai người tùy hứng tâm sự tới khuya?",
+      "text": "Một buổi tối hẹn hò đến nơi đến chốn với {A} cần kế hoạch chỉn chu từng bước, hay cần khoảng trống để hai người tùy hứng tâm sự tới khuya?",
       "requiresPlayers": 1
     },
     {
@@ -3374,7 +3374,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "truth",
       "level": 3,
-      "text": "Khoảng lặng thoải mái nhất mà {A} hình dung có thể chia sẻ cùng {B} — không cần cố tìm chuyện để nói — sẽ diễn ra ở khung cảnh nào?",
+      "text": "Khoảng lặng thoải mái nhất mà {A} tưởng tượng có thể chia sẻ cùng {B} — không cần cố tìm chuyện để nói — sẽ diễn ra ở đâu?",
       "requiresPlayers": 2
     },
     {
@@ -3390,7 +3390,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "truth",
       "level": 3,
-      "text": "Nếu {A} thử đặt mình vào vị trí của {B} trong một tuần áp lực nhất gần đây, {A} đoán điều gì đang làm đối phương trăn trở thầm lặng nhất?",
+      "text": "Nếu {A} thử đặt mình vào vị trí của {B} trong một tuần áp lực nhất gần đây, {A} đoán điều gì đang làm người kia trăn trở thầm lặng nhất?",
       "requiresPlayers": 2
     },
     {
@@ -3406,7 +3406,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "truth",
       "level": 3,
-      "text": "Trong một thú vui của {B} mà {A} chưa từng thử, điều gì khiến {A} muốn cùng trải nghiệm để hiểu thế giới nội tâm đối phương hơn?",
+      "text": "Trong một thú vui của {B} mà {A} chưa từng thử, điều gì khiến {A} muốn cùng trải nghiệm để hiểu thế giới nội tâm người kia hơn?",
       "requiresPlayers": 2
     },
     {
@@ -3446,7 +3446,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "truth",
       "level": 3,
-      "text": "Nếu một ngày {B} trải qua chuỗi ngày xuống tinh thần kéo dài, {A} sẽ giữ sự kiên nhẫn và đồng hành cùng đối phương bằng cách nào?",
+      "text": "Nếu một ngày {B} trải qua chuỗi ngày xuống tinh thần kéo dài, {A} sẽ giữ sự kiên nhẫn và đồng hành cùng người kia bằng cách nào?",
       "requiresPlayers": 2
     },
     {
@@ -3454,7 +3454,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "truth",
       "level": 3,
-      "text": "Nếu được tạm rời phố thị ồn ào 48 giờ cùng người thương, mỗi người trên bàn cần chuyến đi ấy chữa lành cho mình điều gì nhất?",
+      "text": "Nếu có hai ngày được tắt chuông báo thức và đi xa cùng người mình quý, mỗi người muốn rũ bỏ stress gì nhất?",
       "requiresPlayers": 0
     },
     {
@@ -3478,7 +3478,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "truth",
       "level": 3,
-      "text": "Kỷ niệm khiến hai người gắn bó sâu sắc hơn thường là những ngày rực rỡ trọn vẹn, hay là những lúc chông chênh nhưng vẫn giữ niềm tin vào nhau?",
+      "text": "Kỷ niệm khiến hai người gắn bó sâu sắc hơn thường là những ngày rực rỡ đến nơi đến chốn, hay là những lúc chông chênh nhưng vẫn giữ niềm tin vào nhau?",
       "requiresPlayers": 0
     },
     {
@@ -3494,7 +3494,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "truth",
       "level": 3,
-      "text": "Làm thế nào để {A} và {B} duy trì các mối quan hệ bạn bè khác giới thật trong sáng mà người còn lại vẫn thấy được tôn trọng trọn vẹn?",
+      "text": "Làm thế nào để {A} và {B} duy trì các mối quan hệ bạn bè khác giới thật trong sáng mà người còn lại vẫn thấy được tôn trọng đến nơi đến chốn?",
       "requiresPlayers": 2
     },
     {
@@ -3502,7 +3502,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "truth",
       "level": 3,
-      "text": "Một mối quan hệ bền lâu cần nhiều điểm chung về gu giải trí hơn, hay cần sự hào hứng lắng nghe khi người kia kể về thứ họ yêu hơn?",
+      "text": "Một mối quan hệ bền lâu cần nhiều điểm chung về gu xả stress hơn, hay cần sự hào hứng lắng nghe khi người kia kể về thứ họ yêu hơn?",
       "requiresPlayers": 0
     },
     {
@@ -3518,7 +3518,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "dare",
       "level": 3,
-      "text": "{A} hãy gọi tên một điểm mạnh thầm lặng của {B} mà chính đối phương thường hay tự ti hoặc ít khi tự công nhận.",
+      "text": "{A} hãy gọi tên một điểm mạnh thầm lặng của {B} mà chính người kia thường hay tự ti hoặc ít khi tự công nhận.",
       "requiresPlayers": 2
     },
     {
@@ -3542,7 +3542,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "truth",
       "level": 3,
-      "text": "Vì sao đôi khi {A} lại ngại nhờ vả người thương giúp đỡ dù trong lòng thực sự rất muốn được dựa vào một chút?",
+      "text": "Vì sao đôi khi {A} lại ngại nhờ vả người mình thích giúp đỡ dù trong lòng thực sự rất muốn dựa vào một chút?",
       "requiresPlayers": 1
     },
     {
@@ -3550,7 +3550,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "truth",
       "level": 3,
-      "text": "Đặt bối cảnh {A} và {B} cùng ngồi trên chuyến tàu đêm hướng ra biển, câu hỏi khó nói nào {A} muốn mượn sự tĩnh lặng ấy để hỏi đối phương?",
+      "text": "Đặt bối cảnh {A} và {B} cùng ngồi trên chuyến tàu đêm hướng ra biển, câu hỏi khó nói nào {A} muốn mượn sự tĩnh lặng ấy để hỏi người kia?",
       "requiresPlayers": 2
     },
     {
@@ -3566,7 +3566,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "truth",
       "level": 3,
-      "text": "Một thói quen thư giãn tối muộn nào giúp {A} buông hết phòng vệ và trở về với nhịp sống nhẹ nhàng nhất của bản thân?",
+      "text": "Một thói quen chill tối muộn nào giúp {A} buông hết phòng vệ và trở về với nhịp sống nhẹ nhàng nhất của bản thân?",
       "requiresPlayers": 1
     },
     {
@@ -3582,7 +3582,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "truth",
       "level": 3,
-      "text": "Lần gần nhất {A} cảm thấy mình được ai đó lắng nghe trọn vẹn mà không bị cắt ngang hay đánh giá là trong hoàn cảnh nào?",
+      "text": "Lần gần nhất {A} cảm thấy mình được ai đó lắng nghe đến nơi đến chốn mà không bị cắt ngang hay đánh giá là trong hoàn cảnh nào?",
       "requiresPlayers": 1
     },
     {
@@ -3598,7 +3598,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "truth",
       "level": 3,
-      "text": "Có bao giờ {A} từng gượng ép thích theo gu của người thương cũ rồi dần thấy lạc lõng giữa chính mối quan hệ đó không?",
+      "text": "Có bao giờ {A} từng gượng ép thích theo gu của người mình thích cũ rồi dần thấy lạc lõng giữa chính mối quan hệ đó không?",
       "requiresPlayers": 1
     },
     {
@@ -3614,7 +3614,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "dare",
       "level": 3,
-      "text": "Không dùng từ 'đẹp' hay 'giỏi', {A} hãy khen {B} trong hai câu sao cho người nghe cảm thấy được thấu hiểu từ bên trong.",
+      "text": "{A} khen một điểm tốt của {B} mà không dùng từ đẹp, xinh, giỏi. Nói cụ thể việc bạn ấy làm.",
       "requiresPlayers": 2
     },
     {
@@ -3630,7 +3630,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "truth",
       "level": 3,
-      "text": "Dấu hiệu tinh tế nào từ người đối diện khiến {A} sẵn sàng gỡ bỏ sự phòng bị để bước vào giai đoạn tìm hiểu nghiêm túc?",
+      "text": "Dấu hiệu tinh tế nào từ người ngồi đối diện khiến {A} sẵn sàng gỡ bỏ sự phòng bị để bước vào giai đoạn tìm hiểu nghiêm túc?",
       "requiresPlayers": 1
     },
     {
@@ -3638,7 +3638,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "truth",
       "level": 3,
-      "text": "{A} hãy chia sẻ một chi tiết nhỏ trong cách quan tâm hằng ngày mà bản thân luôn mong nhận được từ {B} nhưng trước giờ ngại nhắc.",
+      "text": "{A} hãy chia sẻ một chi tiết nhỏ trong cách quan tâm mỗi ngày mà bản thân luôn mong nhận được từ {B} nhưng trước giờ ngại nhắc.",
       "requiresPlayers": 2
     },
     {
@@ -3654,7 +3654,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "truth",
       "level": 3,
-      "text": "{A} hãy gọi tên một cách trò chuyện của {B} đủ sức chạm tới sự lắng nghe ngay cả khi đối phương đang góp ý thẳng thắn.",
+      "text": "{A} hãy gọi tên một cách trò chuyện của {B} đủ sức chạm tới sự lắng nghe ngay cả khi người kia đang góp ý thẳng thắn.",
       "requiresPlayers": 2
     },
     {
@@ -3678,7 +3678,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "truth",
       "level": 3,
-      "text": "Trong một cuộc trò chuyện sâu, phản ứng nào từ người đối diện dễ khiến {A} bỗng khép lòng lại và không muốn kể tiếp nữa?",
+      "text": "Trong một cuộc tám chuyện sâu, phản ứng nào từ người ngồi đối diện dễ khiến {A} bỗng khép lòng lại và không muốn kể tiếp nữa?",
       "requiresPlayers": 1
     },
     {
@@ -3694,7 +3694,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "truth",
       "level": 3,
-      "text": "Tựa phim, cuốn sách hay bản nhạc nào mà {A} muốn chia sẻ với {B} để đối phương hiểu thêm một góc tâm hồn khó diễn đạt bằng lời?",
+      "text": "Có bài nhạc, cuốn sách hay bộ phim nào {A} muốn giới thiệu cho {B} vì nói hộ được một điều về mình?",
       "requiresPlayers": 2
     },
     {
@@ -3726,7 +3726,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "truth",
       "level": 3,
-      "text": "Trước khi mở lòng với một mối quan hệ mới, vết xước cũ nào từng làm {A} khó tin vào thiện cảm ban đầu của người khác?",
+      "text": "Trước khi mở lòng với một mối quan hệ mới, vết xước cũ nào từng khiến {A} khó tin vào thiện cảm ban đầu của người khác?",
       "requiresPlayers": 1
     },
     {
@@ -3742,7 +3742,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "truth",
       "level": 3,
-      "text": "Nếu {A} và {B} cùng đi chợ nấu một bữa cơm tối giản dị sau ngày mưa kẹt xe, khoảnh khắc nào trong căn bếp ấy khiến {A} thấy tim mềm lại nhất?",
+      "text": "Nếu {A} và {B} cùng đi chợ nấu một bữa cơm tối giản dị sau ngày mưa kẹt xe, lúc nào trong căn bếp ấy khiến {A} thấy tim mềm lại nhất?",
       "requiresPlayers": 2
     },
     {
@@ -3758,7 +3758,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "truth",
       "level": 3,
-      "text": "Hình ảnh bình dị nào khiến {A} tin rằng hạnh phúc dài lâu không cần phô trương mà chỉ cần đều đặn và chân thành?",
+      "text": "Hình ảnh đơn giản nào khiến {A} tin rằng hạnh phúc dài lâu không cần phô trương mà chỉ cần đều đặn và chân thành?",
       "requiresPlayers": 1
     },
     {
@@ -3774,7 +3774,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "truth",
       "level": 3,
-      "text": "Khi cả {A} và {B} cùng kiệt sức sau một ngày tồi tệ, làm sao để hai người chia sẻ gánh nặng mà không làm nhau thêm mỏi mệt?",
+      "text": "Nếu {A} và {B} đều có ngày tệ, hai đứa có thể làm gì để nhẹ đầu mà không gây thêm áp lực cho nhau?",
       "requiresPlayers": 2
     },
     {
@@ -3806,7 +3806,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "action",
       "level": 3,
-      "text": "{A} và {B} cùng ngồi thẳng lưng, hít thở thật chậm ba nhịp theo tốc độ của nhau, rồi mỉm cười chia sẻ một điều cả hai thấy biết ơn tối nay.",
+      "text": "{A} và {B} cùng ngồi thẳng lưng, hít thở thật chậm ba nhịp theo tốc độ của nhau, rồi cười chia sẻ một điều cả hai thấy biết ơn tối nay.",
       "requiresPlayers": 2
     },
     {
@@ -3838,7 +3838,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "truth",
       "level": 3,
-      "text": "Khi lên kế hoạch cho một dịp kỷ niệm quan trọng, {A} ngại điều gì hơn: sự hời hợt vô tâm hay kỳ vọng quá cao làm cả hai căng thẳng?",
+      "text": "Khi lên lịch cho một dịp kỷ niệm quan trọng, {A} ngại điều gì hơn: sự hời hợt vô tâm hay kỳ vọng quá cao làm cả hai căng thẳng?",
       "requiresPlayers": 1
     },
     {
@@ -3854,7 +3854,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "truth",
       "level": 3,
-      "text": "Khoảnh khắc nào gần đây khiến {A} chợt thấy lòng lắng lại, bớt vội vàng và muốn trân trọng hiện tại nhiều hơn?",
+      "text": "Gần đây có lúc nào {A} thấy mình nên sống chậm một xíu vì đang có một điều đáng quý?",
       "requiresPlayers": 1
     },
     {
@@ -3870,7 +3870,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "truth",
       "level": 3,
-      "text": "Áp lực tự đặt lên vai mình nào đang âm thầm rút cạn năng lượng của {A} suốt thời gian qua mà ít người xung quanh nhận ra?",
+      "text": "Áp lực tự đặt lên vai mình nào đang âm thầm rút cạn vibe của {A} suốt thời gian qua mà ít người xung quanh nhận ra?",
       "requiresPlayers": 1
     },
     {
@@ -3878,7 +3878,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "truth",
       "level": 3,
-      "text": "Sự tôn trọng trước những khác biệt về niềm tin, cách quản lý tài chính cá nhân hay lựa chọn nghề nghiệp có ý nghĩa lớn thế nào với {A}?",
+      "text": "Sự tôn trọng trước những khác biệt về niềm tin, cách quản lý tài chính cá nhân hay chọn nghề nghiệp có ý nghĩa lớn thế nào với {A}?",
       "requiresPlayers": 1
     },
     {
@@ -3886,7 +3886,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "truth",
       "level": 3,
-      "text": "Nếu {A} được mời {B} bước vào một buổi chiều hoàn toàn theo gu của riêng mình, lịch trình ấy sẽ tiết lộ điều gì sâu sắc nhất về {A}?",
+      "text": "Nếu {A} được mời {B} bước vào một buổi chiều hoàn toàn theo gu của riêng mình, lịch đi chơi ấy sẽ tiết lộ điều gì sâu sắc nhất về {A}?",
       "requiresPlayers": 2
     },
     {
@@ -3902,7 +3902,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "action",
       "level": 3,
-      "text": "Mỗi người trên bàn lần lượt hoàn thành câu: 'Ở bên người đúng nhịp, mình được phép...' bằng một cụm từ ngắn thật chân thật.",
+      "text": "Mỗi người trên bàn thay phiên hoàn thành câu: 'Ở bên người đúng nhịp, mình được phép...' bằng một cụm từ ngắn thật chân thật.",
       "requiresPlayers": 0
     },
     {
@@ -3934,7 +3934,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "truth",
       "level": 3,
-      "text": "Khung cảnh đời thường bình dị nào tưởng chừng chẳng có gì đặc biệt nhưng nếu đi cùng đúng người lại đáng nhớ hơn mọi nhà hàng sang trọng?",
+      "text": "Cả bàn nghĩ kèo đi ăn món gì hết sức bình thường mà đi cùng đúng người lại trở thành kỷ niệm đẹp?",
       "requiresPlayers": 0
     },
     {
@@ -3966,7 +3966,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "dare",
       "level": 3,
-      "text": "{A} hãy lắng nghe {B} kể trong 45 giây về một nỗi bận tâm gần đây mà không ngắt lời, rồi tóm tắt lại cảm xúc đối phương bằng giọng ấm áp.",
+      "text": "{A} hãy lắng nghe {B} kể trong 45 giây về một nỗi bận tâm gần đây mà không ngắt lời, rồi tóm tắt lại cảm xúc người kia bằng giọng ấm áp.",
       "requiresPlayers": 2
     },
     {
@@ -3982,7 +3982,7 @@ export const COUPLE_DECK: Deck = {
       "deckId": "couple_vn",
       "type": "truth",
       "level": 3,
-      "text": "Khi người đồng hành có thú vui chiếm khá nhiều thời gian riêng, giới hạn nào giúp {A} vẫn ủng hộ hết lòng mà không thấy bị bỏ quên?",
+      "text": "Khi người đi cùng có thú vui chiếm khá nhiều thời gian riêng, giới hạn nào giúp {A} vẫn ủng hộ hết lòng mà không thấy bị bỏ quên?",
       "requiresPlayers": 1
     },
     {

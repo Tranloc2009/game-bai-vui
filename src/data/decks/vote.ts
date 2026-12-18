@@ -14,7 +14,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Món ăn vừa được bưng ra bàn, ai nhất định phải chụp hình góc đẹp trước khi cả hội được cầm đũa?",
+      "text": "Đồ ăn lên rồi mà còn phải canh góc chụp, ai là người khiến cả bàn chờ muốn xỉu?",
       "requiresPlayers": 0
     },
     {
@@ -22,7 +22,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Trước ngày đi du lịch cả tuần, ai đã xếp xong vali gọn gàng với đủ bộ đồ phối sẵn cho từng buổi?",
+      "text": "Chưa tới ngày đi Đà Lạt mà đã phối outfit từng buổi trong vali, đứa nào vậy?",
       "requiresPlayers": 0
     },
     {
@@ -30,7 +30,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Ai trong bàn luôn cập nhật nhanh nhất mọi câu nói hài hước và xu hướng giải trí mới nổi trong tuần?",
+      "text": "Ai trong hội cứ có meme mới là cập nhật trước cả thuật toán?",
       "requiresPlayers": 0
     },
     {
@@ -38,7 +38,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Ai chuyên lập bảng lịch trình đi chơi chi tiết từng tiếng đồng hồ nhưng rồi vẫn vui vẻ phá lệ theo cảm hứng?",
+      "text": "Ai lập lịch đi chơi chi tiết từng tiếng rồi chính mình phá lịch đầu tiên?",
       "requiresPlayers": 0
     },
     {
@@ -46,7 +46,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Trước khi bấm mua bất kỳ món đồ nào trên mạng, ai nhất định phải đọc kỹ từng dòng đánh giá của người mua trước?",
+      "text": "Đứa nào đọc review 30 phút chỉ để quyết định mua cái móc khóa?",
       "requiresPlayers": 0
     },
     {
@@ -54,7 +54,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Nếu bất ngờ trúng giải rút thăm may mắn một chuyến nghỉ dưỡng hai ngày, ai sẽ reo lên vui sướng đầu tiên?",
+      "text": "Bốc thăm trúng chuyến nghỉ dưỡng hai ngày, đứa nào la to nhất?",
       "requiresPlayers": 0
     },
     {
@@ -62,7 +62,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Bình thường ít khi khoe giọng nhưng cầm micro karaoke lên là cả bàn phải vỗ tay rần rần, ai là nhân vật đó?",
+      "text": "Ai bình thường im im, tới lúc cầm mic lại bật concert cho cả hội?",
       "requiresPlayers": 0
     },
     {
@@ -70,7 +70,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Khi cả hội cùng thực hiện một dự án chung, ai thường được tin tưởng bầu làm nhóm trưởng phân công việc?",
+      "text": "Làm bài nhóm, đứa nào mà nhận làm trưởng nhóm là mọi người yên tâm?",
       "requiresPlayers": 0
     },
     {
@@ -78,7 +78,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Ai đặt hẳn năm khung báo thức cách nhau ba phút mỗi sáng nhưng vẫn nằm suy tư thêm mười phút?",
+      "text": "Năm cái báo thức reo liên tục mà vẫn còn nằm suy ngẫm sự đời, ai?",
       "requiresPlayers": 0
     },
     {
@@ -86,7 +86,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Ai trong bàn luôn nhớ rõ ngày sinh nhật của từng thành viên mà chẳng cần tới lịch nhắc?",
+      "text": "Ai thuộc hết sinh nhật cả nhóm như có lịch vạn niên trong đầu?",
       "requiresPlayers": 0
     },
     {
@@ -94,7 +94,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Đứa nào dễ chạy tới làm quen với bé mèo hay chú cún ngoài quán cà phê trước cả khi nhìn thực đơn?",
+      "text": "Đi quán cà phê, đứa nào còn chưa xem menu đã làm quen với boss mèo?",
       "requiresPlayers": 0
     },
     {
@@ -102,7 +102,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Đứa nào dễ gặp pha vẫy tay chào nồng nhiệt một người đi đường rồi phát hiện mình nhận nhầm người quen?",
+      "text": "Vẫy tay nhiệt tình xong mới nhận ra người ta không quen mình, ai hay dính quả này?",
       "requiresPlayers": 0
     },
     {
@@ -110,7 +110,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Mỗi lần gọi trà sữa, đứa nào phải chỉnh kỹ mức đường, mức đá và thêm đủ ba loại topping mới chịu?",
+      "text": "Ai order trà sữa như đang làm đề thi: chọn đường, đá, topping từng mục?",
       "requiresPlayers": 0
     },
     {
@@ -118,7 +118,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Đi chơi xa tận ba ngày nhưng hành lý gọn nhẹ như đi dạo phố cuối tuần, đó là ai trong bàn?",
+      "text": "Đi chơi ba ngày mà hành lý gọn như đi học một tiết, ai làm được?",
       "requiresPlayers": 0
     },
     {
@@ -126,7 +126,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Ai sở hữu danh sách nhạc nghe đi nghe lại toàn những bản tình ca hoài cổ từ thập niên trước?",
+      "text": "Ai nghe nhạc tình thập niên trước nhiều đến mức tưởng mình sinh nhầm thời?",
       "requiresPlayers": 0
     },
     {
@@ -134,7 +134,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Ban đầu bảo hôm nay chỉ muốn ở nhà nghỉ ngơi nhưng mười phút sau đã thay đồ ra phố, đứa nào hay vậy?",
+      "text": "Mới nhắn \"hôm nay ở nhà nha\", mười phút sau đã lên đồ. Ai?",
       "requiresPlayers": 0
     },
     {
@@ -142,7 +142,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Ai có sở thích bỏ hàng chục món xinh xắn vào giỏ hàng để ngắm cho vui nhưng cuối cùng chỉ chốt đúng hai món cần?",
+      "text": "Thêm cả núi đồ xinh vào giỏ hàng chỉ để ngắm, ai trong hội vậy?",
       "requiresPlayers": 0
     },
     {
@@ -150,7 +150,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Khi quán cà phê đột ngột cúp điện giữa trưa, ai sẽ nhanh trí bày ngay trò chơi vui cho cả bàn hết chán?",
+      "text": "Quán mất điện giữa buổi chill, ai nghĩ ngay trò cứu mood?",
       "requiresPlayers": 0
     },
     {
@@ -158,7 +158,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Ai sở hữu đôi tay khéo léo nhất hội, từ gói quà, gấp giấy tới làm đồ thủ công món nào cũng sắc nét?",
+      "text": "Ai đóng gói quà đẹp đến mức người nhận tiếc không muốn bóc?",
       "requiresPlayers": 0
     },
     {
@@ -166,7 +166,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Hạn nộp bài chỉ còn cách vài tiếng đồng hồ mà vẫn giữ phong thái điềm tĩnh đáng nể, ai trong bàn được như vậy?",
+      "text": "Deadline sát gáy mà vẫn chill như đang nghỉ hè, ai hay vậy?",
       "requiresPlayers": 0
     },
     {
@@ -174,7 +174,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Đứa nào chuyên báo \"sắp tới nơi rồi\" trong khi thực chất mới vừa dắt xe ra khỏi cổng nhà?",
+      "text": "Vừa dắt xe ra cổng đã nhắn \"gần tới rồi\", đứa nào quen chân?",
       "requiresPlayers": 0
     },
     {
@@ -182,7 +182,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Mỗi khi có người gặp chuyện rối bời, ai thường được tin tưởng chọn làm tổng đài tư vấn tâm lý?",
+      "text": "Ai là tổng đài tâm sự 24/7 của hội, nghe xong còn nhớ từng chi tiết?",
       "requiresPlayers": 0
     },
     {
@@ -190,7 +190,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Hễ trời đổ mưa bất chợt, ai trong bàn tự động thấy tâm trạng lãng mạn như đang đóng phim điện ảnh?",
+      "text": "Trời mưa cái là tưởng mình đang đóng MV buồn, đứa nào?",
       "requiresPlayers": 0
     },
     {
@@ -198,7 +198,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Ai có khả năng vừa cài kính ngay trên đầu vừa cuống quýt hỏi cả bàn xem kính mình để đâu?",
+      "text": "Kính nằm ngay trên đầu mà cả bàn bị huy động đi tìm, dễ là ai?",
       "requiresPlayers": 0
     },
     {
@@ -206,7 +206,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Ai xứng danh bản đồ ẩm thực sống của hội, hỏi quận nào có quán ngon là đọc vanh vách tên đường?",
+      "text": "Ai xứng làm Google Maps phiên bản chuyên tìm quán ngon?",
       "requiresPlayers": 0
     },
     {
@@ -214,7 +214,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Tới một thành phố hoàn toàn xa lạ, ai vẫn dễ dàng nắm vai hoa tiêu dẫn đường cho cả nhóm?",
+      "text": "Lạc giữa thành phố mới, ai được tín nhiệm làm hoa tiêu cả hội?",
       "requiresPlayers": 0
     },
     {
@@ -222,7 +222,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Đứa nào chuyên lưu cả kho video dạy nấu ăn và làm bánh cực ngon mắt nhưng hiếm khi thật sự xắn tay làm theo?",
+      "text": "Lưu nguyên kho video công thức nấu ăn mà chưa nấu món nào, ai?",
       "requiresPlayers": 0
     },
     {
@@ -230,7 +230,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Đứng trước quầy gọi nước, ai có thể đổi món ba lần liền trong lúc bạn thu ngân kiên nhẫn chờ đợi?",
+      "text": "Ai đứng quầy order đổi món ba lần, xong vẫn quay về món ban đầu?",
       "requiresPlayers": 0
     },
     {
@@ -238,7 +238,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Ghé tiệm văn phòng phẩm, đứa nào dễ rung động nhất trước mấy cuốn sổ tay, bút màu hay nhãn dán dễ thương?",
+      "text": "Đi ngang nhà sách thấy sticker xinh là tự nhiên muốn ghé, đúng ai?",
       "requiresPlayers": 0
     },
     {
@@ -246,7 +246,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Đang dạo phố mà gặp cơn mưa rào bất chợt không kịp mang ô, ai vẫn coi đó như kỷ niệm đáng yêu và cười vui?",
+      "text": "Mưa bất chợt lúc đi chơi, ai cười như đang quay cảnh kết phim thanh xuân?",
       "requiresPlayers": 0
     },
     {
@@ -254,7 +254,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Giữa bàn này, ai giỏi bắt chước ngữ điệu, biểu cảm hay giọng nói của nhân vật trong phim giống y như đúc?",
+      "text": "Ai bắt chước giọng nhân vật trong phim đến mức nghe là nhận ra ngay?",
       "requiresPlayers": 0
     },
     {
@@ -262,7 +262,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Ai làm trang trình chiếu thuyết trình đẹp mắt nhất hội, chăm chút từ kiểu chữ cho tới bảng phối màu?",
+      "text": "Ai làm slide bài nhóm xịn như poster phim, còn nội dung để tính sau?",
       "requiresPlayers": 0
     },
     {
@@ -270,7 +270,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Mỗi lần hội mình hẹn đi cà phê, ai luôn có mặt sớm nhất để chọn góc bàn mát và ngồi ngắm phố?",
+      "text": "Kèo cà phê, đứa nào tới sớm chọn góc đẹp cho cả bàn?",
       "requiresPlayers": 0
     },
     {
@@ -278,7 +278,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Ai chuyên đứng ra rủ rê và giữ nhịp tụ tập để cả nhóm không rơi vào cảnh lâu ngày chưa gặp?",
+      "text": "Ai là người nhắn kéo cả hội đi chơi sau thời gian group chat ngủ đông?",
       "requiresPlayers": 0
     },
     {
@@ -286,7 +286,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Ai có khả năng khen một chi tiết nhỏ xíu của người đối diện khiến họ vui rạng rỡ cả buổi chiều?",
+      "text": "Ai khen đúng chi tiết nhỏ mà người nghe vui cả ngày?",
       "requiresPlayers": 0
     },
     {
@@ -294,7 +294,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Mải suy nghĩ chuyện trên trời dưới đất rồi đi lố tầng thang máy, người nào trong bàn dễ bị nhất?",
+      "text": "Ai mải nghĩ chuyện đâu đâu, đi thang máy quá tầng lúc nào không hay?",
       "requiresPlayers": 0
     },
     {
@@ -302,7 +302,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Ai trong bàn có năng lực kỳ diệu: vừa ăn no căng món chính nhưng vẫn còn chỗ riêng cho món tráng miệng?",
+      "text": "No căng vẫn gọi tráng miệng vì \"dạ dày đồ ngọt riêng\", đứa nào?",
       "requiresPlayers": 0
     },
     {
@@ -310,7 +310,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Đứa nào dễ bị nhầm hướng đường nhất hội ngay cả khi đang đứng ở khu trung tâm quen thuộc?",
+      "text": "Ai có thể lạc đường ngay tại khu mình đã đi cả chục lần?",
       "requiresPlayers": 0
     },
     {
@@ -318,7 +318,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Ai có gu xem phim sâu sắc, thích phim tài liệu hoặc phim nghệ thuật có nhiều lớp ý nghĩa để bàn luận sau khi xem?",
+      "text": "Xem phim xong, ai có thể viết luôn bài nghị luận về cái kết?",
       "requiresPlayers": 0
     },
     {
@@ -326,7 +326,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Người nào hay nảy ra kèo đi chơi ngẫu hứng lúc chín giờ tối rồi thuyết phục cả hội lên đường ngay?",
+      "text": "Chín giờ tối mới nhắn \"ra ngoài tí không\", ai hay mở kèo bất ngờ vậy?",
       "requiresPlayers": 0
     },
     {
@@ -334,7 +334,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Ban đầu vào siêu thị chỉ định mua một bịch bánh nhưng lúc bước ra lại ôm đủ thứ đồ tiện ích nhỏ xinh, ai đây?",
+      "text": "Ban đầu vào siêu thị chỉ định mua một bịch bánh nhưng lúc bước ra lại ôm đủ thứ đồ tiện ích nhỏ xinh, ai đây nhỉ?",
       "requiresPlayers": 0
     },
     {
@@ -342,7 +342,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Vô tình bắt gặp nghệ sĩ mình yêu thích ngồi ngay bàn bên cạnh, ai sẽ đứng hình ngại ngùng không dám bắt chuyện?",
+      "text": "Vô tình gặp nghệ sĩ mình yêu thích ngồi ngay bàn bên cạnh, ai sẽ đứng hình ngại ngùng không dám bắt chuyện?",
       "requiresPlayers": 0
     },
     {
@@ -350,7 +350,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Ai giấu kín năng khiếu thể thao cực ổn, ít khi nhắc tới nhưng ra sân cầu lông hay chạy bộ là chơi rất mượt?",
+      "text": "Ai giấu kín tài thể thao cực ổn, ít khi nhắc tới nhưng ra sân cầu lông hay chạy bộ là chơi rất mượt?",
       "requiresPlayers": 0
     },
     {
@@ -358,7 +358,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Lúc cả nhóm hơi ngại cầm micro đứng trước đám đông, ai luôn sẵn sàng xung phong lên thuyết trình trôi chảy?",
+      "text": "Lúc cả hội hơi ngại cầm micro đứng trước đám đông, ai luôn sẵn sàng xung phong lên thuyết trình trôi chảy?",
       "requiresPlayers": 0
     },
     {
@@ -366,7 +366,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Ban ngày ngáp ngắn ngáp dài nhưng cứ qua mười một giờ đêm lại tỉnh táo như cú mèo, đó là ai?",
+      "text": "Ban ngày ngáp ngắn ngáp dài nhưng cứ qua mười một giờ đêm lại tỉnh táo như cú mèo, đó là ai nhỉ?",
       "requiresPlayers": 0
     },
     {
@@ -374,7 +374,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Người nào hay mang đủ món đồ cứu nguy trong túi như khăn giấy, băng cá nhân hay viên kẹo ngậm?",
+      "text": "Đứa nào hay mang đủ món đồ cứu nguy trong túi như khăn giấy, băng cá nhân hay viên kẹo ngậm?",
       "requiresPlayers": 0
     },
     {
@@ -382,7 +382,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Giữa bàn này, ai giữ được gương mặt bình tĩnh nhất dù bên trong đang hốt hoảng vì quên chìa khóa xe?",
+      "text": "Ai giữ được cái mặt bình chân như vại nhất dù bên trong đang hốt hoảng vì quên chìa khóa xe?",
       "requiresPlayers": 0
     },
     {
@@ -390,7 +390,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Lúc kể chuyện gấp gáp, ai hay nói lộn chữ siêu duyên khiến cả nhóm cười nghiêng ngả quên luôn nội dung chính?",
+      "text": "Lúc kể chuyện gấp gáp, ai hay nói lộn chữ siêu duyên khiến cả hội cười nghiêng ngả quên luôn nội dung chính?",
       "requiresPlayers": 0
     },
     {
@@ -398,7 +398,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Đi ăn phở hay bún nước, ai thuộc phe kiên quyết dặn quán không hành lá hoặc gạt rau thơm sang một góc?",
+      "text": "Đi ăn phở hay bún nước, ai thuộc phe kiên quyết dặn quán không hành lá hoặc gạt rau thơm sang một góc nhỉ?",
       "requiresPlayers": 0
     },
     {
@@ -406,7 +406,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Lên Đà Lạt nghỉ dưỡng, ai chỉ thích ngồi quán cà phê ngắm rừng thông suốt buổi thay vì chạy lịch dày đặc?",
+      "text": "Lên Đà Lạt nghỉ dưỡng, ai chỉ thích ngồi quán cafe ngắm rừng thông suốt buổi thay vì chạy lịch dày đặc?",
       "requiresPlayers": 0
     },
     {
@@ -414,7 +414,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Cuối tuần nghỉ ngơi, ai dễ xem liền một mạch hết cả mùa phim truyền hình vì tập nào kết thúc cũng quá hồi hộp?",
+      "text": "Cuối tuần nghỉ ngơi, ai dễ xem liền một mạch hết cả mùa phim truyền hình vì tập nào kết thúc cũng quá hồi hộp nhỉ?",
       "requiresPlayers": 0
     },
     {
@@ -422,7 +422,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Ai lúc nào cũng chuẩn bị sẵn phương án B lẫn phương án C phòng khi kế hoạch ban đầu gặp mưa?",
+      "text": "Đứa nào lúc nào cũng chuẩn bị sẵn phương án B lẫn phương án C phòng khi kế hoạch ban đầu gặp mưa?",
       "requiresPlayers": 0
     },
     {
@@ -430,7 +430,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Ai là cao thủ săn mã ưu đãi đúng khung giờ vàng và nhiệt tình chia sẻ bí kíp đặt hàng hời cho cả hội?",
+      "text": "Ai là cao thủ săn mã ưu đãi đúng giờ vàng và nhiệt tình chia sẻ bí kíp đặt hàng hời cho cả hội?",
       "requiresPlayers": 0
     },
     {
@@ -438,7 +438,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Nếu được mời ngẫu hứng bước lên sân khấu giao lưu trong một đêm nhạc acoustic, ai sẽ hào hứng nhận lời ngay?",
+      "text": "Nếu được mời hứng lên bước lên sân khấu giao lưu trong một đêm nhạc acoustic, ai sẽ háo hức nhận lời ngay?",
       "requiresPlayers": 0
     },
     {
@@ -446,7 +446,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Chỉ cần nghe đúng hai giây nhạc dạo đầu đã đoán trúng ngay tên ca khúc, ai có đôi tai siêu nhạy đó?",
+      "text": "Chỉ cần nghe đúng hai giây nhạc dạo đầu đã đoán trúng ngay tên ca khúc, ai có đôi tai siêu nhạy đó nhỉ?",
       "requiresPlayers": 0
     },
     {
@@ -454,7 +454,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Trong mỗi buổi họp bàn ý tưởng, ai ghi chép biên bản gọn gàng và gạch đầu dòng rõ ràng nhất nhóm?",
+      "text": "Trong mỗi buổi họp bàn ý tưởng, ai ghi chép biên bản gọn gàng và gạch đầu dòng rõ ràng nhất nhóm nhỉ?",
       "requiresPlayers": 0
     },
     {
@@ -462,7 +462,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Ai có tài đặt lưng xuống ghế nghỉ trưa mười lăm phút là chìm vào giấc ngủ ngon lành ngay tắp lự?",
+      "text": "Đứa nào có tài đặt lưng xuống ghế nghỉ trưa mười lăm phút là chìm vào giấc ngủ ngon lành ngay tắp lự?",
       "requiresPlayers": 0
     },
     {
@@ -470,7 +470,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Nếu bạn kể đi kể lại cùng một câu chuyện, ai vẫn đủ kiên nhẫn ngồi nghe và gật gù nhập tâm?",
+      "text": "Thử tưởng tượng bạn kể đi kể lại cùng một câu chuyện, ai vẫn đủ kiên nhẫn ngồi nghe và gật gù nhập tâm?",
       "requiresPlayers": 0
     },
     {
@@ -478,7 +478,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Bước vào một không gian mới lạ, ai thường bật ngay chế độ quan sát tỉ mỉ từng góc trang trí?",
+      "text": "Bước vào một chỗ mới lạ, ai thường bật ngay chế độ quan sát tỉ mỉ từng góc trang trí?",
       "requiresPlayers": 0
     },
     {
@@ -486,7 +486,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Giữa cả hội, ai cứ mở miệng kể chuyện cười là tự mình cười ngặt nghẽo trước cả khi tới đoạn kết?",
+      "text": "Giữa cả hội, ai cứ mở miệng kể chuyện cười là tự mình cười ngặt nghẽo trước cả khi tới đoạn kết nhỉ?",
       "requiresPlayers": 0
     },
     {
@@ -494,7 +494,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Giữa cả hội, ai ăn cay đỉnh nhất, cứ thấy hũ sa tế hay đĩa ớt tươi là hào hứng thêm ngay vào chén?",
+      "text": "Giữa cả hội, ai ăn cay đỉnh nhất, cứ thấy hũ sa tế hay đĩa ớt tươi là háo hức thêm ngay vào chén?",
       "requiresPlayers": 0
     },
     {
@@ -502,7 +502,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Nếu cả nhóm đi biển, ai sẽ mê nhất cảm giác dạo bờ cát lúc chiều tà và nhặt vỏ ốc mang về?",
+      "text": "Nếu cả hội đi biển, ai sẽ mê nhất cảm giác dạo bờ cát lúc chiều tà và nhặt vỏ ốc mang về?",
       "requiresPlayers": 0
     },
     {
@@ -510,7 +510,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Ai mê xem những đoạn clip thú cưng ngộ nghĩnh đến mức có thể ngồi tủm tỉm cười một mình suốt buổi tối?",
+      "text": "Ai mê xem những đoạn clip thú cưng cute tới mức có thể ngồi tủm tỉm cười một mình suốt buổi tối?",
       "requiresPlayers": 0
     },
     {
@@ -518,7 +518,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Vừa chốt xong điểm hẹn cả nhóm, ai lại bất ngờ gợi ý thêm một nơi nghe hấp dẫn chẳng kém?",
+      "text": "Vừa chốt xong điểm hẹn cả hội, ai lại đột nhiên gợi ý thêm một nơi nghe hấp dẫn chẳng kém?",
       "requiresPlayers": 0
     },
     {
@@ -526,7 +526,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Ai có mắt chọn đồ trang trí phòng siêu xinh từ đèn ngủ ấm áp, nến thơm cho tới mấy chậu cây nhỏ?",
+      "text": "Đứa nào có mắt chọn đồ trang trí phòng siêu xinh từ đèn ngủ ấm áp, nến thơm cho tới mấy chậu cây nhỏ?",
       "requiresPlayers": 0
     },
     {
@@ -534,7 +534,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Phát hiện chiếc bánh kem sinh nhật chuẩn bị tặng bạn hơi bị nghiêng nhẹ, ai sẽ bình tĩnh chữa cháy khéo nhất?",
+      "text": "Phát hiện chiếc bánh kem sinh nhật chuẩn bị tặng bạn hơi bị nghiêng nhẹ, ai sẽ bình chân như vại chữa cháy khéo nhất?",
       "requiresPlayers": 0
     },
     {
@@ -542,7 +542,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Người nào học cực nhanh những kỹ năng mới như chơi nhạc cụ, trượt patin hay một bộ môn vận động lạ?",
+      "text": "Đứa nào học cực nhanh những kỹ năng mới như chơi nhạc cụ, trượt patin hay một bộ môn vận động lạ?",
       "requiresPlayers": 0
     },
     {
@@ -550,7 +550,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Ai chuyên tung ra những ý tưởng mới lạ, táo bạo giúp cuộc thảo luận của cả nhóm thoát khỏi lối mòn?",
+      "text": "Ai hay tung ra những ý tưởng mới lạ, táo bạo giúp cuộc thảo luận của cả hội thoát khỏi lối mòn?",
       "requiresPlayers": 0
     },
     {
@@ -558,7 +558,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Trong nhóm mình, ai hay thề tối nay đi ngủ từ mười giờ nhưng cuối cùng vẫn thức qua nửa đêm?",
+      "text": "Trong nhóm mình, ai hay thề tối nay đi ngủ từ mười giờ nhưng cuối cùng vẫn thức qua nửa đêm nhỉ?",
       "requiresPlayers": 0
     },
     {
@@ -566,7 +566,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Ai xứng danh thợ chụp ảnh có tâm nhất hội, sẵn sàng canh góc đủ kiểu để bạn mình có tấm hình ưng ý?",
+      "text": "Đứa nào xứng danh thợ chụp ảnh có tâm nhất hội, sẵn sàng canh góc đủ kiểu để bạn mình có tấm hình ưng ý?",
       "requiresPlayers": 0
     },
     {
@@ -574,7 +574,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Người nào dễ bật cười trước một câu đùa nhạt đến mức cả hội phải cười theo vì điệu cười giòn tan đó?",
+      "text": "Đứa nào dễ bật cười trước một câu đùa nhạt tới mức cả hội phải cười theo vì điệu cười giòn tan đó?",
       "requiresPlayers": 0
     },
     {
@@ -582,7 +582,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Ai dễ đẩy thật mạnh cánh cửa kính có dán rõ chữ \"kéo\" với gương mặt vô cùng tự tin?",
+      "text": "Ai dễ đẩy thật mạnh cánh cửa kính có dán rõ chữ \"kéo\" với cái mặt siêu tự tin?",
       "requiresPlayers": 0
     },
     {
@@ -590,7 +590,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Quay lại quán ruột lần thứ mười, người nào vẫn trung thành gọi đúng một món quen vì sợ thử món lạ?",
+      "text": "Quay lại quán ruột lần thứ mười, người nào vẫn trung thành gọi đúng một món quen vì sợ thử món lạ nhỉ?",
       "requiresPlayers": 0
     },
     {
@@ -598,7 +598,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Ai thích thuê homestay ấm cúng để cùng hội nấu nướng và chơi bài hơn là chen chúc ở điểm tham quan đông người?",
+      "text": "Đứa nào thích thuê homestay ấm cúng để cùng hội nấu nướng và chơi bài hơn là chen chúc ở điểm tham quan đông người?",
       "requiresPlayers": 0
     },
     {
@@ -606,7 +606,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Trước khi ra rạp, ai có thói quen xem trước vài bài đánh giá hoặc tóm tắt ngắn để chắc chắn bộ phim đáng xem?",
+      "text": "Trước khi ra rạp, ai có thói quen xem trước vài bài đánh giá hoặc tóm tắt ngắn để chắc chắn phim đáng xem?",
       "requiresPlayers": 0
     },
     {
@@ -614,7 +614,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Ai hay liệt kê cả chục việc định làm dịp cuối tuần nhưng xong hai việc đã thấy quá mãn nguyện?",
+      "text": "Đứa nào hay liệt kê cả chục việc định làm dịp cuối tuần nhưng xong hai việc đã thấy quá mãn nguyện?",
       "requiresPlayers": 0
     },
     {
@@ -622,7 +622,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Đôi khi quên mất mình từng đặt món gì nên mỗi lần nhận kiện hàng lại hồi hộp như mở hộp quà bí ẩn, ai vậy?",
+      "text": "Đôi khi quên mất mình từng đặt món gì nên mỗi lần nhận kiện hàng lại hồi hộp như mở hộp quà bí ẩn, ai vậy nhỉ?",
       "requiresPlayers": 0
     },
     {
@@ -630,7 +630,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Bước vào căn phòng tối ở khu trò chơi trinh thám hơi hồi hộp, ai sẽ giật mình hét to nhất rồi bật cười to nhất?",
+      "text": "Bước vào căn phòng tối ở khu game trinh thám hơi hồi hộp, ai sẽ giật mình hét to nhất rồi bật cười to nhất?",
       "requiresPlayers": 0
     },
     {
@@ -638,7 +638,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Mỗi lần chơi trò suy luận hay đố mẹo, ai thường là người tìm ra manh mối và giải đáp nhanh nhất hội?",
+      "text": "Mỗi lần chơi trò suy luận hay đố mẹo, ai thường là người tìm ra manh mối và giải đáp nhanh nhất hội nhỉ?",
       "requiresPlayers": 0
     },
     {
@@ -646,7 +646,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Trước giờ gửi báo cáo hay nộp bài, ai có mắt thần soi ra từng lỗi chính tả nhỏ và căn lề siêu kỹ?",
+      "text": "Trước giờ gửi báo cáo hay nộp bài, ai có mắt thần soi ra từng lỗi chính tả nhỏ và căn lề siêu kỹ nhỉ?",
       "requiresPlayers": 0
     },
     {
@@ -654,7 +654,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Cuối tuần không phải đi học hay đi làm, ai giữ kỷ lục ngủ nướng thẳng giấc tới khi nắng rọi khắp phòng?",
+      "text": "Cuối tuần không phải đi học hay đi làm, ai giữ kỷ lục ngủ nướng thẳng giấc tới khi nắng rọi khắp phòng nhỉ?",
       "requiresPlayers": 0
     },
     {
@@ -662,7 +662,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Trong bữa ăn chung, ai hay lặng lẽ rót thêm nước và gắp món ngon để phần mọi người quanh bàn?",
+      "text": "Trong bữa ăn chung, ai hay lặng lẽ rót thêm nước và gắp món ngon để phần mọi người quanh bàn nhỉ?",
       "requiresPlayers": 0
     },
     {
@@ -670,7 +670,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Trong hội mình, ai thích chọn góc ngồi yên tĩnh nhưng lại nghe không sót mẩu chuyện vui nào quanh bàn?",
+      "text": "Trong hội mình, ai thích chọn góc ngồi yên tĩnh nhưng lại nghe không sót mẩu chuyện vui nào quanh bàn nhỉ?",
       "requiresPlayers": 0
     },
     {
@@ -678,7 +678,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Bước vào cửa hàng tiện lợi xong đứng ngơ ngác vài giây vì quên mất ban đầu định mua gì, đó là ai?",
+      "text": "Bước vào tiệm tiện lợi xong đứng ngơ ngác vài giây vì quên mất ban đầu định mua gì, đó là ai?",
       "requiresPlayers": 0
     },
     {
@@ -686,7 +686,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Ai thích thử đủ mọi món sáng tạo trong thực đơn từ trà trái cây vị lạ tới các món ăn vặt mới nổi?",
+      "text": "Ai thích thử đủ mọi món sáng tạo trong menu từ trà trái cây vị lạ tới các món ăn vặt mới nổi?",
       "requiresPlayers": 0
     },
     {
@@ -694,7 +694,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Nếu có chuyến du lịch xuyên Việt bằng tàu hỏa ngắm cảnh qua ô cửa kính, ai sẽ xung phong đăng ký đầu tiên?",
+      "text": "Nếu có chuyến đi chơi xuyên Việt bằng tàu hỏa ngắm cảnh qua ô cửa kính, ai sẽ xung phong đăng ký đầu tiên?",
       "requiresPlayers": 0
     },
     {
@@ -702,7 +702,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Trong lúc dọn phòng hay nấu cơm, ai thích bật podcast chia sẻ kỹ năng sống hoặc chuyện kể êm dịu để nghe cùng?",
+      "text": "Trong lúc dọn phòng hay nấu cơm, ai thích bật podcast chia sẻ kỹ năng sống hoặc chuyện kể êm dịu để nghe cùng nhỉ?",
       "requiresPlayers": 0
     },
     {
@@ -710,7 +710,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Trong hội mình, ai có thể chốt kèo du lịch trước tận hai tháng kèm danh sách quán ngon đầy đủ?",
+      "text": "Trong hội mình, ai có thể chốt kèo du lịch trước tận hai tháng kèm danh sách quán ngon đầy đủ nhỉ?",
       "requiresPlayers": 0
     },
     {
@@ -718,7 +718,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Đi mua quần áo nhanh gọn nhất bàn: ngắm đúng hai bộ vừa mắt, thử vừa vặn là chọn ngay không cần suy nghĩ lâu?",
+      "text": "Đi mua quần áo nhanh gọn nhất bàn: ngắm đúng hai bộ vừa mắt, thử vừa vặn là chọn ngay không cần suy nghĩ lâu nhỉ?",
       "requiresPlayers": 0
     },
     {
@@ -726,7 +726,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Bất ngờ được tặng thêm một ngày nghỉ rảnh rỗi giữa tuần, ai sẽ lập tức xách xe chạy ra ngoại ô đổi gió?",
+      "text": "Bất ngờ được tặng thêm một ngày nghỉ rảnh giữa tuần, ai sẽ liền xách xe chạy ra ngoại ô đổi gió?",
       "requiresPlayers": 0
     },
     {
@@ -734,7 +734,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Ai có tài kể chuyện cuốn hút đến mức biến cả một buổi kẹt xe thường ngày thành câu chuyện ly kỳ?",
+      "text": "Ai có tài kể chuyện cuốn hút tới mức biến nguyên một buổi kẹt xe thường ngày thành câu chuyện ly kỳ?",
       "requiresPlayers": 0
     },
     {
@@ -742,7 +742,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Đứa nào thường đạt năng suất đỉnh cao nhất ngay sát hạn chót nhờ nguồn cảm hứng bất ngờ bùng nổ?",
+      "text": "Đứa nào thường đạt năng suất đỉnh cao nhất ngay sát hạn chót nhờ nguồn cảm hứng đột nhiên bùng nổ?",
       "requiresPlayers": 0
     },
     {
@@ -750,7 +750,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Sáng sớm, ai bắt buộc phải nhấp một ngụm cà phê hoặc trà đậm mới chính thức khởi động được não bộ?",
+      "text": "Sáng sớm, ai bắt buộc phải nhấp một ngụm cafe hoặc trà đậm mới chính thức khởi động được não bộ?",
       "requiresPlayers": 0
     },
     {
@@ -758,7 +758,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Khi cả nhóm tranh luận mãi chưa xong chuyện ăn gì, đi đâu, ai sẽ đứng ra hòa giải khéo léo nhất?",
+      "text": "Khi cả hội tranh luận mãi chưa xong chuyện ăn gì, đi đâu, ai sẽ đứng ra hòa giải khéo léo nhất?",
       "requiresPlayers": 0
     },
     {
@@ -766,7 +766,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Ai tự nhận mình hướng nội nhưng bước ra phố vẫn bắt chuyện rôm rả với bác bảo vệ hay cô bán nước?",
+      "text": "Đứa nào tự nhận mình hướng nội nhưng bước ra phố vẫn bắt chuyện rôm rả với bác bảo vệ hay cô bán nước?",
       "requiresPlayers": 0
     },
     {
@@ -774,7 +774,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Ai từng hoặc rất dễ xỏ nhầm hai chiếc tất lệch màu ra khỏi nhà mà tận buổi trưa mới nhận ra?",
+      "text": "Đứa nào từng hoặc rất dễ xỏ nhầm hai chiếc tất lệch màu ra khỏi nhà mà tận buổi trưa mới nhận ra?",
       "requiresPlayers": 0
     },
     {
@@ -782,7 +782,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Ai hay mở miệng bảo \"hôm nay ăn nhẹ thôi\" nhưng lại là người thưởng thức ngon miệng nhất cả bàn?",
+      "text": "Ai hay mở miệng bảo \"hôm nay ăn nhẹ thôi\" nhưng lại là người ăn thử ngon miệng nhất cả đám?",
       "requiresPlayers": 0
     },
     {
@@ -790,7 +790,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Bước vào bảo tàng hay khu di tích cổ, ai sẽ là người đứng đọc kỹ từng bảng thuyết minh lâu nhất nhóm?",
+      "text": "Bước vào bảo tàng hay khu di tích cổ, ai sẽ là người đứng đọc kỹ từng bảng thuyết minh lâu nhất nhóm nhỉ?",
       "requiresPlayers": 0
     },
     {
@@ -798,7 +798,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Ai luôn nắm rõ lịch chiếu rạp cuối tuần và gợi ý được bộ phim vừa ý cho hầu hết thành viên trong nhóm?",
+      "text": "Ai luôn nắm rõ lịch chiếu rạp cuối tuần và gợi ý được phim vừa ý cho hầu hết thành viên trong nhóm?",
       "requiresPlayers": 0
     },
     {
@@ -806,7 +806,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Đang đi đúng lộ trình, ai dễ rẽ ngang ngay chỉ vì chạy qua một tiệm bánh thơm lừng hay quán trà xinh?",
+      "text": "Đang đi đúng lộ trình, ai dễ rẽ ngang ngay chỉ vì chạy qua một tiệm bánh thơm lừng hay quán trà xinh nhỉ?",
       "requiresPlayers": 0
     },
     {
@@ -814,7 +814,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Ai luôn giữ thói quen mang theo túi vải cá nhân mỗi lần đi chợ, siêu thị hay ghé cửa hàng tiện lợi?",
+      "text": "Ai luôn giữ thói quen mang theo túi vải cá nhân mỗi lần đi chợ, siêu thị hay ghé tiệm tiện lợi?",
       "requiresPlayers": 0
     },
     {
@@ -822,7 +822,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Đang kể chuyện cao hứng mà bỗng quên mất từ khóa quan trọng, ai sẽ khua tay múa chân diễn tả thay siêu hài?",
+      "text": "Đang kể chuyện cao hứng mà bỗng quên mất từ khóa quan trọng, ai sẽ khua tay múa chân diễn tả thay siêu hài nhỉ?",
       "requiresPlayers": 0
     },
     {
@@ -830,7 +830,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Ai có trí nhớ khuôn mặt siêu phàm, chỉ gặp thoáng qua một người từ hai năm trước vẫn nhận ra ngay lập tức?",
+      "text": "Ai có trí nhớ khuôn mặt đỉnh, chỉ gặp thoáng qua một người từ hai năm trước vẫn nhận ra liền?",
       "requiresPlayers": 0
     },
     {
@@ -838,7 +838,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Ai thích xử lý xong phần việc của mình sớm hơn hạn ít nhất hai ngày để thảnh thơi tận hưởng cuối tuần?",
+      "text": "Đứa nào thích xử lý xong phần việc của mình sớm hơn hạn ít nhất hai ngày để thảnh thơi tận hưởng cuối tuần?",
       "requiresPlayers": 0
     },
     {
@@ -846,7 +846,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Cứ chạm đúng khung bốn giờ chiều, ai trong bàn tự động rơi vào trạng thái đói bụng và thèm ăn vặt?",
+      "text": "Cứ chạm đúng khung bốn giờ chiều, ai trong bàn tự động rơi vào trạng thái đói bụng và thèm ăn vặt nhỉ?",
       "requiresPlayers": 0
     },
     {
@@ -854,7 +854,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Đứa nào thích sáng tạo biệt danh hài hước cho từng người trong hội rồi gọi riết thành tên quen thuộc?",
+      "text": "Đứa nào thích sáng tạo biệt danh hài cho từng người trong hội rồi gọi riết thành tên quen thuộc?",
       "requiresPlayers": 0
     },
     {
@@ -862,7 +862,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Đứa nào dễ mềm lòng gật đầu giúp ngay khi bạn bè mới chỉ mở miệng nhờ vả được nửa câu?",
+      "text": "Đứa nào dễ mềm lòng gật đầu giúp ngay khi hội bạn mới chỉ mở miệng nhờ vả được nửa câu?",
       "requiresPlayers": 0
     },
     {
@@ -870,7 +870,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Chỉ cần đứng gần cạnh bàn thôi, ai cũng dễ vô tình làm rớt chiếc muỗng hay cuốn thực đơn một cách hài hước?",
+      "text": "Chỉ cần đứng gần cạnh bàn thôi, ai cũng dễ vô tình làm rớt chiếc muỗng hay cuốn menu kiểu hài?",
       "requiresPlayers": 0
     },
     {
@@ -878,7 +878,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Đứa nào sẵn sàng chạy xe sang quận khác lúc tối muộn chỉ vì chợt thèm đúng một tô hủ tiếu hay chén chè?",
+      "text": "Ai sẵn sàng chạy xe sang quận khác lúc tối muộn chỉ vì chợt thèm đúng một tô hủ tiếu hay chén chè?",
       "requiresPlayers": 0
     },
     {
@@ -886,7 +886,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Suốt chặng đường lái xe đường dài, ai sẽ là người giữ tỉnh táo trò chuyện rôm rả tiếp sức cho bác tài?",
+      "text": "Suốt chặng đường lái xe đường dài, ai sẽ là người giữ tỉnh táo trò chuyện rôm rả tiếp sức cho bác tài nhỉ?",
       "requiresPlayers": 0
     },
     {
@@ -894,7 +894,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Giữa cả hội, ai sở hữu bộ sưu tập ảnh chế hài hước đúng mọi tâm trạng để khuấy động không khí trò chuyện?",
+      "text": "Giữa cả hội, ai sở hữu bộ sưu tập ảnh chế hài đúng mọi mood để khuấy động không khí trò chuyện?",
       "requiresPlayers": 0
     },
     {
@@ -902,7 +902,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Ai hay nói đi đâu cũng chiều nhưng khi cả bàn đưa ra ba lựa chọn lại phân vân suốt mười lăm phút?",
+      "text": "Ai hay nói đi đâu cũng chiều nhưng khi cả đám đưa ra ba chọn lại phân vân suốt mười lăm phút?",
       "requiresPlayers": 0
     },
     {
@@ -910,7 +910,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Người nào dễ bị cuốn hút bởi những món đồ gia dụng thông minh dù chưa chắc tuần này đã có dịp dùng tới?",
+      "text": "Đứa nào dễ bị cuốn hút bởi mấy món đồ gia dụng thông minh dù chưa chắc tuần này đã có dịp dùng tới?",
       "requiresPlayers": 0
     },
     {
@@ -918,7 +918,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Nghe tin quán ăn vặt ruột thời đi học sắp nghỉ bán cuối tuần này, ai sẽ lập tức rủ cả hội đi ăn chia tay?",
+      "text": "Nghe tin quán ăn vặt ruột thời đi học sắp nghỉ bán cuối tuần này, ai sẽ liền rủ cả hội đi ăn chia tay?",
       "requiresPlayers": 0
     },
     {
@@ -926,7 +926,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Đưa cho tờ giấy nháp và cây bút bi, ai viết chữ đẹp hoặc vẽ nguệch ngoạc vài nét cũng ra hình dễ thương?",
+      "text": "Đưa cho tờ giấy nháp và cây bút bi, ai viết chữ đẹp hoặc vẽ nguệch ngoạc vài nét cũng ra hình cute?",
       "requiresPlayers": 0
     },
     {
@@ -934,7 +934,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Đang họp nhóm nghiêm túc mà thi thoảng lại lái nhẹ sang một mẩu chuyện bên lề vui nhộn, ai hay thế nhất?",
+      "text": "Đang họp nhóm nghiêm túc mà thi thoảng lại lái nhẹ sang một mẩu chuyện bên lề vui, ai hay thế nhất?",
       "requiresPlayers": 0
     },
     {
@@ -942,7 +942,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Dù sắp sát giờ hẹn, người nào vẫn bình tĩnh chỉnh trang thật đẹp chứ nhất quyết không mặc vội ra đường?",
+      "text": "Dù sắp sát giờ hẹn, người nào vẫn bình chân như vại chỉnh trang thật đẹp chứ nhất quyết không mặc vội ra đường?",
       "requiresPlayers": 0
     },
     {
@@ -950,7 +950,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Ai sẵn sàng chạy qua đi cùng bạn bè dù chỉ là một buổi dạo phố mua vài món đồ lặt vặt?",
+      "text": "Ai sẵn sàng chạy qua đi cùng hội bạn dù chỉ là một buổi dạo phố mua vài món đồ lặt vặt?",
       "requiresPlayers": 0
     },
     {
@@ -958,7 +958,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Ra quán ngồi trò chuyện, ai hay vô thức xếp lại ly nước và hộp khăn giấy trên bàn cho thẳng hàng?",
+      "text": "Ra quán ngồi trò chuyện, ai hay vô thức xếp lại ly nước và hộp khăn giấy trên bàn cho thẳng hàng nhỉ?",
       "requiresPlayers": 0
     },
     {
@@ -966,7 +966,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Ai sở hữu gương mặt \"tự bật phụ đề\", chưa cần nói nửa lời cả bàn đã đọc vị ngay đang nghĩ gì?",
+      "text": "Ai có cái mặt \"tự bật phụ đề\", chưa cần nói nửa lời cả đám đã đọc vị ngay đang nghĩ gì?",
       "requiresPlayers": 0
     },
     {
@@ -974,7 +974,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Ai có tài pha nước chấm siêu vừa miệng, từ muối ớt xanh cho tới chén nước mắm chua ngọt?",
+      "text": "Đứa nào có tài pha nước chấm siêu vừa miệng, từ muối ớt xanh cho tới chén nước mắm chua ngọt?",
       "requiresPlayers": 0
     },
     {
@@ -982,7 +982,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Leo dốc bộ hơi thở dốc nhưng vừa thấy khung cảnh hùng vĩ lại tràn đầy năng lượng ngay, ai là người đó?",
+      "text": "Leo dốc bộ hơi thở dốc nhưng vừa thấy cảnh hùng vĩ lại tràn đầy năng lượng ngay, ai là người đó?",
       "requiresPlayers": 0
     },
     {
@@ -990,7 +990,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Ai có thể đắm chìm vào một bộ truyện tranh hay tiểu thuyết trinh thám ly kỳ suốt cả buổi chiều không dứt ra được?",
+      "text": "Đứa nào có thể đắm chìm vào một bộ truyện tranh hay tiểu thuyết trinh thám ly kỳ suốt cả buổi chiều không dứt ra được?",
       "requiresPlayers": 0
     },
     {
@@ -998,7 +998,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Giữa bàn này, ai chuộng phong cách xách balo lên đường không cần lịch trình, tới đâu vui tới đó?",
+      "text": "Ai chuộng phong cách xách balo lên đường không cần lịch trình, tới đâu vui tới đó?",
       "requiresPlayers": 0
     },
     {
@@ -1006,7 +1006,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Muốn mua một món đồ mới, ai thường dạo qua tận ba tiệm để so sánh kỹ chất liệu và màu sắc trước khi chọn?",
+      "text": "Muốn mua một món đồ mới, ai thường dạo qua tận ba tiệm để so sánh kỹ chất liệu và màu sắc trước khi chọn nhỉ?",
       "requiresPlayers": 0
     },
     {
@@ -1014,7 +1014,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Giả sử chiếc xe bất chợt xì lốp giữa đường, ai trong bàn giữ cái đầu lạnh nhất để tìm chỗ sửa gọn gàng?",
+      "text": "Ví dụ chiếc xe đột nhiên xì lốp giữa đường, ai trong bàn giữ cái đầu lạnh nhất để tìm chỗ sửa gọn gàng?",
       "requiresPlayers": 0
     },
     {
@@ -1022,7 +1022,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Đi chợ đêm hay mua đồ thủ công, ai có tài thương lượng duyên dáng khiến cô chú bán hàng vui vẻ gật đầu ngay?",
+      "text": "Đi chợ đêm hay mua đồ thủ công, ai có tài thương lượng duyên dáng khiến cô chú bán hàng vui vẻ gật đầu ngay nhỉ?",
       "requiresPlayers": 0
     },
     {
@@ -1030,7 +1030,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Người nào không ngại nhận phần tìm kiếm tài liệu chuyên sâu và tổng hợp bảng số liệu hóc búa nhất?",
+      "text": "Đứa nào không ngại nhận phần tìm tài liệu chuyên sâu và tổng hợp bảng số liệu hóc búa nhất?",
       "requiresPlayers": 0
     },
     {
@@ -1038,7 +1038,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Ai dễ bị lệch hẳn nhịp sinh học ngủ nghỉ chỉ sau đúng một kỳ nghỉ lễ kéo dài ba ngày?",
+      "text": "Đứa nào dễ bị lệch hẳn nhịp sinh học ngủ nghỉ chỉ sau đúng một kỳ nghỉ lễ kéo dài ba ngày?",
       "requiresPlayers": 0
     },
     {
@@ -1046,7 +1046,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Dù cả tuần bận rộn túi bụi, ai vẫn luôn cố gắng thu xếp có mặt mỗi khi hội bạn thân gọi tụ tập?",
+      "text": "Dù cả tuần bận rộn túi bụi, ai vẫn luôn cố gắng thu xếp có mặt mỗi khi hội bạn thân gọi tụ tập nhỉ?",
       "requiresPlayers": 0
     },
     {
@@ -1054,7 +1054,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Chỉ cần nghe một giai điệu quen vang lên từ loa quán, ai sẽ tự động nhịp chân lắc lư theo ngay?",
+      "text": "Chỉ cần nghe một giai điệu quen vang lên từ loa quán, ai sẽ tự động nhịp chân lắc lư theo ngay nhỉ?",
       "requiresPlayers": 0
     },
     {
@@ -1062,7 +1062,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Mỗi lần cả nhóm chụp ảnh tập thể, đứa nào hay vô tình chớp mắt hoặc quay đi đúng tích tắc bấm máy?",
+      "text": "Mỗi lần cả hội chụp ảnh tập thể, đứa nào hay vô tình chớp mắt hoặc quay đi đúng tích tắc bấm máy?",
       "requiresPlayers": 0
     },
     {
@@ -1070,7 +1070,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Trong nhóm mình, ai dễ bị chinh phục nhất bởi bánh tráng trộn, cá viên chiên hay xoài lắc vỉa hè?",
+      "text": "Trong nhóm mình, ai dễ bị chinh phục nhất bởi bánh tráng trộn, cá viên chiên hay xoài lắc vỉa hè nhỉ?",
       "requiresPlayers": 0
     },
     {
@@ -1078,7 +1078,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Đi du lịch ở vùng đất mới, ai thích dậy sớm ra chợ địa phương ăn sáng và hòa vào nhịp sống bản xứ?",
+      "text": "Đi du lịch ở vùng đất mới, ai thích dậy sớm ra chợ địa phương ăn sáng và hòa vào nhịp sống bản xứ nhỉ?",
       "requiresPlayers": 0
     },
     {
@@ -1086,7 +1086,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Gu nhạc biến hóa đa dạng nhất bàn: sáng nghe hòa tấu nhẹ nhàng, chiều lại bật nhạc sôi động đầy năng lượng, ai đây?",
+      "text": "Gu nhạc biến hóa đa dạng nhất bàn: sáng nghe hòa tấu nhẹ nhàng, chiều lại bật nhạc sôi động đầy năng lượng, ai đây nhỉ?",
       "requiresPlayers": 0
     },
     {
@@ -1094,7 +1094,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Đứa nào hay lên quyết tâm tập thể dục đều đặn từ đầu tuần rồi nhẹ nhàng dời lịch sang thứ Hai tuần kế tiếp?",
+      "text": "Ai hay lên quyết tâm tập thể dục đều đặn từ đầu tuần rồi nhẹ nhàng dời lịch sang thứ Hai tuần kế tiếp?",
       "requiresPlayers": 0
     },
     {
@@ -1102,7 +1102,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Đi dạo trung tâm thương mại cùng hội bạn, ai sẽ nhiệt tình hóa thân thành chuyên gia tư vấn chọn đồ có tâm nhất?",
+      "text": "Đi dạo mall cùng hội bạn, ai sẽ nhiệt tình hóa thân thành chuyên gia tư vấn chọn đồ có tâm nhất?",
       "requiresPlayers": 0
     },
     {
@@ -1110,7 +1110,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Nhận được hộp quà dễ thương nhưng không hề ghi tên người gửi, ai sẽ lập tức nhập vai thám tử truy tìm tới cùng?",
+      "text": "Nhận được hộp quà cute nhưng không hề ghi tên người gửi, ai sẽ liền nhập vai thám tử truy tìm tới cùng?",
       "requiresPlayers": 0
     },
     {
@@ -1118,7 +1118,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Trong hội mình, ai giỏi phối trang phục nhất, chỉ vài món đồ cơ bản vẫn tạo được dấu ấn riêng nổi bật?",
+      "text": "Trong hội mình, ai giỏi phối trang phục nhất, chỉ vài món đồ cơ bản vẫn tạo được dấu ấn riêng nổi bật nhỉ?",
       "requiresPlayers": 0
     },
     {
@@ -1126,7 +1126,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Mỗi khi cả đội hơi đuối sức vì lịch làm việc dày đặc, ai là người khéo kéo tinh thần đồng đội đi lên?",
+      "text": "Mỗi khi cả đội hơi đuối sức vì lịch làm việc dày đặc, ai là người khéo kéo tinh thần đồng đội đi lên nhỉ?",
       "requiresPlayers": 0
     },
     {
@@ -1134,7 +1134,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Hễ mải mê trò chuyện hoặc làm thứ mình thích, đứa nào hay quên bẵng luôn việc xem đồng hồ?",
+      "text": "Hễ mải mê trò chuyện hoặc làm thứ mình thích, đứa nào hay quên bẵng luôn việc xem đồng hồ nhỉ?",
       "requiresPlayers": 0
     },
     {
@@ -1142,7 +1142,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Giữa bàn này, ai là \"kho lưu trữ kỷ niệm\" nhớ vanh vách mọi chuyến đi chơi vui nhất của cả nhóm?",
+      "text": "Ai là \"kho lưu trữ kỷ niệm\" nhớ vanh vách mọi chuyến đi chơi vui nhất của cả hội?",
       "requiresPlayers": 0
     },
     {
@@ -1150,7 +1150,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Ai hay bảo \"sao cũng được\" nhưng ánh mắt lại sáng rực lên liền khi cả nhóm chốt đúng ý mình thích?",
+      "text": "Ai hay bảo \"sao cũng được\" nhưng ánh mắt lại sáng rực lên liền khi cả hội chốt đúng ý mình thích?",
       "requiresPlayers": 0
     },
     {
@@ -1158,7 +1158,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Ai kể chuyện hết sức nghiêm túc nhưng giọng điệu và điệu bộ lại khiến cả bàn tưởng đang diễn hài?",
+      "text": "Ai kể chuyện hết sức nghiêm túc nhưng giọng điệu và điệu bộ lại khiến cả đám tưởng đang diễn hài?",
       "requiresPlayers": 0
     },
     {
@@ -1166,7 +1166,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Ra quán cà phê, ai thường ưu tiên những ly bạc xỉu sữa ngậy thơm lừng hơn là cà phê đen đậm đắng?",
+      "text": "Ra quán cafe, ai thường ưu tiên những ly bạc xỉu sữa ngậy thơm lừng hơn là cafe đen đậm đắng?",
       "requiresPlayers": 0
     },
     {
@@ -1174,7 +1174,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Giữa cả hội, ai đáng tin nhất để giao giữ vé tàu xe, canh giờ khởi hành và nhắc mọi người khỏi quên hành lý?",
+      "text": "Giữa cả hội, ai đáng tin nhất để giao giữ vé tàu xe, canh giờ khởi hành và nhắc mọi người khỏi quên hành lý nhỉ?",
       "requiresPlayers": 0
     },
     {
@@ -1182,7 +1182,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Đi xem phim rạp xong, ai nhất định ngồi nán lại đến dòng chữ cuối cùng để đón xem đoạn phim phụ bí mật?",
+      "text": "Đi xem phim rạp xong, ai nhất định ngồi nán lại đến dòng chữ cuối cùng để đón xem đoạn phim phụ bí mật nhỉ?",
       "requiresPlayers": 0
     },
     {
@@ -1190,7 +1190,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Trước giờ ra khỏi cửa nửa tiếng, ai dễ đột ngột đổi sang bộ trang phục khác vì thấy hợp thời tiết hơn?",
+      "text": "Trước giờ ra khỏi cửa nửa tiếng, ai dễ đột ngột đổi sang bộ trang phục khác vì thấy hợp thời tiết hơn nhỉ?",
       "requiresPlayers": 0
     },
     {
@@ -1198,7 +1198,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Ai thích cất giữ lại mấy chiếc hộp giấy cứng cáp hay túi giấy thiết kế đẹp của cửa hàng để tái sử dụng?",
+      "text": "Ai thích giữ lại lại mấy chiếc hộp giấy cứng cáp hay túi giấy thiết kế đẹp của tiệm để tái sử dụng?",
       "requiresPlayers": 0
     },
     {
@@ -1206,7 +1206,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Đếm 3-2-1, chỉ ngay người sẽ nhảy vọt lên ghế nhanh nhất nếu một chú gián bay bất ngờ lượn qua phòng!",
+      "text": "3-2-1, ai sẽ nhảy vọt lên ghế nhanh nhất nếu một chú gián bay đột nhiên lượn qua phòng?",
       "requiresPlayers": 0
     },
     {
@@ -1214,7 +1214,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Nếu bất ngờ được trao micro dẫn chương trình tiệc nhóm, ai sẽ làm hoạt náo viên mượt mà tự nhiên nhất?",
+      "text": "Nếu đột nhiên được trao micro dẫn chương trình tiệc nhóm, ai sẽ làm hoạt náo viên mượt mà tự nhiên nhất?",
       "requiresPlayers": 0
     },
     {
@@ -1222,7 +1222,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Ai sở hữu góc học tập hay bàn làm việc ngăn nắp, sạch đẹp như bước ra từ ảnh mẫu trang trí nội thất?",
+      "text": "Ai có góc học tập hay bàn làm việc ngăn nắp, sạch đẹp như bước ra từ ảnh mẫu trang trí nội thất?",
       "requiresPlayers": 0
     },
     {
@@ -1230,7 +1230,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Ai giữ thói quen ăn bữa sáng đầy đủ đúng giờ đều đặn nhất, hiếm khi nào chịu bỏ bữa đầu ngày?",
+      "text": "Đứa nào giữ thói quen ăn bữa sáng đầy đủ đúng giờ đều đặn nhất, hiếm khi nào chịu bỏ bữa đầu ngày?",
       "requiresPlayers": 0
     },
     {
@@ -1238,7 +1238,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Ai tinh ý đến mức chỉ cần nhìn nét mặt là đoán ra ngay hôm nay bạn mình đang vui hay hơi mệt?",
+      "text": "Ai tinh ý tới mức chỉ cần nhìn nét mặt là đoán ra ngay hôm nay bạn mình đang vui hay hơi mệt?",
       "requiresPlayers": 0
     },
     {
@@ -1246,7 +1246,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Ai giữ thói quen nói lời cảm ơn siêu lễ phép từ anh giao hàng cho tới bạn phục vụ bàn?",
+      "text": "Đứa nào giữ thói quen nói lời cảm ơn siêu lễ phép từ anh giao hàng cho tới bạn phục vụ bàn?",
       "requiresPlayers": 0
     },
     {
@@ -1254,7 +1254,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Trong nhóm mình, ai hay gật đầu đồng tình rất hăng hái rồi ba giây sau hỏi lại \"khoan, nãy nói gì vậy\"?",
+      "text": "Trong nhóm mình, ai hay gật đầu đồng tình rất hăng hái rồi ba giây sau hỏi lại \"khoan, nãy nói gì vậy\" nhỉ?",
       "requiresPlayers": 0
     },
     {
@@ -1262,7 +1262,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Cuối tuần rảnh rỗi, ai thích tự vào bếp thử nấu công thức mới rồi hào hứng mời bạn bè chấm điểm?",
+      "text": "Cuối tuần rảnh, ai thích tự vào bếp thử nấu công thức mới rồi háo hức mời hội bạn chấm điểm?",
       "requiresPlayers": 0
     },
     {
@@ -1270,7 +1270,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Ai có duyên tìm ra những quán ăn nhỏ xinh trong hẻm hay góc nhìn cực phẩm ít khách du lịch biết?",
+      "text": "Đứa nào có duyên tìm ra những quán ăn nhỏ xinh trong hẻm hay góc nhìn cực phẩm ít khách du lịch biết?",
       "requiresPlayers": 0
     },
     {
@@ -1278,7 +1278,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Ai dễ bị cuốn vào các chương trình truyền hình thực tế hài hước hay đêm diễn âm nhạc đến thuộc lòng từng câu thoại?",
+      "text": "Ai dễ bị cuốn vào các show thực tế hài hay đêm diễn âm nhạc đến thuộc lòng từng câu thoại?",
       "requiresPlayers": 0
     },
     {
@@ -1286,7 +1286,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Ai là cao thủ chốt kèo của nhóm, chỉ cần nói ba câu dứt khoát là cả bàn hết do dự và lên xe ngay?",
+      "text": "Ai là cao thủ chốt kèo của nhóm, chỉ cần nói ba câu dứt khoát là cả đám hết do dự và lên xe ngay?",
       "requiresPlayers": 0
     },
     {
@@ -1294,7 +1294,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Trong nhóm mình, ai dễ rinh về đủ loại móc khóa, ly giữ nhiệt hay phụ kiện nhỏ chỉ vì đúng tông màu yêu thích?",
+      "text": "Trong nhóm mình, ai dễ rinh về đủ loại móc khóa, ly giữ nhiệt hay phụ kiện nhỏ chỉ vì đúng tông màu yêu thích nhỉ?",
       "requiresPlayers": 0
     },
     {
@@ -1302,7 +1302,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Xếp hàng chờ mua món ngon nhưng tới lượt mình quán báo vừa hết suất cuối, ai sẽ vui vẻ đổi món nhẹ nhàng nhất?",
+      "text": "Xếp hàng chờ mua món ngon nhưng tới lượt mình quán báo vừa hết suất cuối, ai sẽ vui vẻ đổi món nhẹ nhàng nhất nhỉ?",
       "requiresPlayers": 0
     },
     {
@@ -1310,7 +1310,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Giữa đám đông ồn ào, ai dễ dàng nhận ra giọng một diễn viên lồng tiếng hay bản nhạc quen đang phát nhỏ?",
+      "text": "Giữa đám đông ồn ào, ai dễ dàng nhận ra giọng một diễn viên lồng tiếng hay bản nhạc quen đang phát nhỏ nhỉ?",
       "requiresPlayers": 0
     },
     {
@@ -1318,7 +1318,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Bàn làm việc dán kín giấy ghi chú nhiều màu nhưng cần món gì vẫn tìm ra trong ba giây, đó là ai?",
+      "text": "Bàn làm việc dán kín giấy ghi chú nhiều màu nhưng cần món gì vẫn tìm ra trong ba giây, đó là ai nhỉ?",
       "requiresPlayers": 0
     },
     {
@@ -1326,7 +1326,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Vừa tắt chuông báo thức buổi sáng, ai hay tự thương lượng với bản thân cho nằm thêm đúng năm phút nữa?",
+      "text": "Vừa tắt chuông báo thức buổi sáng, ai hay tự thương lượng với bản thân cho nằm thêm đúng 5 phút nữa?",
       "requiresPlayers": 0
     },
     {
@@ -1334,7 +1334,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Trước mỗi kỳ thi hay buổi phỏng vấn quan trọng của bạn bè, ai là người cổ vũ nhiệt tình nhất?",
+      "text": "Trước mỗi kỳ thi hay buổi phỏng vấn quan trọng của hội bạn, ai là người cổ vũ sung nhất?",
       "requiresPlayers": 0
     },
     {
@@ -1342,7 +1342,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Sau một buổi cuối tuần dọn phòng sạch bóng, ai dễ nổi hứng viết ngay bản kế hoạch làm mới cuộc đời?",
+      "text": "Sau một buổi cuối tuần dọn phòng sạch bóng, ai dễ nổi hứng viết ngay bản kế hoạch làm mới cuộc đời nhỉ?",
       "requiresPlayers": 0
     },
     {
@@ -1350,7 +1350,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Ai từng tự tin hát sai lời một ca khúc nổi tiếng suốt nhiều năm trời mà không hề mảy may nghi ngờ?",
+      "text": "Đứa nào từng tự tin hát sai lời một ca khúc nổi tiếng suốt nhiều năm trời mà không hề mảy may nghi ngờ?",
       "requiresPlayers": 0
     },
     {
@@ -1358,7 +1358,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Ai là người ăn chậm rãi và nhâm nhi kỹ nhất hội, hầu như luôn đặt đũa xuống sau cùng?",
+      "text": "Ai ăn chậm rãi và ăn lai rai kỹ nhất hội, hầu như luôn đặt đũa xuống sau cùng?",
       "requiresPlayers": 0
     },
     {
@@ -1366,7 +1366,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Nếu cả nhóm tổ chức cắm trại ngoài trời, ai sẽ xung phong lo khâu dựng lều và bày biện bàn ghế?",
+      "text": "Nếu cả hội tổ chức cắm trại ngoài trời, ai sẽ xung phong lo khâu dựng lều và bày biện bàn ghế?",
       "requiresPlayers": 0
     },
     {
@@ -1374,7 +1374,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Sau một ngày bận rộn, ai thích thư giãn bằng cách xem các đoạn video cắm hoa, vẽ tranh hay dọn dẹp nhà cửa êm dịu?",
+      "text": "Sau một ngày bận rộn, ai thích thư giãn bằng cách xem các đoạn video cắm hoa, vẽ tranh hay dọn dẹp nhà cửa êm dịu nhỉ?",
       "requiresPlayers": 0
     },
     {
@@ -1382,7 +1382,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Hẹn nhau chín giờ tối về sớm cho khỏe nhưng cuối buổi lại rủ cả hội đi ăn chè tăng hai, ai đây?",
+      "text": "Hẹn nhau chín giờ tối về sớm cho khỏe nhưng cuối buổi lại rủ cả hội đi ăn chè tăng hai, ai đây nhỉ?",
       "requiresPlayers": 0
     },
     {
@@ -1390,7 +1390,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Ai theo trường phái chọn đồ bền bỉ dùng lâu năm hơn là chạy theo các trào lưu sớm nở tối tàn?",
+      "text": "Đứa nào theo trường phái chọn đồ bền bỉ dùng lâu năm hơn là chạy theo các trào lưu sớm nở tối tàn?",
       "requiresPlayers": 0
     },
     {
@@ -1398,7 +1398,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Nếu cả hội bất ngờ được tặng vé xem một vở kịch lạ hoắc chưa từng nghe tên, ai sẽ tò mò đi xem thử ngay?",
+      "text": "Nếu cả hội đột nhiên được tặng vé xem một vở kịch lạ hoắc chưa từng nghe tên, ai sẽ tò mò đi xem thử ngay?",
       "requiresPlayers": 0
     },
     {
@@ -1406,7 +1406,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Ai có biệt tài xếp đồ vào cốp xe hay vali gọn như trò chơi xếp hình, tận dụng chuẩn từng khoảng trống nhỏ?",
+      "text": "Ai có biệt tài xếp đồ vào cốp xe hay vali gọn như game xếp hình, tận dụng chuẩn từng khoảng trống nhỏ?",
       "requiresPlayers": 0
     },
     {
@@ -1414,7 +1414,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Giữa bàn này, ai hay đặt ra những câu hỏi phản biện sắc sảo giúp kế hoạch chung thêm chặt chẽ, thuyết phục?",
+      "text": "Ai hay đặt ra những câu hỏi phản biện sắc sảo giúp kế hoạch chung thêm chặt chẽ, dụ?",
       "requiresPlayers": 0
     },
     {
@@ -1422,7 +1422,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Giữa cả hội, ai có tài căn giờ siêu chuẩn để bước tới quán đúng lúc đồ ăn vừa dọn ra nóng hổi?",
+      "text": "Giữa cả hội, ai có tài căn giờ siêu chuẩn để bước tới quán đúng lúc đồ ăn vừa dọn ra nóng hổi nhỉ?",
       "requiresPlayers": 0
     },
     {
@@ -1430,7 +1430,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Kết thúc buổi đi chơi tối, ai hay nán lại cuối cùng để chắc chắn từng thành viên đều lên đường về ổn thỏa?",
+      "text": "Kết thúc buổi đi chơi tối, ai hay nán lại cuối cùng để chắc chắn từng đứa đều lên đường về ổn thỏa?",
       "requiresPlayers": 0
     },
     {
@@ -1438,7 +1438,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Lúc đang tập trung tìm đồ hoặc gỡ rối việc khó, ai thường tự lẩm bẩm trò chuyện một mình?",
+      "text": "Lúc đang tập trung tìm đồ hoặc gỡ rối việc khó, ai thường tự lẩm bẩm trò chuyện một mình nhỉ?",
       "requiresPlayers": 0
     },
     {
@@ -1446,7 +1446,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Giữa lúc mọi người đang bàn chuyện nghiêm nghị, ai dễ tung một câu chốt cực tỉnh bơ làm cả bàn phá lên cười?",
+      "text": "Giữa lúc mọi người đang bàn chuyện nghiêm nghị, ai dễ tung một câu chốt cực tỉnh bơ làm cả đám phá lên cười?",
       "requiresPlayers": 0
     },
     {
@@ -1454,7 +1454,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Cứ hễ trời trở gió se lạnh, ai lập tức nghĩ ngay đến một nồi lẩu nghi ngút khói hoặc bắp nướng nóng hổi?",
+      "text": "Cứ hễ trời trở gió se lạnh, ai liền nghĩ ngay đến một nồi lẩu nghi ngút khói hoặc bắp nướng nóng hổi?",
       "requiresPlayers": 0
     },
     {
@@ -1462,7 +1462,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Ai luôn nhớ đem theo áo khoác mỏng, kem chống nắng hoặc chiếc ô gấp cứu nguy cho hội lúc trời trở chứng?",
+      "text": "Đứa nào luôn nhớ đem theo áo khoác mỏng, kem chống nắng hoặc chiếc ô gấp cứu nguy cho hội lúc trời trở chứng?",
       "requiresPlayers": 0
     },
     {
@@ -1470,7 +1470,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Hội mình có ai sống khá tách biệt với tin tức ồn ào nên thường là người biết sau cùng khi có trào lưu mới?",
+      "text": "Hội mình có ai sống khá tách biệt với tin tức ồn ào nên thường là người biết sau cùng khi có trào lưu mới nhỉ?",
       "requiresPlayers": 0
     },
     {
@@ -1478,7 +1478,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Ai từng dự định đọc hết cuốn sách dày trong kỳ nghỉ nhưng cuối cùng lại bị cuốn vào một bộ phim khác?",
+      "text": "Ai từng dự định đọc hết cuốn sách dày trong kỳ nghỉ nhưng cuối cùng lại bị cuốn vào một phim khác?",
       "requiresPlayers": 0
     },
     {
@@ -1486,7 +1486,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Chỉ cần đặt chân vào nhà sách, ai có thể đứng mải mê lật xem và chọn sách hàng tiếng đồng hồ không chán?",
+      "text": "Chỉ cần đặt chân vào nhà sách, ai có thể đứng mải mê lật xem và chọn sách hàng tiếng đồng hồ không chán nhỉ?",
       "requiresPlayers": 0
     },
     {
@@ -1494,7 +1494,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Lỡ tay làm đổ ly nước ở quán, ai sẽ rối rít xin lỗi và lập tức phụ nhân viên lau dọn thật gọn gàng?",
+      "text": "Lỡ tay làm đổ ly nước ở quán, ai sẽ rối rít xin lỗi và liền phụ nhân viên lau dọn thật gọn gàng?",
       "requiresPlayers": 0
     },
     {
@@ -1502,7 +1502,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Ai sở hữu phản xạ nhanh như chớp, dễ dàng chụp gọn món đồ đang trượt khỏi mép bàn trước khi nó rơi?",
+      "text": "Ai có phản xạ nhanh như chớp, dễ dàng chụp gọn món đồ đang trượt khỏi mép bàn trước khi nó rơi?",
       "requiresPlayers": 0
     },
     {
@@ -1510,7 +1510,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Ai có thói quen đeo tai nghe bật nhạc nhẹ rồi tập trung giải quyết công việc một mạch không bị xao nhãng?",
+      "text": "Ai hay đeo tai nghe bật nhạc nhẹ rồi tập trung giải quyết công việc một mạch không bị xao nhãng?",
       "requiresPlayers": 0
     },
     {
@@ -1518,7 +1518,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Ai có khả năng nửa đêm bỗng nổi hứng dọn dẹp bàn làm việc và gấp lại cả tủ quần áo gọn gàng?",
+      "text": "Ai có tài nửa đêm bỗng nổi hứng dọn dẹp bàn làm việc và gấp lại cả tủ quần áo gọn gàng?",
       "requiresPlayers": 0
     },
     {
@@ -1526,7 +1526,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Đi xa về, ai có thói quen chọn mua từng món quà lưu niệm nhỏ xinh chia đều cho cả hội?",
+      "text": "Đi xa về, ai có thói quen chọn mua từng món quà lưu niệm nhỏ xinh chia đều cho cả hội nhỉ?",
       "requiresPlayers": 0
     },
     {
@@ -1534,7 +1534,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Ai sở hữu trí nhớ chọn lọc siêu thú vị: quên chuyện hôm qua nhưng nhớ rõ từng chi tiết vui ba năm trước?",
+      "text": "Ai có trí nhớ chọn lọc siêu thú vị: quên chuyện hôm qua nhưng nhớ rõ từng chi tiết vui ba năm trước?",
       "requiresPlayers": 0
     },
     {
@@ -1542,7 +1542,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Ra bãi gửi xe trung tâm thương mại, ai dễ quên khu mình đỗ xe nên phải đi dạo nguyên một vòng tìm lại?",
+      "text": "Ra bãi gửi xe mall, ai dễ quên khu mình đỗ xe nên phải đi dạo nguyên một vòng tìm lại?",
       "requiresPlayers": 0
     },
     {
@@ -1550,7 +1550,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Ai thích tìm đến các tiệm bánh ngọt tinh tế có góc ngồi yên ả hơn là những quán quá đông ồn ào?",
+      "text": "Ai thích tìm đến các tiệm bánh ngọt có gu có góc ngồi yên ả hơn là những quán quá đông ồn ào?",
       "requiresPlayers": 0
     },
     {
@@ -1558,7 +1558,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Sau mỗi chuyến đi chơi, ai hay cất giữ cẩn thận từng cuống vé tham quan hay tấm bản đồ giấy làm kỷ niệm?",
+      "text": "Sau mỗi chuyến đi chơi, ai hay giữ lại kỹ từng cuống vé tham quan hay tấm bản đồ giấy làm kỷ niệm?",
       "requiresPlayers": 0
     },
     {
@@ -1566,7 +1566,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Lúc rảnh rỗi, ai thích chơi các trò giải đố trí tuệ, xây dựng nông trại hay cờ bàn chiến thuật nhẹ nhàng nhất?",
+      "text": "Lúc rảnh, ai thích chơi các trò giải đố trí tuệ, xây dựng nông trại hay cờ bàn chiến thuật nhẹ nhàng nhất?",
       "requiresPlayers": 0
     },
     {
@@ -1574,7 +1574,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Ai có thói quen ghi đầy các dự định lớn nhỏ vào sổ tay rồi vài tháng sau mở lại tự thấy bất ngờ?",
+      "text": "Ai hay ghi đầy các dự định lớn nhỏ vào sổ tay rồi vài tháng sau mở lại tự thấy bất ngờ?",
       "requiresPlayers": 0
     },
     {
@@ -1582,7 +1582,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Ai thường chuẩn bị sẵn một góc đầy bánh kẹo, trà gói để bạn bè ghé chơi lúc nào cũng có món nhâm nhi?",
+      "text": "Ai thường chuẩn bị sẵn một góc đầy bánh kẹo, trà gói để hội bạn ghé chơi lúc nào cũng có món ăn lai rai?",
       "requiresPlayers": 0
     },
     {
@@ -1590,7 +1590,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Bất ngờ nhìn thấy cầu vồng đôi rực rỡ hiện lên sau cơn mưa chiều, ai sẽ gọi ầm cả nhóm chạy ra ngắm ngay?",
+      "text": "Bất ngờ nhìn thấy cầu vồng đôi rực rỡ hiện lên sau cơn mưa chiều, ai sẽ gọi ầm cả hội chạy ra ngắm ngay?",
       "requiresPlayers": 0
     },
     {
@@ -1598,7 +1598,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Thử đoán xem ai có năng khiếu ngoại ngữ tốt nhất bàn, nghe vài lần đã bắt nhịp phát âm chuẩn mượt?",
+      "text": "Ai có tài ngoại ngữ tốt nhất bàn, nghe vài lần đã bắt nhịp phát âm chuẩn mượt?",
       "requiresPlayers": 0
     },
     {
@@ -1606,7 +1606,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 1,
-      "text": "Hoàn thành xong một đầu việc hóc búa, ai hay tự thưởng ngay cho mình một ly trà thơm hay món bánh ngon?",
+      "text": "Hoàn thành xong một đầu việc hóc búa, ai hay tự thưởng ngay cho mình một ly trà thơm hay món bánh ngon nhỉ?",
       "requiresPlayers": 0
     },
     {
@@ -1614,7 +1614,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 2,
-      "text": "Nếu cả nhóm thi nấu ăn truyền hình mà không được xem công thức, ai dễ sáng chế ra món tên sang chảnh nhưng hương vị khó đoán nhất?",
+      "text": "Thi MasterChef phiên bản hội mình, ai đặt tên món nghe như 5 sao mà ăn vào bất ngờ?",
       "requiresPlayers": 0
     },
     {
@@ -1622,7 +1622,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 2,
-      "text": "Nếu cả nhóm du lịch nước ngoài và vô tình tách đoàn giữa chợ đêm, ai sẽ dùng ngôn ngữ hình thể xoay xở tìm đường về đỉnh nhất?",
+      "text": "Lạc giữa chợ đêm nước ngoài, ai dùng ngôn ngữ cơ thể tìm được đường quay lại nhanh nhất?",
       "requiresPlayers": 0
     },
     {
@@ -1630,7 +1630,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 2,
-      "text": "Nếu cả nhóm lập một kênh chia sẻ ẩm thực và du lịch vui nhộn, ai xứng đáng làm gương mặt dẫn chuyện chính thu hút khán giả nhất?",
+      "text": "Cả hội mở kênh food tour, ai hợp làm host khiến khán giả muốn xem hết?",
       "requiresPlayers": 0
     },
     {
@@ -1638,7 +1638,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 2,
-      "text": "Nếu cả nhóm bí mật chuẩn bị tiệc bất ngờ cho một người bạn, ai dễ lỡ miệng làm lộ kịch bản trước giờ G nhất?",
+      "text": "Đang bí mật chuẩn bị sinh nhật, ai vô tình spoil kịch bản sớm nhất?",
       "requiresPlayers": 0
     },
     {
@@ -1646,7 +1646,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 2,
-      "text": "Nếu được tặng phiếu mua sắm miễn phí giới hạn đúng năm phút trong siêu thị khổng lồ, ai sẽ gom được giỏ hàng thông minh và giá trị nhất?",
+      "text": "Có 5 phút mua đồ miễn phí trong siêu thị, ai sẽ hốt được giỏ đáng tiền nhất?",
       "requiresPlayers": 0
     },
     {
@@ -1654,7 +1654,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 2,
-      "text": "Nếu đang ngồi quán cà phê mà bất ngờ được đoàn làm phim ngoài phố mời vào vai quần chúng ngay lập tức, ai sẽ gật đầu đầu tiên?",
+      "text": "Đoàn phim đang tuyển diễn viên quần chúng ngay trước quán, ai nhận kèo?",
       "requiresPlayers": 0
     },
     {
@@ -1662,7 +1662,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 2,
-      "text": "Nếu cả bàn cùng chơi trò Ma Sói hay trò suy luận ẩn vai, ai sở hữu gương mặt thản nhiên đến mức cả hội khó đoán vai thật nhất?",
+      "text": "Chơi Ma Sói, ai giữ mặt tỉnh như không có gì dù đang cầm vai sói?",
       "requiresPlayers": 0
     },
     {
@@ -1670,7 +1670,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 2,
-      "text": "Nếu cả hội mở chung một văn phòng làm việc, ai sẽ là người đầu tiên đề xuất biến chiều thứ Sáu thành giờ trà bánh nạp năng lượng?",
+      "text": "Nếu cả hội mở công ty, ai đòi đưa giờ ăn bánh thứ Sáu vào nội quy?",
       "requiresPlayers": 0
     },
     {
@@ -1678,7 +1678,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 2,
-      "text": "Nếu thành phố mở riêng múi giờ sinh hoạt dành cho hội cú đêm, ai trong bàn sẽ lập tức nộp đơn xin gia nhập đầu tiên?",
+      "text": "Có múi giờ dành cho người thích thức đêm, đứa nào đăng ký ngay?",
       "requiresPlayers": 0
     },
     {
@@ -1686,7 +1686,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 2,
-      "text": "Nếu cả hội mở một công ty khởi nghiệp chung, ai sẽ được bầu làm giám đốc đối ngoại chuyên đi thương lượng và kéo khách?",
+      "text": "Cả hội mở startup, ai làm CEO chuyên kéo khách về?",
       "requiresPlayers": 0
     },
     {
@@ -1694,7 +1694,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 2,
-      "text": "Giả sử ngày mai có siêu năng lực đọc suy nghĩ, ai sẽ dùng ngay để dò xem đối phương có đang khen xã giao mình không?",
+      "text": "Có năng lực đọc suy nghĩ, ai dùng ngay để biết câu khen nào là thật?",
       "requiresPlayers": 0
     },
     {
@@ -1702,7 +1702,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 2,
-      "text": "Giả sử đứng trước cửa tiệm gặp chú ma-nơ-canh, ai dễ vô tình buột miệng nói \"xin lỗi cho qua chút\" rồi mới bật cười vì quá lịch sự?",
+      "text": "Đụng ma-nơ-canh trong shop mà nói \"cho mình qua với\", ai dễ dính?",
       "requiresPlayers": 0
     },
     {
@@ -1710,7 +1710,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 2,
-      "text": "Đứa nào có khả năng nhận xét một tô bún hay ly trà sữa chi tiết như giám khảo ẩm thực chuyên nghiệp dù chỉ mới nếm một muỗng?",
+      "text": "Nếm một muỗng bún thôi mà review như giám khảo ẩm thực, ai?",
       "requiresPlayers": 0
     },
     {
@@ -1718,7 +1718,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 2,
-      "text": "Đứa nào có khả năng đi nghỉ dưỡng ba ngày nhưng mang theo sáu bộ đồ kèm ba đôi giày vì sợ thời tiết đổi ý bất ngờ?",
+      "text": "Ai đi chơi ba ngày mà đem sáu set đồ vì chưa biết mood hôm nào ra sao?",
       "requiresPlayers": 0
     },
     {
@@ -1726,7 +1726,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 2,
-      "text": "Đứa nào có khả năng mới xem tới tập hai của một bộ phim trinh thám đã đoán trúng ngay danh tính nhân vật bí ẩn đứng sau mọi chuyện?",
+      "text": "Ai xem tập hai phim trinh thám đã đoán trúng trùm cuối?",
       "requiresPlayers": 0
     },
     {
@@ -1734,7 +1734,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 2,
-      "text": "Đứa nào có khả năng dành cả tuần lập bảng so sánh năm quán mới nổi rồi cuối cùng vẫn chốt quay về đúng quán quen đầu hẻm?",
+      "text": "Đứa nào dành cả tuần lập bảng so sánh năm quán mới nổi rồi cuối cùng vẫn chốt quay về đúng quán quen đầu hẻm?",
       "requiresPlayers": 0
     },
     {
@@ -1742,7 +1742,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 2,
-      "text": "Đứa nào hay tự thuyết phục bản thân rằng \"món này đang giảm giá nên mua thực chất là đang tiết kiệm\" với vẻ mặt vô cùng hợp lý?",
+      "text": "Đứa nào hay tự dụ bản thân rằng \"món này đang giảm giá nên mua thực chất là đang tiết kiệm\" với vẻ mặt siêu hợp lý?",
       "requiresPlayers": 0
     },
     {
@@ -1750,7 +1750,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 2,
-      "text": "Giả sử đang dạo công viên mà một chú mèo lạ cứ nhất quyết đi theo về tận cổng, ai sẽ mềm lòng tìm cách nhận nuôi ngay đêm đó?",
+      "text": "Ví dụ đang dạo công viên mà một chú mèo lạ cứ nhất quyết đi theo về tận cổng, ai sẽ mềm lòng tìm cách nhận nuôi ngay đêm đó?",
       "requiresPlayers": 0
     },
     {
@@ -1758,7 +1758,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 2,
-      "text": "Ai có biệt tài chỉ cần nghe loáng thoáng ba chi tiết vụn vặt đã suy luận chuẩn xác toàn bộ diễn biến câu chuyện như thám tử thực thụ?",
+      "text": "Ai có biệt tài chỉ cần nghe loáng thoáng ba chi tiết vụn vặt đã suy luận chuẩn xác toàn bộ plot câu chuyện như thám tử thực thụ?",
       "requiresPlayers": 0
     },
     {
@@ -1766,7 +1766,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 2,
-      "text": "Đứa nào có khả năng gật gù siêu chuyên nghiệp suốt buổi họp dài hai tiếng nhưng cuối buổi lại nhỏ nhẹ hỏi \"vậy phần mình làm khúc nào\"?",
+      "text": "Đứa nào gật gù siêu chuyên nghiệp suốt buổi họp dài 2 tiếng nhưng cuối buổi lại nhỏ nhẹ hỏi \"vậy phần mình làm khúc nào\"?",
       "requiresPlayers": 0
     },
     {
@@ -1774,7 +1774,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 2,
-      "text": "Đứa nào có khả năng căn giờ ra đường sát nút kiểu khoa học, để rồi chỉ cần gặp đúng hai cái đèn đỏ là trễ nguyên buổi?",
+      "text": "Đứa nào căn giờ ra đường sát nút kiểu khoa học, để rồi chỉ cần gặp đúng hai cái đèn đỏ là trễ nguyên buổi?",
       "requiresPlayers": 0
     },
     {
@@ -1782,7 +1782,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 2,
-      "text": "Đứa nào có khả năng cao nhất trở thành người dẫn chương trình pha trò siêu mặn trong đám cưới của một thành viên bàn này?",
+      "text": "Đứa nào cao nhất trở thành người dẫn chương trình pha trò siêu mặn trong đám cưới của một thành viên bàn này?",
       "requiresPlayers": 0
     },
     {
@@ -1790,7 +1790,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 2,
-      "text": "Đứa nào có khả năng giữ vẻ lạnh lùng suốt mười phút nhưng vừa thấy chú cún mũm mĩm là lập tức chuyển sang giọng em bé?",
+      "text": "Đứa nào giữ vẻ lạnh lùng suốt 10 phút nhưng vừa thấy chú cún mũm mĩm là liền chuyển sang giọng em bé?",
       "requiresPlayers": 0
     },
     {
@@ -1798,7 +1798,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 2,
-      "text": "Đứa nào có khả năng mua đồ xong trả tiền rất gọn, cảm ơn lễ phép rồi... quay lưng đi thẳng mà bỏ quên luôn túi hàng trên quầy?",
+      "text": "Đứa nào mua đồ xong trả tiền rất gọn, cảm ơn lễ phép rồi... quay lưng đi thẳng mà bỏ quên luôn túi hàng trên quầy?",
       "requiresPlayers": 0
     },
     {
@@ -1806,7 +1806,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 2,
-      "text": "Giả sử cả đời chỉ được chọn ăn duy nhất một món sáng giữa bánh mì, phở và xôi mặn, ai sẽ đau khổ phân vân lâu nhất bàn?",
+      "text": "Ví dụ cả đời chỉ được chọn ăn duy nhất một món sáng giữa bánh mì, phở và xôi mặn, ai sẽ đau khổ phân vân lâu nhất bàn?",
       "requiresPlayers": 0
     },
     {
@@ -1814,7 +1814,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 2,
-      "text": "Giả sử xe khách chỉ dừng nghỉ ở trạm dừng chân đúng mười lăm phút, ai dễ mải chọn đặc sản đến mức cả hội phải đứng ngóng chờ?",
+      "text": "Ví dụ xe khách chỉ dừng nghỉ ở trạm dừng chân đúng mười lăm phút, ai dễ mải chọn đặc sản tới mức cả hội phải đứng ngóng chờ?",
       "requiresPlayers": 0
     },
     {
@@ -1822,7 +1822,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 2,
-      "text": "Giả sử chỉ được mang theo đúng một album nhạc duy nhất ra đảo hoang nghe suốt một năm, ai sẽ chọn nhạc sôi động nhảy cho đỡ buồn?",
+      "text": "Ví dụ chỉ được mang theo đúng một album nhạc duy nhất ra đảo hoang nghe suốt một năm, ai sẽ chọn nhạc sôi động nhảy cho đỡ buồn?",
       "requiresPlayers": 0
     },
     {
@@ -1830,7 +1830,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 2,
-      "text": "Giả sử sáng thứ Bảy trời bỗng mát đẹp bất thường, ai dễ hủy sạch lịch dọn nhà để rủ cả bàn chạy thẳng ra ngoại ô chụp ảnh?",
+      "text": "Ví dụ sáng thứ Bảy trời bỗng mát đẹp bất thường, ai dễ hủy sạch lịch dọn nhà để rủ cả đám chạy thẳng ra ngoại ô chụp ảnh?",
       "requiresPlayers": 0
     },
     {
@@ -1838,7 +1838,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 2,
-      "text": "Giả sử lạc vào khu chợ đồ cổ hay tiệm đồ cũ cuối tuần, ai dễ rinh về một món đồ lạ hoắc khiến cả hội vừa trầm trồ vừa bật cười?",
+      "text": "Ví dụ lạc vào khu chợ đồ cổ hay tiệm đồ cũ cuối tuần, ai dễ rinh về một món đồ lạ hoắc khiến cả hội vừa trầm trồ vừa bật cười?",
       "requiresPlayers": 0
     },
     {
@@ -1846,7 +1846,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 2,
-      "text": "Lỡ một sáng thức dậy thấy mình bất ngờ hoán đổi cơ thể với người bạn thân nhất trọn một ngày, ai sẽ thích nghi nhanh nhất?",
+      "text": "Lỡ một sáng thức dậy thấy mình đột nhiên hoán đổi cơ thể với người bạn thân nhất trọn một ngày, ai sẽ thích nghi nhanh nhất?",
       "requiresPlayers": 0
     },
     {
@@ -1854,7 +1854,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 2,
-      "text": "Giả sử bước vào một buổi giao lưu toàn người xa lạ, ai sẽ khéo léo trở thành tâm điểm cuộc trò chuyện chỉ sau đúng năm phút làm quen?",
+      "text": "Ví dụ bước vào một buổi giao lưu toàn người xa lạ, ai sẽ khéo léo trở thành tâm điểm cuộc trò chuyện chỉ sau đúng 5 phút làm quen?",
       "requiresPlayers": 0
     },
     {
@@ -1862,7 +1862,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 2,
-      "text": "Giả sử cả nhóm chạy nước rút một dự án xuyên đêm, ai xứng đáng làm đội trưởng hậu cần chuyên lo đồ ăn khuya và trà giữ tỉnh táo?",
+      "text": "Ví dụ cả hội chạy nước rút một dự án xuyên đêm, ai xứng đáng làm đội trưởng hậu cần chuyên lo đồ ăn khuya và trà giữ tỉnh táo?",
       "requiresPlayers": 0
     },
     {
@@ -1870,7 +1870,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 2,
-      "text": "Giả sử hẹn nhau đi đón bình minh lúc năm giờ sáng, ai dễ trở thành người thức trắng từ đêm hôm trước vì sợ ngủ quên nhất?",
+      "text": "Ví dụ hẹn nhau đi đón bình minh lúc năm giờ sáng, ai dễ trở thành người thức trắng từ đêm hôm trước vì sợ ngủ quên nhất?",
       "requiresPlayers": 0
     },
     {
@@ -1878,7 +1878,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 2,
-      "text": "Giả sử cả nhóm cùng tham gia chương trình sinh tồn ngoài đảo hoang, ai sẽ vừa dựng lều vừa đứng chỉ đạo như đạo diễn hiện trường?",
+      "text": "Ví dụ cả hội cùng tham gia chương trình sinh tồn ngoài đảo hoang, ai sẽ vừa dựng lều vừa đứng chỉ đạo như đạo diễn hiện trường?",
       "requiresPlayers": 0
     },
     {
@@ -1886,7 +1886,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 2,
-      "text": "Nếu cuộc đời mỗi người có nhạc nền riêng đi theo, ai dễ có bài nhạc vừa kịch tính vừa đổi tông thất thường nhất hội?",
+      "text": "Thử tưởng tượng cuộc đời mỗi người có nhạc nền riêng đi theo, ai dễ có bài nhạc vừa kịch tính vừa đổi tông thất thường nhất hội?",
       "requiresPlayers": 0
     },
     {
@@ -1894,7 +1894,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 2,
-      "text": "Nếu lỡ vấp nhẹ trên vỉa hè trước mặt bao người, ai sẽ xử lý siêu đỉnh bằng cách giả vờ chạy bộ thể dục như chưa hề có chuyện gì?",
+      "text": "Thử tưởng tượng lỡ vấp nhẹ trên vỉa hè trước mặt bao người, ai sẽ xử lý siêu đỉnh bằng cách giả vờ chạy bộ thể dục như chưa hề có chuyện gì?",
       "requiresPlayers": 0
     },
     {
@@ -1902,7 +1902,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 2,
-      "text": "Ai đi ăn tiệc tự chọn lúc nào cũng đặt mục tiêu thưởng thức tinh tế nhưng vừa thấy quầy hải sản hay kem tươi là quên hết chiến thuật?",
+      "text": "Ai đi ăn tiệc tự chọn lúc nào cũng đặt mục tiêu ăn thử có gu nhưng vừa thấy quầy hải sản hay kem tươi là quên hết chiến thuật?",
       "requiresPlayers": 0
     },
     {
@@ -1910,7 +1910,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 2,
-      "text": "Trong một chuyến đi biển đông vui, ai sẽ kiên trì đứng canh góc chụp hoàng hôn suốt nửa tiếng để cả nhóm có bộ ảnh để đời?",
+      "text": "Trong một chuyến đi biển đông vui, ai sẽ kiên trì đứng canh góc chụp hoàng hôn suốt nửa tiếng để cả hội có bộ ảnh để đời?",
       "requiresPlayers": 0
     },
     {
@@ -1918,7 +1918,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 2,
-      "text": "Ai là kiểu người khi xem phim cảm động luôn cố giữ vẻ cứng rắn bảo \"không sao đâu\" nhưng mắt lại đỏ hoe trước cả hội?",
+      "text": "Đứa nào là kiểu người khi xem phim cảm động luôn cố giữ vẻ cứng rắn bảo \"không sao đâu\" nhưng mắt lại đỏ hoe trước cả hội?",
       "requiresPlayers": 0
     },
     {
@@ -1926,7 +1926,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 2,
-      "text": "Ai hay hào hứng đăng ký đủ lớp học mới từ vẽ màu nước, làm bánh đến chơi đàn nhưng mới đi được hai buổi đã bận quên lối về?",
+      "text": "Ai hay háo hức đăng ký đủ lớp học mới từ vẽ màu nước, làm bánh đến chơi đàn nhưng mới đi được hai buổi đã bận quên lối về?",
       "requiresPlayers": 0
     },
     {
@@ -1934,7 +1934,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 2,
-      "text": "Ai có khả năng dạo trung tâm thương mại với tuyên bố \"chỉ ngắm cho vui không mua gì\" nhưng lại là người xách nhiều túi nhất lúc về?",
+      "text": "Ai có tài dạo mall với tuyên bố \"chỉ ngắm cho vui không mua gì\" nhưng lại là người xách nhiều túi nhất lúc về?",
       "requiresPlayers": 0
     },
     {
@@ -1942,7 +1942,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 2,
-      "text": "Khi đang phát biểu cao hứng mà micro đột nhiên tắt tiếng, ai vẫn đủ tự tin dùng giọng thật kéo trọn sự chú ý của cả phòng?",
+      "text": "Khi đang phát biểu cao hứng mà micro đột nhiên tắt tiếng, ai vẫn đủ tự tin dùng giọng thật kéo trọn sự chú ý của cả phòng nhỉ?",
       "requiresPlayers": 0
     },
     {
@@ -1950,7 +1950,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 2,
-      "text": "Đứa nào có khả năng nhớ vanh vách đường tắt qua từng con hẻm nhỏ trong thành phố để né kẹt xe giờ cao điểm siêu mượt?",
+      "text": "Đứa nào nhớ vanh vách đường tắt qua từng con hẻm nhỏ trong thành phố để né kẹt xe giờ cao điểm siêu mượt?",
       "requiresPlayers": 0
     },
     {
@@ -1958,7 +1958,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 2,
-      "text": "Ai là kiểu người mỗi khi chuẩn bị ôn thi hay làm báo cáo đều phải dọn sạch bàn, rửa cốc, chỉnh đèn mất một tiếng rồi mới mở tài liệu?",
+      "text": "Ai là kiểu người mỗi khi chuẩn bị ôn thi hay làm báo cáo đều phải dọn sạch bàn, rửa cốc, chỉnh đèn mất 1 tiếng rồi mới mở tài liệu?",
       "requiresPlayers": 0
     },
     {
@@ -1966,7 +1966,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 2,
-      "text": "Ai thường hùng hồn tuyên bố tối nay sẽ ngủ sớm dưỡng sức nhưng đến hai giờ sáng vẫn đang mải tra cứu bí ẩn vũ trụ?",
+      "text": "Ai thường cực tự tin tuyên bố tối nay sẽ ngủ sớm dưỡng sức nhưng đến hai giờ sáng vẫn đang mải tra cứu bí ẩn vũ trụ?",
       "requiresPlayers": 0
     },
     {
@@ -1974,7 +1974,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 2,
-      "text": "Ai hay đóng vai \"người phán xử\" công tâm khi bạn bè tranh luận, nhưng thực chất chỉ muốn nghe trọn vẹn từng tình tiết hấp dẫn?",
+      "text": "Ai hay đóng vai \"người phán xử\" công tâm khi hội bạn tranh luận, nhưng thực chất chỉ muốn nghe trọn từng tình tiết hấp dẫn?",
       "requiresPlayers": 0
     },
     {
@@ -1982,7 +1982,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 2,
-      "text": "Người nào ngoài miệng lúc nào cũng bảo sống tối giản, nhưng trong phòng lại chất đầy mấy món kỷ niệm nhỏ không nỡ bỏ?",
+      "text": "Đứa nào ngoài miệng lúc nào cũng bảo sống tối giản, nhưng trong phòng lại chất đầy mấy món kỷ niệm nhỏ không nỡ bỏ?",
       "requiresPlayers": 0
     },
     {
@@ -1990,7 +1990,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 2,
-      "text": "Ai dễ rơi vào cảnh bình luận sôi nổi về một nhân vật trong phim suốt năm phút mới phát hiện ra mình ghép nhầm tên từ phim khác?",
+      "text": "Ai dễ rơi vào cảnh bình luận sôi nổi về một nhân vật trong phim suốt 5 phút mới phát hiện mình ghép nhầm tên từ phim khác?",
       "requiresPlayers": 0
     },
     {
@@ -1998,7 +1998,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 2,
-      "text": "Trong hội này, nhân vật nào chuyên rủ bạn bè gọi thêm món phụ rồi đến lúc no căng lại nhờ mọi người xử lý giùm phần còn lại?",
+      "text": "Trong hội này, nhân vật nào chuyên rủ hội bạn gọi thêm món phụ rồi đến lúc no căng lại nhờ mọi người xử lý giùm phần còn lại?",
       "requiresPlayers": 0
     },
     {
@@ -2006,7 +2006,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 2,
-      "text": "Ai có tài bắt chuyện thân thiết ngay với bác tài địa phương hay chủ homestay để xin trọn danh sách quán ngon ít người biết?",
+      "text": "Đứa nào có tài bắt chuyện thân thiết ngay với bác tài địa phương hay chủ homestay để xin trọn danh sách quán ngon ít người biết?",
       "requiresPlayers": 0
     },
     {
@@ -2014,7 +2014,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 2,
-      "text": "Trong một buổi tối đi xem phim kinh dị cùng nhóm, ai dễ vừa che mắt qua kẽ tay vừa liên tục hỏi nhỏ người bên cạnh \"qua đoạn đó chưa\"?",
+      "text": "Trong một buổi tối đi xem phim kinh dị cùng nhóm, ai dễ vừa che mắt qua kẽ tay vừa hoài hỏi nhỏ người bên cạnh \"qua đoạn đó chưa\"?",
       "requiresPlayers": 0
     },
     {
@@ -2022,7 +2022,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 2,
-      "text": "Trong mỗi đợt hẹn đi chơi, ai chuyên buông câu \"để coi tình hình sao đã\" khiến cả hội không biết có nên tính suất cho người đó không?",
+      "text": "Trong mỗi đợt hẹn đi chơi, ai chuyên buông câu \"để coi tình hình sao đã\" khiến cả hội không biết có nên tính suất cho người đó không nhỉ?",
       "requiresPlayers": 0
     },
     {
@@ -2030,7 +2030,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 2,
-      "text": "Trong hội này, ai là cao thủ kiềm chế đỉnh cao: ngắm một món đồ yêu thích suốt ba tháng trời để chắc chắn thật sự cần rồi mới mua?",
+      "text": "Trong hội này, ai là cao thủ kiềm chế đỉnh cao: ngắm một món đồ yêu thích suốt ba tháng trời để chắc chắn thật cần rồi mới mua?",
       "requiresPlayers": 0
     },
     {
@@ -2038,7 +2038,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 2,
-      "text": "Nếu cả nhóm vô tình đi nhầm vào buổi khai mạc triển lãm nghệ thuật sang trọng, ai sẽ nhập vai khách mời VIP tự nhiên nhất?",
+      "text": "Nếu cả hội vô tình đi nhầm vào buổi khai mạc triển lãm nghệ thuật sang trọng, ai sẽ nhập vai khách mời VIP tự nhiên nhất?",
       "requiresPlayers": 0
     },
     {
@@ -2046,7 +2046,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 2,
-      "text": "Ai ẩn giấu tài nghệ giới thiệu sản phẩm bẩm sinh: chỉ cần khen một món đồ bình thường vài câu là bạn bè xung quanh muốn mua theo ngay?",
+      "text": "Ai ẩn giấu tài nghệ giới thiệu sản phẩm bẩm sinh: chỉ cần khen một món đồ bình thường vài câu là hội bạn xung quanh muốn mua theo ngay?",
       "requiresPlayers": 0
     },
     {
@@ -2054,7 +2054,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 2,
-      "text": "Trong buổi thuyết trình gặp trục trặc máy chiếu bất ngờ, ai sẽ nói chay cuốn hút đến mức khán giả tưởng đó là ý đồ dàn dựng?",
+      "text": "Trong buổi thuyết trình gặp trục trặc máy chiếu bất ngờ, ai sẽ nói chay cuốn hút tới mức khán giả tưởng đó là ý đồ dàn dựng?",
       "requiresPlayers": 0
     },
     {
@@ -2062,7 +2062,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 2,
-      "text": "Trong hội này, người nào có định nghĩa \"năm phút nữa tới nơi\" thực chất dài tương đương cả một tập phim truyền hình?",
+      "text": "Trong hội này, người nào có định nghĩa \"5 phút nữa tới nơi\" thực chất dài tương đương nguyên một tập truyền hình?",
       "requiresPlayers": 0
     },
     {
@@ -2070,7 +2070,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 2,
-      "text": "Trong hội này, ai là kiểu bạn thân miệng hay trêu chọc phũ phàng nhất nhưng bạn gặp rắc rối lại chạy tới hỗ trợ nhanh nhất?",
+      "text": "Trong hội này, ai là kiểu bạn thân miệng hay trêu chọc phũ phàng nhất nhưng bạn gặp rắc rối lại chạy tới hỗ trợ nhanh nhất nhỉ?",
       "requiresPlayers": 0
     },
     {
@@ -2078,7 +2078,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 2,
-      "text": "Ai dễ trở thành hàng xóm kiểu mẫu trong tương lai: hiền hòa với cả xóm nhưng biết sạch lịch sinh hoạt của từng nhà?",
+      "text": "Đứa nào dễ trở thành hàng xóm kiểu mẫu trong tương lai: hiền hòa với cả xóm nhưng biết sạch lịch sinh hoạt của từng nhà?",
       "requiresPlayers": 0
     },
     {
@@ -2086,7 +2086,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 2,
-      "text": "Trong một quán ăn yên tĩnh, người nào có nguy cơ cao nhất bất ngờ bật cười thành tiếng chỉ vì tự nhớ lại một câu đùa cũ từ tuần trước?",
+      "text": "Trong một quán ăn yên tĩnh, người nào có nguy cơ cao nhất đột nhiên bật cười thành tiếng chỉ vì tự nhớ lại một câu đùa cũ từ tuần trước?",
       "requiresPlayers": 0
     },
     {
@@ -2094,7 +2094,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 2,
-      "text": "Ai có biệt tài biến vài nguyên liệu còn sót lại trong tủ lạnh thành một mâm cơm ngon mắt như ngoài tiệm mà không cần đi chợ?",
+      "text": "Đứa nào có biệt tài biến vài nguyên liệu còn sót lại trong tủ lạnh thành một mâm cơm ngon mắt như ngoài tiệm mà không cần đi chợ?",
       "requiresPlayers": 0
     },
     {
@@ -2102,7 +2102,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 2,
-      "text": "Nếu được tặng vé du lịch bí mật chỉ tiết lộ điểm đến trước giờ bay hai tiếng, ai sẽ xách ba lô lên đường không chút chần chừ?",
+      "text": "Thử tưởng tượng được tặng vé du lịch bí mật chỉ tiết lộ điểm đến trước giờ bay hai tiếng, ai sẽ xách ba lô lên đường không chút chần chừ?",
       "requiresPlayers": 0
     },
     {
@@ -2110,7 +2110,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 2,
-      "text": "Ai sở hữu khả năng phân tích tình tiết phim hay tiểu thuyết sâu sắc đến mức nghe xong cả hội tưởng như vừa đọc bài phê bình chuyên nghiệp?",
+      "text": "Ai có tài phân tích tình tiết phim hay tiểu thuyết sâu sắc tới mức nghe xong cả hội tưởng như vừa đọc bài phê bình chuyên nghiệp?",
       "requiresPlayers": 0
     },
     {
@@ -2118,7 +2118,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 2,
-      "text": "Người nào có thể ngồi phân tích ưu nhược điểm của hai điểm đến như chuyên gia chiến lược, rồi cuối cùng chọn bằng cách tung đồng xu?",
+      "text": "Đứa nào có thể ngồi phân tích ưu nhược điểm của hai điểm đến như chuyên gia chiến lược, rồi cuối cùng chọn bằng cách tung đồng xu?",
       "requiresPlayers": 0
     },
     {
@@ -2126,7 +2126,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 2,
-      "text": "Người nào dễ mua thêm một món lặt vặt không liên quan chỉ để đủ điều kiện hưởng ưu đãi giao hàng miễn phí rồi tự thấy mình quá khôn ngoan?",
+      "text": "Đứa nào dễ mua thêm một món lặt vặt không liên quan chỉ để đủ điều kiện hưởng ưu đãi giao hàng miễn phí rồi tự thấy mình quá khôn ngoan?",
       "requiresPlayers": 0
     },
     {
@@ -2134,7 +2134,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 2,
-      "text": "Giả sử cỗ máy thời gian xuất hiện ngay trước cửa cho phép quay về năm mười lăm tuổi trong mười phút, ai sẽ bước vào không chút đắn đo?",
+      "text": "Ví dụ cỗ máy thời gian lộ diện ngay trước cửa cho phép quay về năm mười lăm tuổi trong 10 phút, ai sẽ bước vào không chút đắn đo?",
       "requiresPlayers": 0
     },
     {
@@ -2142,7 +2142,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 2,
-      "text": "Nếu được giao nhiệm vụ viết lời chúc Tết, lời đề tặng thiệp hay bài phát biểu ngắn trong hai phút, ai sẽ xuất khẩu thành văn mượt nhất?",
+      "text": "Thử tưởng tượng được giao nhiệm vụ viết lời chúc Tết, lời đề tặng thiệp hay bài phát biểu ngắn trong hai phút, ai sẽ xuất khẩu thành văn mượt nhất?",
       "requiresPlayers": 0
     },
     {
@@ -2150,7 +2150,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 2,
-      "text": "Ai dễ trở thành \"đại sứ công nghệ\" của cả nhóm, hễ máy tính ai đứng hình hay tập tin lỗi phông chữ là mọi người réo tên đầu tiên?",
+      "text": "Ai dễ trở thành \"đại sứ công nghệ\" của cả hội, hễ máy tính ai đứng hình hay tập tin lỗi phông chữ là mọi người réo tên đầu tiên?",
       "requiresPlayers": 0
     },
     {
@@ -2158,7 +2158,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 2,
-      "text": "Lỡ một ngày đồng hồ trên khắp thế giới đồng loạt chạy chậm một tiếng, ai sẽ bất ngờ đến mọi cuộc hẹn đúng giờ một cách thần kỳ?",
+      "text": "Lỡ một ngày đồng hồ trên khắp thế giới đồng loạt chạy chậm một tiếng, ai sẽ đột nhiên đến mọi cuộc hẹn đúng giờ kiểu thần kỳ?",
       "requiresPlayers": 0
     },
     {
@@ -2166,7 +2166,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 2,
-      "text": "Nếu một thành viên trong bàn bất ngờ trở thành người nổi tiếng, ai sẽ lập tức xung phong làm quản lý kiêm vệ sĩ miễn phí?",
+      "text": "Nếu một thành viên trong bàn đột nhiên trở thành người nổi tiếng, ai sẽ liền xung phong làm quản lý kiêm vệ sĩ miễn phí?",
       "requiresPlayers": 0
     },
     {
@@ -2174,7 +2174,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 2,
-      "text": "Trong một chiều kẹt xe dài dằng dặc, ai sẽ tự biên kịch nguyên một câu chuyện tiểu thuyết chỉ từ người chạy xe bên cạnh?",
+      "text": "Trong một chiều kẹt xe dài dằng dặc, ai sẽ tự biên kịch nguyên một câu chuyện tiểu thuyết chỉ từ người chạy xe bên cạnh nhỉ?",
       "requiresPlayers": 0
     },
     {
@@ -2182,7 +2182,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 2,
-      "text": "Ai có thể bấm nút gọi thang máy xong đứng say sưa kể chuyện khiến cửa thang mở rồi đóng lại ba lần vẫn chưa bước chân vào?",
+      "text": "Đứa nào có thể bấm nút gọi thang máy xong đứng say sưa kể chuyện khiến cửa thang mở rồi đóng lại ba lần vẫn chưa bước chân vào?",
       "requiresPlayers": 0
     },
     {
@@ -2190,7 +2190,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 2,
-      "text": "Nếu mở một xe ăn vặt trước cổng trường, ai dễ trở thành chủ quán ăn vụng nguyên liệu nhiều hơn cả bán cho khách?",
+      "text": "Thử tưởng tượng mở một xe ăn vặt trước cổng trường, ai dễ trở thành chủ quán ăn vụng nguyên liệu nhiều hơn cả bán cho khách?",
       "requiresPlayers": 0
     },
     {
@@ -2198,7 +2198,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 2,
-      "text": "Người nào đi du lịch mang tiếng xả hơi nhưng đi bộ mỗi ngày hai vạn bước khiến đồng đội phải xin tạm dừng lấy hơi?",
+      "text": "Đứa nào đi chơi xa mang tiếng xả hơi nhưng đi bộ mỗi ngày hai vạn bước khiến đồng đội phải xin tạm dừng lấy hơi?",
       "requiresPlayers": 0
     },
     {
@@ -2206,7 +2206,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 2,
-      "text": "Nếu bất ngờ được mời lên một chương trình trò chuyện giải trí buổi tối, ai sẽ tạo ra nhiều khoảnh khắc hài hước lan truyền nhất?",
+      "text": "Nếu đột nhiên được mời lên một chương trình trò chuyện giải trí buổi tối, ai sẽ tạo ra nhiều khoảnh khắc hài lan truyền nhất?",
       "requiresPlayers": 0
     },
     {
@@ -2214,7 +2214,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 2,
-      "text": "Ai dễ đổi ý nhanh nhất khi vừa bước chân tới cửa quán ăn đã chợt thấy hàng xóm bên cạnh bán món thơm phức hấp dẫn hơn?",
+      "text": "Đứa nào dễ đổi ý nhanh nhất khi vừa bước chân tới cửa quán ăn đã chợt thấy hàng xóm bên cạnh bán món thơm phức hấp dẫn hơn?",
       "requiresPlayers": 0
     },
     {
@@ -2222,7 +2222,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 2,
-      "text": "Nếu cả nhóm rủ nhau chơi trò tặng quà bí mật dịp cuối năm, ai sẽ nghĩ ra món quà vừa độc lạ vừa mang dấu ấn cá nhân sâu sắc nhất?",
+      "text": "Nếu cả hội rủ nhau chơi trò tặng quà bí mật dịp cuối năm, ai sẽ nghĩ ra món quà vừa độc lạ vừa mang dấu ấn cá nhân sâu sắc nhất?",
       "requiresPlayers": 0
     },
     {
@@ -2230,7 +2230,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 2,
-      "text": "Đang ăn tối ngon lành mà quán bất ngờ bật nhạc chúc mừng sinh nhật nhầm sang bàn mình, ai sẽ hồn nhiên vỗ tay nhập cuộc luôn cho vui?",
+      "text": "Đang ăn tối ngon lành mà quán đột nhiên bật nhạc chúc mừng sinh nhật nhầm sang bàn mình, ai sẽ hồn nhiên vỗ tay nhập cuộc luôn cho vui?",
       "requiresPlayers": 0
     },
     {
@@ -2238,7 +2238,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 2,
-      "text": "Trong hội này, ai có khả năng nhịn cười siêu đỉnh, dù xung quanh bày đủ trò chọc cười nhây cỡ nào vẫn giữ nguyên nét mặt nghiêm túc?",
+      "text": "Trong hội này, ai có tài nhịn cười siêu đỉnh, dù xung quanh bày đủ trò chọc cười nhây cỡ nào vẫn giữ nguyên nét mặt nghiêm túc?",
       "requiresPlayers": 0
     },
     {
@@ -2246,7 +2246,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 2,
-      "text": "Người nào chuyên đặt tên tập tin kiểu \"Ban_Chot_Cuoi_Cung_That_Su_v3\" vì luôn muốn trau chuốt thêm một chi tiết nhỏ trước lúc nộp?",
+      "text": "Đứa nào chuyên đặt tên tập tin kiểu \"Ban_Chot_Cuoi_Cung_That_Su_v3\" vì luôn muốn trau chuốt thêm một chi tiết nhỏ trước lúc nộp?",
       "requiresPlayers": 0
     },
     {
@@ -2254,7 +2254,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 2,
-      "text": "Ai dễ rơi vào trạng thái tắm xong ngồi quấn khăn suy tư về ý nghĩa nhân sinh hết nửa tiếng rồi mới chịu thay đồ?",
+      "text": "Đứa nào dễ rơi vào trạng thái tắm xong ngồi quấn khăn suy tư về ý nghĩa nhân sinh hết nửa tiếng rồi mới chịu thay đồ?",
       "requiresPlayers": 0
     },
     {
@@ -2262,7 +2262,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 2,
-      "text": "Đứa nào dễ bị cả nhóm gắn mác \"kẻ đánh lẻ\" đáng yêu nhất vì hay lén rủ riêng một người đi ăn ngon trước khi báo cả hội?",
+      "text": "Đứa nào dễ bị cả hội gắn mác \"kẻ đánh lẻ\" đáng yêu nhất vì hay lén rủ riêng một người đi ăn ngon trước khi báo cả hội?",
       "requiresPlayers": 0
     },
     {
@@ -2270,7 +2270,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 2,
-      "text": "Chỉ định ngay nhân vật miệng bảo không tin bói vui nhưng thấy góc trải bài tarot hay xem cung hoàng đạo lại ghé đầu tiên!",
+      "text": "Chỉ định ngay nhân vật miệng bảo không tin bói vui nhưng thấy góc trải bài tarot hay xem cung hoàng đạo lại ghé đầu tiên?",
       "requiresPlayers": 0
     },
     {
@@ -2278,7 +2278,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 2,
-      "text": "Chỉ định ngay nhân vật dễ vô tình mặc áo ngược mặt trái từ sáng tới chiều mà vẫn tự tin nhận lời khen về phong cách phá cách!",
+      "text": "Chỉ định ngay nhân vật dễ vô tình mặc áo ngược mặt trái từ sáng tới chiều mà vẫn tự tin nhận lời khen về phong cách phá cách?",
       "requiresPlayers": 0
     },
     {
@@ -2286,7 +2286,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 2,
-      "text": "Đếm 3-2-1, chỉ ngay người cứ thấy món gì gắn nhãn \"phiên bản giới hạn theo mùa\" là nhất quyết phải nếm thử cho bằng được!",
+      "text": "3-2-1, ai cứ thấy món gì gắn nhãn \"phiên bản giới hạn theo mùa\" là cứ phải nếm thử cho bằng được?",
       "requiresPlayers": 0
     },
     {
@@ -2294,7 +2294,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 2,
-      "text": "Ai dễ rơi vào cảnh du lịch về tới nhà mở vali ra mới thấy đặc sản mua làm quà nhiều gấp đôi số quần áo mang theo?",
+      "text": "Đứa nào dễ rơi vào cảnh du lịch về tới nhà mở vali ra mới thấy đặc sản mua làm quà nhiều gấp đôi số quần áo mang theo?",
       "requiresPlayers": 0
     },
     {
@@ -2302,7 +2302,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 2,
-      "text": "Người nào có thói quen xem lại bộ phim hài kinh điển yêu thích lần thứ mười nhưng tới đoạn quen vẫn bật cười giòn tan như lần đầu?",
+      "text": "Đứa nào có thói quen xem lại phim hài kinh điển yêu thích lần thứ mười nhưng tới đoạn quen vẫn bật cười giòn tan như lần đầu?",
       "requiresPlayers": 0
     },
     {
@@ -2310,7 +2310,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 2,
-      "text": "Lỡ một ngày cả nhóm bị dời chuyến đi sát giờ khởi hành, ai sẽ nhanh tay biến chuyến du lịch hụt thành kỳ nghỉ tại gia sang chảnh?",
+      "text": "Lỡ một ngày cả hội bị dời chuyến đi sát giờ khởi hành, ai sẽ nhanh tay biến chuyến đi chơi hụt thành kỳ nghỉ tại gia sang chảnh?",
       "requiresPlayers": 0
     },
     {
@@ -2318,7 +2318,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 2,
-      "text": "Ai sở hữu biệt tài tìm ra những món đồ đẹp mắt, chất lượng ổn với mức giá mềm hơn hẳn mọi thương hiệu đình đám?",
+      "text": "Ai có biệt tài tìm ra mấy món đồ đẹp mắt, chất lượng ổn với mức giá mềm hơn hẳn mọi thương hiệu đình đám?",
       "requiresPlayers": 0
     },
     {
@@ -2326,7 +2326,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 2,
-      "text": "Nếu bất ngờ nhận được suất trải nghiệm trao đổi văn hóa một tháng ở đất nước xa lạ ngay tuần sau, ai sẽ gật đầu lên đường liền?",
+      "text": "Nếu đột nhiên nhận được suất trải nghiệm trao đổi văn hóa một tháng ở đất nước xa lạ ngay tuần sau, ai sẽ gật đầu lên đường liền?",
       "requiresPlayers": 0
     },
     {
@@ -2334,7 +2334,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 2,
-      "text": "Ai sở hữu giác quan thứ sáu chuẩn xác lạ thường khi chọn dưa hấu ngọt, bơ sáp dẻo hay trái sầu riêng múi nào cũng chất lượng?",
+      "text": "Ai có giác quan thứ sáu chuẩn xác lạ thường khi chọn dưa hấu ngọt, bơ sáp dẻo hay trái sầu riêng múi nào cũng chất lượng?",
       "requiresPlayers": 0
     },
     {
@@ -2342,7 +2342,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 2,
-      "text": "Nếu cả bàn cùng ứng tuyển vào vị trí cố vấn chiến lược, ai sẽ ghi điểm tuyệt đối nhờ khả năng xoay tình thế khó thành cơ hội thông minh?",
+      "text": "Nếu cả đám cùng ứng tuyển vào vị trí cố vấn chiến lược, ai sẽ ghi điểm tuyệt đối nhờ tài xoay tình thế khó thành cơ hội thông minh?",
       "requiresPlayers": 0
     },
     {
@@ -2350,7 +2350,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 2,
-      "text": "Đếm 3-2-1, chỉ ngay người cứ hẹn đi chơi sáng là phải đấu tranh tư tưởng giữa tình bạn và chiếc giường êm suốt hai mươi phút!",
+      "text": "3-2-1, ai cứ hẹn đi chơi sáng là phải đấu tranh tư tưởng giữa tình bạn và chiếc giường êm suốt 20 phút?",
       "requiresPlayers": 0
     },
     {
@@ -2358,7 +2358,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 2,
-      "text": "Ai có tài kể lại kỷ niệm hài hước năm xưa của bạn mình bằng giọng điệu thơ mộng đến mức nhân vật chính cũng phải bật cười?",
+      "text": "Ai có tài kể lại kỷ niệm hài năm xưa của bạn mình bằng giọng điệu thơ mộng tới mức main cũng phải bật cười?",
       "requiresPlayers": 0
     },
     {
@@ -2366,7 +2366,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 2,
-      "text": "Mười năm nữa gặp lại, ai có khả năng cao nhất sẽ mở một quán cà phê nhỏ chỉ để thỏa ước mơ ngồi trò chuyện với khách lạ?",
+      "text": "Mười năm nữa gặp lại, ai có tài cao nhất sẽ mở một quán cafe nhỏ chỉ để thỏa ước mơ ngồi trò chuyện với khách lạ?",
       "requiresPlayers": 0
     },
     {
@@ -2374,7 +2374,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 2,
-      "text": "Nếu rơi vào khoảng lặng ngại ngùng giữa buổi gặp mặt mới, ai sẽ buột miệng nói câu phá băng ngô nghê nhất khiến ai cũng bật cười?",
+      "text": "Thử tưởng tượng rơi vào khoảng lặng ngại ngùng giữa buổi gặp mặt mới, ai sẽ buột miệng nói câu phá băng ngô nghê nhất khiến ai cũng bật cười?",
       "requiresPlayers": 0
     },
     {
@@ -2382,7 +2382,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 2,
-      "text": "Người nào có khẩu vị đối lập đầy thú vị: mê món cực cay nóng nhưng tráng miệng lại chỉ chịu chọn loại thật thanh, ít ngọt?",
+      "text": "Đứa nào có khẩu vị đối lập đầy thú vị: mê món cực cay nóng nhưng tráng miệng lại chỉ chịu chọn loại thật thanh, ít ngọt?",
       "requiresPlayers": 0
     },
     {
@@ -2390,7 +2390,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 2,
-      "text": "Thử tưởng tượng cả hội leo núi săn mây lúc tờ mờ sáng, ai sẽ than mỏi chân suốt dọc đường nhưng lên đỉnh lại đòi ở lâu nhất?",
+      "text": "Tưởng tượng cả hội leo núi săn mây lúc tờ mờ sáng, ai sẽ than mỏi chân suốt dọc đường nhưng lên đỉnh lại đòi ở lâu nhất?",
       "requiresPlayers": 0
     },
     {
@@ -2398,7 +2398,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 2,
-      "text": "Ai dễ bị cuốn vào những đoạn phim kỳ lạ lúc nửa đêm như phục chế đồ cổ, rèn kiếm hay dựng nhà gỗ giữa rừng rồi quên luôn giờ ngủ?",
+      "text": "Đứa nào dễ bị cuốn vào những đoạn phim kỳ lạ lúc nửa đêm như phục chế đồ cổ, rèn kiếm hay dựng nhà gỗ giữa rừng rồi quên luôn giờ ngủ?",
       "requiresPlayers": 0
     },
     {
@@ -2406,7 +2406,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 2,
-      "text": "Đứa nào thường lập kế hoạch sống lành mạnh đầu tháng: ăn uống khoa học, đi bộ mỗi chiều, rồi tối đó lại gật đầu đi ăn khuya?",
+      "text": "Ai thường lập kế hoạch sống lành mạnh đầu tháng: ăn uống khoa học, đi bộ mỗi chiều, rồi tối đó lại gật đầu đi ăn khuya?",
       "requiresPlayers": 0
     },
     {
@@ -2414,7 +2414,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 2,
-      "text": "Đếm 3-2-1, chỉ ngay nhân vật dễ bị chinh phục bởi bao bì thiết kế dễ thương đến mức mua thử ngay dù chưa biết bên trong vị ra sao!",
+      "text": "3-2-1, ai dễ bị chinh phục bởi bao bì thiết kế cute tới mức mua thử ngay dù chưa biết bên trong vị ra sao?",
       "requiresPlayers": 0
     },
     {
@@ -2422,7 +2422,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 2,
-      "text": "Đang đi chơi xa mà chợt chạm mặt bạn cùng bàn thời tiểu học đã mất liên lạc chục năm, ai sẽ nhận ra và bắt chuyện rôm rả trước?",
+      "text": "Đang đi chơi xa mà chợt chạm mặt bạn cùng bàn thời tiểu học đã mất liên lạc chục năm, ai sẽ nhận ra và bắt chuyện rôm rả trước nhỉ?",
       "requiresPlayers": 0
     },
     {
@@ -2430,7 +2430,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 2,
-      "text": "Thử tưởng tượng cả nhóm thi thiết kế một trò chơi bàn tiệc tự chế, ai sẽ là người nghĩ ra bộ luật vừa lắt léo vừa cuốn hút nhất?",
+      "text": "Tưởng tượng cả hội thi thiết kế một game bàn tiệc tự chế, ai sẽ là người nghĩ ra bộ luật vừa lắt léo vừa cuốn hút nhất?",
       "requiresPlayers": 0
     },
     {
@@ -2438,7 +2438,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 2,
-      "text": "Ai giữ được sự mạch lạc đáng nể khi cả đội đang rối tung ý tưởng, chỉ cần phác vài mũi tên ra giấy nháp là mọi thứ sáng tỏ ngay?",
+      "text": "Ai giữ được sự mạch lạc đỉnh khi cả đội đang rối tung ý tưởng, chỉ cần phác vài mũi tên ra giấy nháp là mọi thứ sáng tỏ ngay?",
       "requiresPlayers": 0
     },
     {
@@ -2446,7 +2446,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 2,
-      "text": "Nhân vật nào có tài chợp mắt ngon lành ở những nơi khó tin nhất, từ ghế chờ sân bay cho tới băng ghế đá công viên?",
+      "text": "Ai có tài chợp mắt ngon lành ở những nơi khó tin nhất, từ ghế chờ sân bay cho tới băng ghế đá công viên?",
       "requiresPlayers": 0
     },
     {
@@ -2454,7 +2454,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 2,
-      "text": "Giả sử hai mươi năm sau cả nhóm rủ nhau xây khu nhà vườn ở cạnh nhau, ai sẽ phụ trách tổ chức văn nghệ và mở giải đánh cờ?",
+      "text": "Ví dụ hai mươi năm sau cả hội rủ nhau xây khu nhà vườn ở cạnh nhau, ai sẽ phụ trách tổ chức văn nghệ và mở giải đánh cờ?",
       "requiresPlayers": 0
     },
     {
@@ -2462,7 +2462,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 2,
-      "text": "Hễ tự nhủ hôm nay phải sống thật trưởng thành điềm đạm, ai sẽ phá vỡ lời thề đó nhanh nhất chỉ vì một trò vui trẻ con?",
+      "text": "Hễ tự nhủ hôm nay phải sống thật trưởng thành điềm đạm, ai sẽ phá vỡ lời thề đó nhanh nhất chỉ vì một trò vui trẻ con nhỉ?",
       "requiresPlayers": 0
     },
     {
@@ -2470,7 +2470,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 2,
-      "text": "Đứa nào hay lơ đãng cất nhầm điều khiển tivi hay chùm chìa khóa vào tủ lạnh rồi đi tìm khắp nhà như đang phá án?",
+      "text": "Ai hay lơ đãng cất nhầm điều khiển tivi hay chùm chìa khóa vào tủ lạnh rồi đi tìm khắp nhà như đang phá án?",
       "requiresPlayers": 0
     },
     {
@@ -2478,7 +2478,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 2,
-      "text": "Khi cả bàn gọi chung một nồi lẩu lớn, ai thường là chiến sĩ âm thầm đứng gác bếp để vớt thịt và rau chín đúng độ cho mọi người?",
+      "text": "Khi cả đám gọi chung một nồi lẩu lớn, ai thường là chiến sĩ âm thầm đứng gác bếp để vớt thịt và rau chín đúng độ cho mọi người?",
       "requiresPlayers": 0
     },
     {
@@ -2486,7 +2486,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 2,
-      "text": "Đứa nào chuyên nắm quyền điều phối âm nhạc suốt chuyến xe, chọn bài hợp cảnh từ đoạn đèo sương mù tới cung đường ven biển?",
+      "text": "Ai chuyên nắm quyền điều phối âm nhạc suốt chuyến xe, chọn bài hợp cảnh từ đoạn đèo sương mù tới cung đường ven biển?",
       "requiresPlayers": 0
     },
     {
@@ -2494,7 +2494,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 2,
-      "text": "Giả sử cả hội tham gia đêm hội hóa trang thành nhân vật hoạt hình hoặc truyện tranh, ai sẽ đầu tư trang phục và nhập vai có tâm nhất?",
+      "text": "Ví dụ cả hội tham gia đêm hội hóa trang thành nhân vật hoạt hình hoặc truyện tranh, ai sẽ đầu tư trang phục và nhập vai có tâm nhất?",
       "requiresPlayers": 0
     },
     {
@@ -2502,7 +2502,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 2,
-      "text": "Nếu được toàn quyền quyết định lịch trình một ngày cuối tuần cho cả bàn mà không ai được cãi, ai sẽ tạo ra ngày vui khó đoán nhất?",
+      "text": "Nếu được toàn quyền quyết định lịch trình một ngày cuối tuần cho cả đám mà không ai được cãi, ai sẽ tạo ra ngày vui khó đoán nhất?",
       "requiresPlayers": 0
     },
     {
@@ -2510,7 +2510,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 2,
-      "text": "Nếu bất ngờ sở hữu một tiệm tạp hóa phong cách riêng, ai sẽ bày bán toàn những món đồ thủ công tinh tế khiến khách ghé là mê?",
+      "text": "Nếu đột nhiên sở hữu một tiệm tạp hóa phong cách riêng, ai sẽ bày bán toàn mấy món đồ thủ công có gu khiến khách ghé là mê?",
       "requiresPlayers": 0
     },
     {
@@ -2518,7 +2518,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 2,
-      "text": "Giả sử một đoàn diễu hành nghệ thuật rực rỡ bất ngờ đi ngang qua phố, ai sẽ lập tức bỏ dở ly trà chạy ra ngoài hóng náo nhiệt đầu tiên?",
+      "text": "Ví dụ một đoàn diễu hành nghệ thuật rực rỡ đột nhiên đi ngang qua phố, ai sẽ liền bỏ dở ly trà chạy ra ngoài hóng náo nhiệt đầu tiên?",
       "requiresPlayers": 0
     },
     {
@@ -2526,7 +2526,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 2,
-      "text": "Ai có năng lực tính nhẩm phần chia hóa đơn bữa ăn siêu tốc, cả bàn chưa kịp mở máy tính đã đọc xong con số chẵn lẻ gọn ơ?",
+      "text": "Ai có năng lực tính nhẩm phần chia hóa đơn bữa ăn siêu tốc, cả đám chưa kịp mở máy tính đã đọc xong con số chẵn lẻ gọn ơ?",
       "requiresPlayers": 0
     },
     {
@@ -2534,7 +2534,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 2,
-      "text": "Đứa nào có thói quen mở cùng lúc ba mươi thẻ trình duyệt nghiên cứu đủ thứ nhưng vẫn nhớ chính xác tài liệu cần tìm nằm ở góc nào?",
+      "text": "Ai có thói quen mở cùng lúc ba mươi thẻ trình duyệt nghiên cứu đủ thứ nhưng vẫn nhớ chính xác tài liệu cần tìm nằm ở góc nào?",
       "requiresPlayers": 0
     },
     {
@@ -2542,7 +2542,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 2,
-      "text": "Hễ có lịch dậy sớm ra sân bay hay lên xe đi tỉnh, ai sẽ tự bật dậy trước cả chuông báo thức vì quá hồi hộp?",
+      "text": "Hễ có lịch dậy sớm ra sân bay hay lên xe đi tỉnh, ai sẽ tự bật dậy trước cả chuông báo thức vì quá hồi hộp nhỉ?",
       "requiresPlayers": 0
     },
     {
@@ -2550,7 +2550,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 2,
-      "text": "Người nào cứ thấy bạn mình chuẩn bị quyết định bốc đồng là lập tức bật chế độ khuyên can nghiêm túc như bậc phụ huynh mẫu mực?",
+      "text": "Đứa nào cứ thấy bạn mình chuẩn bị quyết định bốc đồng là liền bật chế độ khuyên can nghiêm túc như bậc phụ huynh mẫu mực?",
       "requiresPlayers": 0
     },
     {
@@ -2558,7 +2558,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 2,
-      "text": "Nếu cả bàn hóa thân thành thú cưng, ai đích thị là chú mèo kiêu kỳ: thích được cưng chiều nhưng lúc cần vẫn giữ khoảng cách?",
+      "text": "Nếu cả đám hóa thân thành thú cưng, ai đích thị là chú mèo kiêu kỳ: thích được cưng chiều nhưng lúc cần vẫn giữ khoảng cách?",
       "requiresPlayers": 0
     },
     {
@@ -2566,7 +2566,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 2,
-      "text": "Ai dễ hào hứng kể một câu chuyện cực kỳ gay cấn bằng giọng điệu bí hiểm, nhưng tới phút quyết định lại quên bẵng cái kết?",
+      "text": "Ai dễ háo hức kể một câu chuyện siêu gay cấn bằng giọng điệu bí hiểm, nhưng tới phút quyết định lại quên bẵng cái kết?",
       "requiresPlayers": 0
     },
     {
@@ -2574,7 +2574,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 2,
-      "text": "Ai dễ bị một quán ăn chinh phục không chỉ vì món ngon mà vì cô chủ quán nói chuyện quá duyên và hay tặng thêm đồ ăn kèm?",
+      "text": "Đứa nào dễ bị một quán ăn chinh phục không chỉ vì món ngon mà vì cô chủ quán nói chuyện quá duyên và hay tặng thêm đồ ăn kèm?",
       "requiresPlayers": 0
     },
     {
@@ -2582,7 +2582,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 2,
-      "text": "Giả sử cả nhóm vô tình thuê căn nhà gỗ giữa rừng không có sóng mạng hai ngày, ai sẽ tận hưởng kỳ nghỉ \"cai màn hình\" vui nhất?",
+      "text": "Ví dụ cả hội vô tình thuê căn nhà gỗ giữa rừng không có sóng mạng hai ngày, ai sẽ tận hưởng kỳ nghỉ \"cai màn hình\" vui nhất?",
       "requiresPlayers": 0
     },
     {
@@ -2590,7 +2590,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 2,
-      "text": "Đứa nào hay tự nhận mình ít hóng tin giải trí nhưng hễ ai nhắc tới sự kiện âm nhạc hay điện ảnh nào cũng nắm rõ từng chi tiết?",
+      "text": "Ai hay tự nhận mình ít hóng tin giải trí nhưng hễ ai nhắc tới sự kiện âm nhạc hay điện ảnh nào cũng nắm rõ từng chi tiết?",
       "requiresPlayers": 0
     },
     {
@@ -2598,7 +2598,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 2,
-      "text": "Ai là kiểu người càng chuẩn bị danh sách kỹ lưỡng trước lúc đi đâu lại càng dễ quên đúng một món nhỏ xíu cực kỳ quan trọng ở nhà?",
+      "text": "Ai là kiểu người càng chuẩn bị danh sách kỹ lưỡng trước lúc đi đâu lại càng dễ quên đúng một món nhỏ xíu siêu quan trọng ở nhà?",
       "requiresPlayers": 0
     },
     {
@@ -2606,7 +2606,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 2,
-      "text": "Ai hay đóng vai \"người giữ lý trí\" mỗi lần đi mua sắm cùng hội, chuyên hỏi câu chí mạng: \"ở nhà có mấy món na ná thế này rồi\"?",
+      "text": "Đứa nào hay đóng vai \"người giữ lý trí\" mỗi lần đi mua sắm cùng hội, chuyên hỏi câu chí mạng: \"ở nhà có mấy món na ná thế này rồi\"?",
       "requiresPlayers": 0
     },
     {
@@ -2614,7 +2614,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 2,
-      "text": "Nếu đột nhiên phát hiện mảnh giấy nhắn bí ẩn kẹp trong cuốn sách cũ mượn ở thư viện, ai sẽ hào hứng giải mã thông điệp tới tận khuya?",
+      "text": "Nếu đột nhiên phát hiện mảnh giấy nhắn bí ẩn kẹp trong cuốn sách cũ mượn ở thư viện, ai sẽ háo hức giải mã thông điệp tới tận khuya?",
       "requiresPlayers": 0
     },
     {
@@ -2622,7 +2622,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 2,
-      "text": "Người nào có tài chăm cây cảnh hay nuôi thú cưng cực mát tay, cứ qua tay người đó là chậu cây héo cũng hồi sinh xanh mướt?",
+      "text": "Đứa nào có tài chăm cây cảnh hay nuôi thú cưng cực mát tay, cứ qua tay người đó là chậu cây héo cũng hồi sinh xanh mướt?",
       "requiresPlayers": 0
     },
     {
@@ -2630,7 +2630,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 2,
-      "text": "Trong giờ học hay hội thảo dài hơi, ai dễ vừa ghi chép nội dung chính vừa tranh thủ vẽ thêm vài hình minh họa cực dễ thương bên lề?",
+      "text": "Trong giờ học hay hội thảo dài hơi, ai dễ vừa ghi chép nội dung chính vừa tranh thủ vẽ thêm vài hình minh họa cực cute bên lề?",
       "requiresPlayers": 0
     },
     {
@@ -2638,7 +2638,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 2,
-      "text": "Nếu cả nhóm mở cuộc thi \"ai trụ tỉnh táo lâu nhất trong đêm giao thừa không cần cà phê\", ai dễ gật gù sớm nhất?",
+      "text": "Nếu cả hội mở cuộc thi \"ai trụ tỉnh táo lâu nhất trong đêm giao thừa không cần cafe\", ai dễ gật gù sớm nhất?",
       "requiresPlayers": 0
     },
     {
@@ -2646,7 +2646,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 2,
-      "text": "Ai đích thị là \"chiến thần cổ vũ\" của hội, luôn hào hứng hô \"cứ thử đi ngại gì\" mỗi khi bạn bè còn đang đắn đo?",
+      "text": "Ai đích thị là \"chiến thần cổ vũ\" của hội, luôn háo hức hô \"cứ thử đi ngại gì\" mỗi khi hội bạn còn đang đắn đo?",
       "requiresPlayers": 0
     },
     {
@@ -2654,7 +2654,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 2,
-      "text": "Ai là kiểu người giữ bí mật của bạn bè kín như bưng, nhưng chuyện riêng của chính mình lại hay lỡ miệng tự khai vì phấn khích?",
+      "text": "Ai là kiểu người giữ bí mật của hội bạn kín như bưng, nhưng chuyện riêng của chính mình lại hay lỡ miệng tự khai vì phấn khích?",
       "requiresPlayers": 0
     },
     {
@@ -2662,7 +2662,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 2,
-      "text": "Thử đoán xem ai dễ đang hát nghêu ngao cực nhập tâm lúc dừng đèn đỏ rồi giật mình thấy xe bên cạnh đang nhìn cười tủm tỉm!",
+      "text": "Ai dễ đang hát nghêu ngao cực nhập tâm lúc dừng đèn đỏ rồi giật mình thấy xe bên cạnh đang nhìn cười tủm tỉm?",
       "requiresPlayers": 0
     },
     {
@@ -2670,7 +2670,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 2,
-      "text": "Giả sử phải sống một tuần chỉ với mì gói, ai sẽ nghĩ ra bảy cách biến tấu khác nhau khiến bữa mì nhìn hấp dẫn như đặc sản?",
+      "text": "Ví dụ phải sống một tuần chỉ với mì gói, ai sẽ nghĩ ra bảy cách biến tấu khác nhau khiến bữa mì nhìn hấp dẫn như đặc sản?",
       "requiresPlayers": 0
     },
     {
@@ -2678,7 +2678,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 2,
-      "text": "Ai cực kỳ hào hứng với các trò chơi cảm giác mạnh ở công viên giải trí và luôn ra sức rủ hội sợ độ cao chơi cùng cho có bạn?",
+      "text": "Ai siêu háo hức với các game cảm giác mạnh ở công viên giải trí và luôn ra sức rủ hội sợ độ cao chơi cùng cho có bạn?",
       "requiresPlayers": 0
     },
     {
@@ -2686,7 +2686,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 2,
-      "text": "Ai nhớ vanh vách hàng loạt câu thoại bất hủ trong phim hài và hoạt hình rồi lồng ghép mượt mà vào cuộc trò chuyện hằng ngày?",
+      "text": "Đứa nào nhớ vanh vách hàng loạt câu thoại bất hủ trong phim hài và hoạt hình rồi lồng ghép mượt mà vào cuộc trò chuyện hằng ngày?",
       "requiresPlayers": 0
     },
     {
@@ -2694,7 +2694,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 2,
-      "text": "Chưa cần hỏi cũng đoán ra ai hay rủ cả hội \"hôm nào đi Đà Lạt một chuyến\" từ mùa xuân năm trước tới tận mùa đông năm nay!",
+      "text": "Chưa cần hỏi cũng đoán ra ai hay rủ cả hội \"hôm nào đi Đà Lạt một chuyến\" từ mùa xuân năm trước tới tận mùa đông năm nay?",
       "requiresPlayers": 0
     },
     {
@@ -2702,7 +2702,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 2,
-      "text": "Mỗi khi đi chọn đồ cùng hội, ai hay tiếp thêm động lực cho bạn bè bằng câu thần chú bất hủ: \"hợp lắm, mua đi kẻo về lại tiếc\"?",
+      "text": "Mỗi khi đi chọn đồ cùng hội, ai hay tiếp thêm động lực cho hội bạn bằng câu thần chú bất hủ: \"hợp lắm, mua đi kẻo về lại tiếc\"?",
       "requiresPlayers": 0
     },
     {
@@ -2710,7 +2710,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 2,
-      "text": "Vô tình lọt vào ống kính phỏng vấn dạo của phóng viên trên phố đi bộ, ai sẽ trả lời duyên dáng như đã tập kịch bản sẵn ở nhà?",
+      "text": "Vô tình lọt vào ống kính phỏng vấn dạo của phóng viên trên phố đi bộ, ai sẽ trả lời duyên dáng như đã tập kịch bản sẵn ở nhà nhỉ?",
       "requiresPlayers": 0
     },
     {
@@ -2718,7 +2718,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 2,
-      "text": "Giữa bàn này, ai sở hữu một chiêu tài lẻ bất ngờ như xoay rubik, ảo thuật đồng xu hay huýt sáo theo nhạc khiến cả hội trầm trồ?",
+      "text": "Ai có một chiêu tài lẻ đột nhiên như xoay rubik, ảo thuật đồng xu hay huýt sáo theo nhạc khiến cả hội trầm trồ?",
       "requiresPlayers": 0
     },
     {
@@ -2726,7 +2726,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 2,
-      "text": "Ai là kiểu đồng đội ít nói suốt buổi thảo luận nhưng hễ lên tiếng chốt ý là câu nào cũng sắc bén khiến cả nhóm vỗ đùi tâm đắc?",
+      "text": "Ai là kiểu đồng đội ít nói suốt buổi thảo luận nhưng hễ lên tiếng chốt ý là câu nào cũng sắc bén khiến cả hội vỗ đùi tâm đắc?",
       "requiresPlayers": 0
     },
     {
@@ -2734,7 +2734,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 2,
-      "text": "Ai có cơ chế kỳ lạ là ngày thường dậy muộn chật vật nhưng đúng sáng Chủ nhật không ai gọi lại mở mắt tinh mơ từ sáu giờ?",
+      "text": "Đứa nào có cơ chế kỳ lạ là ngày thường dậy muộn chật vật nhưng đúng sáng Chủ nhật không ai gọi lại mở mắt tinh mơ từ sáu giờ?",
       "requiresPlayers": 0
     },
     {
@@ -2742,7 +2742,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 2,
-      "text": "Ai dễ trở thành cầu nối kết nạp thêm thành viên mới vào hội nhanh nhất, chỉ đi một buổi hội thảo đã tìm ra thêm người hợp cạ?",
+      "text": "Đứa nào dễ trở thành cầu nối kết nạp thêm thành viên mới vào hội nhanh nhất, chỉ đi một buổi hội thảo đã tìm ra thêm người hợp cạ?",
       "requiresPlayers": 0
     },
     {
@@ -2750,7 +2750,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 2,
-      "text": "Đặt cược xem ai dễ nổi hứng chuyển hẳn về một vùng quê yên bình trồng rau nuôi cá nếu bất ngờ được nghỉ hưu sớm!",
+      "text": "Ai dễ nổi hứng chuyển hẳn về một vùng quê yên bình trồng rau nuôi cá nếu đột nhiên được nghỉ hưu sớm?",
       "requiresPlayers": 0
     },
     {
@@ -2758,7 +2758,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 2,
-      "text": "Người nào có khả năng dự tiệc cưới hay sự kiện lớn, ngồi trò chuyện thân mật mười phút xong mới nhớ ra mình chưa hỏi tên đối phương?",
+      "text": "Đứa nào có tài dự tiệc cưới hay sự kiện lớn, ngồi trò chuyện thân mật 10 phút xong mới nhớ ra mình chưa hỏi tên đối phương?",
       "requiresPlayers": 0
     },
     {
@@ -2766,7 +2766,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 2,
-      "text": "Đứa nào thường tuyên bố chắc nịch mình không thèm ăn vặt đâu, nhưng vừa nghe tiếng xé bịch bánh đã xin \"thử đúng một miếng\"?",
+      "text": "Ai thường tuyên bố chắc nịch mình không thèm ăn vặt đâu, nhưng vừa nghe tiếng xé bịch bánh đã xin \"thử đúng một miếng\"?",
       "requiresPlayers": 0
     },
     {
@@ -2774,7 +2774,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 2,
-      "text": "Khi dạo chợ đặc sản vùng miền, ai sẽ đi nếm thử hết lượt các quầy mứt, bánh kẹo, trà thảo mộc trước khi chốt mua một túi nhỏ?",
+      "text": "Khi dạo chợ đặc sản vùng miền, ai sẽ đi nếm thử hết lượt các quầy mứt, bánh kẹo, trà thảo mộc trước khi chốt mua một túi nhỏ nhỉ?",
       "requiresPlayers": 0
     },
     {
@@ -2782,7 +2782,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 2,
-      "text": "Nếu mở câu lạc bộ trò chơi bàn tiệc cuối tuần, ai sẽ là người nhiệt huyết đọc kỹ sách hướng dẫn luật chơi nhất để giảng lại cho cả bàn?",
+      "text": "Nếu mở câu lạc bộ game bàn tiệc cuối tuần, ai sẽ là người nhiệt huyết đọc kỹ sách hướng dẫn luật chơi nhất để giảng lại cho cả đám?",
       "requiresPlayers": 0
     },
     {
@@ -2790,7 +2790,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 2,
-      "text": "Khi đi dạo phố không mục đích, ai thường dẫn cả nhóm rẽ đại vào một con hẻm lạ hoắc rồi bất ngờ tìm được chỗ chơi cực ưng?",
+      "text": "Khi đi dạo phố không mục đích, ai thường dẫn cả hội rẽ đại vào một con hẻm lạ hoắc rồi đột nhiên tìm được chỗ chơi cực ưng?",
       "requiresPlayers": 0
     },
     {
@@ -2798,7 +2798,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 2,
-      "text": "Giả sử phải thử sống tối giản trọn một tháng chỉ giữ lại đúng mười món đồ cá nhân thiết yếu, ai sẽ vượt qua nhẹ nhàng nhất?",
+      "text": "Ví dụ phải thử sống tối giản trọn một tháng chỉ giữ lại đúng mười món đồ cá nhân thiết yếu, ai sẽ vượt qua nhẹ nhàng nhất?",
       "requiresPlayers": 0
     },
     {
@@ -2806,7 +2806,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 2,
-      "text": "Đếm 3-2-1, chỉ ngay người sẽ đứng hình vài giây rồi cười ngại đáng yêu nhất nếu bất ngờ được người lạ tặng một bông hoa trên phố!",
+      "text": "3-2-1, ai sẽ đứng hình vài giây rồi cười ngại đáng yêu nhất nếu đột nhiên được người lạ tặng một bông hoa trên phố?",
       "requiresPlayers": 0
     },
     {
@@ -2814,7 +2814,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 2,
-      "text": "Nếu cả hội mở buổi đấu giá từ thiện đồ cũ vui vẻ, ai sẽ làm người hô giá duyên dáng khiến món đồ nhỏ cũng trở nên quý giá bất ngờ?",
+      "text": "Thử tưởng tượng cả hội mở buổi đấu giá từ thiện đồ cũ vui vẻ, ai sẽ làm người hô giá duyên dáng khiến món đồ nhỏ cũng trở nên quý giá bất ngờ?",
       "requiresPlayers": 0
     },
     {
@@ -2822,7 +2822,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 2,
-      "text": "Giả sử cả nhóm rủ nhau ra quán cà phê học bài chung, ai sẽ dễ phân tâm nhất vì cứ mười lăm phút lại rủ mọi người bàn chuyện ngoài lề?",
+      "text": "Ví dụ cả hội rủ nhau ra quán cafe học bài chung, ai sẽ dễ phân tâm nhất vì cứ mười lăm phút lại rủ mọi người bàn chuyện ngoài lề?",
       "requiresPlayers": 0
     },
     {
@@ -2830,7 +2830,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 2,
-      "text": "Chưa cần hỏi cũng biết ai chuyên chỉnh đồng hồ chạy nhanh hơn thực tế mười phút để tự đánh lừa bản thân bớt trễ giờ!",
+      "text": "Chưa cần hỏi cũng biết ai chuyên chỉnh đồng hồ chạy nhanh hơn thực tế 10 phút để tự đánh lừa bản thân bớt trễ giờ?",
       "requiresPlayers": 0
     },
     {
@@ -2838,7 +2838,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 2,
-      "text": "Nếu cả nhóm đóng một bộ phim hài dài tập về tình bạn, ai chắc chắn giữ vai nhân vật phụ nhưng câu thoại nào cũng gây bão?",
+      "text": "Nếu cả hội đóng một phim hài dài tập về tình bạn, ai chắc chắn giữ vai nhân vật phụ nhưng câu thoại nào cũng gây bão?",
       "requiresPlayers": 0
     },
     {
@@ -2846,7 +2846,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 2,
-      "text": "Ai có khả năng tranh luận cực kỳ hùng hồn về một chủ đề vu vơ như \"phở nên vắt chanh hay thêm giấm\" suốt nửa tiếng không mệt?",
+      "text": "Ai có tài tranh luận siêu cực tự tin về một chủ đề vu vơ như \"phở nên vắt chanh hay thêm giấm\" suốt nửa tiếng không mệt?",
       "requiresPlayers": 0
     },
     {
@@ -2854,7 +2854,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 2,
-      "text": "Ai cực dễ vướng pha ôm đầy hai tay đủ thứ túi lỉnh kỉnh nhưng vẫn kiên quyết không chịu đi hai chuyến cho đỡ rơi rớt?",
+      "text": "Đứa nào cực dễ vướng pha ôm đầy hai tay đủ thứ túi lỉnh kỉnh nhưng vẫn kiên quyết không chịu đi hai chuyến cho đỡ rơi rớt?",
       "requiresPlayers": 0
     },
     {
@@ -2862,7 +2862,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 2,
-      "text": "Ai sở hữu khứu giác siêu nhạy, chỉ cần ngửi mùi hương thoảng ra từ bếp đã đoán trúng gần như chính xác hôm nay nấu món gì?",
+      "text": "Ai có khứu giác siêu nhạy, chỉ cần ngửi mùi hương thoảng ra từ bếp đã đoán trúng gần như chính xác hôm nay nấu món gì?",
       "requiresPlayers": 0
     },
     {
@@ -2870,7 +2870,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 2,
-      "text": "Ai xứng đáng làm trưởng ban hậu cần trong chuyến dã ngoại vì luôn nhớ đem sạc dự phòng, ổ cắm nhiều lỗ và cả bộ bài giải trí?",
+      "text": "Ai hợp làm trưởng ban hậu cần trong chuyến dã ngoại vì luôn nhớ đem sạc dự phòng, ổ cắm nhiều lỗ và cả bộ bài giải trí?",
       "requiresPlayers": 0
     },
     {
@@ -2878,7 +2878,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 2,
-      "text": "Ai dễ trở thành người bảo vệ ranh giới \"cấm tiết lộ trước cái kết phim\" quyết liệt nhất hội trước khi mình kịp ra rạp xem?",
+      "text": "Đứa nào dễ trở thành người bảo vệ ranh giới \"cấm tiết lộ trước cái kết phim\" quyết liệt nhất hội trước khi mình kịp ra rạp xem?",
       "requiresPlayers": 0
     },
     {
@@ -2886,7 +2886,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 2,
-      "text": "Ai có năng lực kỳ diệu là luôn than lịch kín mít nhưng hễ nghe ai rủ đúng món khoái khẩu lại rảnh rang ngay tắp lự?",
+      "text": "Đứa nào có năng lực kỳ diệu là luôn than lịch kín mít nhưng hễ nghe ai rủ đúng món khoái khẩu lại rảnh rang ngay tắp lự?",
       "requiresPlayers": 0
     },
     {
@@ -2894,7 +2894,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 2,
-      "text": "Đứa nào thường hào hứng mua bộ dụng cụ làm bánh, vẽ màu hay thể thao xịn sò về trưng góc phòng để... ngắm lấy động lực trước đã?",
+      "text": "Đứa nào thường háo hức mua bộ dụng cụ làm bánh, vẽ màu hay thể thao xịn sò về trưng góc phòng để... ngắm lấy động lực trước đã?",
       "requiresPlayers": 0
     },
     {
@@ -2902,7 +2902,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 2,
-      "text": "Nếu món đồ thủ công dày công tự làm lỡ bị sứt một góc ngay trước giờ tặng, ai vẫn đủ bình tĩnh biến nó thành nét sáng tạo độc đáo?",
+      "text": "Nếu món đồ thủ công dày công tự làm lỡ bị sứt một góc ngay trước giờ tặng, ai vẫn đủ bình chân như vại biến nó thành nét sáng tạo độc đáo?",
       "requiresPlayers": 0
     },
     {
@@ -2910,7 +2910,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 2,
-      "text": "Ai có khả năng gieo vần chế lời bài hát ngẫu hứng ngay tại bàn hợp cảnh đến mức mọi người nghe xong phải vỗ tay rần rần?",
+      "text": "Ai có tài gieo vần chế lời bài hát hứng lên ngay tại bàn hợp cảnh tới mức mọi người nghe xong phải vỗ tay rần rần?",
       "requiresPlayers": 0
     },
     {
@@ -2918,7 +2918,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 2,
-      "text": "Bình chọn xem ai có tài thương lượng xin thêm thời gian hay gợi ý từ giảng viên, đối tác khéo léo đến mức hiếm khi bị từ chối!",
+      "text": "Ai có tài thương lượng xin thêm thời gian hay gợi ý từ giảng viên, đối tác khéo léo tới mức hiếm khi bị từ chối?",
       "requiresPlayers": 0
     },
     {
@@ -2926,7 +2926,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 2,
-      "text": "Người nào dễ biến một buổi ghé qua tiệm cà phê mười lăm phút lấy đồ thành cuộc hàn huyên kéo dài tới tận giờ quán tắt đèn?",
+      "text": "Đứa nào dễ biến một buổi ghé qua tiệm cafe mười lăm phút lấy đồ thành cuộc hàn huyên kéo dài tới tận giờ quán tắt đèn?",
       "requiresPlayers": 0
     },
     {
@@ -2934,7 +2934,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 2,
-      "text": "Bình chọn ngay nhân vật nhớ rõ gu ăn uống lẫn món dị ứng của từng người trong hội còn kỹ hơn cả cuốn sổ tay ghi chú!",
+      "text": "Ai nhớ rõ gu ăn uống lẫn món dị ứng của từng người trong hội còn kỹ hơn cả cuốn sổ tay ghi chú?",
       "requiresPlayers": 0
     },
     {
@@ -2942,7 +2942,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 2,
-      "text": "Giữa bàn này, nhân vật nào bề ngoài trông rất lý trí thực tế nhưng lại dễ rưng rưng nhất khi xem quảng cáo gia đình dịp Tết?",
+      "text": "Ai bề ngoài trông rất lý trí thực tế nhưng lại dễ rưng rưng nhất khi xem quảng cáo gia đình dịp Tết?",
       "requiresPlayers": 0
     },
     {
@@ -2950,7 +2950,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 2,
-      "text": "Nếu đi cắt tóc và muốn đổi kiểu đột phá, ai dễ gật đầu tin lời thợ rồi bước ra khỏi tiệm với dáng vẻ ngơ ngác nhìn chính mình trong gương?",
+      "text": "Thử tưởng tượng đi cắt tóc và muốn đổi kiểu đột phá, ai dễ gật đầu tin lời thợ rồi bước ra khỏi tiệm với dáng vẻ ngơ ngác nhìn chính mình trong gương?",
       "requiresPlayers": 0
     },
     {
@@ -2958,7 +2958,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 2,
-      "text": "Bình chọn xem ai sẵn sàng xếp hàng chờ bốn mươi phút giữa trưa chỉ để thưởng thức một quán mì đang gây sốt mạng xã hội!",
+      "text": "Ai sẵn sàng xếp hàng chờ 40 phút giữa trưa chỉ để ăn thử một quán mì đang gây sốt mạng?",
       "requiresPlayers": 0
     },
     {
@@ -2966,7 +2966,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 2,
-      "text": "Nếu cả hội cùng chạy xe máy xuyên cung đường ven biển miền Trung, ai sẽ là người xin dừng lại dọc đường nhiều nhất chỉ để ngắm cảnh?",
+      "text": "Thử tưởng tượng cả hội cùng chạy xe máy xuyên cung đường ven biển miền Trung, ai sẽ là người xin dừng lại dọc đường nhiều nhất chỉ để ngắm cảnh?",
       "requiresPlayers": 0
     },
     {
@@ -2974,7 +2974,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 2,
-      "text": "Đặt cược xem ai có thể dành trọn buổi chiều cuối tuần chỉ để xếp danh sách nhạc riêng cho trời nắng, trời mưa và những chuyến đi xa!",
+      "text": "Ai có thể dành trọn buổi chiều cuối tuần chỉ để xếp playlist riêng cho trời nắng, trời mưa và những chuyến đi xa?",
       "requiresPlayers": 0
     },
     {
@@ -2982,7 +2982,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 2,
-      "text": "Thử đoán xem ai dễ dành hai tiếng thiết kế lại căn phòng trong tưởng tượng thật hoành tráng rồi... để đó tháng sau mới bắt đầu?",
+      "text": "Ai dễ dành 2 tiếng thiết kế lại căn phòng trong tưởng tượng thật hoành tráng rồi... để đó tháng sau mới bắt đầu?",
       "requiresPlayers": 0
     },
     {
@@ -2990,7 +2990,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 2,
-      "text": "Ai có trí nhớ giá cả siêu phàm, đi ngang qua bất kỳ món đồ gia dụng hay thực phẩm nào cũng nhớ ngay chỗ nào bán hời hơn?",
+      "text": "Ai có trí nhớ giá cả đỉnh, đi ngang qua bất kỳ món đồ gia dụng hay thực phẩm nào cũng nhớ ngay chỗ nào bán hời hơn?",
       "requiresPlayers": 0
     },
     {
@@ -2998,7 +2998,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 2,
-      "text": "Giả sử cả hội dạo hội chợ đồ xưa và bắt gặp đúng món đồ chơi giống hệt thời thơ ấu, ai sẽ xúc động reo lên vang cả góc chợ?",
+      "text": "Ví dụ cả hội dạo hội chợ đồ xưa và gặp đúng món đồ chơi giống hệt thời thơ ấu, ai sẽ xúc động reo lên vang cả góc chợ?",
       "requiresPlayers": 0
     },
     {
@@ -3006,7 +3006,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 2,
-      "text": "Đứa nào có đôi mắt tinh tường như ống kính máy ảnh, chỉ cần lia qua không gian một lượt đã chỉ ra ngay góc chụp đẹp nhất quán?",
+      "text": "Đứa nào có đôi mắt tinh tường như ống kính máy ảnh, chỉ cần lia qua chỗ một lượt đã chỉ ra ngay góc chụp đẹp nhất quán?",
       "requiresPlayers": 0
     },
     {
@@ -3014,7 +3014,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 2,
-      "text": "Ai dễ nảy ra ý tưởng đột phá nhất không phải lúc ngồi trước màn hình mà vào đúng khoảnh khắc đang đi dạo hoặc chạy xe ngoài đường?",
+      "text": "Đứa nào dễ nảy ra ý tưởng đột phá nhất không phải lúc ngồi trước màn hình mà vào đúng khoảnh khắc đang đi dạo hoặc chạy xe ngoài đường?",
       "requiresPlayers": 0
     },
     {
@@ -3022,7 +3022,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 2,
-      "text": "Thử tưởng tượng cả hội sống chung một căn homestay, ai sẽ là người còn lọ mọ lục tủ lạnh ăn khuya lúc cả nhà đã ngủ say?",
+      "text": "Tưởng tượng cả hội sống chung một căn homestay, ai sẽ là người còn lọ mọ lục tủ lạnh ăn khuya lúc cả nhà đã ngủ say?",
       "requiresPlayers": 0
     },
     {
@@ -3030,7 +3030,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 2,
-      "text": "Khi có ai đó trong bàn đang tìm lý do khéo để từ chối một cuộc hẹn xã giao, ai sẽ là quân sư nghĩ ra kịch bản hợp tình nhất?",
+      "text": "Khi có ai đó trong bàn đang tìm lý do khéo để từ chối một cuộc hẹn xã giao, ai sẽ là quân sư nghĩ ra kịch bản hợp tình nhất nhỉ?",
       "requiresPlayers": 0
     },
     {
@@ -3038,7 +3038,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 2,
-      "text": "Nếu bị lạc vào thế giới cổ tích, ai dễ vào vai vị pháp sư thông thái chuyên đưa ra mấy lời khuyên nửa thật nửa đùa nhất?",
+      "text": "Thử tưởng tượng bị lạc vào thế giới cổ tích, ai dễ vào vai vị pháp sư thông thái chuyên đưa ra mấy lời khuyên nửa thật nửa đùa nhất?",
       "requiresPlayers": 0
     },
     {
@@ -3046,7 +3046,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 2,
-      "text": "Giữa bàn này, ai dễ đang gọi món nghiêm túc ở quán nhưng vì đói quá nên ghép tên hai món lại thành một món mới toanh khiến nhân viên ngẩn người?",
+      "text": "Ai dễ đang gọi món nghiêm túc ở quán nhưng vì đói quá nên ghép tên hai món lại thành một món mới toanh khiến nhân viên ngẩn người?",
       "requiresPlayers": 0
     },
     {
@@ -3054,7 +3054,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 3,
-      "text": "Ai thuộc băng đảng \"nói không đói đâu, khỏi gọi phần riêng\" nhưng món vừa bưng ra lại là người gắp nhiệt tình nhất đĩa của bạn?",
+      "text": "Ai bảo \"không đói\" xong ăn chung đồ với người khác nhiệt tình nhất?",
       "requiresPlayers": 0
     },
     {
@@ -3062,7 +3062,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 3,
-      "text": "Lỡ cả nhóm bị kẹt trên hoang đảo ba ngày không có sóng mạng, ai sẽ là người đầu tiên lập ban tổ chức chia việc dựng trại kiếm dừa?",
+      "text": "Cả nhóm lạc đảo không có Wi-Fi, ai lập ban tổ chức kiếm dừa dựng lều?",
       "requiresPlayers": 0
     },
     {
@@ -3070,7 +3070,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 3,
-      "text": "Ai sở hữu thuật toán đề xuất video bí ẩn nhất bàn: vừa thấy hướng dẫn làm gốm ở clip trước, lướt sang clip sau đã tới bí ẩn ngoài hành tinh?",
+      "text": "Feed video của ai vừa hướng dẫn làm gốm xong lập tức chuyển sang người ngoài hành tinh?",
       "requiresPlayers": 0
     },
     {
@@ -3078,7 +3078,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 3,
-      "text": "Ai là \"chiến thần kèo miệng\" trứ danh, hứng lên là vẽ ra nguyên chuyến Đà Lạt năm ngày bốn đêm rồi sáng hôm sau lặn mất tăm?",
+      "text": "Ai rủ đi Đà Lạt rõ ngày rõ giờ xong hôm sau mất hút khỏi nhóm chat?",
       "requiresPlayers": 0
     },
     {
@@ -3086,7 +3086,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 3,
-      "text": "Ai có tốc độ bấm chốt đơn khung giờ săn ưu đãi nửa đêm nhanh tới mức chính bản thân sáng hôm sau cũng không hiểu sao mình kịp mua?",
+      "text": "Săn deal nửa đêm, sáng ra nhìn đơn mới nhớ mình vừa mua. Ai?",
       "requiresPlayers": 0
     },
     {
@@ -3094,7 +3094,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 3,
-      "text": "Nếu sáng mai tỉnh dậy thấy mình quay ngược về thời học sinh ngay giờ kiểm tra miệng, ai sẽ vẫn tỉnh bơ giơ tay xung phong?",
+      "text": "Quay ngược về tiết kiểm tra miệng, đứa nào vẫn tỉnh bơ xung phong?",
       "requiresPlayers": 0
     },
     {
@@ -3102,7 +3102,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 3,
-      "text": "Ai sở hữu kỹ năng \"nói dối không chớp mắt\" đỉnh cao nhất khi chơi Ma Sói, mặt ngây thơ vô số tội mà vẫn đánh lừa sạch cả bàn?",
+      "text": "Chơi Ma Sói, ai giữ mặt hiền tới mức cả bàn không nghi ngờ?",
       "requiresPlayers": 0
     },
     {
@@ -3110,7 +3110,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 3,
-      "text": "Ai là chuyên gia mở cùng lúc bốn mươi thẻ trình duyệt trên máy tính đến mức tên từng trang bé xíu như hạt mè mà vẫn không chịu đóng bớt?",
+      "text": "Ai mở tab trình duyệt nhiều đến mức chỉ nhìn còn đúng logo?",
       "requiresPlayers": 0
     },
     {
@@ -3118,7 +3118,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 3,
-      "text": "Ai dám tự tin bấm tắt sạch chuông báo thức với lời thề \"nhắm mắt thở đúng mười giây thôi\" rồi mở mắt ra thấy trưa trật?",
+      "text": "Ai nói \"ngủ thêm mười giây\" rồi mở mắt thấy trưa tới nơi?",
       "requiresPlayers": 0
     },
     {
@@ -3126,7 +3126,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 3,
-      "text": "Ai nắm trong tay kho \"ảnh dìm\" huyền thoại của cả nhóm đến mức ai cũng phải đối xử hết sức lễ phép để khỏi bị mang ra trêu?",
+      "text": "Ai nhớ rõ nhất mấy câu nói viral do hội mình vô tình sáng tác?",
       "requiresPlayers": 0
     },
     {
@@ -3134,7 +3134,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 3,
-      "text": "Ngoài miệng tuyên bố sống tối giản không màng thị phi, nhưng chỉ cần nghe câu \"kể nhỏ cái này nè\" là đôi tai tự động dựng đứng?",
+      "text": "Ngoài miệng tuyên bố sống tối giản không màng thị phi, nhưng chỉ cần nghe câu \"kể nhỏ cái này nè\" là đôi tai tự động dựng đứng nhỉ?",
       "requiresPlayers": 0
     },
     {
@@ -3142,7 +3142,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 3,
-      "text": "Nếu cả bàn đột ngột bị hút vào một bộ phim kinh dị hài, ai sẽ là nhân vật đầu tiên tò mò mở cánh cửa phát ra tiếng động lạ?",
+      "text": "Nếu cả đám đột ngột bị hút vào một phim kinh dị hài, ai sẽ là nhân vật đầu tiên tò mò mở cánh cửa phát ra tiếng động lạ?",
       "requiresPlayers": 0
     },
     {
@@ -3150,7 +3150,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 3,
-      "text": "Trong một cuộc thi ẩm thực kỳ dị, ai dễ sáng tạo ra công thức kết hợp hai món chẳng liên quan gì nhau nhưng vẫn khen ngon tấm tắc?",
+      "text": "Trong một cuộc thi ẩm thực kỳ dị, ai dễ sáng tạo ra công thức kết hợp hai món chẳng liên quan gì nhau nhưng vẫn khen ngon tấm tắc nhỉ?",
       "requiresPlayers": 0
     },
     {
@@ -3158,7 +3158,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 3,
-      "text": "Cầm bản đồ chỉ đường với phong thái đầy uy tín nhưng vẫn dẫn cả hội đi lố ba con hẻm rồi bảo \"tại đường mới đổi tên\", đó là ai?",
+      "text": "Cầm bản đồ chỉ đường với vẻ đầy uy tín nhưng vẫn dẫn cả hội đi lố ba con hẻm rồi bảo \"tại đường mới đổi tên\", đó là ai?",
       "requiresPlayers": 0
     },
     {
@@ -3166,7 +3166,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 3,
-      "text": "Đi xem phim rạp với hội bạn, ai có nguy cơ cao nhất lỡ miệng tiết lộ chi tiết bất ngờ của đoạn kết chỉ vì quá phấn khích muốn bàn luận?",
+      "text": "Đi xem phim rạp với hội bạn, ai có nguy cơ cao nhất lỡ miệng tiết lộ chi tiết đột nhiên của đoạn kết chỉ vì quá phấn khích muốn bàn?",
       "requiresPlayers": 0
     },
     {
@@ -3174,7 +3174,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 3,
-      "text": "Vừa hô hào cả hội \"hôm nay đi đâu gần gần cho nhàn thôi\", ai là người lát sau lại chỉ đường vòng sang tận bờ sông ngoại thành?",
+      "text": "Vừa hô hào cả hội \"hôm nay đi đâu gần gần cho nhàn thôi\", ai là người lát sau lại chỉ đường vòng sang tận bờ sông ngoại thành nhỉ?",
       "requiresPlayers": 0
     },
     {
@@ -3182,7 +3182,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 3,
-      "text": "Đứa nào dễ gục ngã nhất trước câu thần chú \"phiên bản giới hạn sắp hết hàng\", dù mười phút trước còn khẳng định mình chẳng thiếu gì?",
+      "text": "Đứa nào dễ gục ngã nhất trước câu thần chú \"phiên bản giới hạn sắp hết hàng\", dù 10 phút trước còn khẳng định mình chẳng thiếu gì?",
       "requiresPlayers": 0
     },
     {
@@ -3190,7 +3190,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 3,
-      "text": "Đang dạo trung tâm thương mại mà bất ngờ bị máy quay màn hình lớn chiếu thẳng mặt, ai sẽ lập tức vẫy tay bắn tim cực chuyên nghiệp?",
+      "text": "Đang dạo mall mà đột nhiên bị máy quay màn hình lớn chiếu thẳng mặt, ai sẽ liền vẫy tay bắn tim cực chuyên nghiệp?",
       "requiresPlayers": 0
     },
     {
@@ -3198,7 +3198,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 3,
-      "text": "Giữa bàn này, ai có năng lực \"thám tử mạng\" đáng gờm, chỉ cần một tấm ảnh chụp góc bàn cũng suy luận ra tên quán trong ba mươi giây?",
+      "text": "Ai có năng lực \"thám tử mạng\" đáng gờm, chỉ cần một tấm ảnh chụp góc bàn cũng suy luận ra tên quán trong ba mươi giây?",
       "requiresPlayers": 0
     },
     {
@@ -3206,7 +3206,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 3,
-      "text": "Trước hạn nộp bài đúng ba tiếng, ai bất ngờ hóa siêu nhân gõ phím tốc độ ánh sáng, hoàn tất phần việc bằng cả tuần cộng lại?",
+      "text": "Trước hạn nộp bài đúng ba tiếng, ai đột nhiên hóa siêu nhân gõ phím tốc độ ánh sáng, hoàn tất phần việc bằng cả tuần cộng lại?",
       "requiresPlayers": 0
     },
     {
@@ -3214,7 +3214,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 3,
-      "text": "Hẹn tám giờ sáng khởi hành đi chơi xa, ai có nguy cơ cao nhất đến bảy giờ năm mươi lăm mới hỏi nhóm \"mặc áo màu gì hợp\"?",
+      "text": "Hẹn tám giờ sáng khởi hành đi chơi xa, ai có nguy cơ cao nhất đến bảy giờ năm mươi lăm mới hỏi nhóm \"mặc áo màu gì hợp\" nhỉ?",
       "requiresPlayers": 0
     },
     {
@@ -3222,7 +3222,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 3,
-      "text": "Trong mọi ván Ma Sói hay Uno, ai là \"kẻ phản diện duyên dáng\" sẵn sàng lật kèo bạn thân mà gương mặt không hề biến sắc?",
+      "text": "Trong mọi ván Ma Sói hay Uno, ai là \"kẻ phản diện duyên dáng\" sẵn sàng lật kèo bạn thân mà cái mặt không hề biến sắc?",
       "requiresPlayers": 0
     },
     {
@@ -3230,7 +3230,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 3,
-      "text": "Nếu cả bàn lập hội đồng thẩm định độ \"nói một đằng làm một nẻo\", gương mặt nào xứng đáng giữ ghế chủ tịch trọn đời?",
+      "text": "Nếu cả đám lập hội đồng thẩm định độ \"nói một đằng làm một nẻo\", cái mặt nào xứng đáng giữ ghế chủ tịch trọn đời?",
       "requiresPlayers": 0
     },
     {
@@ -3238,7 +3238,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 3,
-      "text": "Ai có nguy cơ cao nhất bước nhầm vào bàn tiệc của người lạ, ngồi gật gù tận hai phút mới giật mình phát hiện không quen ai?",
+      "text": "Đứa nào có nguy cơ cao nhất bước nhầm vào bàn tiệc của người lạ, ngồi gật gù tận hai phút mới giật mình phát hiện không quen ai?",
       "requiresPlayers": 0
     },
     {
@@ -3246,7 +3246,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 3,
-      "text": "Vào bếp tự tin như đầu bếp năm sao nhưng món chiên lúc nào cũng đứng ở ranh giới mong manh giữa \"vàng giòn\" và \"bóng đêm\", đó là ai?",
+      "text": "Vào bếp tự tin như đầu bếp năm sao nhưng món chiên lúc nào cũng đứng ở ranh giới mong manh giữa \"vàng giòn\" và \"bóng đêm\", đó là ai nhỉ?",
       "requiresPlayers": 0
     },
     {
@@ -3254,7 +3254,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 3,
-      "text": "Đi nghỉ dưỡng hai ngày một đêm nhưng kéo theo chiếc vali nặng như sắp chuyển hộ khẩu sang hành tinh khác, ai là chủ nhân của nó?",
+      "text": "Đi nghỉ dưỡng hai ngày một đêm nhưng kéo theo chiếc vali nặng như sắp chuyển hộ khẩu sang hành tinh khác, ai là chủ nhân của nó nhỉ?",
       "requiresPlayers": 0
     },
     {
@@ -3262,7 +3262,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 3,
-      "text": "Ai dễ bật chế độ \"khóc thầm rút khăn giấy liên tục\" ngay trong rạp chiếu phim dù mới chỉ tới đoạn chú cún nhỏ tìm lại được chủ?",
+      "text": "Ai dễ bật chế độ \"khóc thầm rút khăn giấy hoài\" ngay trong rạp chiếu phim dù mới chỉ tới đoạn chú cún nhỏ tìm lại được chủ?",
       "requiresPlayers": 0
     },
     {
@@ -3270,7 +3270,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 3,
-      "text": "Đứa nào hay lập bản cam kết ăn uống lành mạnh cực hoành tráng tối hôm trước, rồi trưa hôm sau đã bị một ly trà đào làm lung lay toàn tập?",
+      "text": "Ai hay lập bản cam kết ăn uống lành mạnh cực hoành tráng tối hôm trước, rồi trưa hôm sau đã bị một ly trà đào làm lung lay toàn tập?",
       "requiresPlayers": 0
     },
     {
@@ -3278,7 +3278,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 3,
-      "text": "Ai sở hữu bộ sưu tập những món đồ mua vì \"trông dễ thương quá không nỡ bỏ lại\" nhưng mang về nhà xong vẫn chưa biết đặt ở góc nào?",
+      "text": "Ai có bộ sưu tập mấy món đồ mua vì \"trông cute quá không nỡ bỏ lại\" nhưng mang về nhà xong vẫn chưa biết đặt ở góc nào?",
       "requiresPlayers": 0
     },
     {
@@ -3286,7 +3286,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 3,
-      "text": "Giả sử cả nhóm lạc vào mê cung gương mãi không thấy lối ra sau mười lăm phút, ai sẽ bình tĩnh vẽ sơ đồ dẫn cả hội thoát hiểm?",
+      "text": "Ví dụ cả hội lạc vào mê cung gương mãi không thấy lối ra sau mười lăm phút, ai sẽ bình chân như vại vẽ sơ đồ dẫn cả hội thoát hiểm?",
       "requiresPlayers": 0
     },
     {
@@ -3294,7 +3294,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 3,
-      "text": "Ai có biệt tài ngủ gật trong buổi thuyết trình dài nhưng hễ có người gọi tên vẫn bật dậy trả lời đúng trọng tâm như chưa từng chớp mắt?",
+      "text": "Đứa nào có biệt tài ngủ gật trong buổi thuyết trình dài nhưng hễ có người gọi tên vẫn bật dậy trả lời đúng trọng tâm như chưa từng chớp mắt?",
       "requiresPlayers": 0
     },
     {
@@ -3302,7 +3302,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 3,
-      "text": "Đứa nào có thói quen đặt tên tệp tài liệu kiểu \"Bản_cuối_cùng_chốt_thật_v9\" nhưng năm phút sau vẫn sửa thêm bản thứ mười?",
+      "text": "Đứa nào có thói quen đặt tên tệp tài liệu kiểu \"Bản_cuối_cùng_chốt_thật_v9\" nhưng 5 phút sau vẫn sửa thêm bản thứ mười?",
       "requiresPlayers": 0
     },
     {
@@ -3310,7 +3310,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 3,
-      "text": "Đứa nào có năng lực bẻ cong thời gian kỳ bí: tuyên bố \"năm phút nữa xong ngay\" nhưng đồng hồ trôi qua nửa tiếng vẫn chưa thấy bóng?",
+      "text": "Đứa nào có năng lực bẻ cong thời gian kỳ bí: tuyên bố \"5 phút nữa xong ngay\" nhưng đồng hồ trôi qua nửa tiếng vẫn chưa thấy bóng?",
       "requiresPlayers": 0
     },
     {
@@ -3318,7 +3318,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 3,
-      "text": "Đứa nào thường xuyên kêu \"hội mình dạo này ít gặp quá\" nhưng cứ hễ mọi người chốt ngày lại là người khó khớp lịch nhất?",
+      "text": "Ai thường xuyên kêu \"hội mình dạo này ít gặp quá\" nhưng cứ hễ mọi người chốt ngày lại là người khó khớp lịch nhất?",
       "requiresPlayers": 0
     },
     {
@@ -3326,7 +3326,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 3,
-      "text": "Ai mang thần thái lạnh lùng khó gần trong năm phút đầu gặp mặt, rồi phút thứ sáu đã luyên thuyên đủ chuyện trên trời dưới đất?",
+      "text": "Ai mang thần thái lạnh lùng khó gần trong 5 phút đầu gặp mặt, rồi phút thứ sáu đã luyên thuyên đủ chuyện trên trời dưới đất?",
       "requiresPlayers": 0
     },
     {
@@ -3334,7 +3334,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 3,
-      "text": "Lỡ tung một câu đùa hơi lố giữa không gian đang im ắng, ai sẽ chữa cháy bằng cách tự bật cười trước với vẻ mặt cực kỳ vô tội?",
+      "text": "Lỡ tung một câu đùa hơi lố giữa chỗ đang im ắng, ai sẽ chữa cháy bằng cách tự bật cười trước với vẻ mặt siêu vô tội?",
       "requiresPlayers": 0
     },
     {
@@ -3342,7 +3342,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 3,
-      "text": "Đứa nào cứ thấy trên đĩa còn đúng một miếng thịt nướng ngon nhất là ánh mắt lập tức bật chế độ đàm phán ngoại giao siêu căng?",
+      "text": "Đứa nào cứ thấy trên đĩa còn đúng một miếng thịt nướng ngon nhất là ánh mắt liền bật chế độ đàm phán ngoại giao siêu căng?",
       "requiresPlayers": 0
     },
     {
@@ -3350,7 +3350,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 3,
-      "text": "Đứa nào dễ để quên món đồ thiết yếu nhất như bàn chải, dây sạc hay đôi dép đi biển rồi tận lúc nhận phòng mới tá hỏa?",
+      "text": "Ai dễ để quên món đồ thiết yếu nhất như bàn chải, dây sạc hay đôi dép đi biển rồi tận lúc nhận phòng mới tá hỏa?",
       "requiresPlayers": 0
     },
     {
@@ -3358,7 +3358,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 3,
-      "text": "Đứa nào có thói quen chụp ảnh cực kỳ cầu toàn: bấm tám mươi tấm liên hoàn chỉ để lọc ra đúng một tấm ưng ý từ ánh sáng tới góc mặt?",
+      "text": "Đứa nào có thói quen chụp ảnh siêu cầu toàn: bấm tám mươi tấm liên hoàn chỉ để lọc ra đúng một tấm ưng ý từ ánh sáng tới góc mặt?",
       "requiresPlayers": 0
     },
     {
@@ -3366,7 +3366,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 3,
-      "text": "Trong lúc cả nhóm đứng ngay ngã tư chờ chốt điểm đến, ai có khả năng đổi ý phút chót ngay khoảnh khắc xe vừa bật xi-nhan rẽ?",
+      "text": "Trong lúc cả hội đứng ngay ngã tư chờ chốt điểm đến, ai có tài đổi ý phút chót ngay khoảnh khắc xe vừa bật xi-nhan rẽ?",
       "requiresPlayers": 0
     },
     {
@@ -3374,7 +3374,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 3,
-      "text": "Mỗi lần đi thử quần áo cùng hội bạn, ai sẽ bước vào phòng thử với tám bộ đồ và tổ chức hẳn một buổi trình diễn thời trang mini?",
+      "text": "Mỗi lần đi thử quần áo cùng hội bạn, ai sẽ bước vào phòng thử với tám bộ đồ và tổ chức hẳn một buổi trình diễn thời trang mini nhỉ?",
       "requiresPlayers": 0
     },
     {
@@ -3382,7 +3382,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 3,
-      "text": "Bất ngờ chạm mặt người từng có một chút kỷ niệm ngại ngùng ngày xưa ngay trong thang máy, ai giữ phong thái sang chảnh đỉnh nhất?",
+      "text": "Bất ngờ chạm mặt người từng có tí kỷ niệm ngại ngùng ngày xưa ngay trong thang máy, ai giữ vẻ sang chảnh đỉnh nhất?",
       "requiresPlayers": 0
     },
     {
@@ -3390,7 +3390,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 3,
-      "text": "Nếu thi đấu môn \"nhịn cười khi cả bàn cùng trêu chọc bằng đủ kiểu mặt hài\", ai là bức tượng đá bất khả chiến bại của hội?",
+      "text": "Nếu thi đấu môn \"nhịn cười khi cả đám cùng trêu chọc bằng đủ kiểu mặt hài\", ai là bức tượng đá bất khả chiến bại của hội?",
       "requiresPlayers": 0
     },
     {
@@ -3398,7 +3398,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 3,
-      "text": "Trong buổi họp trực tuyến sáng sớm, ai dễ áp dụng chiến thuật \"áo sơ mi chỉn chu bên trên, quần ngủ thoải mái bên dưới\" nhất hội?",
+      "text": "Trong buổi họp trực tuyến sáng sớm, ai dễ áp dụng chiến thuật \"áo sơ mi chỉn chu bên trên, quần ngủ chill bên dưới\" nhất hội?",
       "requiresPlayers": 0
     },
     {
@@ -3406,7 +3406,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 3,
-      "text": "Nếu hai giờ sáng bỗng dưng có người nổi hứng học đan len, sắp lại danh sách nhạc hoặc nghiên cứu cách nuôi cá cảnh, đó là ai?",
+      "text": "Nếu hai giờ sáng bỗng dưng có người nổi hứng học đan len, sắp lại playlist hoặc nghiên cứu cách nuôi cá cảnh, đó là ai?",
       "requiresPlayers": 0
     },
     {
@@ -3414,7 +3414,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 3,
-      "text": "Ai đích thị là \"tổng đài hóng chuyện\" tốc độ cao: tin gì vừa râm ran đầu phố, mười phút sau cả bàn đã nghe bản tường thuật có phụ đề?",
+      "text": "Ai đích thị là \"tổng đài hóng chuyện\" tốc độ cao: tin gì vừa râm ran đầu phố, 10 phút sau cả đám đã nghe bản tường thuật có phụ đề?",
       "requiresPlayers": 0
     },
     {
@@ -3422,7 +3422,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 3,
-      "text": "Đứa nào dễ bị \"nghiệp quật\" tức thì nhất: vừa chê một kiểu tóc hay món đồ sến súa hôm trước, tuần sau lại mê tít không rời?",
+      "text": "Ai dễ bị \"nghiệp quật\" tức thì nhất: vừa chê một kiểu tóc hay món đồ sến súa hôm trước, tuần sau lại mê tít không rời?",
       "requiresPlayers": 0
     },
     {
@@ -3430,7 +3430,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 3,
-      "text": "Đứa nào dễ gặp pha \"nghiệp quật\" truyền kỳ nhất: vừa cười ha hả lúc bạn mình vấp bậc thềm thì đúng ba bước sau tự trượt chân theo?",
+      "text": "Ai dễ gặp pha \"nghiệp quật\" truyền kỳ nhất: vừa cười ha hả lúc bạn mình vấp bậc thềm thì đúng ba bước sau tự trượt chân theo?",
       "requiresPlayers": 0
     },
     {
@@ -3438,7 +3438,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 3,
-      "text": "Ai sẵn sàng xếp hàng bốn mươi lăm phút giữa nắng trưa để thử một món đang nổi rần rần rồi nhận xét ngắn gọn đúng hai chữ \"cũng ổn\"?",
+      "text": "Đứa nào sẵn sàng xếp hàng bốn mươi lăm phút giữa nắng trưa để thử một món đang nổi rần rần rồi nhận xét ngắn gọn đúng hai chữ \"cũng ổn\"?",
       "requiresPlayers": 0
     },
     {
@@ -3446,7 +3446,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 3,
-      "text": "Trong chuyến đi xa, ai có khả năng trở thành \"hướng dẫn viên tự phong\" hào hứng kể chuyện địa phương dù mới đọc lướt trên xe năm phút trước?",
+      "text": "Trong chuyến đi xa, ai có tài trở thành \"hướng dẫn viên tự phong\" háo hức kể chuyện địa phương dù mới đọc lướt trên xe 5 phút trước?",
       "requiresPlayers": 0
     },
     {
@@ -3454,7 +3454,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 3,
-      "text": "Giữa bàn này, ai hay lặn sâu vào các cuộc tranh luận phân tích tình tiết phim hay tiểu thuyết tới tận hai giờ sáng mới chịu đi ngủ?",
+      "text": "Ai hay lặn sâu vào các cuộc tranh luận phân tích tình tiết phim hay tiểu thuyết tới tận hai giờ sáng mới chịu đi ngủ?",
       "requiresPlayers": 0
     },
     {
@@ -3462,7 +3462,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 3,
-      "text": "Ai thuộc trường phái \"đi chơi theo tín hiệu vũ trụ\": đặt lịch dậy sớm thăm bảo tàng nhưng thấy trời hơi mát liền xoay sang ngủ bù tới chiều?",
+      "text": "Đứa nào thuộc trường phái \"đi chơi theo tín hiệu vũ trụ\": đặt lịch dậy sớm thăm bảo tàng nhưng thấy trời hơi mát liền xoay sang ngủ bù tới chiều?",
       "requiresPlayers": 0
     },
     {
@@ -3470,7 +3470,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 3,
-      "text": "Ai là \"chuyên gia nghiên cứu thị trường bất đắc dĩ\", chỉ định mua một chiếc quạt mini nhưng tra thông số kỹ như sắp mở xưởng sản xuất?",
+      "text": "Đứa nào là \"chuyên gia nghiên cứu thị trường bất đắc dĩ\", chỉ định mua một chiếc quạt mini nhưng tra thông số kỹ như sắp mở xưởng sản xuất?",
       "requiresPlayers": 0
     },
     {
@@ -3478,7 +3478,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 3,
-      "text": "Nếu một bé mèo hoang ngoài ngõ cứ nhất quyết đi theo tận cổng nhà không chịu rời, ai sẽ mềm lòng đặt ngay cho nó cái tên thật kêu?",
+      "text": "Thử tưởng tượng một bé mèo hoang ngoài ngõ cứ nhất quyết đi theo tận cổng nhà không chịu rời, ai sẽ mềm lòng đặt ngay cho nó cái tên thật kêu?",
       "requiresPlayers": 0
     },
     {
@@ -3486,7 +3486,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 3,
-      "text": "Đứa nào sở hữu tài thương lượng khéo léo bậc thầy, có thể thuyết phục cả nhóm đổi ý theo kế hoạch của mình mà ai cũng thấy vui vẻ?",
+      "text": "Đứa nào sở hữu tài thương lượng khéo léo bậc thầy, có thể dụ cả hội đổi ý theo kế hoạch của mình mà ai cũng thấy vui vẻ?",
       "requiresPlayers": 0
     },
     {
@@ -3494,7 +3494,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 3,
-      "text": "Ai hay bước vào quán cà phê mang đủ máy tính, sổ tay, bút nhớ dòng cực chuyên nghiệp rồi ngồi tám chuyện hết hai tiếng chưa gõ dòng nào?",
+      "text": "Ai hay bước vào quán cafe mang đủ máy tính, sổ tay, bút nhớ dòng cực chuyên nghiệp rồi ngồi tám chuyện hết 2 tiếng chưa gõ dòng nào?",
       "requiresPlayers": 0
     },
     {
@@ -3502,7 +3502,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 3,
-      "text": "Ai sở hữu lịch sinh hoạt như đang sống lệch múi giờ tận bên châu Âu dù suốt tháng qua chưa rời khỏi thành phố lấy một bước?",
+      "text": "Ai có lịch sinh hoạt như đang sống lệch múi giờ tận bên châu Âu dù suốt tháng qua chưa rời khỏi thành phố lấy một bước?",
       "requiresPlayers": 0
     },
     {
@@ -3510,7 +3510,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 3,
-      "text": "Khi cả nhóm định thử một trò hơi liều lĩnh vui nhộn, ai sẽ là \"quân sư quạt mo\" đứng ngoài cổ vũ hăng nhất thay vì đi trước?",
+      "text": "Khi cả hội định thử một trò hơi liều lĩnh vui, ai sẽ là \"quân sư quạt mo\" đứng ngoài cổ vũ hăng nhất thay vì đi trước?",
       "requiresPlayers": 0
     },
     {
@@ -3518,7 +3518,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 3,
-      "text": "Trong đầu luôn tự biên kịch sẵn chục màn đối đáp cực ngầu lúc tắm, nhưng ra gặp chuyện thật lại chỉ cười trừ cho êm xuôi?",
+      "text": "Trong đầu luôn tự biên kịch sẵn chục màn đối đáp cực ngầu lúc tắm, nhưng ra gặp chuyện thật lại chỉ cười trừ cho êm xuôi nhỉ?",
       "requiresPlayers": 0
     },
     {
@@ -3526,7 +3526,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 3,
-      "text": "Nếu vô tình được phóng viên truyền hình phỏng vấn bất ngờ ngoài phố, ai dễ lúng túng phát biểu một câu thành ảnh chế lan truyền khắp mạng?",
+      "text": "Nếu vô tình được phóng viên truyền hình phỏng vấn đột nhiên ngoài phố, ai dễ lúng túng phát biểu một câu thành ảnh chế lan truyền khắp mạng?",
       "requiresPlayers": 0
     },
     {
@@ -3534,7 +3534,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 3,
-      "text": "Nếu nửa đêm cả hội đói bụng giữa homestay không còn hàng quán mở cửa, ai sẽ lục tủ lạnh biến tấu được nồi mì gói thần sầu nhất?",
+      "text": "Thử tưởng tượng nửa đêm cả hội đói bụng giữa homestay không còn hàng quán mở cửa, ai sẽ lục tủ lạnh biến tấu được nồi mì gói thần sầu nhất?",
       "requiresPlayers": 0
     },
     {
@@ -3542,7 +3542,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 3,
-      "text": "Nếu cả hội đi săn mây lúc bốn giờ sáng, ai sẽ than mỏi chân từ bậc thang thứ mười nhưng lên tới đỉnh lại tạo dáng hăng nhất?",
+      "text": "Thử tưởng tượng cả hội đi săn mây lúc bốn giờ sáng, ai sẽ than mỏi chân từ bậc thang thứ mười nhưng lên tới đỉnh lại tạo dáng hăng nhất?",
       "requiresPlayers": 0
     },
     {
@@ -3550,7 +3550,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 3,
-      "text": "Ai là \"kho lưu trữ nhạc tuổi thơ\" bất ngờ nhất: giai điệu phim hoạt hình hay nhạc quảng cáo từ mười lăm năm trước vẫn thuộc lòng không trượt nhịp?",
+      "text": "Ai là \"kho lưu trữ nhạc tuổi thơ\" đột nhiên nhất: giai điệu phim hoạt hình hay nhạc quảng cáo từ mười lăm năm trước vẫn thuộc lòng không trượt nhịp?",
       "requiresPlayers": 0
     },
     {
@@ -3558,7 +3558,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 3,
-      "text": "Giữa bàn này, ai chuyên bảo \"tùy mọi người hết á\" nghe cực dễ tính, nhưng đưa ra năm lựa chọn lại nhẹ nhàng lắc đầu đủ cả năm?",
+      "text": "Ai hay bảo \"tùy mọi người hết á\" nghe cực dễ tính, nhưng đưa ra năm chọn lại nhẹ nhàng lắc đầu đủ cả năm?",
       "requiresPlayers": 0
     },
     {
@@ -3566,7 +3566,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 3,
-      "text": "Giữa bàn này, ai dễ bị chinh phục bởi mấy món quà tặng kèm nhỏ xinh như ly sứ, túi vải hay móc khóa hơn cả sản phẩm chính đang bán?",
+      "text": "Ai dễ bị chinh phục bởi mấy món quà tặng kèm nhỏ xinh như ly sứ, túi vải hay móc khóa hơn cả sản phẩm chính đang bán?",
       "requiresPlayers": 0
     },
     {
@@ -3574,7 +3574,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 3,
-      "text": "Đang ngồi ăn ở quán đông người mà loa bất ngờ phát đúng bản nhạc tủ của mình, ai sẽ không kìm được mà nhép miệng hát theo đầy nhập tâm?",
+      "text": "Đang ngồi ăn ở quán đông người mà loa đột nhiên phát đúng bản nhạc tủ của mình, ai sẽ không kìm được mà nhép miệng hát theo đầy nhập tâm?",
       "requiresPlayers": 0
     },
     {
@@ -3582,7 +3582,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 3,
-      "text": "Ai có giác quan thứ sáu siêu nhạy: chỉ cần nghe tiếng bước chân hoặc giọng nói qua cửa là đoán trúng phóc tâm trạng đối phương hôm đó?",
+      "text": "Ai có giác quan thứ sáu siêu nhạy: chỉ cần nghe tiếng bước chân hoặc giọng nói qua cửa là đoán trúng phóc mood đối phương hôm đó?",
       "requiresPlayers": 0
     },
     {
@@ -3590,7 +3590,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 3,
-      "text": "Khi dự án gặp trục trặc phút chót khiến cả đội hoang mang, ai sẽ tung một câu đùa cực tỉnh giúp mọi người hoàn hồn rồi xử lý gọn?",
+      "text": "Khi dự án gặp trục trặc phút chót khiến cả đội hoang mang, ai sẽ tung một câu đùa cực tỉnh giúp mọi người hoàn hồn rồi xử lý gọn nhỉ?",
       "requiresPlayers": 0
     },
     {
@@ -3598,7 +3598,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 3,
-      "text": "Giữa bàn này, ai hay lấy lý do \"kẹt xe khủng khiếp\" nghe đầy kịch tính trong khi cả hội đều biết thủ phạm mới gội đầu xong?",
+      "text": "Ai hay lấy lý do \"kẹt xe khủng khiếp\" nghe đầy kịch tính trong khi cả hội đều biết thủ phạm mới gội đầu xong?",
       "requiresPlayers": 0
     },
     {
@@ -3606,7 +3606,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 3,
-      "text": "Đếm 3-2-1, chỉ ngay người hay phản đối kịch liệt nhất lúc mới bàn kèo nhưng tới nơi lại là nhân vật chơi hết mình nhất hội!",
+      "text": "3-2-1, ai hay phản đối kịch liệt nhất lúc mới bàn kèo nhưng tới nơi lại là nhân vật chơi hết mình nhất hội?",
       "requiresPlayers": 0
     },
     {
@@ -3614,7 +3614,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 3,
-      "text": "Giữa bàn này, ai thuộc hệ \"khẩu xà tâm Phật\" — miệng cà khịa cả buổi không trượt phát nào nhưng hễ bạn cần lại chạy đi giúp đầu tiên?",
+      "text": "Ai thuộc hệ \"khẩu xà tâm Phật\" — miệng cà khịa cả buổi không trượt phát nào nhưng hễ bạn cần lại chạy đi giúp đầu tiên?",
       "requiresPlayers": 0
     },
     {
@@ -3622,7 +3622,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 3,
-      "text": "Ai có thói quen bấm nút thang máy ba lần liên tiếp dù đèn nút đã sáng rực, với niềm tin mãnh liệt rằng làm vậy thang sẽ chạy nhanh hơn?",
+      "text": "Ai hay bấm nút thang máy ba lần liên tiếp dù đèn nút đã sáng rực, với niềm tin mãnh liệt rằng làm vậy thang sẽ chạy nhanh hơn?",
       "requiresPlayers": 0
     },
     {
@@ -3630,7 +3630,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 3,
-      "text": "Giữa bàn này, ai có thói quen ăn từng thành phần tách biệt cực nghiêm túc: xử gọn phần rau trước mới chịu gắp sang thịt và cơm?",
+      "text": "Ai hay ăn từng thành phần tách biệt cực nghiêm túc: xử gọn phần rau trước mới chịu gắp sang thịt và cơm?",
       "requiresPlayers": 0
     },
     {
@@ -3638,7 +3638,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 3,
-      "text": "Ai sở hữu kỹ năng ngủ xuyên mọi khúc cua đèo dốc trên xe khách, đến lúc xe dừng hẳn vẫn ngơ ngác hỏi \"mình xuất phát chưa vậy\"?",
+      "text": "Ai có kỹ năng ngủ xuyên mọi khúc cua đèo dốc trên xe khách, đến lúc xe dừng hẳn vẫn ngơ ngác hỏi \"mình xuất phát chưa vậy\"?",
       "requiresPlayers": 0
     },
     {
@@ -3646,7 +3646,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 3,
-      "text": "Đếm 3-2-1, chỉ ngay người có khả năng biến một điệu nhảy thịnh hành cực ngầu thành phiên bản tấu hài khiến cả phòng cười chảy nước mắt!",
+      "text": "3-2-1, ai có tài biến một điệu nhảy thịnh hành cực ngầu thành phiên bản tấu hài khiến cả phòng cười chảy nước mắt?",
       "requiresPlayers": 0
     },
     {
@@ -3654,7 +3654,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 3,
-      "text": "Nếu tối thứ Sáu bất ngờ có người rủ cả nhóm bắt xe đêm đi ngắm bình minh ngoài biển khi chưa kịp gói đồ, thủ phạm nào đầu tiên?",
+      "text": "Nếu tối thứ Sáu đột nhiên có người rủ cả hội bắt xe đêm đi ngắm bình minh ngoài biển khi chưa kịp gói đồ, thủ phạm nào đầu tiên?",
       "requiresPlayers": 0
     },
     {
@@ -3662,7 +3662,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 3,
-      "text": "Đếm 3-2-1, chỉ ngay người hay tự nhủ \"lướt xem cho biết mẫu mã thôi\" rồi nửa tiếng sau đã nhận đủ thông báo xác nhận từ ba gian hàng!",
+      "text": "3-2-1, ai hay tự nhủ \"lướt xem cho biết mẫu mã thôi\" rồi nửa tiếng sau đã nhận đủ thông báo xác nhận từ ba gian hàng?",
       "requiresPlayers": 0
     },
     {
@@ -3670,7 +3670,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 3,
-      "text": "Đứa nào dễ rơi vào trạng thái \"đứng hình mất năm giây\" nhất khi bất ngờ bị cả hội mừng sinh nhật sớm kèm pháo giấy nổ rợp trời?",
+      "text": "Đứa nào dễ rơi vào trạng thái \"đứng hình mất năm giây\" nhất khi đột nhiên bị cả hội mừng sinh nhật sớm kèm pháo giấy nổ rợp trời?",
       "requiresPlayers": 0
     },
     {
@@ -3678,7 +3678,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 3,
-      "text": "Trong cuộc thi bịa một câu chuyện phiêu lưu nghe như thật trong sáu mươi giây không vấp chữ nào, ai xứng đáng giành điểm tuyệt đối?",
+      "text": "Trong cuộc thi bịa một câu chuyện phiêu lưu nghe như thật trong sáu mươi giây không vấp chữ nào, ai xứng đáng giành điểm tuyệt đối nhỉ?",
       "requiresPlayers": 0
     },
     {
@@ -3686,7 +3686,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 3,
-      "text": "Đếm 3-2-1, chỉ ngay nhân vật cứ tập trung làm việc được mười lăm phút lại tự thưởng cho mình ba mươi phút giải lao \"lấy cảm hứng\"!",
+      "text": "3-2-1, ai cứ tập trung làm việc được mười lăm phút lại tự thưởng cho mình 30 phút giải lao \"lấy cảm hứng\"?",
       "requiresPlayers": 0
     },
     {
@@ -3694,7 +3694,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 3,
-      "text": "Người nào có thể ngủ gật ngon lành trên mọi địa hình kỳ lạ, từ ghế chờ tiệm cắt tóc cho tới hàng ghế đầu rạp chiếu phim?",
+      "text": "Đứa nào có thể ngủ gật ngon lành trên mọi địa hình kỳ lạ, từ ghế chờ tiệm cắt tóc cho tới hàng ghế đầu rạp chiếu phim?",
       "requiresPlayers": 0
     },
     {
@@ -3702,7 +3702,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 3,
-      "text": "Ai có khả năng kết thân với bạn của bạn mình nhanh tới mức mười phút sau hai bên trò chuyện rôm rả hơn cả người giới thiệu?",
+      "text": "Ai có tài kết thân với bạn của bạn mình nhanh tới mức 10 phút sau hai bên trò chuyện rôm rả hơn cả người giới thiệu?",
       "requiresPlayers": 0
     },
     {
@@ -3710,7 +3710,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 3,
-      "text": "Ai có biệt tài kể lại một chuyện cỏn con thành bộ phim truyền hình kịch tính ba mùa chỉ nhờ giọng điệu và ánh mắt đầy biểu cảm?",
+      "text": "Ai có biệt tài kể lại một chuyện cỏn con thành phim truyền hình kịch tính ba mùa chỉ nhờ giọng điệu và ánh mắt đầy biểu cảm?",
       "requiresPlayers": 0
     },
     {
@@ -3718,7 +3718,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 3,
-      "text": "Gặp kiểu chốt cửa hay vòi nước cảm ứng thiết kế hơi lạ ở quán mới, ai dễ đứng loay hoay nghiên cứu như đang giải mật mã?",
+      "text": "Gặp kiểu chốt cửa hay vòi nước cảm ứng thiết kế hơi lạ ở quán mới, ai dễ đứng loay hoay nghiên cứu như đang giải mật mã nhỉ?",
       "requiresPlayers": 0
     },
     {
@@ -3726,7 +3726,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 3,
-      "text": "Đếm 3-2-1, chỉ ngay người hay gọi đồ ăn theo tâm trạng đói mắt đến mức cả bàn phải chung sức giải cứu mới ăn hết nổi!",
+      "text": "3-2-1, ai hay gọi đồ ăn theo mood đói mắt tới mức cả đám phải chung sức giải cứu mới ăn hết nổi?",
       "requiresPlayers": 0
     },
     {
@@ -3734,7 +3734,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 3,
-      "text": "Đếm 3-2-1, chỉ ngay người sẽ thân thiết với cô chủ homestay chỉ sau mười phút nhận phòng và được tặng thêm hẳn rổ trái cây vườn!",
+      "text": "3-2-1, ai sẽ thân thiết với cô chủ homestay chỉ sau 10 phút nhận phòng và được tặng thêm hẳn rổ trái cây vườn?",
       "requiresPlayers": 0
     },
     {
@@ -3742,7 +3742,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 3,
-      "text": "Ai thuộc phe mê phim kinh dị nhưng mỗi lần tới đoạn căng thẳng lại lấy tay che kín mặt rồi nhờ người ngồi cạnh kể lại diễn biến?",
+      "text": "Ai thuộc phe mê phim kinh dị nhưng mỗi lần tới đoạn căng thẳng lại lấy tay che kín mặt rồi nhờ người ngồi cạnh kể lại plot?",
       "requiresPlayers": 0
     },
     {
@@ -3750,7 +3750,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 3,
-      "text": "Ai hay lên kế hoạch học thêm ba bộ môn mới mỗi đầu năm, mua đủ dụng cụ tinh tươm rồi để đó làm vật trang trí góc phòng?",
+      "text": "Đứa nào hay lên kế hoạch học thêm ba bộ môn mới mỗi đầu năm, mua đủ dụng cụ tinh tươm rồi để đó làm vật trang trí góc phòng?",
       "requiresPlayers": 0
     },
     {
@@ -3758,7 +3758,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 3,
-      "text": "Ai có duyên tìm ra những tiệm đồ cũ hay cửa hàng thủ công ẩn sâu trong hẻm nhỏ với toàn món độc lạ chẳng đụng hàng ai?",
+      "text": "Ai có duyên tìm ra những tiệm đồ cũ hay tiệm thủ công ẩn sâu trong hẻm nhỏ với toàn món độc lạ chẳng đụng hàng ai?",
       "requiresPlayers": 0
     },
     {
@@ -3766,7 +3766,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 3,
-      "text": "Nếu sáng mai mở cửa thấy chiếc hộp bí ẩn ghi tên mình kèm bản đồ kho báu trong thành phố, ai sẽ xách xe đi giải mã ngay lập tức?",
+      "text": "Nếu sáng mai mở cửa thấy chiếc hộp bí ẩn ghi tên mình kèm bản đồ kho báu trong thành phố, ai sẽ xách xe đi giải mã liền?",
       "requiresPlayers": 0
     },
     {
@@ -3774,7 +3774,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 3,
-      "text": "Ai nắm giữ bí kíp \"chụp ảnh tự cứu nguy\": đứng cạnh bức tường trơn bình thường vẫn tạo dáng ra bộ hình trông như bìa tạp chí thời trang?",
+      "text": "Đứa nào nắm giữ bí kíp \"chụp ảnh tự cứu nguy\": đứng cạnh bức tường trơn bình thường vẫn tạo dáng ra bộ hình trông như bìa tạp chí thời trang?",
       "requiresPlayers": 0
     },
     {
@@ -3782,7 +3782,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 3,
-      "text": "Ai sở hữu tài trình bày ý tưởng thuyết phục đến mức cả nhóm tin sái cổ dù bản nháp mới chỉ được nghĩ ra mười phút trước?",
+      "text": "Ai có tài trình bày ý tưởng dụ tới mức cả hội tin sái cổ dù bản nháp mới chỉ được nghĩ ra 10 phút trước?",
       "requiresPlayers": 0
     },
     {
@@ -3790,7 +3790,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 3,
-      "text": "Ai tự hào cài nhắc nhở từng khung giờ cực gọn trên lịch, để rồi mỗi lần chuông reo lại điềm nhiên bấm hoãn sang ngày mai?",
+      "text": "Ai tự hào cài nhắc nhở từng giờ cực gọn trên lịch, để rồi mỗi lần chuông reo lại điềm nhiên bấm hoãn sang ngày mai?",
       "requiresPlayers": 0
     },
     {
@@ -3798,7 +3798,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 3,
-      "text": "Nếu cả nhóm mở phiên tòa vui xử vụ \"chuyên đọc lướt chuyện nhóm trong im lặng rồi ba ngày sau mới thả đúng một nút cười\", chỉ ai?",
+      "text": "Nếu cả hội mở phiên tòa vui xử vụ \"chuyên đọc lướt chuyện nhóm trong im lặng rồi ba ngày sau mới thả đúng một nút cười\", chỉ ai?",
       "requiresPlayers": 0
     },
     {
@@ -3806,7 +3806,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 3,
-      "text": "Lỡ vấp nhẹ chân ngoài vỉa hè, ai sẽ lập tức chuyển sang dáng đi bộ thể dục đầy tự tin như thể vừa cố tình khởi động khớp gối?",
+      "text": "Lỡ vấp nhẹ chân ngoài vỉa hè, ai sẽ liền chuyển sang dáng đi bộ thể dục đầy tự tin như thể vừa cố tình khởi động khớp gối?",
       "requiresPlayers": 0
     },
     {
@@ -3814,7 +3814,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 3,
-      "text": "Giữa lúc mọi người đang tập trung nghe câu chuyện xúc động, ai dễ bất ngờ hắt xì vang dội hoặc làm rơi nắp chai phá tan bầu không khí?",
+      "text": "Giữa lúc mọi người đang tập trung nghe câu chuyện xúc động, ai dễ đột nhiên hắt xì vang dội hoặc làm rơi nắp chai phá tan bầu không khí?",
       "requiresPlayers": 0
     },
     {
@@ -3822,7 +3822,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 3,
-      "text": "Ai mang danh hiệu \"chuyên gia thẩm định vị giác khó tính\", nước dùng thiếu chút gừng hay dư xíu đường là phát hiện ngay từ thìa đầu?",
+      "text": "Đứa nào mang danh hiệu \"chuyên gia thẩm định vị giác khó tính\", nước dùng thiếu chút gừng hay dư xíu đường là phát hiện ngay từ thìa đầu?",
       "requiresPlayers": 0
     },
     {
@@ -3830,7 +3830,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 3,
-      "text": "Đi công viên giải trí có tàu lượn siêu tốc, ai sẽ hăng hái rủ cả nhóm xếp hàng rồi sát giờ lên ghế lại xung phong đứng dưới giữ túi?",
+      "text": "Đi công viên giải trí có tàu lượn siêu tốc, ai sẽ hăng hái rủ cả hội xếp hàng rồi sát giờ lên ghế lại xung phong đứng dưới giữ túi?",
       "requiresPlayers": 0
     },
     {
@@ -3838,7 +3838,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 3,
-      "text": "Nếu một đêm mất ngủ, ai dễ rơi vào hố đen xem liền mười tập video hướng dẫn dựng nhà gỗ giữa rừng hoặc phục chế đồng hồ cổ?",
+      "text": "Thử tưởng tượng một đêm mất ngủ, ai dễ rơi vào hố đen xem liền mười tập video hướng dẫn dựng nhà gỗ giữa rừng hoặc phục chế đồng hồ cổ?",
       "requiresPlayers": 0
     },
     {
@@ -3846,7 +3846,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 3,
-      "text": "Đang chuẩn bị đứng dậy ra về đúng giờ như đã hứa, ai dễ bị dụ ở lại thêm \"đúng một ván nữa thôi\" rồi ngồi tới lúc quán dọn ghế?",
+      "text": "Đang chuẩn bị đứng dậy ra về đúng giờ như đã hứa, ai dễ bị dụ ở lại thêm \"đúng một ván nữa thôi\" rồi ngồi tới lúc quán dọn ghế nhỉ?",
       "requiresPlayers": 0
     },
     {
@@ -3854,7 +3854,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 3,
-      "text": "Người nào cứ nhận bưu kiện giao tới là phải bóp sạch từng hạt xốp chống sốc nghe lách tách mới thấy trọn vẹn niềm vui mở hộp?",
+      "text": "Đứa nào cứ nhận bưu kiện giao tới là phải bóp sạch từng hạt xốp chống sốc nghe lách tách mới thấy trọn niềm vui mở hộp?",
       "requiresPlayers": 0
     },
     {
@@ -3862,7 +3862,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 3,
-      "text": "Bất chợt mất mạng Internet trên toàn thành phố suốt hai mươi bốn giờ, ai sẽ là người tận hưởng cảm giác bình yên đó hạnh phúc nhất bàn?",
+      "text": "Bất chợt mất mạng Internet trên toàn thành phố suốt hai mươi bốn giờ, ai sẽ là người tận hưởng cảm giác bình yên đó hạnh phúc nhất bàn nhỉ?",
       "requiresPlayers": 0
     },
     {
@@ -3870,7 +3870,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 3,
-      "text": "Đếm 3-2-1, chỉ ngay cao thủ \"đọc vị thực đơn\" — ghé quán lạ cỡ nào cũng chọn trúng món ngon nhất ngay từ lần đầu tiên!",
+      "text": "Đếm 3-2-1, chỉ ngay cao thủ \"đọc vị menu\" — ghé quán lạ cỡ nào cũng chọn trúng món ngon nhất ngay từ lần đầu tiên?",
       "requiresPlayers": 0
     },
     {
@@ -3878,7 +3878,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 3,
-      "text": "Trong mùa ôn thi hoặc chạy dự án căng thẳng, ai hay vừa than \"lần này chắc toang mất\" nhưng kết quả lúc nào cũng lọt nhóm dẫn đầu?",
+      "text": "Trong mùa ôn thi hoặc chạy dự án căng thẳng, ai hay vừa than \"lần này chắc toang mất\" nhưng kết quả lúc nào cũng lọt nhóm dẫn đầu nhỉ?",
       "requiresPlayers": 0
     },
     {
@@ -3886,7 +3886,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 3,
-      "text": "Đếm 3-2-1, chỉ ngay nhân vật dễ bị \"nghiệp quật\" nhất: hôm qua vừa chê bạn lề mề thì hôm nay tự lập kỷ lục đến muộn!",
+      "text": "3-2-1, ai dễ bị \"nghiệp quật\" nhất: hôm qua vừa chê bạn lề mề thì hôm nay tự lập kỷ lục đến muộn?",
       "requiresPlayers": 0
     },
     {
@@ -3894,7 +3894,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 3,
-      "text": "Người nào lúc nào cũng nhiệt tình làm \"ông tơ bà nguyệt\" ghép đôi cho bạn bè trong khi chuyện tình cảm của chính mình vẫn bỏ ngỏ?",
+      "text": "Đứa nào lúc nào cũng nhiệt tình làm \"ông tơ bà nguyệt\" ghép đôi cho hội bạn trong khi chuyện tình cảm của chính mình vẫn bỏ ngỏ?",
       "requiresPlayers": 0
     },
     {
@@ -3902,7 +3902,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 3,
-      "text": "Ai dễ mang chấp niệm kỳ lạ với mấy chuyện siêu vụn vặt, kiểu như nhất quyết phải thắng bằng được một ván oẳn tù tì mới chịu về?",
+      "text": "Ai dễ mang chấp niệm kỳ lạ với mấy chuyện siêu vụn vặt, kiểu như cứ phải thắng bằng được một ván oẳn tù tì mới chịu về?",
       "requiresPlayers": 0
     },
     {
@@ -3910,7 +3910,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 3,
-      "text": "Đếm 3-2-1, chỉ ngay người dễ trả lời nhầm \"dạ em cảm ơn cô\" với bạn thu ngân trẻ măng bằng tuổi mình rồi ngại đỏ cả mang tai!",
+      "text": "3-2-1, ai dễ trả lời nhầm \"dạ em cảm ơn cô\" với bạn thu ngân trẻ măng bằng tuổi mình rồi ngại đỏ cả mang tai?",
       "requiresPlayers": 0
     },
     {
@@ -3918,7 +3918,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 3,
-      "text": "Đang ngồi ăn ngon lành mà nghe tin tiệm bên cạnh có mẻ bánh mới ra lò, ai lập tức rủ cả hội \"ăn xong mình sang làm tăng tráng miệng\"?",
+      "text": "Đang ngồi ăn ngon lành mà nghe tin tiệm bên cạnh có mẻ bánh mới ra lò, ai liền rủ cả hội \"ăn xong mình sang làm tăng tráng miệng\"?",
       "requiresPlayers": 0
     },
     {
@@ -3926,7 +3926,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 3,
-      "text": "Ai có biệt tài đi du lịch chỗ nào cũng vô tình bấm được tấm hình \"nghìn năm có một\" dính đúng khoảnh khắc siêu hài của người qua đường?",
+      "text": "Ai có biệt tài đi chơi xa chỗ nào cũng vô tình bấm được tấm hình \"để đời\" dính đúng khoảnh khắc siêu hài của người qua đường?",
       "requiresPlayers": 0
     },
     {
@@ -3934,7 +3934,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 3,
-      "text": "Người nào hay bị cuốn vào trò chơi điện tử giải trí nhẹ nhàng kiểu xếp kẹo, ghép hình rồi chơi hăng say tới mức quên luôn giờ ăn tối?",
+      "text": "Đứa nào hay bị cuốn vào game giải trí nhẹ nhàng kiểu xếp kẹo, ghép hình rồi chơi hăng say tới mức quên luôn giờ ăn tối?",
       "requiresPlayers": 0
     },
     {
@@ -3942,7 +3942,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 3,
-      "text": "Đếm 3-2-1, chỉ ngay nhân vật dám xin rút khỏi kèo đi chơi vì lý do vô cùng chân thật là \"tự dưng thấy chiếc gối hôm nay quá êm\"!",
+      "text": "3-2-1, ai dám xin rút khỏi kèo đi chơi vì lý do siêu thật lòng là \"tự dưng thấy chiếc gối hôm nay quá êm\"?",
       "requiresPlayers": 0
     },
     {
@@ -3950,7 +3950,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 3,
-      "text": "Đi siêu thị vào khung giờ tối, ai dễ bị thu hút nhất bởi quầy bánh mới nướng và những kệ hàng trưng bày dùng thử miễn phí?",
+      "text": "Đi siêu thị vào giờ tối, ai dễ bị thu hút nhất bởi quầy bánh mới nướng và những kệ hàng trưng bày dùng thử miễn phí?",
       "requiresPlayers": 0
     },
     {
@@ -3958,7 +3958,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 3,
-      "text": "Đếm 3-2-1, chỉ ngay người sẽ hô hào chạy ù vào phòng nhanh nhất nếu nghe tiếng mèo kêu đêm khuya giữa sân homestay trên đồi!",
+      "text": "3-2-1, ai sẽ hô hào chạy ù vào phòng nhanh nhất nếu nghe tiếng mèo kêu đêm khuya giữa sân homestay trên đồi?",
       "requiresPlayers": 0
     },
     {
@@ -3966,7 +3966,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 3,
-      "text": "Ai có năng khiếu ứng biến thượng thừa khi lỡ quên kịch bản, vẫn nói lưu loát đến mức khán giả tưởng đó là tiết mục chính?",
+      "text": "Ai có tài ứng biến thượng thừa khi lỡ quên kịch bản, vẫn nói lưu loát tới mức khán giả tưởng đó là tiết mục chính?",
       "requiresPlayers": 0
     },
     {
@@ -3974,7 +3974,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 3,
-      "text": "Giữa bàn này, ai dễ quên tắt micro hoặc chia sẻ nhầm màn hình danh sách quán ăn khi đang họp nhóm khiến cả đội cười vỡ trận?",
+      "text": "Ai dễ quên tắt micro hoặc chia sẻ nhầm màn hình danh sách quán ăn khi đang họp nhóm khiến cả đội cười vỡ trận?",
       "requiresPlayers": 0
     },
     {
@@ -3982,7 +3982,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 3,
-      "text": "Cứ đến tối Chủ nhật chuẩn bị tuần mới, ai lại rơi vào nỗi tiếc nuối ngày nghỉ nên quyết thức trắng tới gần sáng cho đỡ uổng?",
+      "text": "Tối chủ nhật, ai tiếc cuối tuần đến mức nhìn đồng hồ mà tự thương mình?",
       "requiresPlayers": 0
     },
     {
@@ -3990,7 +3990,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 3,
-      "text": "Giữa bàn này, ai hay đóng vai \"phụ huynh nghiêm khắc\" nhắc cả nhóm mặc áo khoác, ăn uống tử tế nhưng rốt cuộc vẫn chiều tụi bạn hết nấc?",
+      "text": "Ai hay nhắc cả nhóm mang áo, ăn đúng bữa nhưng cũng chiều tụi bạn nhất?",
       "requiresPlayers": 0
     },
     {
@@ -3998,7 +3998,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 3,
-      "text": "Đếm 3-2-1, chỉ ngay nhân vật hay đứng trước gương tập diễn biểu cảm trả lời phỏng vấn ngôi sao như đang nhận giải thưởng lớn!",
+      "text": "Đứa nào soi gương tự tập trả lời phỏng vấn như sắp nhận giải Oscar?",
       "requiresPlayers": 0
     },
     {
@@ -4006,7 +4006,7 @@ export const VOTE_DECK: Deck = {
       "deckId": "vote_vn",
       "type": "vote",
       "level": 3,
-      "text": "Ai có thể vừa đeo tai nghe không phát nhạc vừa điềm nhiên lướt ngang qua bạn thân mà chẳng hay biết vì tâm hồn đang du hành vũ trụ?",
+      "text": "Tai nghe không mở nhạc mà vẫn đi lướt qua bạn thân, ai hay bay hồn thế?",
       "requiresPlayers": 0
     }
   ]

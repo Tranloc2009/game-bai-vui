@@ -184,7 +184,7 @@ export function SetupScreen({
             Ai tham gia?
           </h1>
           <p className="text-sm text-slate-300">
-            Nhập tên (biệt danh vui cũng được) để thẻ tự gọi tên công bằng, hoặc bỏ qua để chơi ngay.
+            Điểm danh hội mình nào! Dùng tên thật hay biệt danh đều được, hoặc bỏ qua để chơi luôn.
           </p>
         </div>
 

@@ -6,17 +6,17 @@ export const HEAT_LEVEL_META: Record<
 > = {
   1: {
     label: 'Nhẹ',
-    shortDesc: 'Thoải mái, dễ mở lời',
+    shortDesc: 'Chill, mở màn thôi',
     badgeClass: 'border-emerald-400/35 bg-emerald-500/15 text-emerald-200',
   },
   2: {
     label: 'Vừa',
-    shortDesc: 'Vui nhộn, tương tác sôi nổi',
+    shortDesc: 'Lầy một chút',
     badgeClass: 'border-amber-400/35 bg-amber-500/15 text-amber-200',
   },
   3: {
     label: 'Gắt',
-    shortDesc: 'Táo bạo, bất ngờ hoặc sâu sắc',
+    shortDesc: 'Khó đỡ hoặc deep',
     badgeClass: 'border-rose-400/35 bg-rose-500/15 text-rose-200',
   },
 };

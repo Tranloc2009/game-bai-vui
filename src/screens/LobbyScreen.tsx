@@ -22,9 +22,9 @@ const LENGTH_OPTIONS: { value: GameLengthOption; label: string }[] = [
   { value: 30, label: '30' }, { value: 60, label: '60' }, { value: 100, label: '100' }, { value: 'all', label: 'Tất cả' },
 ];
 const HEAT_OPTIONS: { levels: HeatLevel[]; label: string; caption: string; mark: string }[] = [
-  { levels: [1], label: 'Nhẹ nhàng', caption: 'Làm quen', mark: '✦' },
-  { levels: [1, 2], label: 'Vui hết mình', caption: 'Bạn bè thân', mark: '✷' },
-  { levels: [1, 2, 3], label: 'Oái ăm', caption: 'Đủ mọi thử thách', mark: '✺' },
+  { levels: [1], label: 'Chill thôi', caption: 'Khởi động nhẹ', mark: '✦' },
+  { levels: [1, 2], label: 'Hơi lầy', caption: 'Hội bạn thân', mark: '✷' },
+  { levels: [1, 2, 3], label: 'Lầy hết nấc', caption: 'Cả những câu khó đỡ', mark: '✺' },
 ];
 
 export function LobbyScreen({
@@ -64,7 +64,7 @@ export function LobbyScreen({
           <div className="party-hero-copy">
             <p className="party-kicker"><span></span> Trò chơi nhóm · Truth or Dare</p>
             <h1>Thật lòng<br /><em>hay</em> thử thách<span className="party-logo-dot">?</span></h1>
-            <p className="party-hero-description">Một chiếc điện thoại, cả nhóm bạn và những câu hỏi không ngờ tới. Bạn chọn sự thật hay dám làm?</p>
+            <p className="party-hero-description">Tụ tập đông đủ rồi thì bốc bài thôi. Từ chuyện crush, hội bạn đến mấy pha quê muốn độn thổ!</p>
             <div className="party-hero-facts"><span><Users size={17} /> 2–20 người</span><span><Layers size={17} /> {totalCatalog.toLocaleString('vi-VN')} lá</span></div>
           </div>
           <div className="party-hero-art" aria-hidden="true">
@@ -97,16 +97,16 @@ export function LobbyScreen({
             </div>
             <button type="button" role="switch" aria-checked={surpriseOn} data-testid="surprise-toggle" onClick={changeSurprises} className="party-surprise-toggle">
               <span className="party-surprise-icon"><Sparkles size={20}/></span>
-              <span><strong>Sự kiện bất ngờ</strong><small>Mini-game, luật ngầm, thử tài đồng đội</small></span>
+              <span><strong>Thêm cú plot twist</strong><small>Chỉ tay, đấu phản xạ, luật bất ngờ</small></span>
               <span className={`party-switch ${surpriseOn ? 'is-on' : ''}`}><i></i></span>
             </button>
           </div>
         </section>
         <div className="party-start">
           <div><strong>{metrics.finalCardCount} lá sẵn sàng</strong><p>Không có câu trùng trong cùng ván.</p></div>
-          <button type="button" disabled={!canContinue} onClick={onProceedToSetup} data-testid="lobby-continue-btn" className="party-primary-button">Bắt đầu <ArrowRight size={20}/></button>
+          <button type="button" disabled={!canContinue} onClick={onProceedToSetup} data-testid="lobby-continue-btn" className="party-primary-button">Vào kèo <ArrowRight size={20}/></button>
         </div>
-        <p className="party-footnote">Mọi thử thách đều tự nguyện. Hãy tôn trọng lựa chọn của nhau và bỏ qua bất kỳ lúc nào.</p>
+        <p className="party-footnote">Vui là chính nha. Không thoải mái thì cứ bỏ qua, không ai ép ai.</p>
       </main>
       <ConfirmDialog open={confirmDiscardOpen} title="Bỏ ván đang chơi?" description="Ván cũ sẽ được xóa để tạo ván mới." onClose={() => setConfirmDiscardOpen(false)} actions={[
         {label:'Giữ lại',variant:'secondary',onClick:() => setConfirmDiscardOpen(false)},

@@ -1,5 +1,11 @@
 # Bốc Bài — Party Card Table Mode (Offline-First PWA)
 
+## V4 - Gen Z Party
+
+V4 refreshes the Vietnamese voice across the same 5,000-card catalog: school life, group chats, crushes, friend-group plans, relatable awkward moments, fast comedy and more intimate but respectful conversation. The core Truth or Dare, opt-in pairing, offline play and free-skip mechanics remain unchanged. Existing saved rounds retain the card text from when they were created; start a new round to draw from the updated catalog.
+
+Use `npm run validate:decks -- --strict-near-dup` to validate the complete catalog, and `npm run audit:v4` to compare IDs, card metadata and changed text with the local V3 baseline. The audit verifies structural and lexical properties, not how entertaining every card is for every friend group.
+
 ## V3 — Truth or Dare / Bốc Bài
 
 V3 keeps the original offline engine and expands the catalog toward a single Truth or Dare experience. Instead of choosing separate thematic games, the current player first chooses **Truth** or **Dare**, then reveals a compatible card. Optional surprise events include the existing vote, speed, mini-game and temporary rules. The turn wheel animates the fair preselected player (it does not override shuffle-bag fairness). The redraw power removes the revealed rejected card from the session so it cannot come back.

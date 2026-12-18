@@ -3,7 +3,7 @@ import type { Deck } from '../../types/game';
 export const SPEED_DECK: Deck = {
   "id": "speed_vn",
   "name": "5 Giây",
-  "subtitle": "Kể 3 điều thật nhanh trong 5 giây",
+  "subtitle": "5 giây kể 3 thứ: bí là cười!",
   "category": "speed",
   "themeColor": "#06B6D4",
   "accentGradient": "from-cyan-500 to-blue-600",
@@ -14,7 +14,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "{A}, kể nhanh 3 biểu tượng cảm xúc emoji được dùng nhiều nhất khi nhắn tin!",
+      "text": "{A}, kể tên 3 món cứu đói ở căn tin.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -24,7 +24,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "{A}, kể nhanh 3 địa điểm du lịch vùng núi mát mẻ ở Việt Nam!",
+      "text": "{A}, nói 3 thứ kiểu gì cũng quên đem theo ngày đi học.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -34,7 +34,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "{A}, kể nhanh 3 đồ vật quen thuộc hầu như luôn nằm trong cốp xe máy!",
+      "text": "{A}, kể 3 ứng dụng vừa mở ra là quên mất thời gian.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -44,7 +44,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "{A}, kể nhanh 3 thứ quen thuộc nhắc tới là thấy ngay không khí Trung Thu!",
+      "text": "{A}, chỉ ra 3 món đồ bé xíu mà để đâu cũng mất.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -54,7 +54,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "{A}, kể nhanh 3 thứ ngoài đời có màu vàng rực nhìn là thấy tươi tỉnh!",
+      "text": "{A}, bắn tên 3 món ăn vặt nghe tiếng rộp rộp là thèm.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -64,7 +64,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "{A}, kể nhanh 3 món bún hoặc phở nước quen thuộc của người Việt!",
+      "text": "{A}, kể 3 kiểu tóc dễ thấy ở sân trường.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -74,7 +74,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "{A}, kể nhanh 3 thể loại phim chiếu rạp được nhiều khán giả yêu thích!",
+      "text": "{A}, nêu 3 thứ phải tìm trước khi ra khỏi nhà.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -84,7 +84,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "{A}, kể nhanh 3 môn thể thao thi đấu bằng trái bóng!",
+      "text": "{A}, kể 3 trò hồi tiểu học hay chơi giờ ra chơi.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -94,7 +94,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "{A}, kể nhanh 3 loài thú cưng được nhiều gia đình yêu thích nuôi trong nhà!",
+      "text": "{A}, nói 3 ký hiệu emoji dùng thay chữ OK.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -104,7 +104,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "{A}, kể nhanh 3 việc đầu tiên bạn thường làm sau khi thức dậy buổi sáng!",
+      "text": "{A}, bắn tên 3 món đứng đầu menu trà sữa.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -114,7 +114,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "{A}, nếu tàng hình được 1 tiếng, kể nhanh 3 nơi bạn muốn ghé tham quan!",
+      "text": "{A}, kể 3 âm thanh báo hiệu lớp sắp tan.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -124,7 +124,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "{A}, kể nhanh 3 món văn phòng phẩm quen thuộc trên bàn học hoặc bàn làm việc!",
+      "text": "{A}, gọi tên 3 thứ có trên bàn của đứa mê vẽ.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -134,7 +134,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "{A}, gọi tên 3 phụ kiện công nghệ quen thuộc hay đi kèm điện thoại hoặc laptop!",
+      "text": "{A}, kể 3 thứ bỏ trong túi áo khoác được.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -144,7 +144,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "{A}, gọi tên 3 hòn đảo du lịch nổi tiếng mà người Việt hay đi nghỉ mát!",
+      "text": "{A}, nói 3 môn thể thao cần một quả bóng.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -154,7 +154,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "{A}, gọi tên 3 món đồ không thể thiếu trên bàn ăn gia đình!",
+      "text": "{A}, tìm 3 thứ màu tím trong tủ đồ.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -164,7 +164,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "{A}, gọi tên 3 câu chúc Tết ý nghĩa người Việt hay nói dịp đầu năm!",
+      "text": "{A}, kể 3 món ăn sáng mua trên đường đi học.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -174,7 +174,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "{A}, gọi tên 3 thứ quen thuộc có hai màu trắng và đen đi cùng nhau!",
+      "text": "{A}, bắn tên 3 con vật trông như lúc nào cũng cười.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -184,7 +184,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "{A}, gọi tên 3 loại topping phổ biến nhất khi gọi trà sữa!",
+      "text": "{A}, kể 3 thứ thường xuất hiện trong một hộp bút hết sức lộn xộn.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -194,7 +194,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "{A}, gọi tên 3 loại nhạc cụ có dây hoặc có phím ai cũng từng nghe qua!",
+      "text": "{A}, nói 3 kiểu quà sinh nhật nhỏ mà dễ thương.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -204,7 +204,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "{A}, gọi tên 3 môn thể thao người chơi phải cầm vợt!",
+      "text": "{A}, nêu 3 thứ hay đặt cạnh một chiếc gương.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -214,7 +214,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "{A}, gọi tên 3 loài hoa rực rỡ hay thấy ngoài công viên hoặc tiệm hoa!",
+      "text": "{A}, gọi tên 3 loại nước ép màu cam hoặc đỏ.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -224,7 +224,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "{A}, gọi tên 3 thói quen giúp nhiều người dễ chìm vào giấc ngủ buổi tối!",
+      "text": "{A}, kể 3 loài hoa hay được vẽ ở góc vở.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -234,7 +234,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "{A}, giả sử sáng mai trời có tuyết rơi, gọi tên 3 việc bạn làm ngay!",
+      "text": "{A}, tìm 3 thứ dùng để che nắng.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -244,7 +244,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "{A}, gọi tên 3 môn học hồi đi học khiến nhiều bạn vừa mê vừa run!",
+      "text": "{A}, nói 3 điểm đến hợp đi chơi sau giờ kiểm tra.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -254,7 +254,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "{A}, nêu liền 3 ứng dụng phổ biến giúp đặt đồ ăn hoặc gọi xe ở Việt Nam!",
+      "text": "{A}, kể 3 kiểu kẹo ăn một viên xong muốn ăn tiếp.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -264,7 +264,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "{A}, nêu liền 3 địa danh nổi tiếng nhắc tới là nhớ ngay Hà Nội!",
+      "text": "{A}, bắn 3 tên nhân vật hoạt hình có đôi tai tròn.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -274,7 +274,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "{A}, nêu liền 3 vật dụng dùng để dọn dẹp nhà cửa mỗi cuối tuần!",
+      "text": "{A}, kể 3 món cùng ăn với tương ớt.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -284,7 +284,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "{A}, nêu liền 3 loài hoa hoặc cây cảnh đặc trưng trưng nhà ngày Tết!",
+      "text": "{A}, nói tên 3 loại trái cây cắt ra có nhiều hạt.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -294,7 +294,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "{A}, nêu liền 3 loài vật có tên tiếng Việt bắt đầu bằng chữ C!",
+      "text": "{A}, kể 3 thứ mua xong thường được tặng kèm ống hút.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -304,7 +304,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "{A}, nêu liền 3 món ăn vặt cổng trường từng khiến học sinh mê mẩn!",
+      "text": "{A}, liệt kê 3 việc làm được bằng một tay.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -314,7 +314,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "{A}, nêu liền 3 nhân vật hoạt hình tuổi thơ cực kỳ nổi tiếng!",
+      "text": "{A}, bắn 3 môn học có nhiều hình vẽ hoặc sơ đồ.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -324,7 +324,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "{A}, nêu liền 3 hoạt động thể dục quen mắt ở công viên mỗi sáng sớm!",
+      "text": "{A}, kể 3 món thích đem theo khi picnic.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -334,7 +334,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "{A}, nêu liền 3 hiện tượng thời tiết dễ gặp ở Việt Nam quanh năm!",
+      "text": "{A}, nói 3 từ dùng để gọi bạn cực thân.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -344,7 +344,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "{A}, nêu liền 3 việc hay làm vào một ngày cuối tuần mưa tầm tã ở nhà!",
+      "text": "{A}, kể 3 món quần áo có túi.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -354,7 +354,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "{A}, nếu quay về tuổi thơ 1 ngày, nêu liền 3 thứ bạn muốn ăn hoặc chơi lại!",
+      "text": "{A}, gọi tên 3 con vật thích ngâm mình trong nước.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -364,7 +364,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "{A}, nêu liền 3 khu vực quen thuộc ai đi học cũng từng ghé trong trường!",
+      "text": "{A}, kể 3 thứ phải cắm sạc.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -374,7 +374,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "{A}, nói ngay 3 phím quen thuộc nhất trên bàn phím máy tính!",
+      "text": "{A}, bắn tên 3 kiểu bánh có thể cầm ăn không cần đĩa.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -384,7 +384,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "{A}, nói nhanh 3 điểm check-in quen thuộc khi ghé Thành phố Hồ Chí Minh!",
+      "text": "{A}, nói 3 món hay mua lúc phố lên đèn.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -394,7 +394,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "{A}, nói ngay 3 thứ quen mặt luôn có sẵn trong phòng tắm!",
+      "text": "{A}, kể 3 đồ chơi dễ lọt xuống gầm sofa.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -404,7 +404,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "{A}, nói ngay 3 hoạt động truyền thống gia đình hay làm trước giao thừa!",
+      "text": "{A}, tìm 3 thứ tròn như cái đĩa.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -414,7 +414,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "{A}, nói ngay 3 đồ vật quen thuộc trong nhà bắt đầu bằng chữ B!",
+      "text": "{A}, nói 3 đồ dùng học tập bắt đầu bằng chữ T.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -424,7 +424,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "{A}, nói ngay 3 loại nước chấm quen mặt trên mâm cơm Việt!",
+      "text": "{A}, gọi tên 3 thứ lạnh tan chảy khi để lâu.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -434,7 +434,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "{A}, nói ngay 3 thứ quen thuộc hay thấy khi đi xem phim ngoài rạp!",
+      "text": "{A}, bắn tên 3 loại nhạc hay bật trên xe đi chơi.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -444,7 +444,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "{A}, nói ngay 3 động tác khởi động cơ bản trước khi tập thể dục!",
+      "text": "{A}, kể 3 thứ hay phải treo lên cho khô.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -454,7 +454,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "{A}, nói ngay 3 loài động vật có sọc hoặc đốm trên bộ lông!",
+      "text": "{A}, nói 3 màu hay dùng để gạch bài trong sách.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -464,7 +464,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "{A}, nói ngay 3 thứ người Việt rất hay mua mỗi khi ghé cửa hàng tiện lợi!",
+      "text": "{A}, kể 3 nơi có hàng người đứng chờ.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -474,7 +474,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "{A}, giả sử mở quán cà phê riêng, nói ngay 3 món chủ đạo bạn đưa lên menu!",
+      "text": "{A}, tìm 3 thứ có nắp bật.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -484,7 +484,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "{A}, nói ngay 3 việc học sinh hay tranh thủ làm vào giờ ra chơi!",
+      "text": "{A}, kể 3 món đồ mặc vào chân.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -494,7 +494,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "{A}, kể liền 3 sự cố công nghệ nho nhỏ hay làm người ta sốt ruột!",
+      "text": "{A}, bắn 3 tên con vật hay xuất hiện trên sticker.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -504,7 +504,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "Trong 5 giây, {A} kể 3 nước châu Á mà khách Việt rất thích đi du lịch!",
+      "text": "{A}, kể 3 thứ bạn có thể gấp gọn.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -514,7 +514,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "{A}, kể liền 3 đồ dùng bằng điện hầu như nhà nào cũng có trong bếp!",
+      "text": "{A}, nói 3 món ăn phải bóc vỏ trước khi dùng.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -524,7 +524,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "{A}, kể liền 3 trang phục truyền thống mang đậm nét văn hóa Việt Nam!",
+      "text": "{A}, gọi tên 3 thứ mềm như gối.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -534,7 +534,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "{A}, kể liền 3 đồ vật có hình tròn hoàn toàn quen thuộc quanh ta!",
+      "text": "{A}, kể 3 loại dép nhìn phát biết là đi trong nhà.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -544,7 +544,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "Trong 5 giây, {A} kể 3 món ăn sáng vỉa hè nhìn thôi đã thấy thèm!",
+      "text": "{A}, liệt kê 3 món hay xuất hiện trong giỏ quà Tết.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -554,7 +554,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "Trong 5 giây, {A} kể 3 dòng nhạc phổ biến giới trẻ Việt Nam hay nghe!",
+      "text": "{A}, nói 3 thứ thường được in hình lên ốp lưng điện thoại.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -564,7 +564,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "{A}, kể liền 3 môn thể thao diễn ra dưới nước hoặc trên mặt nước!",
+      "text": "{A}, kể 3 vật có kim chỉ hướng.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -574,7 +574,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "{A}, kể liền 3 loài côn trùng biết bay thường thấy ngoài vườn!",
+      "text": "{A}, bắn tên 3 món ăn hay thấy trong quán lẩu.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -584,7 +584,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "{A}, kể liền 3 cách xả stress nhẹ nhàng sau một ngày dài bận rộn!",
+      "text": "{A}, kể 3 loại hạt ăn nghe vui tai.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -594,7 +594,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "{A}, nếu trúng một chuyến du lịch miễn phí, kể liền 3 nơi bạn muốn đi đầu tiên!",
+      "text": "{A}, nói 3 thứ có thể dán lên cửa tủ lạnh.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -604,7 +604,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "{A}, kể liền 3 câu nói kinh điển thầy cô thường nhắc trên lớp!",
+      "text": "{A}, gọi tên 3 món đồ dùng để lau chùi.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -614,7 +614,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "{A}, liệt kê 3 món đồ công nghệ thông minh ngày càng phổ biến trong gia đình!",
+      "text": "{A}, kể 3 nghề hay mặc đồng phục dễ nhận ra.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -624,7 +624,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "{A}, liệt kê 3 thứ bạn nhất định phải bỏ vào vali khi đi biển!",
+      "text": "{A}, nói 3 vật thường có trong một phòng karaoke.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -634,7 +634,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "{A}, liệt kê 3 phụ kiện thời trang hay đeo khi ra ngoài trời nắng!",
+      "text": "{A}, kể 3 cách làm tóc gọn mà không phải cắt.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -644,7 +644,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "{A}, liệt kê 3 ngày lễ lớn trong năm người Việt thường được nghỉ hoặc kỷ niệm!",
+      "text": "{A}, tìm 3 đồ vật màu hồng.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -654,7 +654,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "{A}, liệt kê 3 thứ trong suốt có thể nhìn xuyên qua được!",
+      "text": "{A}, bắn 3 tên con vật có đuôi siêu dài.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -664,7 +664,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "{A}, liệt kê 3 loại chè mát lạnh hay ăn vào trưa nắng nóng!",
+      "text": "{A}, kể 3 trò chơi chỉ cần giấy bút.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -674,7 +674,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "{A}, liệt kê 3 trò chơi bàn tiệc hoặc board game vui khi tụ tập nhóm bạn!",
+      "text": "{A}, nói 3 lỗi dễ gặp khi chụp ảnh cả nhóm.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -684,7 +684,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "{A}, liệt kê 3 trang phục hoặc phụ kiện thường mang khi đi chạy bộ!",
+      "text": "{A}, kể 3 kiểu thời tiết khiến ai cũng muốn nằm thêm.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -694,7 +694,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "{A}, liệt kê 3 loài vật quen thuộc hay sống trong nông trại!",
+      "text": "{A}, gọi tên 3 thứ đi siêu thị dễ tiện tay bỏ vào giỏ.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -704,7 +704,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "{A}, liệt kê 3 việc mọi người hay làm trong lúc chờ đèn đỏ hoặc kẹt xe!",
+      "text": "{A}, kể 3 món đồ giúp chụp selfie lung linh.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -714,7 +714,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "{A}, giả sử nói chuyện được với động vật, liệt kê 3 loài bạn muốn hỏi chuyện nhất!",
+      "text": "{A}, nói 3 từ khen đồ ăn ngoài từ ngon.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -724,7 +724,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "{A}, liệt kê 3 món đồ dân văn phòng hay bày trên bàn cho đỡ buồn ngủ!",
+      "text": "{A}, kể 3 thứ có dây kéo khóa.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -734,7 +734,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "{A}, đọc nhanh 3 kiểu tạo dáng chụp ảnh quen thuộc khi cả nhóm đi chơi!",
+      "text": "{A}, bắn tên 3 môn thể thao chơi được trên bãi biển.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -744,7 +744,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "{A}, đọc nhanh 3 điểm ghé quen thuộc trong lịch trình du lịch Đà Lạt!",
+      "text": "{A}, tìm 3 nơi chờ lâu mà có ghế ngồi.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -754,7 +754,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "Trong 5 giây, {A} đọc 3 món đồ mềm êm thường đặt trên giường ngủ!",
+      "text": "{A}, kể 3 món dùng đong gia vị.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -764,7 +764,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "{A}, đọc nhanh 3 loại bánh kẹo hoặc mứt quen thuộc trong khay đãi khách ngày Tết!",
+      "text": "{A}, nói 3 biểu cảm phù hợp lúc có người bao ăn.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -774,7 +774,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "Trong 5 giây, {A} đọc 3 thứ rất dễ tan chảy khi gặp nắng hoặc nhiệt nóng!",
+      "text": "{A}, gọi tên 3 loại động vật có vằn.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -784,7 +784,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "{A}, đọc nhanh 3 loại rau thơm thường ăn kèm bún hoặc bánh xèo!",
+      "text": "{A}, kể 3 thứ cần kính bảo vệ.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -794,7 +794,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "{A}, đọc nhanh 3 truyện cổ tích Việt Nam hoặc thế giới ai cũng biết!",
+      "text": "{A}, nói 3 việc hay làm lúc mất mạng.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -804,7 +804,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "Trong 5 giây, {A} đọc 3 trò chơi vận động tuổi thơ hay chơi ngoài sân!",
+      "text": "{A}, kể 3 kiểu áo dễ phối với quần jeans.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -814,7 +814,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "{A}, đọc nhanh 3 loài sinh vật sống dưới biển thường thấy ở thủy cung!",
+      "text": "{A}, bắn tên 3 thực phẩm có màu xanh dương hoặc tím.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -824,7 +824,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "{A}, đọc nhanh 3 thói quen tốt giúp giữ gìn sức khỏe mỗi ngày!",
+      "text": "{A}, kể 3 vật thường được buộc nơ.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -834,7 +834,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "{A}, nếu có thêm một ngày Chủ nhật nữa trong tuần, đọc nhanh 3 việc bạn sẽ làm!",
+      "text": "{A}, nói 3 món đồ trang trí bàn học.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -844,7 +844,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "{A}, đọc nhanh 3 chức vụ quen thuộc trong ban cán sự một lớp học!",
+      "text": "{A}, gọi tên 3 nghề thường dùng bút vẽ.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -854,7 +854,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "Trong 5 giây, {A} kể 3 nền tảng mạng xã hội hoặc xem video nhiều người dùng nhất!",
+      "text": "{A}, kể 3 thứ thường có trong ảnh check-in quán cà phê.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -864,7 +864,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "{A}, kể liền 3 phương tiện di chuyển phổ biến khi đi du lịch xa!",
+      "text": "{A}, nêu 3 kiểu bánh ăn chung với sữa.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -874,7 +874,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "{A}, kể nhanh 3 thứ nhỏ gọn hay bị thất lạc nhất trong nhà!",
+      "text": "{A}, kể 3 thứ có thể phát ra tiếng bíp.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -884,7 +884,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "Trong 5 giây, {A} kể 3 con giáp có bốn chân trong bộ 12 con giáp!",
+      "text": "{A}, nói 3 con vật sống thành bầy.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -894,7 +894,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "{A}, kể nhanh 3 thứ phát sáng giúp soi rõ trong bóng tối!",
+      "text": "{A}, tìm 3 đồ vật có lỗ ở chính giữa.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -904,7 +904,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "{A}, kể liền 3 món bánh truyền thống gói bằng lá chuối hoặc lá dong!",
+      "text": "{A}, kể 3 món ăn thích thêm đá.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -914,7 +914,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "{A}, kể liền 3 thể loại chương trình truyền hình hoặc gameshow quen mặt!",
+      "text": "{A}, bắn tên 3 dụng cụ thể dục hay có ở nhà.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -924,7 +924,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "{A}, kể nhanh 3 vị trí cầu thủ quen thuộc trên sân bóng đá!",
+      "text": "{A}, kể 3 loại quả xanh ăn được cả vỏ.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -934,7 +934,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "Trong 5 giây, {A} kể 3 loài cây ăn quả phổ biến hay trồng trong vườn nhà!",
+      "text": "{A}, nói 3 đồ vật cần ánh sáng mặt trời.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -944,7 +944,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "Trong 5 giây, {A} kể 3 chuyện nhỏ nhặt thường khiến buổi sáng vui vẻ hẳn lên!",
+      "text": "{A}, kể 3 cách mang đồ khi không có ba lô.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -954,7 +954,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "{A}, giả sử lạc vào truyện cổ tích, kể nhanh 3 nhân vật bạn muốn kết bạn!",
+      "text": "{A}, gọi tên 3 nơi cần giữ yên lặng.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -964,7 +964,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "Trong 5 giây, {A} kể 3 hoạt động quen mặt trong giờ sinh hoạt hoặc chào cờ!",
+      "text": "{A}, kể 3 món ăn dùng chung được với bánh mì.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -974,7 +974,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "{A}, nêu liền 3 mặt hàng giới trẻ cực kỳ hay đặt mua trên sàn thương mại điện tử!",
+      "text": "{A}, nói 3 thứ có thể để vào hộp cơm.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -984,7 +984,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "{A}, nêu nhanh 3 kiểu nơi lưu trú du khách hay đặt khi đi nghỉ cuối tuần!",
+      "text": "{A}, liệt kê 3 đồ vật thường treo sau cánh cửa.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -994,7 +994,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "{A}, nêu liền 3 vật dụng thường xuyên bỏ trong túi xách hoặc túi quần!",
+      "text": "{A}, bắn 3 tên món ăn có chữ cuốn.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -1004,7 +1004,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "{A}, nêu liền 3 loại hình nghệ thuật hoặc âm nhạc dân gian của Việt Nam!",
+      "text": "{A}, kể 3 loại lá hay thấy trong món ăn Việt.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -1014,7 +1014,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "{A}, nêu liền 3 vật dụng thường làm bằng gỗ rất phổ biến quanh bạn!",
+      "text": "{A}, nêu 3 đồ vật phải vặn mới mở.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -1024,7 +1024,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "{A}, bật ra ngay 3 món trà trái cây hoặc cà phê hay gọi nhất ở quán!",
+      "text": "{A}, kể 3 từ dùng để chào tạm biệt rất nhanh.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -1034,7 +1034,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "{A}, bật ra ngay 3 siêu anh hùng nổi tiếng trên màn ảnh rộng!",
+      "text": "{A}, nói 3 món đồ xuất hiện trong cặp của người mê chụp ảnh.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -1044,7 +1044,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "{A}, nêu liền 3 môn thể thao đồng đội cần phối hợp nhiều người!",
+      "text": "{A}, kể 3 thứ hay có trên bàn học lúc nửa đêm.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -1054,7 +1054,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "{A}, nêu liền 3 loài chim thường nghe tên trong đời sống hoặc ca dao!",
+      "text": "{A}, gọi tên 3 nhạc cụ có dây.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -1064,7 +1064,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "{A}, nêu liền 3 việc nhà hầu như tuần nào cũng cần xắn tay vào làm!",
+      "text": "{A}, kể 3 loại giày hợp đi bộ cả ngày.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -1074,7 +1074,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "{A}, nếu được tự thiết kế phòng mơ ước, nêu liền 3 món đồ nhất định phải có!",
+      "text": "{A}, nói 3 thứ thấy trong hiệu sách ngoài sách.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -1084,7 +1084,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "{A}, nêu liền 3 việc dân công sở thường làm ngay khi vừa tới giờ nghỉ trưa!",
+      "text": "{A}, bắn tên 3 món hay ăn kèm đồ chua.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -1094,7 +1094,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "{A}, bật ra ngay 3 từ viết tắt quen thuộc hay dùng lúc trò chuyện trực tuyến!",
+      "text": "{A}, kể 3 loài vật biết bơi mà không phải cá.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -1104,7 +1104,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "{A}, bật ra ngay 3 hoạt động vui chơi quen thuộc ngoài bãi biển!",
+      "text": "{A}, nêu 3 thứ tự phát sáng được trong bóng tối.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -1114,7 +1114,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "{A}, bật ra ngay 3 món đồ giữ ấm quen thuộc mỗi khi trời trở lạnh!",
+      "text": "{A}, kể 3 món thường xuất hiện trên bàn tiệc sinh nhật.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -1124,7 +1124,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "{A}, bật ra ngay 3 hình ảnh quen thuộc trong một đám cưới truyền thống Việt Nam!",
+      "text": "{A}, nói 3 đồ vật có tay cầm không phải cốc.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -1134,7 +1134,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "{A}, bật ra ngay 3 thứ chạm tay vào thấy mềm mịn và dễ chịu!",
+      "text": "{A}, kể 3 đồ nhỏ có thể dùng làm bookmark.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -1144,7 +1144,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "{A}, nói liền 3 món ăn làm từ trứng siêu nhanh gọn tại nhà!",
+      "text": "{A}, bắn tên 3 thành phố Việt Nam có biển.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -1154,7 +1154,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "{A}, nói nhanh 3 ca sĩ hoặc nhóm nhạc Việt Nam bạn nhớ ngay lúc này!",
+      "text": "{A}, kể 3 món ăn có thể làm từ khoai tây.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -1164,7 +1164,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "{A}, bật ra ngay 3 dụng cụ tập luyện quen mắt trong phòng gym!",
+      "text": "{A}, gọi tên 3 thứ đeo trên cổ tay.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -1174,7 +1174,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "{A}, bật ra ngay 3 con vật nổi tiếng chạy cực nhanh trong tự nhiên!",
+      "text": "{A}, nói 3 thứ có hoa văn chấm bi ngoài áo.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -1184,7 +1184,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "{A}, bật ra ngay 3 hoạt động nhóm bạn thân hay rủ nhau làm dịp cuối tuần!",
+      "text": "{A}, kể 3 loài vật có mai hoặc vỏ cứng.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -1194,7 +1194,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "{A}, giả sử có một khu vườn rộng thênh thang, nói nhanh 3 thứ bạn muốn đặt ở đó!",
+      "text": "{A}, bắn tên 3 đồ dùng hay thấy trong phòng khách.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -1204,7 +1204,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "{A}, bật ra ngay 3 loại sổ sách hoặc giấy tờ gắn liền với đời học sinh!",
+      "text": "{A}, kể 3 vật dùng một lần rồi bỏ đi.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -1214,7 +1214,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "{A}, kể 3 chủ đề người ta rất hay tra cứu trên Google trong đời sống hằng ngày!",
+      "text": "{A}, nêu 3 hoạt động của hội bạn lúc trời mưa bất ngờ.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -1224,7 +1224,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "{A}, kể nhanh 3 quốc gia châu Âu nổi tiếng trên bản đồ du lịch!",
+      "text": "{A}, kể 3 món ăn có thể chấm mật ong.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -1234,7 +1234,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "{A}, kể 3 dụng cụ nấu nướng hay dùng mỗi khi chiên xào thức ăn!",
+      "text": "{A}, nói 3 thứ hay phải xếp thành hàng.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -1244,7 +1244,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "{A}, kể 3 loại trái cây phổ biến hay có trên mâm ngũ quả ngày Tết!",
+      "text": "{A}, kể 3 từ mô tả tiếng cười.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -1254,7 +1254,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "{A}, kể 3 thứ có vị chua khiến nhiều người mới nghĩ tới đã tứa nước miếng!",
+      "text": "{A}, gọi tên 3 loại túi dùng đi chơi.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -1264,7 +1264,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "{A}, kể nhanh 3 loại trái cây nhiệt đới có mùi thơm cực kỳ đặc trưng!",
+      "text": "{A}, kể 3 vật nhỏ thường dính nam châm.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -1274,7 +1274,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "{A}, kể 3 đạo cụ hoặc trang phục hay xuất hiện trong phim cổ trang!",
+      "text": "{A}, nói 3 thứ cất trong ngăn kéo đầu giường.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -1284,7 +1284,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "{A}, kể 3 bộ môn thể thao thi đấu cá nhân không cần lập đội!",
+      "text": "{A}, bắn tên 3 loại bánh tròn như mặt trăng.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -1294,7 +1294,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "{A}, kể 3 loài động vật rất hay xuất hiện trong các bộ phim hoạt hình!",
+      "text": "{A}, kể 3 loại quả có múi.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -1304,7 +1304,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "{A}, kể 3 dấu hiệu cho thấy một người đang rất buồn ngủ nhưng vẫn cố tỉnh!",
+      "text": "{A}, tìm 3 đồ vật dùng được khi cúp điện.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -1314,7 +1314,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "Trong 5 giây, {A} kể 3 nghề nghiệp thú vị bạn muốn thử làm trong đúng 1 ngày!",
+      "text": "{A}, kể 3 nơi hay bật nhạc nền.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -1324,7 +1324,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "{A}, kể 3 thiết bị hoặc đồ đạc hầu như phòng học nào cũng có!",
+      "text": "{A}, nói 3 trò giải trí hợp chơi trên xe đường dài.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -1334,7 +1334,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "{A}, gọi tên 3 kiểu video ngắn rất dễ cuốn người xem trên mạng xã hội!",
+      "text": "{A}, bắn tên 3 món ăn có phần nhân bên trong.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -1344,7 +1344,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "{A}, gọi tên 3 chợ nổi tiếng hoặc chợ đêm hay được du khách ghé thăm!",
+      "text": "{A}, kể 3 loại thú cưng nhỏ gọn.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -1354,7 +1354,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "{A}, gọi tên 3 thứ thường nằm sẵn trong tủ lạnh nhà người Việt!",
+      "text": "{A}, nói 3 thứ hay có ở xe bán nước vỉa hè.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -1364,7 +1364,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "{A}, gọi tên 3 đồ vật trang trí rực rỡ hay treo dịp Tết Nguyên Đán!",
+      "text": "{A}, kể 3 công việc cần gấp giấy cho đẹp.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -1374,7 +1374,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "{A}, gọi tên 3 vật quen thuộc có thể nổi được trên mặt nước!",
+      "text": "{A}, gọi tên 3 thứ có thể treo bằng móc.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -1384,7 +1384,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "{A}, gọi tên 3 món nướng thơm lừng hay thấy ở quán ăn vỉa hè buổi tối!",
+      "text": "{A}, kể 3 món đồ mượn bạn xong nhớ phải trả.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -1394,7 +1394,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "{A}, gọi tên 3 kiểu nội dung giải trí hay xem để thư giãn cuối tuần!",
+      "text": "{A}, nói 3 món ăn có thể cắt hình ngôi sao.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -1404,7 +1404,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "{A}, gọi tên 3 bài tập vận động nhẹ làm ngay tại nhà không cần máy móc!",
+      "text": "{A}, bắn 3 tên đồ uống không dùng đá vẫn ngon.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -1414,7 +1414,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "{A}, gọi tên 3 loài vật hoạt động về đêm hoặc hay kêu lúc trời tối!",
+      "text": "{A}, kể 3 trò có luật oẳn tù tì.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -1424,7 +1424,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "{A}, gọi tên 3 thói quen ăn uống rất phổ biến của người Việt Nam!",
+      "text": "{A}, nói 3 loại rau thường trồng trong chậu.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -1434,7 +1434,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "{A}, giả sử nhà mất điện cả tối cuối tuần, gọi tên 3 hoạt động vui cùng cả nhà!",
+      "text": "{A}, kể 3 thứ dài hơn cái thước.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -1444,7 +1444,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "{A}, gọi tên 3 câu lạc bộ sinh viên hay gặp nhất ở trường đại học!",
+      "text": "{A}, gọi tên 3 đồ vật phát ra tiếng khi lắc.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -1454,7 +1454,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "{A}, nêu nhanh 3 thương hiệu điện thoại hoặc máy tính ai cũng từng nghe tên!",
+      "text": "{A}, kể 3 loại phương tiện không có động cơ.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -1464,7 +1464,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "{A}, chốt nhanh 3 món quà lưu niệm hoặc đặc sản hay mua về sau chuyến đi!",
+      "text": "{A}, nói 3 món thích ăn nhất ngày trời lạnh.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -1474,7 +1474,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "{A}, nêu nhanh 3 vật dụng cứu cánh tức thì mỗi khi trời đổ mưa bất chợt!",
+      "text": "{A}, kể 3 thứ muốn đem lên sân thượng ngắm hoàng hôn.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -1484,7 +1484,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "{A}, nêu nhanh 3 nét đẹp ứng xử thể hiện lòng kính trọng với người lớn tuổi!",
+      "text": "{A}, bắn tên 3 từ nói thay cho tuyệt vời.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -1494,7 +1494,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "{A}, nêu nhanh 3 âm thanh nghe cực kỳ thư giãn vào một buổi chiều rảnh rỗi!",
+      "text": "{A}, kể 3 món dễ mua được ở một cửa hàng tiện lợi lúc khuya.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -1504,7 +1504,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "{A}, chốt nhanh 3 loại nhân quen thuộc trong ổ bánh mì Việt Nam!",
+      "text": "{A}, nói 3 đồ vật thường có chữ số trên mặt.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -1514,7 +1514,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "{A}, chốt nhanh 3 trò chơi điện tử quen thuộc nhiều người từng thử qua!",
+      "text": "{A}, kể 3 hình dáng thường có ở bánh quy.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -1524,7 +1524,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "{A}, nêu nhanh 3 môn võ thuật nổi tiếng nhiều người biết tên!",
+      "text": "{A}, gọi tên 3 con vật lớn hơn xe máy.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -1534,7 +1534,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "{A}, nêu nhanh 3 thứ bạn dễ bắt gặp khi đi dạo dưới tán rừng hoặc công viên!",
+      "text": "{A}, kể 3 món đem ra ăn chung lúc xem phim.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -1544,7 +1544,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "{A}, nêu nhanh 3 việc hay làm để chuẩn bị trước khi khách ghé chơi nhà!",
+      "text": "{A}, nói 3 đồ có thể kẹp giấy mà không phải ghim.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -1554,7 +1554,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "{A}, nếu có túi thần kỳ của Doraemon, bật ra ngay 3 bảo bối bạn lấy ra trước!",
+      "text": "{A}, tìm 3 thứ bắt đầu bằng chữ L, có trong bếp.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -1564,7 +1564,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "{A}, nêu nhanh 3 kiểu bạn cùng bàn cực quen thuộc thời đi học!",
+      "text": "{A}, kể 3 món có thể làm thành đồ chua.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -1574,7 +1574,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "{A}, chốt nhanh 3 tiện ích cơ bản trên smartphone mà bạn dùng gần như mỗi ngày!",
+      "text": "{A}, nói 3 đồ vật thường xuyên lăn xuống đất.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -1584,7 +1584,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "{A} thử đọc liền 3 tỉnh miền Tây Nam Bộ bạn nhớ tên ngay lúc này!",
+      "text": "{A}, kể 3 thứ hay nhặt được dưới đáy cặp.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -1594,7 +1594,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "{A}, chốt nhanh 3 món nội thất cơ bản hay thấy ở phòng khách!",
+      "text": "{A}, gọi tên 3 trò dùng bộ bài.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -1604,7 +1604,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "{A}, chốt nhanh 3 sản phẩm thủ công nổi tiếng của các làng nghề Việt Nam!",
+      "text": "{A}, kể 3 kiểu mũ đội đầu.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -1614,7 +1614,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "{A}, chốt nhanh 3 thứ nhỏ xíu có thể nằm gọn trong lòng bàn tay!",
+      "text": "{A}, nói 3 âm thanh thường nghe ở tiệm ăn.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -1624,7 +1624,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "Phản xạ nhanh: {A} nêu 3 món canh giải nhiệt trong bữa cơm gia đình!",
+      "text": "{A}, bắn tên 3 động vật có bộ lông trắng.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -1634,7 +1634,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "{A}, nêu nhanh 3 món đồ hay thấy tại một buổi hòa nhạc hoặc đêm diễn ca nhạc!",
+      "text": "{A}, kể 3 thứ thường dính ở đế giày sau cơn mưa.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -1644,7 +1644,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "{A}, chốt nhanh 3 hành động cổ vũ quen thuộc khi đội tuyển Việt Nam ghi bàn!",
+      "text": "{A}, nêu 3 đồ dùng đi biển giúp tránh ướt.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -1654,7 +1654,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "{A}, chốt nhanh 3 loài động vật thân hình to lớn thường thấy ở sở thú!",
+      "text": "{A}, kể 3 vật có thể phồng lên sau khi bơm hơi.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -1664,7 +1664,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "{A}, chốt nhanh 3 câu cửa miệng người Việt hay nói khi chào hỏi hoặc tạm biệt!",
+      "text": "{A}, nói 3 món hay bị đứa bạn xin một miếng.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -1674,7 +1674,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "{A}, giả sử được đóng vai phụ trong phim, chốt nhanh 3 kiểu nhân vật bạn thích thử!",
+      "text": "{A}, kể 3 vật dễ làm bằng đất sét.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -1684,7 +1684,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "{A}, chốt nhanh 3 món đồ hay phải mượn qua mượn lại giữa bạn bè trong lớp!",
+      "text": "{A}, gọi tên 3 loài cây mọc được trong nước.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -1694,7 +1694,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "Phản xạ nhanh: {A} kể 3 phần mềm hoặc công cụ văn phòng quen thuộc khi học, làm!",
+      "text": "{A}, kể 3 thứ dùng để tạo bóng mát.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -1704,7 +1704,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "{A}, nói liền 3 khung cảnh ngắm bình minh hoặc chiều tà cực chill!",
+      "text": "{A}, nói 3 món topping mặn.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -1714,7 +1714,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "{A} hãy kể 3 đồ vật có nút bấm mà bạn chạm vào gần như mỗi ngày!",
+      "text": "{A}, bắn 3 tên đồ có thể làm bằng tre.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -1724,7 +1724,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "{A} thử đọc liền 3 di tích hoặc công trình lịch sử quen thuộc nhiều người biết!",
+      "text": "{A}, kể 3 đồ vật thường sạch một nửa, bẩn một nửa.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -1734,7 +1734,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "{A} thử đọc liền 3 thứ rất dính tay nếu lỡ chạm phải!",
+      "text": "{A}, nêu 3 lý do bút hết mực đúng lúc cần.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -1744,7 +1744,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "{A}, nói nhanh 3 món ăn giòn rụm nghe vui tai mỗi lần nhai!",
+      "text": "{A}, kể 3 thứ thường lòi ra khỏi ngăn bàn.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -1754,7 +1754,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "{A} hãy kể 3 vai diễn quen thuộc hay xuất hiện trong phim học đường!",
+      "text": "{A}, nói 3 món dễ mang đi học dã ngoại.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -1764,7 +1764,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "{A} thử đọc liền 3 thứ thường thấy trong sân vận động khi có trận bóng lớn!",
+      "text": "{A}, kể 3 thứ nếu để cạnh cửa sổ sẽ đẹp.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -1774,7 +1774,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "{A} hãy kể 3 loài vật nổi tiếng trèo cây cực kỳ điêu luyện!",
+      "text": "{A}, gọi tên 3 âm thanh hay nghe ở công viên.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -1784,7 +1784,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "{A} hãy kể 3 cách đơn giản giúp giải nóng nhanh vào trưa hè oi bức!",
+      "text": "{A}, kể 3 món có chữ kem trong tên.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -1794,7 +1794,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "{A}, nếu chuẩn bị ở trên một chiếc thuyền 3 ngày, nói ngay 3 thứ bạn mang sẵn!",
+      "text": "{A}, nói 3 đồ vật trong phòng ngủ có khóa.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -1804,7 +1804,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "{A} thử đọc liền 3 khoảnh khắc sung sướng nhất của học sinh hoặc dân công sở!",
+      "text": "{A}, kể 3 kiểu quần không phải quần jeans.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -1814,7 +1814,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "Kể nhanh 3 cách mọi người hay phản hồi nhanh cuộc trò chuyện mà không cần gõ dài!",
+      "text": "Bắn tên 3 vật có mặt phản chiếu.",
       "requiresPlayers": 0,
       "timerSec": 5,
       "hideUntilStart": true
@@ -1824,7 +1824,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "Phản xạ nhanh: {A} kể 3 thành phố du lịch nổi bật ở khu vực miền Trung!",
+      "text": "{A}, kể 3 thứ hay xuất hiện ở quầy tính tiền.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -1834,7 +1834,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "Phản xạ nhanh: {A} liệt kê 3 đồ vật quen thuộc có tay cầm trong nhà!",
+      "text": "{A}, nói 3 kiểu nhắn bằng một biểu tượng mà không cần chữ.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -1844,7 +1844,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "Phản xạ nhanh: {A} kể 3 việc người Việt hay làm trong những ngày mùng đầu năm!",
+      "text": "{A}, kể 3 món phải dùng thìa mới dễ ăn.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -1854,7 +1854,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "Phản xạ nhanh: {A} kể 3 mùi hương quen thuộc tỏa ra rất dễ nhận biết từ xa!",
+      "text": "{A}, gọi tên 3 việc hay làm trong lúc đợi món.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -1864,7 +1864,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "{A} hãy kể 3 món đặc sản nổi tiếng gắn liền với tên một tỉnh thành Việt Nam!",
+      "text": "{A}, kể 3 thứ cầm vào dễ bị dính tay.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -1874,7 +1874,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "Phản xạ nhanh: {A} nêu 3 bài hát thiếu nhi Việt Nam ai nghe cũng thuộc một đoạn!",
+      "text": "{A}, nói 3 đồ làm bằng vải nhưng không phải quần áo.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -1884,7 +1884,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "Phản xạ nhanh: {A} kể 3 nội dung kiểm tra quen thuộc trong giờ thể dục ở trường!",
+      "text": "{A}, kể 3 món ăn có màu vàng cam.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -1894,7 +1894,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "Phản xạ nhanh: {A} nêu 3 loại cây cảnh nhỏ xinh hay đặt trên bàn hoặc ban công!",
+      "text": "{A}, bắn tên 3 môn học có con số.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -1904,7 +1904,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "Phản xạ nhanh: {A} nêu 3 việc nhiều người hay trì hoãn tới phút chót mới làm!",
+      "text": "{A}, kể 3 nơi chụp ảnh nhóm có ánh sáng đẹp.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -1914,7 +1914,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "{A}, giả sử học giỏi ngay lập tức nhờ phép thuật, kể 3 kỹ năng bạn chọn đầu tiên!",
+      "text": "{A}, nói 3 thứ hay mang theo để khỏi buồn chán.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -1924,7 +1924,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "Phản xạ nhanh: {A} kể 3 nghề nghiệp có đồng phục rất dễ nhận ra ngoài đường!",
+      "text": "{A}, kể 3 cách cổ vũ ai đó từ xa.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -1934,7 +1934,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "Nêu liền 3 mẹo đơn giản giúp tiết kiệm pin điện thoại khi sắp cạn pin!",
+      "text": "Gọi tên 3 con vật có cánh nhưng chẳng bay giỏi.",
       "requiresPlayers": 0,
       "timerSec": 5,
       "hideUntilStart": true
@@ -1944,7 +1944,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "Nêu nhanh 3 giấy tờ hoặc vật dụng quan trọng cần kiểm tra trước khi ra sân bay!",
+      "text": "Kể 3 đồ vật trong lớp có thể tạo tiếng ồn.",
       "requiresPlayers": 0,
       "timerSec": 5,
       "hideUntilStart": true
@@ -1954,7 +1954,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "Kể nhanh 3 vật dụng có khóa kéo quen thuộc trong đời sống hằng ngày!",
+      "text": "Nói 3 thứ cần mở ra mới dùng được.",
       "requiresPlayers": 0,
       "timerSec": 5,
       "hideUntilStart": true
@@ -1964,7 +1964,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "Kể nhanh 3 nhạc cụ dân tộc truyền thống đặc sắc của Việt Nam!",
+      "text": "Kể 3 thứ hay có trong gói hàng mới vận chuyển đến.",
       "requiresPlayers": 0,
       "timerSec": 5,
       "hideUntilStart": true
@@ -1974,7 +1974,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "Kể nhanh 3 thứ thường phát ra tiếng kêu to khi rơi xuống đất!",
+      "text": "Bắn tên 3 loại bánh ăn sáng giòn.",
       "requiresPlayers": 0,
       "timerSec": 5,
       "hideUntilStart": true
@@ -1984,7 +1984,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "Kể thật nhanh 3 loại sinh tố hoặc nước ép trái cây hay bán ngoài quán!",
+      "text": "Kể 3 việc làm vui hơn khi có bạn thân bên cạnh.",
       "requiresPlayers": 0,
       "timerSec": 5,
       "hideUntilStart": true
@@ -1994,7 +1994,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "Kể thật nhanh 3 thể loại sách hoặc truyện nhiều bạn trẻ thích đọc!",
+      "text": "Nói 3 đồ dùng có kích thước to nhỏ khác nhau.",
       "requiresPlayers": 0,
       "timerSec": 5,
       "hideUntilStart": true
@@ -2004,7 +2004,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 1,
-      "text": "Kể nhanh 3 giải đấu thể thao lớn được khán giả Việt Nam hay theo dõi!",
+      "text": "Kể 3 câu cảm thán lúc vừa biết mai được nghỉ.",
       "requiresPlayers": 0,
       "timerSec": 5,
       "hideUntilStart": true
@@ -2014,7 +2014,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 2,
-      "text": "{A} đọc nhanh 3 câu cửa miệng gần như buổi họp trực tuyến nào qua mạng cũng vang lên!",
+      "text": "{A}, bịa 3 lý do đi học muộn nghe vẫn hợp tình hợp lý.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -2024,7 +2024,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 2,
-      "text": "{A} chốt liền 3 lý do kinh điển khiến kèo du lịch của hội bạn dễ bị hủy phút chót!",
+      "text": "{A}, nêu 3 câu mở đầu lúc nhờ bạn giảng lại bài.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -2034,7 +2034,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 2,
-      "text": "{A} kể ngay 3 đồ vật trong nhà hay bị người Việt tận dụng cho công dụng khác hẳn bản gốc!",
+      "text": "{A}, kể 3 dấu hiệu hội bạn sắp đổi kèo đi chơi.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -2044,7 +2044,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 2,
-      "text": "{A} chốt nhanh 3 câu hỏi \"kinh điển\" họ hàng rất hay hỏi thăm mỗi dịp về quê sum họp Tết!",
+      "text": "{A}, nói 3 việc làm lúc crush vô tình ngồi cạnh.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -2054,7 +2054,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 2,
-      "text": "{A} kể nhanh 3 thứ có màu đỏ ngoài đời thường mang ý nghĩa cảnh báo hoặc cần chú ý ngay!",
+      "text": "{A}, kể 3 câu hay nghe ngay trước lúc phát bài kiểm tra.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -2064,7 +2064,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 2,
-      "text": "5 giây cho {A}: kể 3 món ăn Việt siêu ngon nhưng cực dễ bắn nước chấm lên áo trắng!",
+      "text": "{A}, bịa 3 tên quán trà sữa nghe như album nhạc.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -2074,7 +2074,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 2,
-      "text": "{A} chốt nhanh 3 tình tiết quen đến thuộc lòng cứ lặp đi lặp lại trong phim truyền hình!",
+      "text": "{A}, nêu 3 lời tự an ủi khi vừa làm sai bài dễ.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -2084,7 +2084,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 2,
-      "text": "{A}, kể liền 3 lý do kinh điển khiến người mới đi tập thể dục dễ bỏ ngang sau tuần đầu!",
+      "text": "{A}, kể 3 câu bạn hay nói lúc gần hết tiết học.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -2094,7 +2094,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 2,
-      "text": "{A} chốt nhanh 3 sinh vật tuy bé xíu nhưng chỉ lướt qua cũng đủ làm nhiều người hét toáng!",
+      "text": "{A}, tưởng tượng 3 siêu năng lực cứu được người hay quên làm bài.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -2104,7 +2104,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 2,
-      "text": "{A} kể liền 3 câu nói xã giao người Việt hay dùng mà cả hai bên đều hiểu chưa chắc làm ngay!",
+      "text": "{A}, đọc 3 lý do khiến một cuộc gọi nhóm kéo dài cả đêm.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -2114,7 +2114,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 2,
-      "text": "{A}, nếu được giữ nguyên trí nhớ quay về năm lớp 9 đúng 1 tiếng, kể 3 việc bạn làm liền!",
+      "text": "{A}, nói 3 tiêu chí phong bạn mình làm trưởng hội ăn vặt.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -2124,7 +2124,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 2,
-      "text": "{A} kể liền 3 dấu hiệu lộ rõ một người đang buồn ngủ gật gù trong giờ học hoặc giờ họp!",
+      "text": "{A}, kể 3 phản ứng lúc phát hiện đề kiểm tra đúng phần chưa học.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -2134,7 +2134,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 2,
-      "text": "5 giây cho {A}: kể 3 dấu hiệu nhìn qua là nghi ngay một bài viết do trí tuệ nhân tạo AI tạo ra!",
+      "text": "{A}, bịa 3 thông báo cực khẩn cho nhóm chat đang im re.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -2144,7 +2144,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 2,
-      "text": "5 giây bắt đầu: {A} kể 3 món đồ du khách rất hay bỏ quên ở khách sạn lúc trả phòng!",
+      "text": "{A}, kể 3 cảnh tượng hợp với câu đời không như mơ.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -2154,7 +2154,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 2,
-      "text": "5 giây căng não cho {A}: nêu 3 món đồ bạn chỉ chịu mua mới khi chiếc cũ đã hỏng hẳn!",
+      "text": "{A}, nêu 3 việc khiến ngày thứ Hai bớt đáng sợ.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -2164,7 +2164,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 2,
-      "text": "5 giây bắt đầu: {A} kể 3 mùi hương đặc trưng chỉ cần thoáng qua là thấy Tết đang đến rất gần!",
+      "text": "{A}, nói 3 câu từ chối rủ chơi game kiểu siêu lịch sự.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -2174,7 +2174,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 2,
-      "text": "5 giây bắt đầu: {A} gọi tên 3 thứ đổi màu rõ rệt khi được nấu chín, nướng nóng hoặc chín tới!",
+      "text": "{A}, kể 3 thứ đi du lịch mua về rồi không biết để đâu.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -2184,7 +2184,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 2,
-      "text": "{A} chốt gấp 3 nguyên liệu hay bị khách dặn quán \"đừng bỏ vào\" khi gọi món!",
+      "text": "{A}, bịa 3 biệt danh cho một chú mèo mê ngủ.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -2194,7 +2194,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 2,
-      "text": "5 giây cho {A}: kể 3 kiểu khán giả trong rạp phim dễ khiến người ngồi cạnh tụt cảm xúc!",
+      "text": "{A}, nêu 3 cách làm cái bánh mì trông sang chảnh hơn.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -2204,7 +2204,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 2,
-      "text": "5 giây bắt đầu: {A} đọc tên 3 môn thể thao có tấm lưới ngăn cách giữa hai bên sân!",
+      "text": "{A}, kể 3 dấu hiệu quán ăn ấy chắc chắn đáng thử.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -2214,7 +2214,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 2,
-      "text": "5 giây cho {A}: kể 3 loài vật rất hay xuất hiện trong thành ngữ, tục ngữ tiếng Việt!",
+      "text": "{A}, nói 3 câu thả thính không nhắc đến chữ yêu.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -2224,7 +2224,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 2,
-      "text": "5 giây cho {A}: gọi tên 3 thứ gia đình Việt hay tích trữ đầy tủ vì nghĩ \"để dành lỡ sau cần\"!",
+      "text": "{A}, đặt 3 tên nhóm chat nghe như tên công ty đa quốc gia.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -2234,7 +2234,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 2,
-      "text": "5 giây tưởng tượng cho {A}: nếu thú cưng hoặc chiếc gối bỗng biết nói, nó sẽ phàn nàn 3 chuyện gì?",
+      "text": "{A}, kể 3 lý do bạn có thể mất năm phút để chọn một chiếc ảnh.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -2244,7 +2244,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 2,
-      "text": "5 giây cho {A}: gọi tên 3 kiểu thành viên cực quen mặt khi chia nhóm làm bài thuyết trình!",
+      "text": "{A}, nêu 3 món quà cực vô tri nhưng có thể tặng bạn thân.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -2254,7 +2254,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 2,
-      "text": "{A}, chốt gấp 3 lý do khiến người mua sắm online để đầy giỏ hàng cả tuần mà chưa bấm đặt!",
+      "text": "{A}, bịa 3 lý do cái ghế đầu bàn bỗng trở thành ngai vàng.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -2264,7 +2264,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 2,
-      "text": "{A}, gọi tên 3 kiểu ảnh check-in huyền thoại ai đi biển cũng từng chụp ít nhất một lần!",
+      "text": "{A}, kể 3 việc làm khi đứng giữa siêu thị mà quên định mua gì.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -2274,7 +2274,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 2,
-      "text": "{A}, đọc liền 3 đồ vật trong nhà có tiếng kêu dễ làm bạn giật mình giữa đêm yên tĩnh!",
+      "text": "{A}, nói 3 câu động viên một người vừa hụt chuyến xe.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -2284,7 +2284,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 2,
-      "text": "{A}, gọi tên 3 trò chơi dân gian sôi nổi rất hay tổ chức trong hội làng hoặc lễ hội đầu xuân!",
+      "text": "{A}, nêu 3 tình huống cần giả bộ đang rất bận.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -2294,7 +2294,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 2,
-      "text": "{A}, bật ra liền 3 món ăn hoặc thức uống phổ biến có tên bắt đầu bằng chữ T!",
+      "text": "{A}, kể 3 thứ khiến đội thuyết trình lên sân khấu mới tá hỏa.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -2304,7 +2304,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 2,
-      "text": "Bật tốc độ nào {A}: nêu 3 món ăn bình dân nhưng trời mưa lạnh ăn lại ngon gấp đôi!",
+      "text": "{A}, bịa 3 cái tên cho bài hát về mùa thi.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -2314,7 +2314,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 2,
-      "text": "{A}, gọi tên 3 giai điệu huyền thoại chỉ cần nghe hai giây đầu là ai cũng nhận ra ngay!",
+      "text": "{A}, nói 3 câu kết thúc màn tranh luận ăn gì hôm nay.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -2324,7 +2324,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 2,
-      "text": "{A} chốt nhanh 3 món đồ nhỏ gọn hầu như luôn nằm trong túi đồ đi tập gym hoặc đánh cầu!",
+      "text": "{A}, kể 3 điều muốn hỏi một người ngoài hành tinh đi học thử.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -2334,7 +2334,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 2,
-      "text": "{A}, gọi tên 3 loài động vật sở hữu lớp vỏ cứng hoặc bộ giáp tự nhiên bảo vệ cơ thể!",
+      "text": "{A}, nêu 3 thứ có thể làm nguyên nhân báo thức bị ngó lơ.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -2344,7 +2344,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 2,
-      "text": "{A}, đọc nhanh 3 dấu hiệu cho thấy ai đó đang hừng hực khí thế chuyển sang tự nấu ăn ở nhà!",
+      "text": "{A}, kể 3 kiểu bạn ngồi phía trước nghe giảng mỗi người một vẻ.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -2354,7 +2354,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 2,
-      "text": "{A} chốt nhanh 3 khoảnh khắc đời thường bạn muốn bấm nút \"tua nhanh\" cho qua liền lập tức!",
+      "text": "{A}, bịa 3 slogan cho một tiệm bán bánh tráng.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -2364,7 +2364,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 2,
-      "text": "{A}, đọc nhanh 3 lý do \"chữa cháy\" kinh điển nhất mỗi lần đi học hoặc đi làm muộn!",
+      "text": "{A}, nói 3 câu bắt chuyện với người ngồi cùng bàn lần đầu.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -2374,7 +2374,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 2,
-      "text": "Nhanh miệng nào {A}: nêu 3 kiểu bình luận quen mặt nhất bên dưới một video hài trên mạng!",
+      "text": "{A}, kể 3 dấu hiệu đứa bạn đang tính xin một miếng đồ ăn.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -2384,7 +2384,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 2,
-      "text": "Đừng khựng lại: {A} nêu 3 sự cố dễ làm tụt hứng nhất giữa một chuyến đi chơi xa!",
+      "text": "{A}, nêu 3 thứ nếu đưa lên sân khấu có thể thành đạo cụ hài.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -2394,7 +2394,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 2,
-      "text": "Đừng suy nghĩ quá lâu: {A} kể 3 vật dụng nhỏ xíu quên mang ra đường là thấy khó chịu cả ngày!",
+      "text": "{A}, bịa 3 lý do một con chó được bầu làm lớp trưởng.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -2404,7 +2404,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 2,
-      "text": "Nhanh miệng lên {A}: kể 3 món ăn truyền thống ngày Tết ăn liên tục vài ngày là dễ thấy ngán!",
+      "text": "{A}, kể 3 cách giết thời gian khi máy cập nhật còn 1%.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -2414,7 +2414,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 2,
-      "text": "Đừng khựng lại: {A} nêu 3 đồ vật càng dùng nhiều thì kích thước lại càng ngắn hoặc nhỏ đi!",
+      "text": "{A}, nói 3 câu nghe là biết hội bạn sắp chụp lại ảnh lần thứ hai mươi.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -2424,7 +2424,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 2,
-      "text": "{A}, đọc liền 3 món ăn vặt nhai rất đã nhưng ăn xong hay phải đi tìm tăm ngay!",
+      "text": "{A}, kể 3 việc muốn làm nếu giờ ra chơi dài đến hai tiếng.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -2434,7 +2434,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 2,
-      "text": "Bật tốc độ nào {A}: nêu 3 kiểu người đi hát karaoke cực quen mặt trong mỗi nhóm bạn!",
+      "text": "{A}, bịa 3 tên môn học có trong trường phù thủy.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -2444,7 +2444,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 2,
-      "text": "Nào {A}, nêu 3 dấu hiệu nhìn dáng đi là biết ngay hôm qua ai đó vừa tập thể thao nặng!",
+      "text": "{A}, nêu 3 điều khiến một cái gối trở thành bạn thân mỗi sáng.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -2454,7 +2454,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 2,
-      "text": "Nhanh miệng nào {A}: liệt kê 3 loài vật có thể sống thoải mái cả trên cạn lẫn dưới nước!",
+      "text": "{A}, kể 3 thứ cả nhóm thường tranh nhau khi lên xe.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -2464,7 +2464,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 2,
-      "text": "Bật phản xạ ngay: {A} nêu 3 chuyện nhỏ xíu trong ngày mang lại cảm giác may mắn bất ngờ cực đã!",
+      "text": "{A}, nói 3 câu an ủi lúc cây kem rơi xuống đất.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -2474,7 +2474,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 2,
-      "text": "Giả sử bất ngờ làm lãnh đạo thành phố đúng 1 ngày, {A} kể 3 quy định vui ban hành đầu tiên!",
+      "text": "{A}, bịa 3 giải thưởng dành cho người nhớ lời bài hát giỏi.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -2484,7 +2484,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 2,
-      "text": "Ứng biến gấp nào {A}: nêu 3 cách âm thầm giết thời gian trong một cuộc họp kéo dài lê thê!",
+      "text": "{A}, nêu 3 cách tỏ ra cực chuyên nghiệp lúc trình bày bài nhóm.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -2494,7 +2494,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 2,
-      "text": "{A} kể ngay 3 cách \"chữa cháy\" ai cũng thử trước tiên khi thiết bị công nghệ bỗng dưng bị đơ!",
+      "text": "{A}, kể 3 lý do khiến tai nghe dây tự thắt nút trong túi.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -2504,7 +2504,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 2,
-      "text": "{A} kể ngay 3 thứ nên chuẩn bị sẵn để giết thời gian trên chuyến xe đường dài!",
+      "text": "{A}, nói 3 câu của người vào quán với mục đích ngồi chơi mà vẫn gọi ba món.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -2514,7 +2514,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 2,
-      "text": "{A} gọi tên 3 đồ vật quen thuộc có công dụng đo đếm một chỉ số nào đó trong nhà!",
+      "text": "{A}, kể 3 thứ muốn thêm vào giờ sinh hoạt lớp cho vui.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -2524,7 +2524,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 2,
-      "text": "{A} đọc liền 3 điều kiêng kỵ dân gian người lớn hay dặn con cháu giữ ý vào sáng mùng 1 Tết!",
+      "text": "{A}, bịa 3 tên truyện tranh về một hộp cơm.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -2534,7 +2534,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 2,
-      "text": "{A} bật ra ngay 3 đồ vật có lỗ rỗng ở giữa hoặc trên bề mặt nhưng vẫn cực kỳ hữu ích!",
+      "text": "{A}, nêu 3 câu phải nói trước khi ăn miếng cuối cùng.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -2544,7 +2544,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 2,
-      "text": "Không ngập ngừng: {A} kể 3 yêu cầu quen miệng của hội ghiền trà sữa, cà phê khi gọi nước!",
+      "text": "{A}, kể 3 vật nếu biết nói chắc sẽ than thở nhiều nhất.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -2554,7 +2554,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 2,
-      "text": "{A} đọc liền 3 lý do phổ biến khiến khán giả bỏ dở một bộ phim dài tập giữa chừng!",
+      "text": "{A}, nói 3 kiểu tạo dáng khiến một bức ảnh lớp thành meme.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -2564,7 +2564,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 2,
-      "text": "{A} kể ngay 3 bộ môn vận động đòi hỏi người chơi phải giữ thăng bằng cực kỳ khéo léo!",
+      "text": "{A}, kể 3 thứ giúp một chú robot hòa nhập với hội bạn.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -2574,7 +2574,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 2,
-      "text": "{A} đọc liền 3 loài hoa người ta hay bó thành đóa lớn để tặng vào dịp chúc mừng!",
+      "text": "{A}, bịa 3 lý do một chiếc tất đột nhiên bỏ nhà ra đi.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -2584,7 +2584,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 2,
-      "text": "{A} kể ngay 3 hành động theo thói quen mọi người hay làm khi vừa bước vào quán cà phê lạ!",
+      "text": "{A}, nói 3 câu chào làm quen như trong phim kiếm hiệp.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -2594,7 +2594,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 2,
-      "text": "{A}, nếu bị kẹt trên hoang đảo có sẵn bếp núc, gọi tên 3 món ăn bạn xin cấp vô hạn!",
+      "text": "{A}, kể 3 dấu hiệu bữa ăn đã chuyển sang buổi tâm sự.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -2604,7 +2604,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 2,
-      "text": "{A} chốt gấp 3 nỗi thót tim quen thuộc của học sinh Việt Nam vào đầu mỗi tiết học!",
+      "text": "{A}, nêu 3 câu xin đổi nhạc khi bài đang phát không hợp mood.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -2614,7 +2614,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 2,
-      "text": "Đừng khựng lại: {A} gọi tên 3 chủ đề video dễ cuốn người xem cả tiếng dù chỉ định giải trí 5 phút!",
+      "text": "{A}, bịa 3 chức vụ cho người kiểm tra đồ ăn vặt của nhóm.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -2624,7 +2624,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 2,
-      "text": "Nhanh trí lên {A}: bật ra 3 trải nghiệm ai đi du lịch vùng núi Tây Bắc cũng thích thử!",
+      "text": "{A}, kể 3 chuyện tưởng bình thường hóa ra mất cả buổi.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -2634,7 +2634,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 2,
-      "text": "Bật chế độ nhanh: {A} nêu 3 dụng cụ trong bếp dễ làm người mới tập nấu loay hoay nhất!",
+      "text": "{A}, nói 3 âm thanh có thể dùng làm nhạc chuông kỳ quặc.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -2644,7 +2644,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 2,
-      "text": "Thử phản xạ vùng miền của {A}: nêu 3 cặp từ đồng nghĩa quen thuộc giữa miền Bắc và miền Nam!",
+      "text": "{A}, nêu 3 cách mô tả buổi học dài mà không dùng số giờ.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -2654,7 +2654,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 2,
-      "text": "Thử vốn tiếng Việt của {A}: đọc 3 từ láy miêu tả dáng đi hoặc nhịp độ di chuyển!",
+      "text": "{A}, kể 3 điều có thể làm trên sân thượng xem mây.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -2664,7 +2664,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 2,
-      "text": "{A} bật ra ngay 3 món ngon của Việt Nam phải tự tay cuốn hoặc trộn mới đúng điệu!",
+      "text": "{A}, bịa 3 câu quảng cáo cho chiếc ô tàng hình.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -2674,7 +2674,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 2,
-      "text": "Không ngập ngừng: {A} kể 3 bộ phim hoạt hình Nhật Bản hoặc Disney mà người lớn xem vẫn mê!",
+      "text": "{A}, nói 3 lý do cả nhóm hẹn đi sớm vẫn đến trễ.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -2684,7 +2684,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 2,
-      "text": "Áp lực 5 giây: {A} gọi tên 3 trò chơi vận động siêu vui khi cả hội ra bãi biển tụ tập!",
+      "text": "{A}, kể 3 kiểu đồ ăn lành ít, vui miệng nhiều.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -2694,7 +2694,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 2,
-      "text": "Bật phản xạ ngay: {A} nêu 3 dấu hiệu ngoài trời báo hiệu cơn mưa rào sắp kéo tới!",
+      "text": "{A}, nêu 3 tình huống nên bật nhạc nền căng thẳng.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -2704,7 +2704,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 2,
-      "text": "Đếm ngược 5 giây: {A} nêu 3 phản ứng quen thuộc của người Việt khi bất ngờ được khen trực tiếp!",
+      "text": "{A}, kể 3 đồ vật xứng đáng đi vào bảo tàng tuổi học trò.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -2714,7 +2714,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 2,
-      "text": "Ứng biến ngay nào {A}: nếu tự tạo một ngày lễ mới cho cả nước, kể 3 hoạt động đặc trưng nhất!",
+      "text": "{A}, bịa 3 tên cho một hội kín chuyên canh sale.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -2724,7 +2724,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 2,
-      "text": "Phản xạ ngay {A}: kể 3 khoảnh khắc khiến cả văn phòng bỗng rộn ràng tươi tỉnh hẳn lên!",
+      "text": "{A}, nói 3 câu bạn sẽ thốt lên khi nhìn thấy đồ ăn đẹp hơn hình mạng.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -2734,7 +2734,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 2,
-      "text": "{A}, bật ra liền 3 nét đặc trưng quen thuộc của các buổi livestream bán hàng sôi động trên mạng!",
+      "text": "{A}, kể 3 dấu hiệu hôm qua đã thức quá khuya.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -2744,7 +2744,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 2,
-      "text": "{A} thử nêu 3 lý do khiến nhóm bạn thích ở homestay hơn là đặt phòng khách sạn!",
+      "text": "{A}, nêu 3 việc gì cũng phải đợi wifi mới dám làm.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -2754,7 +2754,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 2,
-      "text": "{A}, chốt gấp 3 vật dụng đựng được nước nhưng không phải ly, tách hay cốc uống nước!",
+      "text": "{A}, bịa 3 lý do có một con vịt đang học tiết Toán.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -2764,7 +2764,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 2,
-      "text": "{A} bật ra ngay 3 lễ hội lớn hoặc sự kiện văn hóa địa phương nổi tiếng khắp Việt Nam!",
+      "text": "{A}, kể 3 thứ có thể cứu nguy cho bàn tay đầy bút mực.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -2774,7 +2774,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 2,
-      "text": "{A}, chốt gấp 3 loại quả hoặc gia vị mà phần vỏ tỏa mùi thơm nồng hơn cả phần ruột!",
+      "text": "{A}, nói 3 câu mở đầu giống giọng MC một buổi lễ cực hoành tráng.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -2784,7 +2784,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 2,
-      "text": "Trong 5 giây, {A} gọi tên 3 món truyền thống hầu như mâm cỗ gia đình Việt nào cũng có!",
+      "text": "{A}, kể 3 lý do người ta có thể quên mình đang cầm kính.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -2794,7 +2794,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 2,
-      "text": "{A} bật ra ngay 3 loại nhạc cụ gõ hoặc thổi tạo âm thanh rất nổi bật trong dàn nhạc!",
+      "text": "{A}, nêu 3 thứ muốn đem đi nếu đột nhiên được nghỉ học một tuần.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -2804,7 +2804,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 2,
-      "text": "{A}, bật ra liền 3 lỗi phổ biến hay bị trọng tài cắt còi trong một trận bóng đá!",
+      "text": "{A}, bịa 3 tên nhân vật phản diện lấy cảm hứng từ đồ ngọt.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -2814,7 +2814,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 2,
-      "text": "{A} kể ngay 3 loài vật nổi tiếng với tốc độ di chuyển siêu chậm hoặc thích ngủ cả ngày!",
+      "text": "{A}, nói 3 câu nghe như đang mặc cả với chiếc báo thức.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -2824,7 +2824,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 2,
-      "text": "{A}, bật ra liền 3 câu tự hứa \"nói một đằng làm một nẻo\" ai cũng từng vi phạm vào buổi tối!",
+      "text": "{A}, kể 3 nơi kỳ lạ để tìm thấy một cuốn vở.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -2834,7 +2834,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 2,
-      "text": "{A} có năng lực dịch chuyển tức thời trong phạm vi Việt Nam, bật ra 3 điểm bạn tới ngay hôm nay!",
+      "text": "{A}, nêu 3 dấu hiệu ngày hôm nay trúng vận may đồ ăn.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -2844,7 +2844,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 2,
-      "text": "{A}, bật ra liền 3 kỹ năng \"sinh tồn\" mà sinh viên năm nhất thường học được rất nhanh!",
+      "text": "{A}, kể 3 sự kiện trong lớp đáng có bảng xếp hạng.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -2854,7 +2854,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 2,
-      "text": "Trong 5 giây, {A} kể 3 tuyệt chiêu của một người bạn có tâm khi làm \"phó nháy\" chụp hình hộ!",
+      "text": "{A}, bịa 3 món chỉ có thể bán trong tiệm ăn dành cho mèo.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -2864,7 +2864,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 2,
-      "text": "Phản xạ chớp nhoáng: {A} kể 3 nơi ở thành phố lớn hợp đi dạo buổi tối cho mát mẻ!",
+      "text": "{A}, nói 3 câu đáp lại lời khen kiểu vừa ngại vừa vui.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -2874,7 +2874,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 2,
-      "text": "Trong 5 giây, {A} kể 3 thứ làm từ giấy hoặc vải dùng một lần rồi bỏ đi!",
+      "text": "{A}, kể 3 trường hợp nên làm động tác slow motion.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -2884,7 +2884,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 2,
-      "text": "Đừng ngập ngừng: {A} kể 3 họa tiết hoặc chi tiết quen thuộc hay in trên phong bao lì xì Tết!",
+      "text": "{A}, nêu 3 thứ rất vui lúc chuẩn bị, nhưng hết vui lúc dọn dẹp.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -2894,7 +2894,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 2,
-      "text": "Phản xạ nhanh: {A} kể 3 thứ có hình tam giác hoặc chóp nhọn rất dễ thấy trong đời sống!",
+      "text": "{A}, bịa 3 tên hòn đảo dành riêng cho người thích nằm.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -2904,7 +2904,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 2,
-      "text": "{A} liệt kê liền 3 loại bánh dân dã Việt Nam làm từ bột gạo mà không cần gói lá!",
+      "text": "{A}, kể 3 lý do bạn không muốn nhạc trong quán dừng đột ngột.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -2914,7 +2914,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 2,
-      "text": "Trong 5 giây, {A} nêu 3 bối cảnh hoặc đạo cụ nhìn thoáng qua là biết ngay phim trinh thám!",
+      "text": "{A}, nói 3 cách khiến việc xếp hàng chờ bớt dài.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -2924,7 +2924,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 2,
-      "text": "Đừng khựng lại: {A} nêu 3 môn thể thao mà người chơi thường phải đội mũ bảo hộ!",
+      "text": "{A}, kể 3 món nếu bán tại căn tin chắc cháy hàng.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -2934,7 +2934,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 2,
-      "text": "Đếm ngược 5 giây: {A} gọi tên 3 loại lá hoặc thân cây có mùi thơm rất dễ nhận ra khi vò nhẹ!",
+      "text": "{A}, nêu 3 lý do một người có thể đứng thẫn thờ trước tủ lạnh.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -2944,7 +2944,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 2,
-      "text": "Không khựng lại: {A} kể 3 chuyện vặt vãnh trong sinh hoạt nhưng làm mất kiên nhẫn cực nhanh!",
+      "text": "{A}, bịa 3 quy định trong một lớp học toàn cú đêm.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -2954,7 +2954,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 2,
-      "text": "Nếu người ngoài hành tinh đáp xuống sân nhà bạn, {A} đem 3 đặc sản hay thứ gì của Việt Nam ra khoe?",
+      "text": "{A}, nói 3 thứ người ta hay soạn ra trước khi mới nhớ hôm nay Chủ nhật.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -2964,7 +2964,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 2,
-      "text": "Đếm ngược 5 giây: {A} đọc 3 từ tiếng Anh quen miệng nhất hay bị chen vào lời nói dân công sở!",
+      "text": "{A}, kể 3 biểu cảm lúc thấy điểm của bài tưởng làm được.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -2974,7 +2974,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 2,
-      "text": "{A} liệt kê 3 công việc mà học sinh, dân công sở hay nhờ công cụ AI hỗ trợ nhanh nhất!",
+      "text": "{A}, nêu 3 thứ có thể làm đạo cụ để chụp hình kiểu rapper.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -2984,7 +2984,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 2,
-      "text": "{A}, liệt kê 3 kiểu bạn đồng hành gần như chuyến đi chơi theo nhóm nào cũng xuất hiện!",
+      "text": "{A}, kể 3 lý do một người cực thích đi dạo sau khi ăn.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -2994,7 +2994,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 2,
-      "text": "{A} bật ra liền 3 thứ có nắp vặn chặt đến mức thỉnh thoảng phải nhờ người khác mở hộ!",
+      "text": "{A}, bịa 3 tên phim hành động về đội đi săn đồ giảm giá.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -3004,7 +3004,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 2,
-      "text": "{A}, liệt kê 3 vị nhân bánh Trung Thu quen thuộc hoặc hiện đại hay có trong hộp quà mùa trăng!",
+      "text": "{A}, nói 3 câu trả lời khi cả nhóm hỏi chốt kèo chưa.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -3014,7 +3014,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 2,
-      "text": "{A} liệt kê 3 món ăn hoặc thực phẩm có màu xanh lá tự nhiên chứ không cần pha phẩm màu!",
+      "text": "{A}, nêu 3 kiểu phong cách thuyết trình lạ đời mà vẫn rõ nội dung.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -3024,7 +3024,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 2,
-      "text": "Áp lực đếm ngược: {A} kể 3 loại gia vị hoặc đồ ăn kèm luôn đặt sẵn trên bàn quán phở!",
+      "text": "{A}, kể 3 thứ tưởng mất hóa ra ngay trước mặt.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -3034,7 +3034,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 2,
-      "text": "{A} liệt kê liền 3 nhân vật phản diện nổi tiếng trên phim ảnh hay hoạt hình ai cũng nhớ mặt!",
+      "text": "{A}, bịa 3 luật thi đấu trong giải vô địch ăn mì.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -3044,7 +3044,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 2,
-      "text": "{A} liệt kê 3 môn vận động hợp cho người muốn vừa rèn sức bền vừa ngắm cảnh ngoài trời!",
+      "text": "{A}, nói 3 dấu hiệu đứa bạn đang nghe nhạc trong đầu.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -3054,7 +3054,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 2,
-      "text": "{A}, nêu liền 3 loài động vật nổi tiếng sống theo bầy đàn và phối hợp cực ăn ý!",
+      "text": "{A}, kể 3 món đồ có thể trở thành mascot của lớp.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -3064,7 +3064,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 2,
-      "text": "{A} liệt kê 3 chuyện rất hay xảy ra mỗi lần bạn quyết tâm dọn dẹp lại tủ quần áo!",
+      "text": "{A}, nêu 3 câu mở đầu để kể một chuyện cực khó tin.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -3074,7 +3074,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 2,
-      "text": "Trong 5 giây, {A} kể 3 rắc rối dở khóc dở cười nếu sáng mai ngủ dậy bạn bỗng cao tận 5 mét!",
+      "text": "{A}, bịa 3 tên cho chiếc xe bus chạy thẳng vào giấc mơ.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -3084,7 +3084,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 2,
-      "text": "{A} kể ngay 3 món ăn xế hay được cả văn phòng rủ nhau gom đơn đặt chung lúc 3 giờ chiều!",
+      "text": "{A}, kể 3 lý do mỗi tối lại tự hứa mai sẽ ngủ sớm.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -3094,7 +3094,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 2,
-      "text": "Phản xạ chớp nhoáng: {A} nêu 3 chi tiết làm người mua online mừng rơn ngay khi mở gói hàng!",
+      "text": "{A}, nói 3 điều khiến giờ tập trung bỗng biến thành giờ tám chuyện.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -3104,7 +3104,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 2,
-      "text": "Đếm ngược 5 giây: {A} nêu 3 chuyện ở sân bay hay khiến hành khách phải kiểm tra liên tục!",
+      "text": "{A}, kể 3 cảnh bạn biết chắc cần có nhạc buồn ở phía sau.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -3114,7 +3114,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 2,
-      "text": "Nào {A}, kể nhanh 3 món đồ hay chất thành đống trên \"chiếc ghế huyền thoại\" trong phòng ngủ!",
+      "text": "{A}, nêu 3 tên đĩa nhạc lấy cảm hứng từ deadline.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -3124,7 +3124,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 2,
-      "text": "Trong 5 giây, {A} gọi tên 3 con giáp thuộc nhóm vật nuôi gần gũi trong nhà nông thôn Việt Nam!",
+      "text": "{A}, bịa 3 lý do một cái bút bị đẩy sang bàn bên cạnh.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -3134,7 +3134,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 2,
-      "text": "Đếm ngược 5 giây: {A} gọi tên 3 đồ vật hoặc dấu hiệu ngoài đời có họa tiết kẻ sọc hay ô vuông!",
+      "text": "{A}, kể 3 món người ta định mua một phần mà cuối cùng lấy hai.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -3144,7 +3144,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 2,
-      "text": "{A} thử kể 3 món ăn có mùi nồng khiến một nửa mê tít còn nửa kia chạy vội!",
+      "text": "{A}, nói 3 câu dành cho đứa bạn đã sạc pin đầy nhưng quên đem máy.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -3154,7 +3154,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 2,
-      "text": "Áp lực đếm ngược: {A} kể 3 tình huống dở khóc dở cười khi cả hội chơi board game cùng nhau!",
+      "text": "{A}, kể 3 thứ giúp phòng học đẹp như quán cà phê.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -3164,7 +3164,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 2,
-      "text": "Thử phản xạ của {A}: kể 3 thứ không phải trái bóng nhưng vẫn được ném, bắn hoặc đánh bay!",
+      "text": "{A}, nêu 3 cách ăn mừng một tin vui bằng đồ dùng trước mặt.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -3174,7 +3174,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 2,
-      "text": "Không ngập ngừng, {A} kể 3 loài vật gây ấn tượng bởi chiếc cổ dài, tai to hoặc chiếc vòi!",
+      "text": "{A}, bịa 3 tên chương trình TV mà ban tổ chức toàn mèo.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -3184,7 +3184,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 2,
-      "text": "Thử nhanh trí của {A}: nêu 3 lý do khiến ta vào siêu thị định mua 1 món mà xách về cả giỏ!",
+      "text": "{A}, kể 3 lý do nên bắt đầu một cuộc đi bộ ngẫu hứng.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -3194,7 +3194,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 2,
-      "text": "{A} thử nêu 3 điều luật hài hước bạn sẽ treo trước cửa nếu được tự lập \"vương quốc\" riêng!",
+      "text": "{A}, nói 3 món hợp đặt tên theo các chòm sao.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -3204,7 +3204,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 2,
-      "text": "Thử trí nhớ của {A}: nêu 3 vị trí chỗ ngồi trong lớp học có \"đặc quyền\" hoặc \"áp lực\" riêng!",
+      "text": "{A}, kể 3 điều một người quay vlog có thể nói trong căn phòng trống.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -3214,7 +3214,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 2,
-      "text": "{A}, kể liền 3 loại thông báo trên máy khiến nhiều người chỉ muốn bấm ẩn đi ngay lập tức!",
+      "text": "{A}, nêu 3 câu nói lúc tải file cực chậm nhưng còn năm giây.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -3224,7 +3224,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 2,
-      "text": "{A} đọc liền 3 điểm du lịch Việt Nam nổi tiếng với hang động, sông nước hoặc vách đá!",
+      "text": "{A}, bịa 3 chức danh cho đứa bạn chuyên chỉnh góc máy.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -3234,7 +3234,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 2,
-      "text": "{A} liệt kê ngay 3 đồ điện quen thuộc trong nhà nhưng không đặt trong khu vực bếp!",
+      "text": "{A}, kể 3 thứ dùng để giả vờ làm microphone.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -3244,7 +3244,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 2,
-      "text": "{A} kể ngay 3 món quà ấm áp người Việt hay chọn mang về biếu ông bà, bố mẹ dịp lễ Tết!",
+      "text": "{A}, nói 3 câu gọi hội bạn dậy mà vẫn lịch sự.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -3254,7 +3254,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 2,
-      "text": "{A} kể ngay 3 âm thanh \"báo động\" nghe thoáng qua là người Việt lập tức ngoái đầu nhìn!",
+      "text": "{A}, kể 3 lý do cửa hàng tiện lợi thu hút người lúc đêm khuya.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -3264,7 +3264,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 2,
-      "text": "Nhanh miệng lên {A}: nêu 3 món nước giải khát vỉa hè bình dân không phải trà sữa!",
+      "text": "{A}, nêu 3 sự cố vui có thể xảy ra trong buổi tổng duyệt văn nghệ.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -3274,7 +3274,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 2,
-      "text": "{A} thử kể 3 cách mọi người hay làm để truy tìm tên bài hát khi chỉ nhớ mang máng giai điệu!",
+      "text": "{A}, bịa 3 tên cho loại nước giải khát vị bình minh.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -3284,7 +3284,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 2,
-      "text": "{A} đọc liền 3 tình huống bất ngờ hay khiến trận đá bóng phủi của hội bạn phải tạm dừng!",
+      "text": "{A}, kể 3 nơi một cái kẹp tóc có thể thất lạc.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -3294,7 +3294,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 2,
-      "text": "{A} bật ra ngay 3 loài vật tạo nên dàn \"nhạc đồng quê\" quen thuộc ở nông thôn Việt Nam!",
+      "text": "{A}, nói 3 cảnh mở đầu cuốn hút cho một vlog 15 giây.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -3304,7 +3304,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 2,
-      "text": "{A}, chốt nhanh 3 hành động lịch sự nho nhỏ nơi công cộng khiến ai thấy cũng có thiện cảm!",
+      "text": "{A}, kể 3 việc đáng được có nút tua nhanh.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -3314,7 +3314,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 2,
-      "text": "Giả sử ở lại một siêu thị lớn qua đêm hoàn toàn an toàn, {A} làm ngay 3 việc gì cho vui?",
+      "text": "{A}, nêu 3 câu phát biểu khi một chú chó đoạt giải nghệ thuật.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -3324,7 +3324,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 2,
-      "text": "{A}, liệt kê 3 đầu việc ai cũng tự hứa \"làm sớm\" nhưng cuối cùng vẫn để sát hạn chót!",
+      "text": "{A}, bịa 3 công dụng bất ngờ của một chiếc thìa.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -3334,7 +3334,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 2,
-      "text": "Thử phản xạ của {A}: đọc 3 kiểu đặt tên Wi-Fi hài hước rất hay gặp ở quán cà phê hay xóm trọ!",
+      "text": "{A}, kể 3 lý do điện thoại luôn hết pin vào giờ tan lớp.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -3344,7 +3344,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 2,
-      "text": "Thử tài {A}: kể 3 khoản lặt vặt rất hay phát sinh ngoài kế hoạch khi đi du lịch tự túc!",
+      "text": "{A}, nói 3 câu có thể khiến một nhóm đang im đồng loạt vui lên.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -3354,7 +3354,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 2,
-      "text": "Thử nhanh trí của {A}: nêu 3 bề mặt người ta hay tranh thủ soi gương \"chữa cháy\" khi ra ngoài!",
+      "text": "{A}, kể 3 thứ muốn hỏi nếu con mèo nhà bạn bỗng nói chuyện được.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -3364,7 +3364,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 2,
-      "text": "Áp lực 5 giây: {A} đọc 3 câu tục ngữ hoặc thành ngữ Việt Nam có nhắc tới chuyện ăn uống!",
+      "text": "{A}, nêu 3 cách giới thiệu bản thân không dùng tên hay tuổi.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -3374,7 +3374,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 2,
-      "text": "Nhanh trí lên {A}: đọc tên 3 tỉnh thành Việt Nam có chứa chữ An, Bình hoặc Quảng!",
+      "text": "{A}, bịa 3 tên món tráng miệng dành cho phi hành gia.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -3384,7 +3384,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 2,
-      "text": "{A}, đọc nhanh 3 món \"cứu đói\" cuối tháng cực quen mặt của sinh viên Việt Nam!",
+      "text": "{A}, kể 3 lần mình cần tính nhẩm lúc đi chơi.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -3394,7 +3394,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 2,
-      "text": "Nhanh miệng lên {A}: gọi tên 3 vị trí hậu trường thầm lặng giúp một bộ phim hoàn thành!",
+      "text": "{A}, nói 3 câu cảm thán như người bình luận bóng đá khi bạn làm xong bài.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -3404,7 +3404,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 2,
-      "text": "Phản xạ nhanh: {A} kể 3 môn thể thao chấm điểm theo kỹ thuật và vẻ đẹp động tác!",
+      "text": "{A}, kể 3 dấu hiệu một người vừa khám phá bài nhạc hợp gu.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -3414,7 +3414,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 2,
-      "text": "Thử tài nhanh trí: {A} kể 3 sinh vật có khả năng ngụy trang hoặc đổi màu rất tài tình!",
+      "text": "{A}, nêu 3 lý do đi mua có một món rồi ngó thêm hết quầy.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -3424,7 +3424,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 2,
-      "text": "Nào {A}, kể 3 dấu hiệu nhìn qua là biết ngay một người đang đói meo nhưng chưa tới bữa!",
+      "text": "{A}, bịa 3 vai diễn cho một chiếc áo khoác bị quên.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -3434,7 +3434,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 2,
-      "text": "{A}, nếu mỗi ngày có 15 phút dừng thời gian, kể liền 3 việc bạn sẽ tranh thủ làm trước nhất!",
+      "text": "{A}, kể 3 thời điểm trông cả nhóm như đang trong phim sitcom.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -3444,7 +3444,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 2,
-      "text": "Không được vấp: {A} kể 3 trục trặc hay xảy ra đúng lúc đang chuẩn bị thuyết trình trước đám đông!",
+      "text": "{A}, nói 3 câu để mở màn một cuộc dạo chơi tưởng tượng.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -3454,7 +3454,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 2,
-      "text": "{A} nêu ngay 3 lỗi gõ chữ tiếng Việt dở khóc dở cười khi đánh máy quá vội trên bàn phím!",
+      "text": "{A}, kể 3 lý do người ta thích ngồi gần cửa kính quán cà phê.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -3464,7 +3464,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 2,
-      "text": "{A}, chốt nhanh 3 món đồ nhỏ đi cắm trại nhưng quên một cái là xoay xở mệt nghỉ!",
+      "text": "{A}, nêu 3 vật có thể thay cho chiếc trống trong một ban nhạc vui.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -3474,7 +3474,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 2,
-      "text": "{A}, đọc ngay 3 món đồ cá nhân luôn đi theo đôi mà mất một chiếc là đành chịu thua!",
+      "text": "{A}, bịa 3 tên cuộc thi chỉ dành cho những chú chim.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -3484,7 +3484,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 2,
-      "text": "{A}, nêu liền 3 vật dụng mộc mạc gắn liền với nét sinh hoạt thôn quê truyền thống Việt Nam!",
+      "text": "{A}, kể 3 điều nên mang theo vào một buổi tối chơi board game.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -3494,7 +3494,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 2,
-      "text": "{A}, nêu liền 3 thứ ăn vào hoặc chạm tay vào là thấy lạnh buốt ngay lập tức!",
+      "text": "{A}, nói 3 câu khen bài thuyết trình mà không dùng từ hay.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -3504,7 +3504,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 2,
-      "text": "Cả bàn bấm giờ cho {A}: kể 3 món ăn Việt phải vừa thổi vừa ăn nóng hổi mới trọn vị!",
+      "text": "{A}, kể 3 lý do một chiếc bánh đẹp bị chụp ảnh lâu hơn thời gian ăn.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -3514,7 +3514,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 2,
-      "text": "{A}, đọc nhanh 3 hình ảnh quen thuộc hay xuất hiện trong cảnh mở đầu phim thanh xuân Việt!",
+      "text": "{A}, nêu 3 thứ sẽ đặt ở quầy phục vụ của tiệm cà phê trong mây.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -3524,7 +3524,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 2,
-      "text": "{A}, nêu gấp 3 việc tốt cho cơ thể nên làm ngay sau khi kết thúc buổi tập thể thao!",
+      "text": "{A}, bịa 3 tiêu đề tin nóng cho một ngày lớp học bình thường.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -3534,7 +3534,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 2,
-      "text": "{A}, đọc nhanh 3 hiện tượng hoặc thiên thể tuyệt đẹp có thể ngước nhìn trên bầu trời!",
+      "text": "{A}, kể 3 sự kiện khiến nhóm chat sống dậy lúc đang ngủ.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -3544,7 +3544,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 2,
-      "text": "{A} đọc liền 3 thói quen đáng yêu của nhóm bạn thân Việt Nam mỗi khi kéo nhau đi ăn chung!",
+      "text": "{A}, nói 3 câu kết phim cho một chuyến đi chơi cực vui.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -3554,7 +3554,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 2,
-      "text": "Bật trí tưởng tượng nào {A}: nếu xây công viên chủ đề ẩm thực Việt, kể 3 khu trò chơi thật độc!",
+      "text": "{A}, kể 3 cách ăn một hộp sữa chua cho bớt đơn điệu.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -3564,7 +3564,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 2,
-      "text": "{A} nêu nhanh 3 hoạt động ngoại khóa hoặc ngoài giờ dễ kéo bạn học, đồng nghiệp lại gần nhau!",
+      "text": "{A}, nêu 3 lý do một cái cây cần nghỉ phép.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -3574,7 +3574,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 2,
-      "text": "Đếm ngược 5 giây: {A} kể 3 chủ đề podcast hoặc video kiến thức giới trẻ hay bật nghe lúc rảnh!",
+      "text": "{A}, bịa 3 biệt danh kiểu siêu anh hùng cho cây bút chì.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -3584,7 +3584,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 2,
-      "text": "Cả bàn nghe {A} bật ra 3 dấu hiệu nhận biết ngay một quán ăn là chỗ \"ruột\" của dân bản địa!",
+      "text": "{A}, kể 3 điều có thể xảy ra nếu thang máy phát nhạc disco.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -3594,7 +3594,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 2,
-      "text": "Áp lực 5 giây: {A} kể 3 vật dụng bằng nhựa hầu như quán ăn vỉa hè Việt Nam nào cũng có!",
+      "text": "{A}, nói 3 câu chào mừng người vừa trở lại sau một tuần vắng.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -3604,7 +3604,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 2,
-      "text": "Cả bàn bấm giờ cho {A}: kể 3 dịp sum họp trong năm mà gia đình Việt hay làm mâm cơm đông đủ!",
+      "text": "{A}, kể 3 thứ tự nhiên thấy đẹp vào lúc hoàng hôn.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -3614,7 +3614,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 2,
-      "text": "Cả bàn nghe {A} đọc 3 tiếng đơn tiếng Việt chỉ cần đổi dấu thanh là sang nghĩa khác hẳn!",
+      "text": "{A}, nêu 3 đồ vật sẽ mang theo nếu quay MV trong lớp.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -3624,7 +3624,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 2,
-      "text": "{A} kể ngay 3 món ốc hoặc hải sản hay được gọi nhất khi cả hội tụ tập ăn hàng!",
+      "text": "{A}, bịa 3 tên địa danh đặc biệt trên bản đồ đi ăn vặt.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -3634,7 +3634,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 2,
-      "text": "Cả bàn bấm giờ cho {A}: kể 3 dòng nhạc hoặc ca khúc cực hợp bật lên khi ngồi xe đi chơi xa!",
+      "text": "{A}, kể 3 lý do một chú thỏ không thích đi giày.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -3644,7 +3644,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 2,
-      "text": "Cả bàn bấm giờ cho {A}: gọi tên 3 môn thể thao mùa đông thi đấu trên băng hoặc trên tuyết!",
+      "text": "{A}, nói 3 câu để quảng cáo chiếc balô biết nuốt cả đống bài tập.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -3654,7 +3654,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 2,
-      "text": "Trong 5 giây, {A} kể 3 loại củ mọc dưới lòng đất cực quen thuộc trong bữa cơm hằng ngày!",
+      "text": "{A}, kể 3 kiểu tin vui đủ khiến bạn nhảy tại chỗ.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -3664,7 +3664,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 2,
-      "text": "Áp lực 5 giây: {A} kể 3 âm thanh buổi sáng đặc trưng của phố phường hoặc xóm nhỏ Việt Nam!",
+      "text": "{A}, nêu 3 lý do một bản nhạc lại bật chế độ lặp cả chục lần.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -3674,7 +3674,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 2,
-      "text": "{A} giả sử mở một xe đồ ăn khuya di động, chốt gấp 3 món \"tủ\" đảm bảo hút khách nhất phố!",
+      "text": "{A}, bịa 3 tên quán ăn cho những người mê ngủ nướng.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -3684,7 +3684,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 2,
-      "text": "Cả bàn bấm giờ cho {A}: đọc 3 hành động tố cáo học sinh đang ngóng tiếng trống tan trường!",
+      "text": "{A}, kể 3 khoảnh khắc đáng quay lại nếu đi cắm trại cùng nhóm.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -3694,7 +3694,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 2,
-      "text": "Cả bàn nghe {A} nêu 3 dấu hiệu tố cáo chiếc laptop đang quá tải và cần được dọn bộ nhớ gấp!",
+      "text": "{A}, nói 3 sự vật mô tả cảm giác học xong chương khó.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -3704,7 +3704,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 2,
-      "text": "Ai bật ra trước: kể 3 công trình biểu tượng thế giới nhìn hình bóng thôi đã nhận ra ngay!",
+      "text": "Kể 3 điều khiến món nước bình thường bỗng ngon gấp đôi.",
       "requiresPlayers": 0,
       "timerSec": 5,
       "hideUntilStart": true
@@ -3714,7 +3714,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 2,
-      "text": "{A} thử kể 3 thứ hay nằm quên dưới đáy balo đến mức chính chủ cũng bất ngờ khi lục thấy!",
+      "text": "{A}, nêu 3 cách chụp ảnh kỷ niệm mà không cần cùng nhìn ống kính.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -3724,7 +3724,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 2,
-      "text": "Ai bật ra trước: kể 3 việc ai cũng từng làm hồi nhỏ ngay khi nhận được phong bao lì xì Tết!",
+      "text": "Bịa 3 kế hoạch nghỉ hè cho một con gấu trúc.",
       "requiresPlayers": 0,
       "timerSec": 5,
       "hideUntilStart": true
@@ -3734,7 +3734,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 2,
-      "text": "Ai nhanh hơn: nêu ngay 3 vật quen thuộc có thể kéo giãn ra rồi tự đàn hồi trở lại!",
+      "text": "Kể 3 thứ muốn nói lời cảm ơn sau buổi đi chơi.",
       "requiresPlayers": 0,
       "timerSec": 5,
       "hideUntilStart": true
@@ -3744,7 +3744,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 2,
-      "text": "Thử phản xạ của {A}: gọi tên 3 món ăn vặt tuổi thơ đóng gói nhỏ bán ở tiệm tạp hóa!",
+      "text": "{A}, nói 3 câu chúc may mắn trước lúc bấm nút xem kết quả.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -3754,7 +3754,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 2,
-      "text": "{A} nêu ngay 3 tụ điểm giải trí nghệ thuật ngoài rạp chiếu phim hay được giới trẻ rủ đi tối cuối tuần!",
+      "text": "{A}, kể 3 đồ vật phù hợp làm cúp vinh danh hội bạn.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -3764,7 +3764,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 2,
-      "text": "Ai bật ra trước: kể 3 câu hô quen thuộc nhất hay vang lên trên sân bóng đá phong trào!",
+      "text": "Nêu 3 trường hợp phải bật chế độ giả ngơ vì chưa hiểu chuyện.",
       "requiresPlayers": 0,
       "timerSec": 5,
       "hideUntilStart": true
@@ -3774,7 +3774,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 2,
-      "text": "{A} thử đọc liền 3 loài động vật nổi tiếng với cú nhảy bật cực xa hoặc cực cao!",
+      "text": "{A}, bịa 3 lời nhắc lịch học giống lời thoại trong game.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -3784,7 +3784,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 2,
-      "text": "Kể nhanh 3 việc mọi người hay tranh thủ làm tối Chủ nhật để sáng thứ Hai đỡ cập rập!",
+      "text": "Kể 3 câu khiến cái bánh cuối cùng đáng ăn hơn.",
       "requiresPlayers": 0,
       "timerSec": 5,
       "hideUntilStart": true
@@ -3794,7 +3794,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 2,
-      "text": "Cả bàn bấm giờ cho {A}: nếu đổi vai với một nhân vật hư cấu 1 ngày, nêu 3 việc bạn muốn thử!",
+      "text": "{A}, nói 3 dấu hiệu buổi tụ tập tới giờ chụp ảnh kỷ niệm.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -3804,7 +3804,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 2,
-      "text": "Kể liền 3 việc dân đi làm hay tranh thủ hoàn thành vào chiều cuối cùng trước kỳ nghỉ lễ!",
+      "text": "Bịa 3 món quà lưu niệm cho chuyến đi vào giấc mơ.",
       "requiresPlayers": 0,
       "timerSec": 5,
       "hideUntilStart": true
@@ -3814,7 +3814,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 3,
-      "text": "{A}, kể 3 phản ứng kinh điển của cả nhóm khi quán cà phê đột ngột mất mạng Wi-Fi!",
+      "text": "{A}, kể 3 lý do crush xem tin nhắn mà chưa trả lời, không được nói bận.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -3824,7 +3824,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 3,
-      "text": "{A}, kể 3 địa điểm đi chơi ở Việt Nam không hề có biển nhưng trời vẫn nắng ấm quanh năm!",
+      "text": "{A}, nói 3 từ tiếng Việt bỏ dấu vẫn thành một từ có nghĩa khác.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -3834,7 +3834,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 3,
-      "text": "{A}, kể 3 món đồ trong nhà lúc bình thường thấy đầy nhưng cần gấp lại biến mất không dấu vết!",
+      "text": "{A}, đặt 3 cái tên lớp học tưởng tượng đều kết thúc bằng chữ Mây.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -3844,7 +3844,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 3,
-      "text": "{A}, kể 3 câu hỏi quen thuộc của họ hàng dịp Tết khiến người trẻ hay cười trừ né khéo!",
+      "text": "{A}, kể 3 món ăn tên có đúng một tiếng.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -3854,7 +3854,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 3,
-      "text": "{A}, kể 3 thứ vốn có màu xanh lá nhưng lúc chín hoặc già đi lại đổi sang màu khác hẳn!",
+      "text": "{A}, nêu 3 từ diễn tả việc ngủ, tránh dùng chữ ngủ.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -3864,7 +3864,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 3,
-      "text": "{A}, kể 3 món Việt nhất định phải ăn lúc nóng hổi nhưng tuyệt đối không phải món nước!",
+      "text": "{A}, tìm 3 thứ có mặt nhưng không có mắt.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -3874,7 +3874,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 3,
-      "text": "{A}, kể 3 hành động kinh điển trong phim kinh dị khiến khán giả muốn hét lên bảo nhân vật dừng lại!",
+      "text": "{A}, nói 3 âm thanh có thể viết ra bằng từ tượng thanh hai tiếng.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -3884,7 +3884,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 3,
-      "text": "{A}, kể 3 môn thể thao ngoài trời cực kỳ sợ gặp ngày đổ mưa gió lớn!",
+      "text": "{A}, kể 3 con vật tên có thể ghép với chữ biển.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -3894,7 +3894,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 3,
-      "text": "{A}, kể 3 con vật tuy nhỏ xíu nhưng đủ sức khiến người lớn chạy tán loạn khắp phòng!",
+      "text": "{A}, bịa 3 cách khen một bài hát mà không nói thích hay hay.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -3904,7 +3904,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 3,
-      "text": "{A}, kể 3 câu chữa cháy kinh điển khi bất ngờ quên sạch tên người đang niềm nở chào mình!",
+      "text": "{A}, nêu 3 món ăn chứa chữ một số đếm trong tên.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -3914,7 +3914,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 3,
-      "text": "{A}, kể 3 lý do thuyết phục người ngoài hành tinh rằng bạn hoàn toàn không đáng bị bắt cóc!",
+      "text": "{A}, kể 3 thứ trông như có miệng nhưng không nói chuyện.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -3924,7 +3924,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 3,
-      "text": "{A}, kể 3 kiểu thành viên trong bài tập nhóm khiến người làm nhóm trưởng phải thở dài!",
+      "text": "{A}, nói 3 từ bắt đầu và kết thúc bằng cùng một phụ âm.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -3934,7 +3934,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 3,
-      "text": "{A}, nêu 3 lý do một người đã xem tin trong nhóm chat cả tiếng nhưng vẫn chưa hồi âm!",
+      "text": "{A}, kể 3 vật dụng có tên một bộ phận cơ thể trong đó.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -3944,7 +3944,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 3,
-      "text": "{A}, nêu 3 điểm trốn nóng mùa hè cực đã tại Việt Nam nhưng tuyệt đối không phải Đà Lạt!",
+      "text": "{A}, đặt 3 tên nhóm mà đọc lên nghe như bùa chú.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -3954,7 +3954,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 3,
-      "text": "{A}, nêu 3 vật dụng hằng ngày có hình tròn nhưng tuyệt đối không thể lăn tốt trên sàn!",
+      "text": "{A}, nêu 3 món ăn gọi tên đều có vần ang.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -3964,7 +3964,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 3,
-      "text": "{A}, nêu 3 công việc dọn nhà cận Tết làm từ sáng tới chiều vẫn thấy chưa hết việc!",
+      "text": "{A}, kể 3 câu nói thay lời xin lỗi không nhắc chữ lỗi.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -3974,7 +3974,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 3,
-      "text": "{A}, bật ra 3 từ láy tiếng Việt dùng để tả tiếng cười hoặc âm thanh nghe thật vui tai!",
+      "text": "{A}, nói 3 thứ ban ngày dễ thấy mà tối khó nhìn, dù không đổi chỗ.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -3984,7 +3984,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 3,
-      "text": "{A}, nêu 3 món quen thuộc mà cầm tay ăn thẳng lại thấy ngon hơn dùng đũa muỗng!",
+      "text": "{A}, bịa 3 câu cảm thán không được dùng từ trời hay ôi.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -3994,7 +3994,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 3,
-      "text": "{A}, nêu 3 dòng nhạc hễ vang lên trong phòng karaoke là cả nhóm tự động giành mic hát chung!",
+      "text": "{A}, kể 3 vật có thể dùng để đo lường ngoài thước và đồng hồ.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -4004,7 +4004,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 3,
-      "text": "{A}, nêu 3 môn thể thao mà khán giả thường giữ im lặng lúc người chơi chuẩn bị thực hiện cú đánh!",
+      "text": "{A}, nói 3 kiểu tiếng mà người đi guốc có thể phát ra.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -4014,7 +4014,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 3,
-      "text": "{A}, nêu 3 loài vật leo trèo vèo vèo trên tường hoặc trần nhà mà chẳng cần đôi cánh!",
+      "text": "{A}, nêu 3 chữ có thể thêm vào ngay trước chữ yêu để thành cụm khác nhau.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -4024,7 +4024,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 3,
-      "text": "{A}, nêu 3 việc càng cố làm cho thật nhanh thì kết quả lại càng dễ rối tung lên!",
+      "text": "{A}, kể 3 nghề tên có hai tiếng mà cả hai đều bắt đầu bằng chữ T.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -4034,7 +4034,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 3,
-      "text": "{A}, nêu 3 siêu năng lực nghe bình thường nhưng dùng vào chuyện đi học đi làm lại cực đỉnh!",
+      "text": "{A}, nói 3 cảnh phim có thể quay chỉ với một vật dụng.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -4044,7 +4044,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 3,
-      "text": "{A}, bật ra 3 chiêu quen mặt của người đang giả vờ cực kỳ chăm chú trong buổi họp dài!",
+      "text": "{A}, kể 3 tên vật thể mà vừa gọi tên đã gợi ra một âm thanh.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -4054,7 +4054,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 3,
-      "text": "{A}, bật ra 3 nỗi khổ quen mặt khi đặt mua đồ trực tuyến mà quên đọc kỹ phần đánh giá!",
+      "text": "{A}, bịa 3 kiểu nước uống tưởng tượng mang tên cảm xúc.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -4064,7 +4064,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 3,
-      "text": "{A}, bật ra 3 lý do thực tế hay khiến kèo đi chơi cả nhóm bỗng vỡ kế hoạch phút chót!",
+      "text": "{A}, nêu 3 từ vừa có thể chỉ màu vừa có thể chỉ vật.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -4074,7 +4074,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 3,
-      "text": "{A}, bật ra 3 món đồ bạn chạm tay mỗi ngày nhưng hiếm khi nhớ nổi lần cuối lau rửa nó!",
+      "text": "{A}, nói 3 lý do từ chối kèo mà vẫn khiến nhóm vui.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -4084,7 +4084,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 3,
-      "text": "{A}, bật ra 3 âm thanh đặc trưng chỉ cần vang lên ngoài phố là thấy ngay không khí lễ hội!",
+      "text": "{A}, kể 3 món ăn có chữ gà nhưng chẳng nhất thiết làm từ thịt gà.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -4094,7 +4094,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 3,
-      "text": "{A}, nêu 3 món đồ màu trắng tinh nhưng chỉ cần dính một vết nhỏ thôi là lộ rõ mồn một!",
+      "text": "{A}, đặt 3 tựa phim tình cảm chỉ được dùng đồ vật trong lớp.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -4104,7 +4104,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 3,
-      "text": "{A}, bật ra 3 món ăn vặt Việt có mùi thơm lan xa khiến cả xóm biết bạn sắp ăn!",
+      "text": "{A}, nêu 3 vật có thể lồng cái nhỏ vào cái lớn cùng loại.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -4114,7 +4114,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 3,
-      "text": "{A}, bật ra 3 lý do khiến một bài hát cũ từ chục năm trước bỗng nổi rần rần trở lại khắp nơi!",
+      "text": "{A}, kể 3 tình huống phải giữ vẻ mặt lạnh lùng dù muốn cười.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -4124,7 +4124,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 3,
-      "text": "{A}, bật ra 3 trò chơi vận động tuổi thơ từng khiến học sinh Việt chạy mướt mồ hôi ở sân trường!",
+      "text": "{A}, nói 3 từ láy diễn tả ánh sáng.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -4134,7 +4134,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 3,
-      "text": "{A}, bật ra 3 hiện tượng thiên nhiên trông thì ấn tượng nhưng khiến người đi đường tìm chỗ trú gấp!",
+      "text": "{A}, kể 3 điều có thể xoay mà không cần rời khỏi chỗ.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -4144,7 +4144,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 3,
-      "text": "{A}, bật ra 3 lý do nghe rõ hợp lý khiến người ta tắt báo thức rồi ngủ thêm năm phút nữa!",
+      "text": "{A}, bịa 3 câu khẩu hiệu bốn tiếng cho lớp chuyên ngủ nướng.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -4154,7 +4154,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 3,
-      "text": "{A}, bật ra 3 việc bạn sẽ làm ngay trong một tiếng đầu nếu đột nhiên trở thành người tàng hình!",
+      "text": "{A}, nêu 3 nghĩa khác nhau của chữ bàn trong câu hoàn chỉnh.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -4164,7 +4164,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 3,
-      "text": "{A}, nêu 3 câu nói chốn công sở nghe thì dịu dàng lịch sự nhưng ẩn ý là đang cực kỳ gấp!",
+      "text": "{A}, nói 3 trường hợp lỡ làm rơi đồ lại hóa thành may mắn.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -4174,7 +4174,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 3,
-      "text": "Áp lực 5 giây: {A} kể 3 dấu hiệu cho thấy một bình luận trên mạng sắp mở màn tranh cãi nảy lửa!",
+      "text": "{A}, kể 3 thứ tên có chữ tay mà không phải bộ phận cơ thể.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -4184,7 +4184,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 3,
-      "text": "Áp lực 5 giây: {A} kể 3 nơi ở Việt Nam mà đi bộ mỏi chân vẫn chưa chụp hết góc đẹp!",
+      "text": "{A}, đặt 3 tên nhân vật giống tên đồ ăn nhưng nghe đáng tin.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -4194,7 +4194,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 3,
-      "text": "Khó đấy: {A} kể 3 vật dụng chỉ phát huy tác dụng tốt nhất khi làm ướt hoặc ngâm nước!",
+      "text": "{A}, nêu 3 vật dụng không có bánh xe mà vẫn chạy theo cách gọi thông thường.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -4204,7 +4204,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 3,
-      "text": "Khó đây: {A} kể 3 thứ quen thuộc dịp Trung Thu nhưng không phải bánh nướng hay bánh dẻo!",
+      "text": "{A}, nói 3 câu để thuyết phục chiếc bút chịu viết tiếp.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -4214,7 +4214,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 3,
-      "text": "Căng não: {A} kể 3 từ chỉ bộ phận cơ thể nhưng trong tiếng Việt còn dùng để gọi tên đồ vật!",
+      "text": "{A}, kể 3 trò có thể chơi cả nhóm mà không dùng lời nói.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -4224,7 +4224,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 3,
-      "text": "Khó đây: {A} kể 3 món đặc sản Việt rất nổi tiếng nhưng người mới thử lần đầu hay ngại mùi!",
+      "text": "{A}, bịa 3 lý do chiếc quạt trần muốn chuyển nghề.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -4234,7 +4234,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 3,
-      "text": "Khó đây: {A} kể 3 lý do một bộ phim rõ dài nhưng bạn vẫn thức khuya cày liền mấy tập!",
+      "text": "{A}, nêu 3 từ có thể vừa làm tên người vừa là tính từ.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -4244,7 +4244,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 3,
-      "text": "Căng não: {A} kể 3 môn thể thao dùng tay điều khiển bóng hoặc dụng cụ chứ không dùng chân đá!",
+      "text": "{A}, kể 3 đồ vật không hề sống nhưng có thể nói là chết.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -4254,7 +4254,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 3,
-      "text": "Khó đây: {A} kể 3 loài vật quen mặt thường góp tên trong thành ngữ hoặc tục ngữ Việt Nam!",
+      "text": "{A}, nói 3 kiểu biệt danh có đúng ba tiếng, đều vần với nhau.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -4264,7 +4264,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 3,
-      "text": "Khó đấy: {A} kể 3 hành động quen thuộc người Việt hay làm khi đứng kẹt xe giữa trưa nắng gắt!",
+      "text": "{A}, bịa 3 nguyên nhân cuộc hẹn tưởng tượng kéo dài đúng một phút.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -4274,7 +4274,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 3,
-      "text": "Căng não: {A} kể 3 thứ cần giấu gấp nếu biết siêu anh hùng nổi tiếng sắp ghé phòng bạn chơi!",
+      "text": "{A}, kể 3 loại bánh tên bắt đầu bằng chữ C.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -4284,7 +4284,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 3,
-      "text": "{A}, chốt nhanh 3 trò học sinh hay lén làm dưới ngăn bàn khi tiết học trôi chậm rì!",
+      "text": "{A}, nêu 3 từ tiếng Anh dùng trong nhóm chat mà cũng nghe giống tiếng Việt.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -4294,7 +4294,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 3,
-      "text": "{A}, gọi tên 3 kiểu nội dung dễ khiến người xem thức tới nửa đêm dù ban đầu định lướt một phút!",
+      "text": "{A}, kể 3 thứ có cổ nhưng không có đầu.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -4304,7 +4304,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 3,
-      "text": "{A}, gọi tên 3 món đồ du khách hay quên mang nhất khi đi biển dù đã soạn vali từ hôm trước!",
+      "text": "{A}, đặt 3 tên quán mà khách đọc tên sẽ tự bật cười.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -4314,7 +4314,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 3,
-      "text": "{A}, gọi tên 3 món đồ mua về rõ tâm đắc nhưng sau hai tuần thường nằm phủ bụi trong góc!",
+      "text": "{A}, nói 3 câu tỏ ý đồng tình không dùng từ đúng hay ừ.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -4324,7 +4324,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 3,
-      "text": "{A}, gọi tên 3 kiểu khách quen mặt trong đám cưới Việt Nam ai đi dự cũng từng gặp!",
+      "text": "{A}, kể 3 việc đáng có chuông báo kết thúc như giờ thi.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -4334,7 +4334,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 3,
-      "text": "{A}, gọi tên 3 thứ nổi tiếng với cặp màu tương phản đen và trắng kinh điển!",
+      "text": "{A}, nêu 3 từ trái nghĩa với lạnh trong những ngữ cảnh khác nhau.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -4344,7 +4344,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 3,
-      "text": "{A}, gọi tên 3 món ngon làm từ gạo nhưng hình dáng hoàn toàn chẳng giống hạt cơm!",
+      "text": "{A}, bịa 3 câu giới thiệu siêu anh hùng chuyên dọn bàn học.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -4354,7 +4354,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 3,
-      "text": "{A}, gọi tên 3 kiểu nhân vật quen mặt hầu như lúc nào cũng xuất hiện trong phim học đường châu Á!",
+      "text": "{A}, kể 3 thứ bị cắt nhỏ lại có thể hữu ích hơn khi còn nguyên.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -4364,7 +4364,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 3,
-      "text": "{A}, gọi tên 3 lỗi quen mặt khiến người chơi thể thao phong trào hay bị đau mỏi cơ hôm sau!",
+      "text": "{A}, nói 3 trường hợp gọi một đồ vật bằng tên con vật.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -4374,7 +4374,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 3,
-      "text": "{A}, gọi tên 3 con vật có cái đuôi cực kỳ nổi bật giúp người ta nhận ra ngay từ xa!",
+      "text": "{A}, đặt 3 câu đối đáp với một chiếc đồng hồ hay đến trễ.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -4384,7 +4384,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 3,
-      "text": "{A}, gọi tên 3 kiểu tự thưởng phổ biến của người trẻ sau một tuần làm việc kiệt sức!",
+      "text": "{A}, nêu 3 địa điểm Việt Nam tên có chứa chữ An.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -4394,7 +4394,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 3,
-      "text": "{A}, nói nhanh 3 thứ bạn sẽ tích trữ đi trao đổi nếu cả thế giới quay lại kiểu hàng đổi hàng!",
+      "text": "{A}, kể 3 đồ vật có màu vừa thay được ngay bằng cách bật công tắc.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -4404,7 +4404,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 3,
-      "text": "Áp lực 5 giây: {A} kể 3 món cứu nguy trên bàn làm việc mỗi khi cơn buồn ngủ ập đến lúc 2 giờ chiều!",
+      "text": "{A}, nói 3 câu khen crush tưởng tượng mà không nhắc đến ngoại hình.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -4414,7 +4414,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 3,
-      "text": "{A}, chốt nhanh 3 thông báo vừa hiện trên màn hình đã khiến tim đập thình thịch!",
+      "text": "{A}, bịa 3 tên game về cuộc đời cục tẩy.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -4424,7 +4424,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 3,
-      "text": "{A}, chốt nhanh 3 điểm dừng chân quen thuộc trên đường phượt không phải cây xăng!",
+      "text": "{A}, kể 3 từ láy tả chuyển động của nước.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -4434,7 +4434,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 3,
-      "text": "{A}, nói nhanh 3 món nhỏ xíu trong phòng trọ nhưng thiếu đúng lúc lại làm bạn bực bội hẳn!",
+      "text": "{A}, nêu 3 nơi tên có chữ ga mà không cần có tàu hỏa.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -4444,7 +4444,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 3,
-      "text": "{A}, chốt nhanh 3 món đồ trang trí giúp căn nhà nhìn phát là ra ngay không khí Tết cổ truyền!",
+      "text": "{A}, nói 3 từ trái nghĩa với nhẹ, mỗi từ dùng trong tình huống khác nhau.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -4454,7 +4454,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 3,
-      "text": "{A}, nói liền 3 thứ trong suốt nhìn xuyên qua được nhưng người ta vẫn nhận ra ngay trước mắt!",
+      "text": "{A}, kể 3 kiểu điểm số có thể biểu diễn bằng một chữ cái.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -4464,7 +4464,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 3,
-      "text": "{A}, nói nhanh 3 món ăn dễ gây tranh luận nảy lửa về chuyện nên thêm hành lá hay bỏ hẳn!",
+      "text": "{A}, bịa 3 tên phố lấy cảm hứng từ một buổi sáng muộn.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -4474,7 +4474,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 3,
-      "text": "{A}, chốt nhanh 3 món đạo cụ hay thấy nhất trên sân khấu ca nhạc hoặc trong MV tiếng Việt!",
+      "text": "{A}, nói 3 câu khiến bạn thân hiểu là mình vui mà không nói vui.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -4484,7 +4484,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 3,
-      "text": "{A}, chốt nhanh 3 môn thể thao cực hợp chơi ngay trên bãi cát biển khi đi chơi nhóm đông!",
+      "text": "{A}, kể 3 từ ghép có chữ lửa nhưng không nói về đám cháy.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -4494,7 +4494,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 3,
-      "text": "{A}, nói nhanh 3 loài vật có tài ngụy trang hoặc lẫn màu cực khéo vào thiên nhiên xung quanh!",
+      "text": "{A}, nêu 3 thứ dùng để giữ đồ cố định mà không cần dán keo.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -4504,7 +4504,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 3,
-      "text": "{A}, nói nhanh 3 cách giả vờ đang bận rộn khi vô tình chạm mặt người quen ngại bắt chuyện!",
+      "text": "{A}, đặt 3 tên ca sĩ bằng cách ghép âm thanh và đồ ăn.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -4514,7 +4514,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 3,
-      "text": "{A}, chốt liền 3 món đồ ngay xung quanh bạn sẽ cực hữu ích nếu thành phố mất điện ba ngày!",
+      "text": "{A}, kể 3 món có tên không chứa nguyên âm A.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -4524,7 +4524,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 3,
-      "text": "{A}, gọi tên 3 tình huống ở trường khiến cả lớp đang ồn ào bỗng im phăng phắc trong một giây!",
+      "text": "{A}, nói 3 hình ảnh dùng để ví von với một tâm trạng khó tả.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -4534,7 +4534,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 3,
-      "text": "{A}, nói liền 3 sự cố công nghệ gây ức chế tột độ ngay đúng lúc bạn đang vội nhất!",
+      "text": "{A}, bịa 3 câu giải thích hiện tượng tất trong máy giặt biến mất.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -4544,7 +4544,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 3,
-      "text": "{A}, nói liền 3 kiểu chỗ ngủ qua đêm khi đi du lịch hoàn toàn khác phòng khách sạn thường!",
+      "text": "{A}, kể 3 thứ có răng nhưng không ăn gì.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -4554,7 +4554,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 3,
-      "text": "{A}, kể 3 vật dụng trong bếp dễ phát ra tiếng động ồn ào khiến cả nhà tỉnh giấc lúc nửa đêm!",
+      "text": "{A}, nêu 3 chữ có thể đứng trước chữ trời để nghe thành cụm quen thuộc.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -4564,7 +4564,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 3,
-      "text": "{A}, nói liền 3 nét thú vị ở chợ truyền thống Việt Nam mà siêu thị hiện đại khó thay thế!",
+      "text": "{A}, nói 3 câu do một chiếc gương tự nhận xét về thời trang.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -4574,7 +4574,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 3,
-      "text": "Đố {A} chốt nhanh 3 từ tiếng Việt có chữ 'bánh' nhưng tuyệt đối không phải bánh ngọt!",
+      "text": "{A}, kể 3 hành động cùng lúc khiến người ta biết bạn đang vội.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -4584,7 +4584,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 3,
-      "text": "{A}, chốt liền 3 thức uống giải nhiệt ở Việt Nam không cần bỏ đá vẫn thấy ngon!",
+      "text": "{A}, bịa 3 biệt danh cho chiếc cặp có thể tự đi học.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -4594,7 +4594,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 3,
-      "text": "{A}, nói liền 3 mô-típ kinh điển trong phim tình cảm mà mới thấy cảnh đầu đã đoán trúng đoạn sau!",
+      "text": "{A}, nêu 3 từ có thể đứng sau chữ bụng tạo thành cụm mới.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -4604,7 +4604,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 3,
-      "text": "{A}, nói liền 3 khoảnh khắc trên sân bóng khiến khán giả đang ngồi im bỗng bật dậy reo hò!",
+      "text": "{A}, kể 3 việc càng làm chậm lại càng hiệu quả.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -4614,7 +4614,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 3,
-      "text": "{A}, chốt liền 3 loại hoa quen thuộc ở Việt Nam hễ thấy nở rộ là nhận ra ngay mùa mới tới!",
+      "text": "{A}, nói 3 lời khen dành cho người biết lắng nghe, mỗi lời tối đa bốn tiếng.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -4624,7 +4624,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 3,
-      "text": "{A}, bật ra 3 biểu hiện lộ rõ một người đang đói cồn cào dù miệng vẫn bảo chưa đói!",
+      "text": "{A}, bịa 3 cái tên cho tiệm cho thuê giấc mơ.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -4634,7 +4634,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 3,
-      "text": "{A}, kể 3 lý do bạn muốn từ chối lời mời xuyên không về thời cổ đại sống thử một tháng!",
+      "text": "{A}, kể 3 từ có thể đứng trước chữ xanh mà thành nghĩa khác nhau.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -4644,7 +4644,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 3,
-      "text": "{A}, nói liền 3 cách câu giờ khéo léo khi bị gọi phát biểu mà trong đầu vẫn còn trống rỗng!",
+      "text": "{A}, nêu 3 nghề tên không kết thúc bằng chữ n.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -4654,7 +4654,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 3,
-      "text": "Căng não: {A} kể 3 lý do bạn bấm lưu bài viết trên mạng rõ nhiều nhưng hiếm khi mở lại xem!",
+      "text": "{A}, nói 3 từ có nghĩa khác nhau mà đều viết được bằng một âm tiết bắt đầu bằng H.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -4664,7 +4664,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 3,
-      "text": "Góc nhìn ngược: {A} kể 3 khoảnh khắc đi du lịch ai cũng từng gặp nhưng lên hình đẹp chẳng thấy đâu!",
+      "text": "{A}, kể 3 kiểu hành động có thể diễn đạt chính xác bằng emoji.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -4674,7 +4674,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 3,
-      "text": "Phản xạ gắt: {A} nêu 3 đồ vật có răng hoặc có lưỡi nhưng không phải sinh vật sống!",
+      "text": "{A}, bịa 3 câu quảng cáo chiếc ghế chống deadline.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -4684,7 +4684,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 3,
-      "text": "Phản xạ gắt: {A} kể 3 kiểu lì xì hoặc chúc Tết sáng tạo của giới trẻ thời nay!",
+      "text": "{A}, nêu 3 nơi dễ nghe tiếng vang của chính mình.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -4694,7 +4694,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 3,
-      "text": "Phản xạ gắt: {A} kể 3 loài vật hoặc trái cây có họa tiết chấm tròn hoặc vằn sọc tự nhiên!",
+      "text": "{A}, kể 3 hiện tượng mà càng gần thì càng khó nhận ra toàn bộ.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -4704,7 +4704,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 3,
-      "text": "Đố {A} đáp liền 3 loại đồ ăn kèm hoặc gia vị giúp món Việt đang nhạt bỗng bùng vị hẳn lên!",
+      "text": "{A}, nói 3 câu khiến một lời hẹn ăn sáng nghe như nhiệm vụ tuyệt mật.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -4714,7 +4714,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 3,
-      "text": "Áp lực 5 giây: {A} kể 3 dấu hiệu báo trước một bài hát sắp trở thành bản hit phủ sóng khắp nơi!",
+      "text": "{A}, bịa 3 tên cuộc thi lấy một vật vô tri làm giám khảo.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -4724,7 +4724,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 3,
-      "text": "Phản xạ gắt: {A} kể 3 động tác khởi động quen mặt nhất trong tiết thể dục thời đi học!",
+      "text": "{A}, kể 3 đồ vật lúc mở ra thì lớn hơn lúc đóng lại nhiều lần.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -4734,7 +4734,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 3,
-      "text": "Phản xạ ngược: {A} kể 3 loài chim có cánh rõ ràng nhưng không nổi tiếng nhờ bay lượn trên trời!",
+      "text": "{A}, nêu 3 từ có chữ tâm nhưng mang ý nghĩa khác nhau.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -4744,7 +4744,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 3,
-      "text": "Phản xạ gắt: {A} kể 3 thói quen tốt ai cũng hứa bắt đầu từ thứ Hai tuần sau nhưng hay dời lịch!",
+      "text": "{A}, nói 3 câu bạn sẽ nói với máy ảnh biết đọc suy nghĩ.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -4754,7 +4754,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 3,
-      "text": "Tình huống gắt: {A} nêu 3 chuyện xảy ra đầu tiên nếu thú cưng bỗng nói tiếng người trôi chảy!",
+      "text": "{A}, kể 3 từ láy có thể tả tiếng bước chân.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -4764,7 +4764,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 3,
-      "text": "Đố {A} kể 3 nỗi sợ kinh điển của sinh viên trong tuần thi cuối kỳ ngoài chuyện trượt môn!",
+      "text": "{A}, đặt 3 tên hội bạn tưởng tượng không chứa chữ bạn hay hội.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -4774,7 +4774,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 3,
-      "text": "{A}, nêu 3 kiểu tên gọi hài hước mà các hội bạn thân hay đặt cho phòng chat chung!",
+      "text": "{A}, nêu 3 điều có thể đếm bằng đơn vị đôi mà không nhắc đến đồ vật đeo chân.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -4784,7 +4784,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 3,
-      "text": "Thử thách ngược: {A} chỉ ra 3 chỗ đổi gió cuối tuần ngay trong thành phố khỏi cần đi xa!",
+      "text": "{A}, kể 3 món ăn có thể tưởng tượng thành tên bài nhạc buồn.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -4794,7 +4794,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 3,
-      "text": "{A}, chốt liền 3 món đồ càng cũ kỹ sờn màu thì chủ nhân lại càng thấy thân quen khó bỏ!",
+      "text": "{A}, nói 3 câu biểu đạt sự bất ngờ mà không dùng dấu chấm than trong lời thoại.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -4804,7 +4804,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 3,
-      "text": "{A}, nêu 3 tập tục hoặc điều kiêng kỵ quen thuộc ngày mùng Một Tết mà người lớn hay dặn kỹ!",
+      "text": "{A}, bịa 3 nguyên nhân để một chiếc bút xin nghỉ hè.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -4814,7 +4814,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 3,
-      "text": "{A}, nêu 3 món ăn hoặc đồ vật có tên một loài vật dù chẳng hề làm từ con vật đó!",
+      "text": "{A}, kể 3 thứ dùng chung tên một loại hình học.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -4824,7 +4824,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 3,
-      "text": "Căng não: {A} kể 3 món mà lúc chờ quán làm thì lâu nhưng ăn sạch chưa tới hai phút!",
+      "text": "{A}, nêu 3 từ có thể chỉ cả vật cụ thể lẫn một cảm xúc.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -4834,7 +4834,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 3,
-      "text": "{A}, nêu 3 cách giải trí cực vui khi tụ tập cuối tuần mà không cần bật tivi hay chơi game!",
+      "text": "{A}, nói 3 cách diễn tả một buổi đi chơi tuyệt vời bằng ba mùi hương.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -4844,7 +4844,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 3,
-      "text": "{A}, nêu 3 môn thể thao đòi hỏi giữ thăng bằng cực tốt nếu không rất dễ trượt ngã!",
+      "text": "{A}, kể 3 vật dụng có thể gập nhưng không có bản lề.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -4854,7 +4854,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 3,
-      "text": "{A}, nêu 3 loài vật hay được giao vai láu cá hoặc gây rắc rối trong truyện cổ tích và hoạt hình!",
+      "text": "{A}, bịa 3 tên phim khoa học viễn tưởng về buổi thi trắc nghiệm.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -4864,7 +4864,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 3,
-      "text": "{A}, nêu 3 sự cố nhỏ xíu trong ngày nhưng đủ sức làm tâm trạng bạn tuột dốc ngay lập tức!",
+      "text": "{A}, nêu 3 cụm bắt đầu bằng chữ hết mà nghe mang ý tích cực.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -4874,7 +4874,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 3,
-      "text": "{A}, gọi tên 3 điều phải dặn kỹ khi cho một vị khách từ 100 năm trước dùng đồ công nghệ!",
+      "text": "{A}, kể 3 thứ làm bằng nước nhưng không gọi là nước.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -4884,7 +4884,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 3,
-      "text": "Căng não: {A} nêu 3 món văn phòng phẩm hay bị bạn cùng bàn mượn xong quên luôn đường về!",
+      "text": "{A}, nói 3 câu an ủi người bỏ lỡ màn pháo hoa mà vẫn khiến họ cười.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -4894,7 +4894,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 3,
-      "text": "{A} có 5 giây: kể 3 việc cần làm gấp khi điện thoại chỉ còn đúng 5% pin giữa lúc đang ngoài đường!",
+      "text": "{A}, đặt 3 tên thương hiệu của con mèo mở tiệm bánh.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -4904,7 +4904,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 3,
-      "text": "{A}, liệt kê 3 thứ nên kiểm tra ngay trong phòng homestay lúc vừa mở cửa bước vào!",
+      "text": "{A}, nêu 3 vật có thể thay đổi hình dạng chỉ bằng một cái chạm.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -4914,7 +4914,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 3,
-      "text": "Trong 5 giây, {A} kể 3 thứ hay nằm sẵn trong cốp xe máy người Việt trừ áo mưa và mũ bảo hiểm!",
+      "text": "{A}, kể 3 trường hợp chữ ăn không có nghĩa là đưa thức ăn vào miệng.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -4924,7 +4924,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 3,
-      "text": "{A}, liệt kê 3 món quà quê Việt Nam hay được người đi xa mua xách tay về biếu bạn bè nhất!",
+      "text": "{A}, nói 3 lời thay cho lời chúc ngủ ngon kiểu phim phiêu lưu.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -4934,7 +4934,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 3,
-      "text": "{A}, liệt kê 3 từ láy tiếng Việt diễn tả cảnh vội vã hoặc cuống cuồng cực chuẩn xác!",
+      "text": "{A}, bịa 3 hình phạt dễ thương dành riêng cho chiếc ghế cứ kêu cọt kẹt.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -4944,7 +4944,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 3,
-      "text": "{A} có 5 giây: liệt kê 3 món quen mặt trên mâm cơm Việt mà thiếu nước chấm là mất nửa độ ngon!",
+      "text": "{A}, kể 3 vật thường được mô tả bằng một phần nhỏ đặc trưng.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -4954,7 +4954,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 3,
-      "text": "{A} có 5 giây: kể 3 phản ứng bất ngờ của khán giả khi gặp cú lật kèo cực gắt trên phim!",
+      "text": "{A}, nêu 3 từ vừa gọi tên màu sắc vừa chỉ trạng thái hoặc hành động.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -4964,7 +4964,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 3,
-      "text": "Trong 5 giây, {A} kể 3 phụ kiện người đi tập thể thao hay mang theo trừ giày và bình nước!",
+      "text": "{A}, nói 3 lý do một đám mây nên đi học nghệ thuật.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -4974,7 +4974,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 3,
-      "text": "{A}, liệt kê 3 sinh vật có giai đoạn thay đổi hình dáng hoặc lột xác rõ rệt trong vòng đời!",
+      "text": "{A}, kể 3 âm thanh có thể dùng để mô tả một màn thả thính thất bại trong phim.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -4984,7 +4984,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 3,
-      "text": "{A}, chốt liền 3 việc bạn hay tranh thủ làm lúc chờ nước sôi hoặc chờ món ăn giao tới!",
+      "text": "{A}, đặt 3 tên thư viện của các sinh vật thần thoại.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -4994,7 +4994,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 3,
-      "text": "{A}, kể 3 lý do siêu hợp lý để một nhân vật phản diện trong phim quyết định giải nghệ mở quán!",
+      "text": "{A}, nêu 3 cảnh tượng khiến bạn hình dung ngay ra một đoạn nhạc vui mà không cần nghe thật.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
@@ -5004,7 +5004,7 @@ export const SPEED_DECK: Deck = {
       "deckId": "speed_vn",
       "type": "speed",
       "level": 3,
-      "text": "{A} có 5 giây: kể 3 lời tự hứa sinh viên hay đặt đầu học kỳ nhưng tới giữa kỳ dễ quên sạch!",
+      "text": "{A}, nói 3 lời mở đầu cho câu chuyện chỉ được kể đúng trong năm giây.",
       "requiresPlayers": 1,
       "timerSec": 5,
       "hideUntilStart": true
