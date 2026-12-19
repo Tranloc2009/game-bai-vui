@@ -1,0 +1,250 @@
+1|Đụng mặt người cũ ở căn tin, {A} sẽ cười chào hay tự nhiên bận nhìn menu?
+1|Bài nhạc từng nghe chung với NYC giờ bật lên, {A} còn hát theo nổi không?
+1|Nếu vô tình ngồi cạnh NYC trên xe đi chơi, {A} nghĩ hai đứa nói chuyện gì đầu tiên?
+1|{A} có món ăn nào hồi đó không thích mà quen người cũ xong lại ghiền không?
+1|Thấy kiểu tóc mới của NYC hợp ghê, {A} có công nhận trong lòng không?
+1|{A} nghĩ người cũ sẽ nhớ mình vì câu cửa miệng nào nhất?
+1|Nếu tình cũ là môn học, {A} tự chấm mình đậu hay thi lại?
+1|Cả nhóm lỡ nhắc tên người cũ giữa bữa ăn, {A} có ngồi im giả bộ nhai không?
+1|Có kiểu sticker nào mà tới giờ {A} vẫn nghĩ tới một người từng quen không?
+1|{A} từng ghét một địa điểm chỉ vì đi đâu cũng thấy quen quen chưa?
+1|Giữa đường gặp đúng mẫu xe NYC hay chạy, {A} có ngoái nhìn theo không?
+1|Nếu được chọn một màu cho mối tình đã qua, {A} chọn màu gì?
+1|Dàn bạn của {A} hồi đó ship cặp này mạnh cỡ nào?
+1|{A} từng học được cách gọi món nào từ người từng thích chưa?
+1|Nếu phải đặt tên một tập phim về cuộc chạm mặt tình cờ với người cũ, {A} đặt sao?
+1|{A} thích gặp lại người cũ lúc mình đang diện đẹp hay hôm bình thường nhất?
+1|NYC từng nói từ nào rất buồn cười mà {A} vô thức dùng theo?
+1|{A} có từng quay một vòng thật xa chỉ vì ngại đi ngang chỗ cũ không?
+1|Tên món trà sữa từng là gu chung của hai đứa, {A} còn nhớ chứ?
+1|Nếu gặp lại tình đầu ở lễ tốt nghiệp, {A} nghĩ ai sẽ chào trước?
+1|{A} từng coi một phim do NYC giới thiệu rồi thấy hay thiệt không?
+1|Hồi có bồ, {A} hay kể chuyện người ta cho hội bạn nghe cỡ nào?
+1|Có món đồ nào {A} nhìn là nhớ ra hồi yêu mình ngốc nghếch ghê không?
+1|{A} thấy tựa phim gì hợp với thời còn làm người yêu của nhau nhất?
+1|Nếu bàn bên cạnh đang bàn về chuyện chia tay, {A} có tự dưng hóng hơn bình thường không?
+1|{A} có hay chọn nhạc buồn ngay cả khi đã hết buồn tình không?
+1|Người cũ từng khen {A} điều gì mà giờ vẫn thấy đúng thiệt?
+1|Nếu ai đó mặc đúng kiểu đồ NYC hay mặc, {A} sẽ thấy quen mắt hay chẳng để ý?
+1|{A} từng hẹn hò ở một nơi mà sau này nhận ra chỗ đó chỉ được cái view chưa?
+1|Bạn bè nói hồi yêu {A} đổi giọng thấy rõ, {A} tin không?
+1|Một câu chuyện vui với người từng thích mà {A} vẫn kể được không ngại là gì?
+1|{A} có từng thấy mình hồi có người yêu chăm chụp hình hơn hẳn không?
+1|Một thứ hết thời rồi mà {A} vẫn giữ thói quen từ mối tình cũ?
+1|Nếu có cuộc thi nhận diện gu của mình hồi đó, {A} tự tin được mấy điểm?
+1|{A} hồi quen NYC là kiểu chọn chỗ ăn hay hỏi ăn gì cũng được?
+1|Gặp người cũ ở rạp, {A} thích hai đứa coi chung phim hay khác suất cho khỏe?
+1|{A} từng bị bạn bè chọc vì khen NYC hơi quá đà chưa?
+1|Nếu cả hội cùng đi ăn mà NYC có mặt, {A} muốn ngồi chỗ nào cho đỡ ngượng?
+1|{A} từng để ý một người chỉ vì nét cười làm mình nhớ hồi xưa chưa?
+1|Có trò vui nào lúc quen người cũ {A} tưởng nhạt mà chơi rồi thấy cuốn không?
+1|{A} thích đặt tên cho một mối tình bằng bài hát vui hay bài hát buồn?
+1|Hồi đi chơi với người yêu cũ, {A} chúa trễ hẹn hay luôn tới sớm?
+1|Nếu bạn thân của NYC vẫn chơi chung, {A} thấy có gì phải ngại không?
+1|{A} từng thấy một món đồ xinh rồi nghĩ chắc người cũ sẽ thích chưa?
+1|Trong lớp giả định có cả người yêu cũ, {A} muốn làm nhóm chung hay nhóm khác?
+1|{A} nghĩ vibe mình lúc còn yêu khác gì so với bây giờ?
+1|Nếu gặp người cũ ở quán ruột, {A} đổi bàn hay ăn ngon là được?
+1|Có trend nào từng làm chung với tình cũ mà {A} nghĩ lại vẫn mắc cười?
+1|{A} có thấy hồi có bồ mình chăm giữ tóc hơn bình thường không?
+1|Người từng thích và {A} hồi đó hay tranh luận về món nào nhất?
+1|Nếu cả hội hỏi ai là người hay dỗi, {A} có dám nhận phần mình không?
+1|Đi ngang chỗ từng hẹn hò, {A} còn thấy nơi đó đẹp như hồi đầu không?
+1|{A} nghĩ món quà đơn giản nào từ tình cũ mà hồi ấy làm mình vui dữ vậy?
+1|Cả nhóm nhắc về hồi lớp 10, {A} có thấy mình hồi yêu đương khác một trời một vực không?
+1|Có cụm từ nào nghe sến muốn xỉu mà hồi yêu {A} thấy cũng dễ thương không?
+1|Nếu được tự chọn nhạc nền cho một lần tình cờ gặp NYC, {A} bật bài thể loại gì?
+1|{A} từng quen người có gu ăn uống trái ngược hoàn toàn với mình chưa?
+1|Một sở thích mới của {A} mà hồi đầu do người cũ giới thiệu là gì?
+1|Thấy mấy cặp trẻ đi hẹn hò, {A} thấy mình xưa cũng vụng về vậy không?
+1|Nếu tự viết một câu tagline cho thời còn có người yêu, {A} viết gì?
+2|Người cũ hỏi thăm ngay lúc {A} bắt đầu có crush mới, phản ứng đầu tiên của {A} là gì?
+2|Khi bạn thân hết ship hai đứa rồi lại nhiệt tình ship {A} với người khác, cảm giác sao?
+2|{A} thấy khó xử hơn khi gặp NYC đi cùng người mới hay đi một mình?
+2|Nếu người từng thương chủ động xin lỗi chuyện đã lâu, {A} muốn nghe hết hay thôi cho qua?
+2|{A} đã bao giờ nghĩ người cũ hợp làm bạn hơn làm bồ chưa?
+2|Một người mới có đúng thói quen khiến {A} từng khó chịu ở NYC, liệu có cấn không?
+2|{A} có nghĩ mình từng đỏ mặt vì được quan tâm rồi tưởng đó chắc chắn là yêu không?
+2|NYC nói chuyện tự nhiên như chưa có gì, {A} có thấy lạ không?
+2|Hồi chia tay, {A} muốn bạn bè pha trò hay cứ ngồi cạnh thôi?
+2|Nếu crush mới nhắc tới chuyện quá khứ, {A} sẽ kể ngắn gọn hay cần thêm thời gian?
+2|{A} muốn người cũ nhớ điều tốt nào trong thời hai đứa quen nhau?
+2|Có lúc nào {A} mất vui với người mới vì tự so sánh trong đầu không?
+2|{A} thấy mình đã trưởng thành lên ở điểm nào từ lần tình cảm không thành?
+2|Tình cũ nói họ rất ổn, {A} sẽ tin lời đó ngay hay vẫn hơi lăn tăn?
+2|Nếu hai đứa cùng thắng một cuộc thi, {A} có ăn mừng tự nhiên như bạn bè được không?
+2|{A} từng định thử yêu một người hoàn toàn khác gu cũ chỉ vì muốn đổi gió chưa?
+2|{A} có hay ngại khi bạn mới vô tình hỏi về một biệt danh hồi yêu không?
+2|Thấy người cũ làm được điều trước đây hai đứa từng mơ, {A} vui cho họ nổi không?
+2|{A} hồi trước thích được dỗ ra sao, bây giờ còn thấy kiểu đó hợp không?
+2|Nếu người bạn thân của {A} quý cả hai sau chia tay, {A} mong bạn ấy cư xử như thế nào?
+2|{A} nghĩ mối tình cũ khiến mình hiểu thêm chuyện nào về ranh giới cá nhân?
+2|Người cũ từng có một sở thích mà {A} không hiểu, giờ có nhìn khác đi không?
+2|Nếu phải làm lại buổi hẹn đầu tiên cho đỡ ngượng, {A} sẽ bỏ bớt chuyện gì?
+2|{A} thích nghe lời động viên từ người mới theo cách riêng hay kiểu từng quen thuộc?
+2|Có khi nào {A} cảm thấy chạnh lòng dù đã biết chuyện cũ không thể quay lại?
+2|{A} có từng cố giữ hình tượng trước mặt người cũ mà càng làm càng khê chưa?
+2|Bạn bè bảo hãy quên đi, {A} thấy đó là lời khuyên hữu ích hay hơi vội?
+2|{A} từng tưởng mình rất hiểu người ta cho tới lúc có một chuyện bất đồng lớn chưa?
+2|Nếu được kể chuyện tình từng qua bằng một phép so sánh không bi lụy, {A} kể sao?
+2|Một lần gặp lại người cũ vui vẻ có đủ để {A} thôi thấy ngại về sau không?
+2|{A} có nghĩ sự im lặng sau chia tay đôi khi tử tế hơn giải thích dài dòng?
+2|Hồi mới quen, {A} có dấu hiệu vui nào rõ tới mức khỏi nói ai cũng biết không?
+2|Tình đầu của {A} thiên về ngây thơ hay tự tin quá mức?
+2|{A} từng muốn sống tốt hơn chỉ để tự hào về bản thân chứ không vì ai cũ chưa?
+2|Nếu NYC và crush mới cùng chung một sở thích, {A} có xem đó là trùng hợp bình thường không?
+2|{A} thấy giai đoạn độc thân sau một mối tình có điểm gì tự do hơn hẳn?
+2|Một câu nhận xét hồi yêu từng khiến {A} nghĩ nhiều, sau này nhìn lại còn thấy quan trọng sao?
+2|Nếu vô tình gặp NYC đúng lúc đang đi với bạn thân, {A} muốn bạn làm gì nhất?
+2|{A} có từng nghe một lời khen từ người khác mà nhận ra lâu rồi mình không được khen vậy không?
+2|{A} có đổi cách lựa chọn người mình thích sau khi chia tay không?
+2|Nếu NYC còn giữ quan hệ thân với cả nhóm, {A} có muốn được báo trước các buổi tụ tập đông người?
+2|{A} từng nhận ra mình chịu khó nghe người khác hơn sau một lần yêu không thành chưa?
+2|Món ăn đặc biệt ngày trước giờ tự đi ăn, {A} thấy vui hơn hay hơi khác vị?
+2|{A} có từng cảm thấy một mối quan hệ đã kết thúc trước cả khi hai đứa nói lời chia tay không?
+2|Nếu người cũ cần một lời chúc mừng xã giao, {A} có thấy nói tự nhiên được không?
+2|{A} muốn chuyện cũ được nhắc vui một chút hay không bàn tới trong hội bạn?
+2|Một câu an ủi sau chia tay nghe đơn giản mà {A} thật sự cần lúc ấy là gì?
+2|{A} từng phát hiện mình chỉ tiếc những kế hoạch chưa làm được chứ không phải người đó chưa?
+2|Nếu crush mới hỏi gu hẹn hò của {A}, có điểm nào khác so với hồi quen NYC?
+2|{A} nghĩ sau chia tay, có thể trân trọng kỷ niệm mà không cần quay về được không?
+2|Có lúc nào {A} nhận ra mình nhớ giọng nói hơn cả những chuyện đã xảy ra không?
+2|{A} nghĩ tình cảm đẹp nhất nên thoải mái như bạn bè hay có chút ngại ngùng?
+2|Nếu gặp lại tình cũ trong một buổi liên hoan, {A} muốn mọi thứ bình thường tới mức nào?
+2|{A} từng thấy việc kể chuyện cũ với bạn khiến mình nhẹ nhõm hơn hẳn chưa?
+2|Một điều trước kia {A} xem như hiển nhiên nhưng sau chia tay mới hiểu giá trị là gì?
+2|{A} có từng ngộ ra chuyện yêu đương không giống mấy clip romantic mình hay xem chưa?
+2|Nếu vô tình nhìn thấy NYC cười rất tươi, {A} có thấy lòng mình yên hơn không?
+2|{A} muốn gu hẹn hò mới là người giỏi giữ lời hay người thường tạo bất ngờ?
+2|Có điều gì hồi đó {A} nghĩ rất nghiêm trọng mà giờ lại cười được không?
+2|{A} có nhận ra một điểm mạnh của mình nhờ vượt qua chuyện tình không như ý chưa?
+2|Nếu cả hai từng có nhóm bạn chung, {A} thích giữ nhịp đi chơi như cũ hay đổi một thời gian?
+2|{A} đã từng cố tỏ ra ổn vì không muốn đám bạn lo lắng chưa?
+2|Lúc thôi quen nhau, {A} thấy khó bỏ nhất là cách xưng hô hay những thói quen hằng ngày?
+2|Một điều khiến {A} biết mình sẵn sàng mở lòng lại là gì?
+2|{A} từng so sánh mình với phiên bản lúc còn yêu rồi thấy bây giờ thoải mái hơn không?
+2|Nếu người cũ hẹn hò với ai đó có nét giống {A}, cảm giác của {A} có gì đặc biệt không?
+2|{A} có từng ước hai người gặp nhau ở giai đoạn khác của cuộc đời không?
+2|Một món quà tình cảm thật nhỏ mà {A} vẫn thấy người mới nên tự chọn chứ không theo khuôn cũ?
+2|{A} thích crush nói rõ cảm xúc hay từ từ để cả hai tự cảm nhận?
+2|Hồi yêu mà đang giận, {A} dễ nói quá lời hay hay thu mình lại?
+2|Nếu người xưa khen mình thay đổi tích cực, {A} thấy vui hay hơi bất ngờ?
+2|{A} từng nghĩ việc ngừng theo dõi nhau là cách nghỉ ngơi chứ không phải ghét nhau chưa?
+2|{A} sẽ thấy nhẹ lòng hơn nếu biết NYC vẫn trân trọng thời gian hai người bên nhau không?
+2|Bạn bè nói gu của {A} hay lặp lại, {A} nghĩ họ nói có lý không?
+2|Khi đã hết thích, {A} còn nhận ra những điều dễ thương của NYC không?
+2|{A} có từng đi chơi với hội rồi tự nhủ mình vui được mà không cần yêu ai chưa?
+2|Nếu người từng thích thích chung một bộ phim với crush mới, {A} có phân biệt được cảm xúc không?
+2|{A} từng nhận lời xin lỗi nào từ người cũ làm mình thấy được tôn trọng chưa?
+2|Một điều dễ thương mà {A} không muốn bỏ quên chỉ vì chuyện tình cũ kết thúc?
+2|{A} có bao giờ thấy kỳ lạ vì hai người từng siêu thân mà giờ không biết nói gì với nhau?
+2|Khi gặp lại người xưa, {A} có ngại nhất là lúc bạn bè nhiệt tình nhắc chuyện cũ không?
+2|{A} từng thấy nhạc tình yêu nghe hay hơn sau khi mình biết thêm mấy chuyện đời không?
+2|Nếu cần phân biệt giữa thích một người và thích được chú ý, {A} dựa vào dấu hiệu nào?
+2|{A} thích bước tiếp sau chia tay bằng việc thử điều mới hay cứ giữ sinh hoạt quen thuộc?
+2|Có lần nào nhìn lại {A} thấy người cũ thực ra đã cố gắng theo cách của họ không?
+2|Sau khi yêu không thành, {A} có đổi cách nhìn về chuyện yêu xa không?
+2|Nếu NYC khen gu người mới của {A}, {A} có thấy tình huống này khá hài không?
+2|{A} cho rằng tình cảm mới nên bắt đầu từ bạn bè thân hay vừa gặp đã có cảm giác?
+2|Một dấu hiệu hồi trước {A} bỏ qua vì quá thích người ta là gì?
+2|{A} có từng lỡ kể lại chuyện tình cũ mà cả hội nhận ra mình hết buồn rồi không?
+2|Nếu quay về lúc chuẩn bị chia tay, {A} muốn bản thân đừng nói câu kiểu gì?
+2|{A} đã bao giờ thấy muốn giữ một khoảng riêng với người cũ dù bạn bè bảo chẳng sao chưa?
+2|Người mới nhìn ra điểm tốt mà ngày trước {A} từng tự ti, cảm giác ấy thế nào?
+2|{A} nghĩ có cần giải thích rõ ràng mọi khúc mắc để thật sự bước tiếp không?
+2|Hồi chia tay {A} có từng nhận ra người hiểu mình nhất lúc đó là bạn bè không?
+2|Nếu phải chọn ký ức về người cũ để kể cho mình năm mười tuổi nghe, {A} chọn chuyện nào?
+2|{A} có từng thích một người vì cách họ đối xử với bạn bè khác hẳn những gì mình từng thấy không?
+2|Một điều {A} qua chuyện cũ mới biết mình không cần phải nhượng bộ là gì?
+2|Khi bất chợt nghe tin về NYC từ hội bạn, {A} muốn nghe tiếp hay đổi đề tài?
+2|Nếu chuyện cũ có một đoạn kết tử tế hơn, {A} nghĩ mình sẽ nhẹ nhõm hơn bao nhiêu?
+3|Nếu NYC vẫn còn tình cảm nhưng lý do chia tay chưa thay đổi, {A} có cân nhắc gì không?
+3|{A} thấy khó chấp nhận hơn: mất một người từng hiểu mình hay bỏ phiên bản của mình lúc bên họ?
+3|Nếu crush mới tử tế nhưng không làm tim đập mạnh như NYC từng làm, {A} có cho bản thân thời gian không?
+3|{A} từng nhìn lại mối tình và nhận ra mình đã thương một hình dung về người đó nhiều hơn con người thật chưa?
+3|Khi NYC hạnh phúc theo hướng khác, {A} có bình thản chúc cho họ điều tốt đẹp được không?
+3|Một nỗi sợ khi bắt đầu lại mà {A} nghĩ được hình thành từ trải nghiệm đã qua?
+3|{A} từng mong người ta hiểu mình mà lại không nói hết điều cần nói chưa?
+3|Nếu người cũ xin làm bạn còn {A} vẫn chưa buông, {A} sẽ chọn giữ khoảng cách hay thử thích nghi?
+3|{A} nghĩ có thể hết yêu mà vẫn cần thời gian để vượt qua cảm giác bị bỏ lại không?
+3|Một lỗi của bản thân khi yêu ngày trước mà giờ {A} có thể nhận trách nhiệm nhưng không tự trách quá mức?
+3|Nếu chuyện tình cũ không có ai sai, chỉ không hợp nữa, {A} có thấy dễ buông hơn không?
+3|{A} có từng phải học cách không hiểu sự quan tâm của người mới như một lời hứa dài lâu không?
+3|Người cũ từng tin tưởng ước mơ nào của {A} mà bản thân lúc ấy chưa dám tin?
+3|Nếu được chọn một câu giới thiệu hiện tại với phiên bản NYC của nhiều năm trước, {A} sẽ nói mình đã đổi khác ra sao?
+3|{A} từng muốn quên một chuyện chỉ vì tưởng quên được thì mới chứng minh là không còn yêu chưa?
+3|Có điểm nào {A} sẽ không đổi về bản thân chỉ để trở thành gu của người tiếp theo?
+3|{A} nghĩ được yêu chân thành quan trọng hơn hay được thấu hiểu lúc không vui quan trọng hơn?
+3|Nếu cả hai đã trưởng thành và cùng nhìn nhận lỗi cũ, còn tình cảm thôi có đủ để {A} quay lại không?
+3|{A} có từng thấy mình dễ tin lời hứa hơn là nhìn cách người ta cư xử không?
+3|Một câu hỏi dành cho bản thân về chuyện tình đã qua mà đến giờ {A} vẫn chưa có đáp án?
+3|Nếu NYC kể chuyện cũ theo một góc nhìn khác, {A} có sẵn lòng công nhận họ từng cảm nhận khác mình không?
+3|{A} nghĩ chấp nhận không bao giờ biết hết lý do chia tay có khó hơn việc chia tay không?
+3|Khi cảm giác nhớ xuất hiện, {A} làm sao phân biệt giữa cô đơn nhất thời và muốn quay lại thật?
+3|{A} thấy tình cũ từng đúng người nhưng sai thời điểm có phải cách nghĩ khiến mình khó bước tiếp hơn không?
+3|Nếu bạn thân cho rằng hai người cũ và mới đều phù hợp với {A} theo những cách khác nhau, {A} nghe lời ai?
+3|{A} từng cảm thấy mình cần được phép buồn dù chính mình là người chọn dừng lại chưa?
+3|Một điều trước đây {A} không dám nói vì sợ gây xung đột, bây giờ có thể nói rõ ràng hơn là gì?
+3|{A} nghĩ có nên cố níu một mối quan hệ chỉ vì cả hai đã dành nhiều thời gian cho nó không?
+3|Nếu người cũ không còn là kiểu người {A} thích như xưa, những kỷ niệm có còn giá trị tương đương không?
+3|{A} từng nhầm giữa cảm giác phải chinh phục một người và cảm giác thật sự thích họ chưa?
+3|Khi nhận ra một mối tình đã dạy mình trưởng thành, {A} có thấy biết ơn dù đoạn kết không đẹp không?
+3|{A} cần gì ở mối tình sau để không phải lặp lại vai người luôn cố làm mọi thứ ổn thỏa?
+3|Nếu người cũ chưa từng công nhận sự cố gắng của {A}, bản thân {A} có thể tự công nhận mình không?
+3|{A} nghĩ một mối quan hệ lành mạnh khiến mình an tâm hay luôn cần cảm giác hào hứng?
+3|Có lúc nào {A} thấy khó phân biệt việc tha thứ cho người cũ với cho phép chuyện cũ lặp lại không?
+3|{A} muốn giữ điều gì từ cách mình từng yêu dù không còn muốn quay về thời điểm ấy?
+3|Nếu được bỏ một kỳ vọng không thực tế từ chuyện cũ, {A} muốn bỏ kỳ vọng nào?
+3|{A} có cảm thấy mình thay đổi để trưởng thành hay để tránh bị tổn thương như ngày trước?
+3|Một ranh giới mà {A} chỉ hiểu rõ khi chuyện tình kết thúc và tự ngẫm lại là gì?
+3|{A} có nghĩ cảm giác tiếc nuối không nhất thiết chứng tỏ quyết định dừng lại là sai không?
+3|Nếu người từng thương cũng đang cố vượt qua chuyện này, {A} có thấy điều đó thay đổi cách mình nhìn cuộc chia tay không?
+3|{A} từng ngại vui vẻ sau chia tay vì sợ người ngoài nghĩ mình chưa từng chân thành chưa?
+3|Nếu crush mới rất khác NYC, {A} sẵn lòng tìm hiểu từ đầu hay còn thích cảm giác thân thuộc hơn?
+3|{A} có từng gây áp lực cho mình rằng phải yêu lại thật sớm để chứng minh mình ổn chưa?
+3|Một lời hứa nào {A} muốn giữ với bản thân sau chuyện tình cũ hơn là hứa với người khác?
+3|Nếu một ngày tất cả cảm xúc cũ trở thành chuyện bình thường, {A} muốn làm điều gì trước tiên?
+3|{A} có nghĩ yêu một người không có nghĩa mình phải đồng ý với mọi quyết định của họ không?
+3|Hồi trước từng nghĩ hạnh phúc phụ thuộc vào một người, {A} đã tìm lại niềm vui riêng như thế nào?
+3|{A} từng để tình cảm ảnh hưởng tới việc học hoặc sở thích rồi nhận ra mình cần cân bằng hơn chưa?
+3|Nếu mối tình cũ vẫn để lại một thói quen phòng thủ, {A} muốn thay đổi thói quen nào nhất?
+3|{A} nghĩ điều gì đáng giữ hơn sau chia tay: lòng tự trọng hay khả năng tin người khác?
+3|Một khoảnh khắc nào giúp {A} thôi cố tìm câu trả lời trong từng lời nói của người cũ?
+3|{A} muốn học cách yêu mà không đánh mất cơ hội làm điều mình thích như ngày trước không?
+3|Nếu NYC từng hiểu lầm {A} và giờ câu chuyện đã qua, còn mong họ hiểu đúng không?
+3|{A} từng ở trong tình trạng muốn người ta hạnh phúc nhưng không muốn mình là người chứng kiến chưa?
+3|Một cách đối xử tử tế {A} muốn dành cho người yêu mới mà hồi yêu lần trước chưa biết làm?
+3|{A} có thấy một lời xin lỗi không đi kèm thay đổi sẽ không đủ để xây lại niềm tin không?
+3|Nếu chẳng có ai công nhận mình đã vượt qua chuyện cũ, {A} tự biết bằng dấu hiệu gì?
+3|{A} nghĩ mình có thể bước tiếp dù vẫn đôi lúc nhớ người đã từng rất quan trọng không?
+3|Có điều nào {A} từng cố kiểm soát trong mối quan hệ nhưng giờ hiểu là không thể không?
+3|Khi người cũ không muốn gặp lại, {A} nghĩ làm sao để vừa tôn trọng họ vừa thấy lòng mình ổn?
+3|{A} có từng thấy câu chuyện chia tay trở nên nhẹ nhàng hơn khi thôi gán vai tốt xấu cho hai người không?
+3|Nếu người mới cho {A} thời gian để thoải mái mở lòng, {A} có thấy dễ tin tưởng hơn không?
+3|{A} từng muốn giải thích tất cả nhưng cuối cùng nhận ra không ai phải đồng ý với góc nhìn của mình chưa?
+3|Một lần chọn im lặng vì sợ gây mất lòng trong chuyện cũ mà {A} muốn làm khác đi bây giờ?
+3|{A} có nghĩ cảm xúc của mình vẫn đáng được coi trọng ngay cả khi người cũ không thể đáp lại không?
+3|Nếu nhận ra đã giữ hình ảnh người xưa đẹp hơn thực tế, {A} sẽ điều chỉnh suy nghĩ như thế nào?
+3|{A} thường nhớ người cũ khi có chuyện vui muốn chia sẻ hay khi có chuyện buồn cần được động viên hơn?
+3|Điều gì từng khiến {A} xem việc bỏ qua khác biệt là biểu hiện của yêu thương, giờ nhìn lại còn nghĩ vậy không?
+3|{A} thấy trưởng thành là không còn buồn chuyện cũ hay là vẫn buồn nhưng biết cách tự chăm sóc mình?
+3|Nếu người cũ không còn nhớ chính xác những chuyện cả hai từng trải qua, {A} có cần họ phải nhớ giống mình không?
+3|{A} nghĩ bắt đầu lại là tìm người khác phù hợp hay hiểu rõ hơn mình thực sự cần gì chưa?
+3|Một điều {A} muốn nói với phiên bản mình vừa trải qua chia tay nếu được ngồi cạnh năm phút?
+3|{A} có từng lạc quan về người ta đến mức bỏ qua cảm giác bất an của chính mình không?
+3|Nếu gặp một mối quan hệ có sự bình yên nhưng không có nhiều kịch tính, {A} có thấy thoải mái hơn không?
+3|{A} từng thấy mình được quyền từ chối quay lại dù người cũ đã thay đổi chưa?
+3|Điều gì giúp {A} dừng việc đo giá trị của mình bằng chuyện được ai đó chọn hay không?
+3|{A} có nghĩ hai người đôi khi vẫn hợp nhau mà không nhất thiết phải gắn bó suốt đời không?
+3|Nếu ngày mai tình cũ biến thành một ký ức dễ chịu chứ không đau nữa, {A} muốn giữ bài học nào?
+3|{A} nghĩ chuyện có người mới nhanh hay chậm thực sự nói được gì về mức độ chân thành của mối tình trước?
+3|Có giới hạn nào {A} cần đặt riêng cho mình để không quay lại kiểu trò chuyện làm bản thân hụt hẫng?
+3|{A} từng mong có một cái kết rõ ràng rồi nhận ra mình cũng có thể tự quyết định đoạn kết ấy chưa?
+3|Nếu người mới không thể xóa được những nỗi lo cũ ngay lập tức, {A} sẵn sàng chậm lại vì bản thân không?
+3|Một thứ mà {A} không muốn tiếp tục dùng để so sánh các mối quan hệ sau này là gì?
+3|{A} có thấy biết cách đẹp lòng người khác trước đây khác với biết cách tôn trọng cả hai bên không?
+3|Nếu tình cũ vẫn là một phần của quá trình lớn lên, {A} nghĩ mình có thể nhắc tới mà không phải xóa bỏ không?
+3|{A} muốn kỷ niệm trước kia nhắc mình về điều từng đẹp hay cảnh báo mình điều không nên lặp lại?
+3|Có chuyện nào {A} từng nghĩ phải có người cũ đồng hành mới làm được, mà bây giờ đã tự làm rồi?
+3|{A} nghĩ khi tìm được sự bình yên với bản thân, mình sẽ nhìn chuyện yêu đương sau này khác ra sao?
+3|Nếu chuyện tình cũ chỉ còn là một chương, {A} muốn chương tiếp theo xoay quanh điều gì ngoài tình yêu?

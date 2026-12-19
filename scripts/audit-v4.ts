@@ -4,7 +4,7 @@ import path from 'node:path';
 import os from 'node:os';
 import { pathToFileURL } from 'node:url';
 import type { Card, Deck } from '../src/types/game';
-import { ALL_DECKS } from '../src/data/decks';
+import { LEGACY_ALL_DECKS as ALL_DECKS } from '../src/data/decks';
 import { validateDecksCorpus } from '../src/engine/validateDecks';
 
 // Use the V3 commit, or pass a different locally available baseline.

@@ -1,0 +1,243 @@
+truth|1|{A} có món nào cứ tới căn tin là mua, dù đã thề hôm nay tiết kiệm không?
+truth|1|Hồi nhỏ {A} đặt tên wifi nhà mình là gì nếu được quyền chọn?
+truth|1|{A} từng mặc áo lớp nhầm ngày mà vẫn tỉnh bơ chưa?
+truth|1|{A} khoái đi chơi spontaneous hay phải chốt lịch từ cả tuần trước?
+truth|1|{A} từng cầm cây viết đỏ tưởng viết xanh rồi làm bài luôn chưa?
+truth|1|Nếu được tự đặt chuông báo ra chơi, {A} chọn tiếng gì cho cả trường giật mình?
+truth|1|Đi ăn với hội, {A} thường chốt món trong 5 giây hay ngồi lật menu hoài?
+truth|1|{A} từng tưởng thứ Hai là Chủ nhật rồi ngủ thêm chưa?
+truth|1|Nếu lớp có tiết ngủ trưa tự chọn, {A} muốn ngủ chỗ nào nhất?
+truth|1|Món quà sinh nhật vô tri nhất mà {A} vẫn thấy vui là gì?
+truth|1|{A} có hay nói ra một câu xong tự mình mắc cười trước không?
+truth|1|Thứ gì {A} mang đi cắm trại mà cuối cùng không đụng tới?
+truth|1|Nếu phải mặc đồng phục một màu tùy ý, {A} chọn màu nào để cả lớp nhìn là biết?
+truth|1|{A} thích nghe nhạc trên xe đi chơi hay ngồi tám với tụi bạn suốt đường?
+truth|1|{A} từng nghe nhầm tên món ăn rồi gọi bừa cho đỡ quê chưa?
+truth|1|Mỗi lần trực nhật, {A} thường nhận việc gì trước tiên?
+truth|1|{A} sẽ chọn ăn sáng ngon hay được ngủ nướng thêm 20 phút?
+truth|1|Nếu có một biểu tượng riêng cho lớp, {A} nghĩ nên lấy hình gì?
+truth|1|{A} hay rủ hội chơi một trò mới hay chỉ vô chơi ké?
+truth|1|Có câu cửa miệng nào người nhà nghe riết thành quen từ {A} không?
+truth|1|{A} đi hội sách thường mua sách hay ghé mấy quầy linh tinh nhiều hơn?
+truth|1|{A} chọn một con vật làm linh vật cho cái đám này đi, lý do là gì?
+truth|1|{A} từng tới giờ tan học mới nhớ hôm nay mình có mang đồ ăn theo chưa?
+truth|1|Hồi nhỏ {A} nghĩ lên lớp lớn sẽ ngầu ở khoản nào nhất?
+truth|1|Nếu rạp chiếu phim lớp chỉ chiếu một thể loại, {A} vote thể loại gì?
+truth|1|{A} có biệt tài vô dụng nào mà vẫn rất tự hào không?
+truth|1|{A} muốn cả hội đi một chuyến bằng tàu hỏa hay ngồi xe đường dài hơn?
+truth|1|Thấy bảng thông báo nghỉ đột xuất, phản ứng đầu tiên của {A} là gì?
+truth|2|Cả hội hẹn chụp hình đẹp, {A} từng phá mood vì cười sai lúc nào chưa?
+truth|2|{A} có pha làm màu nào mà quay lại clip xem thấy mắc cỡ không?
+truth|2|Tới giờ thuyết trình nhóm mà file chưa mở được, {A} sẽ làm gì để câu giờ?
+truth|2|{A} từng tưởng mình nhắn vô group bạn thân rồi phát hiện đang ở group lớp chưa?
+truth|2|Một câu nói vô tình của {A} từng biến thành trò đùa kéo dài cả tháng là gì?
+truth|2|{A} có lần nào hăng hái nhận việc xong không biết bắt đầu từ đâu không?
+truth|2|Nếu cả lớp hát karaoke, bài nào tới lượt {A} là gặp nguy cơ đổi tông?
+truth|2|{A} đã từng xin bạn chỉ bài rồi chính mình chỉ ngược lại cách khác chưa?
+truth|2|{A} ngại gặp thầy cô ở chợ hay ở trung tâm thương mại hơn?
+truth|2|{A} từng tập một câu mở đầu thuyết trình rất kỹ, lên sân khấu nói khác hết chưa?
+truth|2|Có lần nào cả đám đi lạc mà {A} vẫn tự tin dẫn đường sai không?
+truth|2|Một món đồ {A} mượn bạn rồi bất ngờ trở thành đồ dùng chung của hội là gì?
+truth|2|{A} có kỷ niệm nào với một lần làm bài nhóm mà cười nhiều hơn làm không?
+truth|2|Nếu cả hội mở tiệm ăn, {A} hợp làm đầu bếp, thu ngân hay chuyên nếm thử?
+truth|2|{A} nghĩ ai trong một nhóm bạn nên là người giảng hòa mỗi khi cãi nhau: người hài hay người tỉnh?
+truth|2|{A} có lần nào bị ảnh hưởng bởi cả đám tới mức mua thứ mình chẳng định mua không?
+truth|2|{A} từng nghĩ được nghỉ tiết mà quên mất vẫn phải học môn khác sau đó chưa?
+truth|2|Pha lỡ mồm nào của {A} càng chữa càng quê, kể bản không cần nêu tên người khác đi.
+truth|2|{A} sẽ chọn bạn đi chơi có lịch trình quá kỹ hay bạn tới đâu tính tới đó?
+truth|2|Nếu chụp lại một khoảnh khắc hậu trường văn nghệ lớp, {A} chọn cảnh nào?
+truth|2|{A} có lần nào đánh giá một quán là không ngon rồi quay lại ăn vì món khác không?
+truth|2|{A} ngại nhất lúc phải xin chụp lại tấm hình đã chụp cả chục lần hay lúc phải chọn tấm ưng nhất?
+truth|2|{A} từng nín cười trong một tình huống nghiêm túc bằng cách nhìn xuống đất chưa?
+truth|2|{A} từng tự đặt biệt danh cho một món ăn mà tụi bạn hưởng ứng luôn chưa?
+truth|2|Nếu hồi tưởng một chuyến đi chỉ bằng mùi, {A} sẽ chọn mùi gì?
+truth|2|{A} từng nghiêm túc tổ chức một cuộc thi vô tri giữa tụi bạn chưa?
+truth|2|Có lúc nào {A} tưởng người ta đang vẫy tay với mình rồi vẫy lại nhầm không?
+truth|2|Trước khi cả hội gặp nhau đông đủ, {A} thích chuẩn bị gì nhất ngoài đồ ăn?
+truth|3|Có chuyện hồi đi học mà {A} tưởng là bình thường, sau này mới biết cả nhóm trân trọng lắm không?
+truth|3|{A} từng cố tỏ ra vui khi đi chơi chung nhưng thật ra đang cần yên tĩnh chưa?
+truth|3|Nếu sau này nhóm bạn mỗi người một thành phố, {A} muốn giữ lại thói quen gì?
+truth|3|{A} ước hồi đó mình đã chủ động chơi thân hơn với kiểu người nào?
+truth|3|Trong một nhóm lâu năm, điều nhỏ nào khiến {A} thấy mình thuộc về nơi đó?
+truth|3|Nếu phải chọn một khoảnh khắc cả hội sẽ cùng kể lại sau 10 năm, {A} nghĩ là khoảnh khắc nào?
+truth|3|{A} có bao giờ hiểu lầm bạn thân chỉ vì một câu nói quá ngắn chưa?
+truth|3|{A} nghĩ mình cần học cách từ chối kèo đi chơi hay học cách rủ bạn chủ động hơn?
+truth|3|Bạn thân làm điều gì khiến {A} thấy được an ủi mà không cần nói nhiều?
+truth|3|{A} từng bỏ lỡ một kèo đáng nhớ vì không dám tham gia chưa?
+truth|3|Có kiểu đùa nào của bạn bè mà trước đây {A} thấy vui, giờ không thích nữa không?
+truth|3|{A} thấy khó mở lời xin lỗi hay khó thừa nhận mình đang buồn hơn?
+truth|3|Nếu gặp lại chính mình hồi đầu cấp, {A} sẽ khuyên mình kết bạn kiểu gì?
+truth|3|{A} muốn người trong hội góp ý thẳng hay lựa lúc riêng tư để góp ý hơn?
+truth|3|Một ngày đi học mà {A} tưởng rất chán nhưng giờ lại muốn sống lại là ngày nào?
+truth|3|{A} có điều gì muốn cảm ơn hội bạn nhưng nói hằng ngày thì hơi sến không?
+truth|3|{A} mong sau tốt nghiệp cả hội vẫn hiểu nhau dù ít cập nhật cuộc sống như thế nào?
+truth|3|Nếu có một thói quen của cả nhóm cần bỏ để chơi với nhau lâu hơn, {A} đề xuất gì?
+truth|3|{A} từng thấy mình thay đổi tích cực nhờ nghe một lời khuyên của bạn chưa?
+truth|3|Giả sử hôm nay là buổi tụ tập cuối trước một chuyến đi xa, {A} muốn nói lời gì với hội?
+dare|1|{A} giả bộ là cái máy lạnh trong lớp đang hết sức cố gắng mà vẫn không mát.
+dare|1|{A} làm mặt tỉnh bơ tuy đang giả vờ nghe giảng một môn mình chưa hiểu chữ nào.
+dare|1|{A} biến tiếng trống vào lớp thành một tiếng động tự chế.
+dare|1|{A} giới thiệu cây thước tưởng tượng như vừa ra mắt một siêu phẩm công nghệ.
+dare|1|{A} diễn cảnh thấy căn tin còn đúng một cái bánh mình thích.
+dare|1|{A} nói câu "tui tới rồi" theo giọng nhân vật đang thở không ra hơi.
+dare|1|{A} làm vẻ mặt lúc phát hiện lật nhầm sang trang đề phía sau.
+dare|1|{A} xướng tên một món ăn vặt như đang trao giải hoa hậu.
+dare|1|{A} tạo dáng chụp ảnh lớp như nhân vật phụ vô tình lọt vào poster phim.
+dare|1|{A} chào cả hội như một tài xế xe du lịch nhiệt tình quá mức.
+dare|1|{A} đọc ba phép tính nhẩm tưởng tượng bằng giọng bình luận bóng đá.
+dare|1|{A} dùng khuôn mặt làm bộ bốn emoji: ngơ, vui, rén, hết cứu.
+dare|1|{A} đóng vai con mèo lần đầu thấy quạt trần của lớp.
+dare|1|{A} kể tên ba món ăn sáng theo nhịp một bài đồng dao tự chế.
+dare|1|{A} tạo kiểu đứng chờ bạn mua đồ lâu quá mà không được nói gì.
+dare|1|{A} giả vờ nghe ai đó thông báo toàn trường được nghỉ thêm ngày mai.
+dare|1|{A} làm một màn quảng cáo cho cục tẩy cuối cùng còn sót trong cặp.
+dare|1|{A} thử nói "tới giờ về rồi" bằng giọng của một tổng đài thông báo.
+dare|1|{A} diễn cảnh buồn ngủ nhưng phải giả bộ cực kỳ tập trung.
+dare|1|{A} chế một tiếng reo mừng dành riêng cho hội này.
+dare|1|{A} mô tả bịch bánh tráng imaginary mà chỉ được dùng ba tính từ không liên quan đồ ăn.
+dare|1|{A} làm bộ kiểu người lần đầu mở chiếc ô gấp, diễn bằng tay không.
+dare|1|{A} lên tiếng như chiếc balo phản đối việc bị nhét quá nhiều sách.
+dare|1|{A} bắt chước một nhân vật hoạt hình đang đi học trễ, không cần giống ai ngoài đời.
+dare|1|{A} tạo một tiếng còi báo động tưởng tượng dành cho mỗi lần cả hội tốn thêm tiền ăn vặt.
+dare|1|{A} đọc một câu tự giới thiệu bằng giọng hướng dẫn viên cung điện.
+dare|1|{A} chế tên một món cơm trộn tưởng tượng nghe như món nhà hàng sang.
+dare|1|{A} ăn mừng như vừa nhớ ra mình mang đủ đồ cho tiết học sau.
+dare|1|{A} diễn một giây camera slow-motion tưởng tượng khi bắt trúng một chiếc dép đang bay.
+dare|1|{A} mô phỏng bước đi trong hành lang của một nhân vật vừa được trả bài điểm cao.
+dare|1|{A} làm một dấu hiệu bằng tay để cả bàn biết mình đang cần ăn vặt.
+dare|1|{A} diễn cảnh uống nhầm nước quá lạnh bằng mặt thôi, không dùng đồ thật.
+dare|1|{A} giả vờ là loa trường nói thông báo bằng giọng quá hào hứng.
+dare|1|{A} nói một câu cổ vũ nghe như khẩu hiệu của đội tuyển thi ngủ nướng.
+dare|1|{A} diễn cảnh lần đầu thấy món ăn mình gọi trông chẳng giống hình minh họa.
+dare|1|{A} mô phỏng tay DJ đang chọn nhạc trên xe mà cả đám cứ đổi ý.
+dare|1|{A} bịa một chức danh sang trọng cho người chuyên giữ chỗ ngồi trong nhóm.
+dare|1|{A} giả giọng thông báo của nhà xe khi sắp tới trạm nghỉ ăn sáng.
+dare|1|{A} giới thiệu tiệm nước tưởng tượng chỉ bán món nước lọc đặc biệt.
+dare|1|{A} làm vẻ mặt rõ ràng đang cố nén cười khi bị hỏi "có gì vui hả?".
+dare|1|{A} tạo ra một dáng ngồi minh họa cho cái mood cuối tiết thứ sáu.
+dare|1|{A} bịa ba âm thanh của chiếc cặp đang mệt sau cả ngày đi học.
+dare|1|{A} làm chủ quán nước, {B} làm khách gọi một ly nước có tên tự chế, hai đứa diễn ngay.
+dare|1|{A} và {B} giả bộ đứng trước lớp giới thiệu một món ăn vặt mới phát minh.
+dare|1|{A} đóng vai nhân viên bán vé tàu, {B} nói một địa danh do mình bịa ra để mua vé.
+dare|1|{A} rủ đi ăn bằng một câu sến, {B} đáp lại như người đang chờ cơm nhà.
+dare|1|{A} và {B} tự chế một ký hiệu tay của hai thành viên CLB ăn vặt, không cần chạm nhau.
+dare|1|{A} làm phóng viên hỏi về thời tiết, {B} trả lời như hôm nay trời nóng nhất vũ trụ.
+dare|1|{A} và {B} diễn cảnh hai đứa đứng trước menu, một người muốn món ngọt một người muốn món mặn.
+dare|1|{A} giả vờ là nhân viên thư viện, {B} tới mượn một cuốn sách có tên nghe rất vô lý.
+dare|1|{A} kể một món ăn bằng toàn tiếng động, {B} đoán đó là món gì.
+dare|1|{A} làm nhạc trưởng, {B} ngân một nốt tự chọn trong khi {A} điều khiển bằng tay.
+dare|1|{A} làm MC vừa gọi tên người thắng giải "chốt kèo nhanh", {B} nhận giải bằng một câu phát biểu.
+dare|1|{A} và {B} cùng đặt tên hội cựu học sinh tưởng tượng năm 2050 nghe thật kêu.
+dare|1|{A} làm người xem dự báo thời tiết, {B} làm người dẫn bản tin về mưa đúng giờ tan học.
+dare|1|{A} và {B} đóng vai hai người khách đi nhầm tầng thang máy, nhận ra cùng lúc.
+dare|2|{A} đóng vai đứa nhận làm slide nhóm mà giờ còn chưa thống nhất màu nền, giải thích thật tự tin.
+dare|2|{A} giảng một bài học có tên "phân biệt đi chơi liền và để bữa khác" như thể đang dạy môn mới.
+dare|2|{A} vẽ một bức tranh bằng ngón tay trong không khí về kỷ niệm đi chơi vui nhất của mình, cả hội đoán.
+dare|2|{A} bày cách kết thúc một cuộc họp nhóm cứ bàn đúng một vấn đề riết, nói kiểu MC chốt chương trình.
+dare|2|{A} thử kể một câu chuyện bình thường về việc ăn sáng nhưng càng kể càng bí ẩn như phim trinh thám.
+dare|2|{A} sáng tác lời quảng cáo dụ cả hội đi tham quan một địa điểm rất bình thường ở trường.
+dare|2|{A} diễn cảnh đi mua bút mà bị nhân viên tư vấn quá nhiều loại, tự đóng cả người mua lẫn người bán.
+dare|2|{A} dựng ba tấm ảnh lớp bằng dáng đứng liên tiếp: ảnh nghiêm túc, ảnh lầy, ảnh có người chưa kịp chuẩn bị.
+dare|2|{A} bịa một lý do hợp lý tới khó tin cho việc tập văn nghệ mà nhạc cứ vào sai đoạn.
+dare|2|{A} thử kể câu chuyện về một chuyến du lịch mà mỗi cảnh lại có thêm một sự cố rất nhỏ nhưng rất hài.
+dare|2|{A} đặt tên phim thanh xuân kể về một lớp quyết tâm đổi chỗ ngồi cho nhau mỗi tuần, rồi đọc lời giới thiệu phim.
+dare|2|{A} làm bản tin trực tiếp cảnh cả hội chờ món quá lâu rồi món đó xuất hiện hoành tráng.
+dare|2|{A} giới thiệu bản thân như ứng viên trưởng nhóm cho một chuyến đi không ai chịu lên lịch.
+dare|2|{A} bịa một tiếng gọi phục vụ sang chảnh nhưng chỉ để xin thêm tờ khăn giấy.
+dare|2|{A} nói lời chia tay cảm động với chiếc bàn học tưởng tượng đã ngồi suốt một năm.
+dare|2|{A} nhập vai bình luận viên đang tường thuật một cuộc thi tranh chỗ sát ổ điện trong lớp.
+dare|2|{A} tưởng tượng chiếc máy chiếu kể lại một ngày làm việc, bắt đầu bằng chuyện bị cắm nhầm dây.
+dare|2|{A} làm giám khảo một cuộc thi xếp hộp bút, cho điểm một màn trình diễn do mình tự diễn.
+dare|2|{A} chế rap ngắn từ ba tiếng: bài tập, chuông reo, trà đào.
+dare|2|{A} diễn cảnh học thuộc bài rất mượt nhưng mở miệng trả bài và quên chữ đầu tiên.
+dare|2|{A} giả vờ chấm thi món ăn, nếm tưởng tượng rồi nhận xét như thể mình từng học nấu món đó mười năm.
+dare|2|{A} bịa một câu slogan cho lớp mà đứng đầu bảng điểm chuyên cần đi căn tin.
+dare|2|{A} kể pha đi chơi tới nơi mới hay mình coi nhầm ngày mở cửa, diễn như đang thuật lại một vụ án.
+dare|2|{A} tạo lời hướng dẫn chơi cho một trò hoàn toàn do mình bịa tên "trốn deadline"; tối đa hai câu.
+dare|2|{A} làm DJ giới thiệu một ca khúc tưởng tượng tên "Tiết cuối dài quá" rồi ngân giai điệu tự nghĩ.
+dare|2|{A} diễn cảnh bị gió làm rối tóc ngay trước lúc chụp ảnh, không chỉnh tóc thật.
+dare|2|{A} bịa cuộc hội thoại giữa hai chiếc bàn cạnh nhau sau một tuần thi.
+dare|2|{A} làm trưởng đoàn thông báo lịch tham quan bất ngờ toàn những địa điểm ngay trong khu phố.
+dare|2|{A} đóng vai người phải giải thích emoji lạ mắt cho một người mới tập xài mạng.
+dare|2|{A} nhại tiếng chuông một cách thật vui vẻ rồi lập tức chuyển trạng thái "chưa làm xong bài".
+dare|2|{A} trình bày với cả hội tại sao một hộp bánh có thể là công trình khoa học đỉnh cao.
+dare|2|{A} làm màn giới thiệu chương trình truyền hình trong đó các thí sinh thi chốt món ăn cho cả nhóm.
+dare|2|{A} diễn cảnh học sinh đi cắm trại tự tin biết đường mà bước ra nhìn bản đồ mới hú hồn.
+dare|2|{A} kể lại một khoảnh khắc vui có thật của hội như đang bình luận một trận đấu, không cần nói tên.
+dare|2|{A} thử làm họa sĩ giải thích nét vẽ vô hình của mình: tác phẩm mang tên "Cái ghế còn trống".
+dare|2|{A} nói một lời phát biểu nhận cúp sau khi thắng cuộc thi tưởng tượng gấp áo đồng phục nhanh nhất.
+dare|2|{A} diễn cảnh gặp lại bạn cùng lớp ở một nơi hoàn toàn không ngờ tới, tự đối thoại hai vai.
+dare|2|{A} tưởng tượng là nhân viên chống lạc đồ của buổi dã ngoại, đọc ba món đồ bị bỏ quên kỳ lạ do mình bịa.
+dare|2|{A} làm phóng viên đứng trước căn tin vừa hết món hot, phỏng vấn một nhân vật tưởng tượng.
+dare|2|{A} chọn một đồ vật bình thường để nói lời cảm ơn như nhận giải đóng góp cho tuổi học trò.
+dare|2|{A} mô tả cảnh lớp vừa được trả bài kiểm tra theo phong cách dự báo chứng khoán giả tưởng.
+dare|2|{A} giả giọng thuyết minh bảo tàng giới thiệu một tờ lịch cũ của lớp như hiện vật quý.
+dare|2|{A} làm trưởng đoàn đi ăn, {B} làm người luôn trả lời "sao cũng được". Chốt một món qua đúng ba câu thoại.
+dare|2|{A} hỏi mua vé xem phim thể loại tự bịa, {B} mô tả phim bằng một đoạn trailer ngắn.
+dare|2|{A} và {B} giả làm hai người phụ trách tìm đường đi chơi; một đứa chỉ bằng địa danh, đứa kia chỉ bằng món ăn.
+dare|2|{A} làm giáo viên dạy một từ mới do {B} bịa ngay tại chỗ, rồi {B} đặt câu ví dụ.
+dare|2|{A} kể một chuyện cười tự nghĩ, {B} là biên tập viên yêu cầu đổi đoạn kết thành một câu cảm động.
+dare|2|{A} hỏi {B} phỏng vấn xin vào CLB có tên ngộ nghĩnh; cả hai tự nghĩ chức vụ và câu trả lời.
+dare|2|{A} nói câu mở đầu một chuyện đi học, {B} thêm câu tiếp theo bất ngờ, rồi {A} chốt bằng một cái kết.
+dare|2|{A} và {B} đóng vai hai người thấy quán quen bỗng đổi menu, vừa mừng vừa hoang mang.
+dare|2|{A} làm nhân viên giới thiệu tour đi hết các ngõ trường học, {B} hỏi một câu kiểu khách du lịch thật.
+dare|2|{A} rủ {B} vào CLB tập thể thao hư cấu chỉ chuyên động tác đứng chờ tới lượt, {B} phát biểu nhận lời.
+dare|2|{A} làm người kể chuyện lúc dã ngoại, {B} phụ trách tạo hiệu ứng âm thanh ba đoạn tự chọn.
+dare|2|{A} và {B} đóng cảnh hai người mua nhầm vé sang hai rạp khác nhau, tìm cách hẹn lại cho hợp lý.
+dare|2|{A} giả vờ dẫn talkshow về tuổi học trò, {B} là khách mời từ tương lai tiết lộ một phát minh vô tri.
+dare|2|{A} diễn cảnh chỉ nhớ nhạc mà quên hết lời bài hát tự chế, {B} ứng biến hát tiếp bằng giai điệu mình tự nghĩ.
+dare|3|{A} diễn cảnh mở đề thi ra thấy toàn phần mình bỏ qua, không được dùng lời.
+dare|3|{A} đóng vai trưởng đoàn gọi cả nhóm tập trung mà mỗi đứa lại đứng một góc tưởng tượng.
+dare|3|{A} bán một cây bút hết mực như món đồ hiếm nhất trong lớp.
+dare|3|{A} kể lại một trận tưởng tượng tranh suất đồ ăn cuối cùng bằng giọng bình luận bóng đá.
+dare|3|{A} nói một bài phát biểu xin lỗi chiếc gối vì sáng nào cũng phản bội nó để đi học.
+dare|3|{A} với {B} đóng cảnh hai đứa lạc khỏi đoàn tham quan nhưng vẫn cố tỏ ra biết đường.
+dare|3|{A} làm giọng thông báo thời sự về vụ mất dép ở chuyến du lịch lớp.
+dare|3|{A} đóng cảnh nhận bài kiểm tra rồi lật úp thật nhanh, cả hội đoán tâm trạng.
+dare|3|{A} và {B} diễn cuộc tranh cãi sau khi cả hai cùng mang nhầm sách của nhau.
+dare|3|{A} thử kể một câu chuyện rất vô tri sao cho nghe như bí mật quốc gia.
+dare|3|{A} làm một bài quảng cáo cho chiếc ghế cuối lớp bằng vẻ mặt không hề đùa.
+dare|3|{A} và {B} làm hai hướng dẫn viên du lịch cạnh tranh nhau giới thiệu căn tin trường.
+dare|3|{A} giả làm người kể chuyện ma nhưng câu chuyện kết thúc vì nhân vật nhớ ra mai phải thi.
+dare|3|{A} diễn từ lúc chuông báo tan học reo tới lúc nhận ra phải ở lại trực nhật.
+dare|3|{A} với {B} đóng cảnh hai đứa quên mang ô rồi mỗi người bịa một sáng kiến che mưa.
+dare|3|{A} đọc một bản tin về việc cả nhóm chốt kèo sau đúng 47 ngày thương lượng.
+dare|3|{A} làm đoạn trailer cho bộ phim về một ngày bị gọi lên bảng ba lần.
+dare|3|{A} và {B} đóng vai hai người cố giải thích một cái meme cho người chưa từng lên mạng.
+dare|3|{A} diễn như đang nhận giải thưởng vì cuối cùng cũng dọn được bàn học.
+dare|3|{A} bịa lý do vì sao một chiếc balo đi học lại có tiểu sử hoành tráng.
+dare|3|{A} và {B} cùng làm cảnh hai nhân vật muốn đổi chỗ ngồi nhưng không nhớ sơ đồ lớp.
+dare|3|{A} nói ba câu tự động viên trước khi mở điểm, mỗi câu đổi hẳn sắc thái.
+dare|3|{A} giả làm chủ quán trà sữa khi hội bạn đặt tám món mà mỗi người chỉnh một kiểu.
+dare|3|{A} cùng {B} làm một đoạn podcast về hội những đứa đi chơi nhưng không ai biết đi đâu.
+dare|3|{A} diễn cảnh đi du lịch mang đủ thứ nhưng quên món quan trọng nhất do hội tự nghĩ.
+dare|3|{A} đọc lời giới thiệu một nhân vật siêu anh hùng có năng lực tìm được bút trong balo.
+dare|3|{A} và {B} đóng cảnh hai người đi chụp hình kỷ yếu mà máy ảnh tưởng tượng mãi không lấy nét.
+dare|3|{A} làm một bài phát biểu chia tay tháng hè như thể sắp rời một mối tình.
+dare|3|{A} đóng vai cây bút chì đã chứng kiến quá nhiều bài kiểm tra của một học sinh.
+dare|3|{A} và {B} diễn cuộc hội thoại sau khi hai đứa cùng đặt vé đi nhầm ngày.
+dare|3|{A} làm bản dự báo tuyết rơi trên núi bài tập trước ngày nộp.
+dare|3|{A} giả làm người chấm giải cuộc thi tìm góc ngủ trưa đẹp nhất trường.
+dare|3|{A} với {B} diễn cảnh một đứa đang kể chuyện cực hào hứng, đứa còn lại nghe nhầm chủ đề từ đầu.
+dare|3|{A} kể chuyện một chuyến xe tưởng tượng mà nhân vật phụ gây cười hơn nhân vật chính.
+dare|3|{A} đọc một bài giới thiệu tuyển thành viên cho câu lạc bộ chuyên đi tìm đồ thất lạc.
+dare|3|{A} và {B} đóng vai hai người cùng mua một món ăn nhưng tranh luận xem ai chọn trước.
+dare|3|{A} diễn cảnh bước vào lớp tự tin rồi nhận ra tiết hôm nay học ở phòng khác.
+dare|3|{A} làm một đoạn quảng cáo cho dịch vụ tìm lại ý nghĩ vừa biến mất.
+dare|3|{A} với {B} diễn hai nhân vật lần đầu đi tàu, một đứa quá bình tĩnh một đứa tưởng đang đóng phim.
+dare|3|{A} tả cái cảm giác thấy lịch nghỉ lễ bằng ba động tác như một điệu nhảy tự chế.
+dare|3|{A} giả làm người đọc thơ về một hộp cơm còn nguyên vì giờ ra chơi quá ngắn.
+dare|3|{A} và {B} đóng cảnh hai đứa ngồi bàn đầu mà vẫn đinh ninh thầy không nhìn thấy.
+dare|3|{A} bịa ba tiêu đề báo chí cho một buổi học có tình tiết bất ngờ nhưng không nói đó là gì.
+dare|3|{A} diễn cảnh đang hào hứng kể chuyện thì quên mất đoạn hay nhất.
+dare|3|{A} làm lời bình của một nhà phê bình ẩm thực về chiếc bánh tưởng tượng bán ở căn tin.
+dare|3|{A} với {B} đóng vai hai người lên kế hoạch sinh nhật bất ngờ nhưng cả hai tưởng mình đang tổ chức cho người kia.
+dare|3|{A} kể một câu chuyện hư cấu mà cứ mỗi lần nhắc tới trường học lại phải chuyển giọng.
+dare|3|{A} tự chế slogan cho hội đã mang đồ đúng lịch cả tuần, phát biểu thật tự hào.
+dare|3|{A} và {B} dựng cảnh một đứa lỡ mua hai món giống hệt nhau, đứa còn lại tìm công dụng mới.
+dare|3|{A} làm giọng trailer phim kinh dị về cảnh thanh toán sau một buổi đi ăn vặt.
+dare|3|{A} diễn cảnh tưởng được nghỉ tiết nhưng hóa ra chỉ đổi giáo viên.
+dare|3|{A} cùng {B} nghĩ ba cách chụp ảnh nhóm mà không ai phải đứng sau làm mất mặt.
+dare|3|{A} tả một ngày đi học bằng bốn từ như tên bốn tập của phim truyền hình.
+dare|3|{A} bịa lời chúc tốt nghiệp cho chiếc đồng hồ báo thức đã đồng hành suốt cấp ba.
+dare|3|{A} với {B} diễn cảnh hai nhân vật gặp nhau ở sân trường sau nhiều năm và cùng nhớ sai một kỷ niệm.

@@ -9,6 +9,7 @@ import { TRUTH_PARTY_DECK } from './truthParty';
 import { DARE_PARTY_DECK } from './dareParty';
 import { PAIR_PARTY_DECK } from './pairParty';
 import { CHAOS_PARTY_DECK } from './chaosParty';
+import { V5_DECKS } from './v5Catalog';
 
 export {
   DRINKING_DECK,
@@ -23,7 +24,7 @@ export {
   CHAOS_PARTY_DECK,
 };
 
-export const THEMATIC_DECKS: readonly Deck[] = [
+export const LEGACY_THEMATIC_DECKS: readonly Deck[] = [
   DRINKING_DECK,
   VOTE_DECK,
   SPEED_DECK,
@@ -37,7 +38,11 @@ export const THEMATIC_DECKS: readonly Deck[] = [
 
 export const WILDCARD_DECK: Deck = WILDCARDS_DECK;
 
-export const ALL_DECKS: readonly Deck[] = [
-  ...THEMATIC_DECKS,
+export const LEGACY_ALL_DECKS: readonly Deck[] = [
+  ...LEGACY_THEMATIC_DECKS,
   WILDCARDS_DECK,
 ];
+
+// V5 has no event deck. Legacy exports are retained for historical audits.
+export const ALL_DECKS: readonly Deck[] = V5_DECKS;
+export const THEMATIC_DECKS: readonly Deck[] = V5_DECKS;

@@ -39,6 +39,8 @@ export interface Card {
   subtext?: string;
   /** Số lượng người chơi cần thay vào text (0, 1, hoặc 2) */
   requiresPlayers: 0 | 1 | 2;
+  /** Romantic two-player content always requires explicit compatible pairing consent. */
+  romanticPair?: boolean;
   /** Thời gian đếm ngược (giây). VD: 5 cho bài phản xạ */
   timerSec?: number;
   /** Che nội dung cho đến khi bấm "Bắt đầu" (dùng cho bài phản xạ 5s) */
@@ -79,6 +81,7 @@ export interface ActiveRule {
 }
 
 export interface GameConfig {
+  catalogVersion?: 5;
   selectedDeckIds: string[];
   heatLevels: HeatLevel[];
   includeWildcards: boolean;

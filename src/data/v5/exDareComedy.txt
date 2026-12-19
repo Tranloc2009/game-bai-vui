@@ -1,0 +1,200 @@
+1|{A} diễn cái mặt đang đứng xếp hàng mua đồ ăn thì chợt thấy NYC đứng ngay phía trước.
+1|{A} đặt tên bộ phim về cuộc tình đã hết như thể phim sắp chiếu rạp.
+1|Đóng giả nhân viên tổng đài thông báo trái tim {A} đã hết thời hạn bảo hành.
+1|{A} nói một câu chia tay với cái gối ôm, nhớ diễn sao cho thật điện ảnh.
+1|{A} tạo dáng chụp ảnh đại diện thời mới thất tình, chỉ dùng biểu cảm chứ không cần chụp.
+1|{A} bình luận như caster lúc một người quyết định bỏ theo dõi NYC.
+1|Đổi tên một món ở tiệm trà sữa thành món dành cho người vừa move on, {A} giải thích vì sao.
+1|{A} giả bộ vừa nhận lời mời dự đám cưới của người yêu cũ trong một bộ phim hài.
+1|{A} đọc một câu thần chú để ngủ ngon mà không tua lại chuyện tình cũ.
+1|{A} làm động tác tua nhanh một ngày thất tình từ sáng tới chiều trong 5 giây.
+1|{A} đón chiếc bánh tưởng tượng NYC tặng bằng gương mặt không biết nên vui hay buồn.
+1|{A} nhập vai một chiếc đồng hồ báo thức đang nhắc chủ nhân ngừng nhớ chuyện cũ.
+1|Mượn giọng quảng cáo để {A} giới thiệu một loại kẹo có công dụng chữa ngại khi gặp người cũ.
+1|{A} diễn cảnh phát hiện quán quen của hai đứa đóng cửa, nhưng vẫn quyết ăn ngon ở chỗ khác.
+1|{A} chọn tên ba emoji để tóm tắt một tình yêu hư cấu từ lúc bắt đầu đến khi hết.
+1|{A} giả làm hướng dẫn viên dẫn khách tham quan khu vực ký ức đã đóng cửa.
+1|{A} bắt chước tiếng thông báo máy tính lúc "xóa thành công" một thói quen nhớ NYC.
+1|{A} làm MC trao giải cho nhân vật phim vừa vượt qua màn gặp lại người từng thương.
+1|{A} chế một khẩu hiệu cổ vũ đứa bạn vừa thôi rung động với người cũ.
+1|{A} hát bằng một nốt kéo dài âm thanh tượng trưng cho khoảnh khắc biết mình đã hết thích.
+1|{A} dùng mỗi hai bàn tay diễn lại hai đường đời đi về hai phía sau khi chia tay.
+1|{A} giả bộ bước vào lớp sau kỳ nghỉ với phong thái nhân vật chính vừa vượt qua chuyện buồn.
+1|{A} kể bằng giọng bình luận đồ ăn về một mối tình tưởng ngon mà nêm thiếu gia vị.
+1|{A} tạo một câu cửa miệng cực ngầu dành riêng cho nhân vật vừa gặp NYC mà vẫn bình tĩnh.
+1|{A} diễn cảnh đang nghe nhạc hay thì bài từng gắn với người cũ tự nhiên phát tiếp theo.
+1|{A} hóa thân thành chú mèo đang khó hiểu vì chủ nhân nhớ một người không còn yêu.
+1|{A} tưởng tượng ký ức tình cũ là một trái bóng, dùng điệu bộ tiễn nó bay xa.
+1|{A} đặt tên một quán ăn đêm chuyên phục vụ người đang tập sống vui sau chia tay.
+1|{A} nói câu chào tạm biệt một chương sách tình cảm bằng giọng phát thanh viên sân ga.
+1|{A} diễn mặt tỉnh bơ lúc bạn thân vô tình nhắc tên NYC trong lúc cả hội đi chơi.
+1|{A} làm thử động tác ăn mừng vì đi ngang nơi hẹn hò cũ mà không còn buồn.
+1|{A} đọc dự báo thời tiết cho một ngày tâm trạng sau chia tay: phải có nắng ở đoạn kết.
+1|{A} làm giọng reviewer chấm điểm một bài nhạc thất tình tưởng tượng, không nhắc tên người thật.
+1|{A} đặt một câu mật mã vô hại cho hội bạn khi có nguy cơ chạm mặt NYC ngoài đường.
+1|{A} bắt chước một cái máy hút bụi đang dọn cảm xúc lộn xộn trong căn phòng hậu chia tay.
+1|{A} dùng giọng trẻ con xin phép quá khứ cho mình đi chơi với hiện tại.
+1|{A} diễn cảnh nhận ra món quà cũ mình từng thích nay vẫn hữu dụng dù người tặng không còn ở đó.
+1|{A} làm động tác kéo rèm khép lại một chuyện tình cũ và cúi chào khán giả.
+1|{A} đặt tên một đội bóng toàn người đã chia tay nhưng vẫn tới sân cổ vũ bạn bè.
+1|{A} nói thử một lời chúc sinh nhật tưởng tượng cho người cũ bằng giọng lịch sự nhất có thể.
+1|{A} diễn cảnh lỡ gọi nhầm tên đồ uống thành biệt danh cũ của người từng yêu, rồi sửa lại cho tự nhiên.
+1|{A} dùng giọng đầu bếp đọc công thức nấu một tô mì dành cho ngày vừa thôi nhớ ai đó.
+1|{A} tạo một câu giới thiệu bản thân như game thủ vừa mở khóa chế độ độc thân.
+1|{A} giả bộ đứng nhận kỷ niệm chương "đi qua mùa mưa trong lòng mà không quên ăn sáng".
+1|{A} làm tiếng chuông reo dành cho khoảnh khắc một nhân vật nhận ra mình không còn chờ đợi NYC nữa.
+1|{A} diễn người bán vé xem phim lắc đầu khi khách xin vé tua ngược chuyện tình cũ.
+1|{A} kể chuyện tình tưởng tượng bằng hai từ trái nghĩa, rồi tạo biểu cảm cho từng từ.
+1|{A} làm MC đếm ngược trước khi nhân vật chính gỡ một poster kỷ niệm tưởng tượng khỏi tường.
+1|{A} đặt tên kiểu tóc hư cấu dành cho người muốn đổi gió sau chia tay mà không cần cắt tóc thật.
+1|{A} diễn cảnh đứng trước hai chiếc ghế tưởng tượng, một ghế quen thuộc và một ghế mới, rồi vui vẻ chọn ghế mới.
+1|{A} đặt slogan cho chai nước mang tên "Bình Tĩnh Khi Gặp Lại".
+1|{A} giả tiếng bảng điện tử báo chuyến xe chở nỗi buồn tình cũ đã rời bến.
+1|{A} vẽ trong không khí một trái tim có cửa thoát hiểm rồi chỉ ra lối đi.
+1|{A} tạo dáng như một siêu anh hùng vừa cứu bản thân khỏi màn suy diễn chuyện tình cũ.
+1|{A} đọc một lời cảm ơn hài hước gửi tới đứa bạn tưởng tượng từng kéo mình đi ăn sau chia tay.
+1|{A} diễn cái mặt khi thấy phim mình mê có nữ hoặc nam chính giống người cũ hồi xưa.
+1|{A} tìm một tiếng động tượng trưng cho ngày nhận ra tình cảm xưa đã hóa thành chuyện kể vui.
+1|{A} diễn một lần mở cửa gặp gió mạnh như thể vũ trụ đang đẩy mình ra khỏi chuyện cũ.
+1|{A} bịa tên một app giúp nhân vật phim chọn nhạc mới thay cho playlist tình cũ.
+1|{A} làm động tác kết màn một cuộc phỏng vấn tưởng tượng về chuyện "hết yêu rồi, có gì ăn không?".
+2|{A} diễn cả hai vai: người cũ xin quay lại vì nhớ, còn nhân vật chính đang bận ăn lẩu.
+2|{A} làm một clip review bằng miệng về tình đầu hư cấu, có điểm cộng, điểm trừ và kết luận có mua vé xem phần hai hay không.
+2|Tưởng tượng NYC vừa bước vào quán, {A} diễn cảnh tự tin đi phía trước rồi vô tình quẹo nhầm hướng.
+2|{A} đóng vai bạn thân can ngăn chính mình quay lại với một nhân vật phim, lý lẽ phải có món ăn vặt.
+2|{A} diễn người đang giả bộ nghe rất kỹ bài giảng mà trong đầu hiện nguyên đoạn phim gặp lại tình cũ.
+2|{A} làm phóng viên đứng tại hiện trường một cuộc gặp NYC bất ngờ, tường thuật bằng giọng cực nghiêm túc.
+2|{A} và {B} diễn màn hẹn ở cùng quán với người cũ tưởng tượng, nhưng cả hai nhận ra mình chưa chốt chỗ ngồi.
+2|Chọn một đồ vật ngay cạnh mình, {A} giới thiệu nó là bảo bối giải cứu người hay tự nhớ về NYC.
+2|{A} giả vờ có cuộc gọi đến từ người cũ trong phim, đáp lại mà không dùng chữ "nhớ" hay "thương".
+2|{A} đóng cảnh gặp lại tình đầu khi đang mặc bộ đồ ngủ tưởng tượng; phải xử lý sao cho trông bình thường nhất.
+2|{A} chế ba dòng tin tức về một nhân vật vừa thoát vòng lặp nghĩ tới người cũ, đọc như bản tin giao thông.
+2|{A} diễn như một người đang hoàn tất thủ tục trả lại kỷ niệm cũ ở thư viện, nhưng thủ thư tưởng mình mượn truyện tranh.
+2|{A} tạo đoạn đối thoại giữa trái tim và cái bụng: đứa muốn buồn vì NYC, đứa chỉ muốn đi ăn.
+2|{A} kể chuyện một cặp đã chia tay gặp nhau ở căn tin, cứ 5 giây đổi qua giọng kể của một người khác.
+2|{A} giới thiệu một khóa học giả tưởng "Tự tin đi ngang người cũ", demo bài học đầu tiên ngay tại chỗ.
+2|{A} đóng vai nhân viên chăm sóc khách hàng tiếp nhận đơn khiếu nại của trái tim về một cuộc tình hư cấu.
+2|{A} bịa ba câu xin lỗi nghe cực kỳ vô lý của một nhân vật hay tới trễ trong chuyện hẹn hò, rồi tự trả lời từng câu.
+2|{A} làm một màn catwalk như nhân vật phim vừa gặp lại NYC tại siêu thị, tay vẫn ôm giỏ đồ tưởng tượng.
+2|{A} thuyết minh cảnh một người nhìn thấy NYC và bất ngờ quan tâm mãnh liệt tới bảng giá trên trần quán.
+2|{A} diễn phỏng vấn sau trận đấu giữa Lý Trí và Nhớ NYC; đội nào thắng do hội bạn chọn.
+2|{A} tự làm nhạc nền bằng miệng cho cảnh gặp lại người cũ tại cổng trường rồi chuyển sang nhạc vui ngay khi gặp bạn thân.
+2|{A} đóng vai người bán hàng giải thích vì sao sản phẩm "Lời Hứa Về Từ Quá Khứ" không được đổi trả.
+2|{A} chế một câu chuyện chia tay vì hai nhân vật mãi không thống nhất sẽ ăn bún hay phở, rồi kể bằng giọng bi kịch.
+2|{A} làm động tác như vừa thắng một trận game khi nhân vật của mình đủ dũng khí ghé lại quán cũ một mình.
+2|{A} diễn một màn chào người cũ qua đường chỉ bằng nét mặt và cử chỉ, không cần phát ra tiếng nào.
+2|{A} tưởng tượng được giao nhiệm vụ sửa lỗi "lụy người cũ", đọc nhật ký cập nhật hệ thống phiên bản mới trong 15 giây.
+2|{B} giả làm người bán trà sữa; {A} gọi một ly tượng trưng cho tâm trạng vừa thôi đợi NYC, tên ly phải tự chế.
+2|{A} nhập vai một nhân vật có playlist thất tình nhưng lỡ bật nhầm nhạc tập thể dục giữa lúc đang tạo mood buồn.
+2|{A} đóng cảnh thám tử đi tìm dấu hiệu nhân vật đã move on, chỉ được dùng các đồ vật tưởng tượng làm bằng chứng.
+2|{A} chế một bài rap ngắn về chuyện tình đã qua, trong đó phải có "căn tin" và "hết tiền".
+2|{A} thuyết phục hội bạn rằng kỷ niệm cũ giống bài tập về nhà đã nộp, dùng giọng học sinh giải thích với cô giáo.
+2|{A} đọc lời quảng cáo một chương trình du lịch giúp nhân vật phim đi từ "vùng nhớ" tới "thành phố ăn ngon ngủ kỹ".
+2|{A} làm người dẫn chương trình bốc thăm trúng một cơ hội gặp lại NYC; giải thích vì sao nhân vật chọn nhận phần quà khác.
+2|{A} diễn vai người quyết tâm sống thật chill nhưng lúc bước vào quán quen lại bất ngờ quên tên món mình hay gọi.
+2|{A} làm một đoạn voiceover kiểu phim tài liệu: sinh vật hậu chia tay bắt đầu quay trở lại môi trường hội bạn.
+2|{A} chế tên ba tập phim theo hành trình nhân vật từ buồn chuyện cũ đến chủ động rủ hội bạn đi chơi.
+2|{A} diễn cảnh gặp người cũ tại sân bóng, một tay vẫy chào, tay còn lại bận cổ vũ đội nhà tưởng tượng.
+2|{A} bịa lý do một người mượn áo khoác của mình trong phim rồi cả hai chia tay, nhưng chiếc áo lại trở thành nhân vật chính.
+2|{A} đóng vai một cây ATM cảm xúc báo số lượt nghĩ về người cũ đã vượt hạn mức trong ngày, rồi hướng dẫn nghỉ giải lao.
+2|{A} mượn giọng phát thanh loa trường để thông báo nhân vật vừa hoàn thành bài kiểm tra "gặp lại tình đầu".
+2|{A} diễn màn tranh luận giữa một người đang đọc tiểu thuyết cũ và cái quyển sách đòi được đóng lại.
+2|{A} kể chuyện tình cũ hư cấu như người hướng dẫn chơi board game, bắt đầu bằng luật và kết thúc bằng lý do nghỉ chơi.
+2|{A} đóng vai hướng dẫn viên bảo tàng ký ức, chọn một hiện vật tưởng tượng để giữ vì nó đẹp chứ không vì ai tặng.
+2|{A} sáng tác khẩu hiệu cổ động viên dành cho đứa bạn hôm nay đi ngang NYC rồi vẫn kể chuyện vui với cả hội.
+2|{A} diễn như một người vô tình gặp tình cũ tại bến xe, mở lời chào nhưng tự nhiên lại hỏi xe chạy mấy giờ.
+2|{A} làm khách mời chương trình tư vấn tình yêu hư cấu, giải thích tại sao mối quan hệ kết thúc bằng một câu ví von về mì gói.
+2|{A} kể một câu chuyện NYC bằng giọng đọc menu, mỗi sự kiện là một món, đoạn kết là món tráng miệng.
+2|{A} giả làm người tổ chức buổi họp lớp đang xếp ghế cho hai nhân vật từng yêu nhau, sao cho ai cũng vui vẻ.
+2|{A} diễn cảnh đang cực ngầu thì vô tình làm rơi bút trước mặt người cũ tưởng tượng, phải nhặt lên như một cảnh quảng cáo.
+2|{A} bịa một bộ phim về hai người chia tay vì đi lạc trong siêu thị, đọc trailer như phim hành động.
+2|{A} thử đọc lời chào một người từng thương theo ba phong cách: bạn học cũ, nhân viên quán và người nổi tiếng cực bận.
+2|{A} giả làm nhân viên quầy vé giải thích vì sao vé tham quan chuyện tình cũ chỉ có một chiều.
+2|Tưởng tượng có ai đó hỏi "Sao dạo này hết buồn rồi?", {A} đáp bằng một bài quảng cáo kem chống nắng tinh thần.
+2|{A} và {B} diễn cảnh tình cờ gặp lại sau nhiều năm trong phim, nhưng cả hai nói chuyện toàn về bài tập hồi đi học.
+2|{A} tạo một điệu múa ngắn kể cảnh trái tim dở khóc dở cười khi thấy hai nhân vật từng yêu nhau thành đồng đội trong game.
+2|{A} tự phỏng vấn bản thân hư cấu ba năm sau chia tay, trả lời các câu hỏi bằng giọng rất bình thản.
+2|{A} diễn một lần thử món mới tại tiệm từng đi với người cũ, quan trọng là màn nhận ra món này ngon hơn món quen.
+2|{A} làm một bảng xếp hạng bằng miệng: ba thứ giúp nhân vật phim bớt suy nghĩ về NYC, hạng nhất phải thật bất ngờ.
+2|{A} nhập vai một cái GPS đang chỉ đường tránh lối cũ của một chuyện tình, nhưng cứ ưu tiên ghé mua bánh trước.
+2|{A} bịa tình tiết hài khi nhân vật chính và người cũ vào nhầm cùng một nhóm làm bài, rồi diễn phần chia việc của nhân vật chính.
+2|{A} thử diễn hai thái độ trái ngược trước lúc dự một buổi sinh nhật có người cũ tưởng tượng: ở nhà chuẩn bị và lúc tới nơi.
+2|{A} sáng tác câu lục bát về việc đã hết thương ai đó nhưng vẫn tiếc món bánh ngon ở quán hay hẹn.
+2|{A} giả bộ là chủ trì một cuộc họp giữa các nhân cách trong đầu về chuyện có nên tiếp tục nhớ mối tình đã qua.
+2|{A} diễn cảnh người cũ trong phim nhìn sang, nhân vật chính quyết định làm bộ đang chăm chú cổ vũ một con kiến bò.
+2|{A} làm đoạn thông báo trên thang máy: tầng một thất tình, tầng hai đi chơi, tầng cuối bình yên.
+2|{A} diễn lại một màn chạm mặt tưởng tượng ở tiệm sách, nhưng trước khi mở miệng phải đổi ba biểu cảm thật rõ.
+2|{A} bịa lý do một cặp nhân vật trên phim từng chia tay rồi thành bạn chơi cờ, kể như đang phân tích trận chung kết.
+2|{A} chế một vở kịch ngắn giữa "tấm ảnh cũ" và "tấm vé đi chơi mới", mỗi bên tự tranh luận vì sao đáng giữ.
+2|{A} giả làm người đứng quầy đổi trả: hướng dẫn nhân vật trả một lời hẹn không thành mà không trách móc ai cả.
+2|{A} hát một câu tự sáng tác về những ngày không còn NYC, nhưng phải dùng giọng hát cổ động trên sân bóng.
+2|{A} động viên nhân vật vừa gặp người cũ bằng cách mô phỏng một bảng thông báo tiến độ download từ 1% tới 100%.
+2|{A} kể một chuyện tình tưởng tượng bằng giọng kể lúc ru ngủ, đến câu chia tay thì đổi thành quảng cáo đồ ăn.
+2|{A} và {B} đóng vai bạn thân đang lên kế hoạch đi chơi giúp một nhân vật vui hơn sau chia tay, mỗi người đưa một điểm đến bất ngờ.
+2|{A} hóa thành giọng nói trong headphone của nhân vật vừa đi ngang tình cũ, bình luận như một người bạn hỗ trợ.
+2|{A} diễn cảnh đang chờ mua kem và nhận ra người cũ cũng mê cùng vị, rồi thuyết phục bản thân đổi vị cho mới mẻ.
+2|{A} tả khoảnh khắc biết mình đã hết mong gặp lại NYC như đang tường thuật một màn phá đảo game khó.
+2|{A} đọc một bài diễn văn nhậm chức chủ tịch câu lạc bộ "không buồn chuyện cũ vào giờ ăn".
+2|{A} đóng giả người chủ tiệm sửa xe đang kiểm tra trái tim sau một chuyến đi tình cảm gập ghềnh: ba lỗi và một lời dặn.
+2|{A} diễn một cú chào tay cực ngầu khi gặp tình đầu trong phim, rồi đứng khựng vì không nhớ định đi đâu.
+2|{A} kể chuyện nhân vật vừa dọn xong góc học tập sau chia tay, bằng giọng bình luận trận đấu dọn nhà tốc độ.
+3|{A} và {B} diễn cảnh hai NYC học chung tiết thể dục, vô tình được xếp cùng đội, cả hai tìm cách phối hợp thật chuyên nghiệp mà ngại thấy rõ.
+3|{A} làm tiểu phẩm ba hồi: trước khi gặp NYC tưởng tượng thì chuẩn bị cực ngầu, gặp thì đứng hình, về kể lại như mình đã xử lý rất mượt.
+3|{A} bào chữa cho nhân vật lỡ nhớ người cũ trong giờ Toán trước một phiên tòa hư cấu, rồi tự làm thẩm phán tuyên án nghỉ ngơi.
+3|{A} đóng cảnh đang thi vấn đáp mà đề bài là "Lý do từng yêu người ấy". Trả lời kiểu học sinh chưa ôn bài, không dùng chi tiết thật.
+3|{B} làm phóng viên hỏi ba câu đời thường; {A} vào vai diễn viên vừa gặp lại bạn diễn từng yêu mình, câu nào cũng phải trả lời lạc quan.
+3|{A} làm trailer phim trinh thám về vụ thất lạc cảm giác nhớ NYC, có một cú twist là nhân vật tìm thấy sở thích mới thay vì người cũ.
+3|{A} đóng vai nhân viên mới ở quán cà phê gặp người cũ tưởng tượng tới mua nước; phải giữ nét phục vụ chuyên nghiệp trong suốt 20 giây.
+3|{A} diễn một cuộc họp báo về quyết định dừng theo đuổi một người đã chia tay, mở đầu rất chính trị gia rồi kết bài bằng lời rủ cả hội ăn bánh.
+3|{A} hóa thân thành chuyên gia bất động sản bán ngôi nhà đã chứa cả đống kỷ niệm tình cũ, mô tả ba phòng có tên cảm xúc riêng.
+3|{A} diễn nhân vật đang nhận giải học sinh tiến bộ: hồi trước học bài toàn nghĩ tới NYC, giờ học bài xong mới nghĩ coi tối ăn gì.
+3|{A} chọn một giọng nói thật vô tư để kể lại ba lần gặp người cũ hư cấu, mỗi lần bộc lộ một mức độ bình tĩnh khác nhau.
+3|{A} tự diễn cảnh chuẩn bị câu thoại gặp lại tình đầu, nhưng mỗi lần tưởng tượng đến lượt mình thì xuất hiện một tình huống chen ngang mới.
+3|{A} và {B} làm hai MC của gameshow "Chuyện xưa ai cũng lớn lên", một người hỏi vòng vo, một người né bằng câu nói về đồ ăn.
+3|{A} diễn cùng lúc hai nhân vật vô tình mua chung một combo giảm giá sau chia tay, rồi thương lượng chia đôi phần bánh bằng giọng luật sư.
+3|{A} đóng giả người quản lý đội game có hai tuyển thủ từng yêu nhau, đọc chiến thuật để trận sau không ai quên mục tiêu.
+3|{A} diễn cảnh đi họp lớp biết người cũ sẽ tới; bước ra sân khấu như đang đi nhận giải, sau đó tự bình luận bộ trang phục tưởng tượng.
+3|{A} đưa ra ba lời khuyên trái ngược nhau cho nhân vật định xem lại phim từng xem cùng NYC, mỗi lời dùng một giọng nhân vật khác.
+3|{A} dựng cảnh đấu giá giả tưởng ba món kỷ niệm hư cấu, nhưng món thắng cuối cùng phải là một kế hoạch mới chứ không phải vật cũ.
+3|{A} nhập vai thầy giáo chủ nhiệm đang phát phiếu tự đánh giá quá trình move on: điểm danh, kiểm tra miệng, nhận xét cuối kỳ.
+3|{A} diễn nhân vật phim đi ăn cùng hội bạn, có người hỏi vô tình về chuyện cũ; phải xử lý bằng câu đùa chuyển sang chủ đề tráng miệng.
+3|{A} làm một màn ứng biến như đang học phát âm từ "bình thường" sau khi được thông báo sắp gặp lại người yêu cũ tại rạp phim.
+3|{A} kể một câu chuyện tình hư cấu mà mối quan hệ kết thúc như hết hạn bảo hành, sau đó quảng cáo chế độ chăm sóc bản thân trọn đời.
+3|{A} giả làm một người chơi game gặp lại đồng đội từng là NYC, đọc lời bình ba lượt đánh theo kiểu caster mà không công kích ai.
+3|{A} và {B} diễn cảnh hai người từng thương nhau gặp ở cuộc thi nấu ăn, chỉ được trò chuyện bằng tên món ăn và động tác tay.
+3|{A} vào vai nhân viên nhà ga đọc thông báo đổi chuyến cho hành khách đang đi về quá khứ, cuối cùng thuyết phục họ ghé điểm đến mới.
+3|{A} làm hai cuộc phỏng vấn giả tưởng: lần đầu ngay sau chia tay và lần hai sau khi tìm được niềm vui mới, cùng một câu hỏi nhưng trả lời khác.
+3|{A} dựng một đoạn quảng cáo về dịch vụ dọn ngăn kéo ký ức hậu chia tay, có khách hàng tưởng tượng hỏi liệu giữ sách cũ được không.
+3|{A} diễn cảnh nhân vật gửi lại lời mượn đồ tưởng tượng bằng cách đối thoại trực tiếp với chiếc áo khoác, áo phản hồi bằng giọng khác.
+3|{A} mở họp báo công bố một dự án "gặp NYC rồi vẫn ăn ngon", đưa ra ba chỉ tiêu thành công nghe cực vô tri.
+3|{A} tự vào ba vai: bạn thân khuyên bình tĩnh, nhân vật vừa thấy người cũ, và chủ quán chỉ muốn biết hai người gọi món gì.
+3|Kể một chuyện yêu đương hư cấu như báo cáo thực tập, {A} nói về mục tiêu, bài học và lỗi hệ thống bất ngờ nhất mà không nhắc người thật.
+3|{A} diễn cảnh nhân vật vừa hồi hộp vì gặp NYC thì được giao cầm micro hát mừng sinh nhật, phải chuyển mood ngay trước mắt cả bàn.
+3|{A} đóng vai bình luận viên thời trang miêu tả outfit tưởng tượng của người vừa đi qua mối tình cũ, mọi món đồ tượng trưng cho một thói quen mới.
+3|{A} làm một bản tin thể thao về trận chung kết giữa đội Kỷ Niệm và đội Tương Lai, kết quả phải là hai đội bắt tay rồi đi ăn tưởng tượng.
+3|{A} giả làm người dẫn giải chạy marathon vượt qua hồi tưởng tình cũ, bình luận ba chặng chạy chẳng liên quan gì tới tốc độ thật.
+3|{B} vào vai bạn thân nói một câu động viên ngẫu hứng; {A} diễn nhân vật lấy câu đó làm slogan khởi động một ngày không vướng chuyện xưa.
+3|{A} kể lại một lần hẹn gặp người cũ hư cấu để làm rõ hiểu lầm, nhưng diễn theo format bản tin dự báo giao thông trong thành phố.
+3|{A} làm màn độc diễn tương tác với cái quạt tưởng tượng: quạt hỏi có muốn tua lại chuyện cũ, {A} thuyết phục nó chuyển hướng gió.
+3|{A} tự sáng tác một bài hát bốn câu về một nhân vật gặp lại NYC ở tiệm photocopy, mỗi câu phải kết thúc bằng một đồ vật học tập.
+3|{A} tả tình cảnh gặp người cũ trong một phim giả tưởng bằng phong cách bình luận bóng đá, sau đó làm động tác ăn mừng vì không nói nhầm gì.
+3|{A} thay lời của hai nhân vật khi tình cờ xem chung một phim sau chia tay; mỗi người chỉ được nói những câu bắt đầu bằng chữ "Ủa".
+3|{A} phát minh ba chế độ của đồng hồ đo độ lụy tình cũ, demo chế độ nguy hiểm nhất bằng biểu cảm và chế độ tốt nhất bằng một câu hài.
+3|{A} diễn nhân vật gặp lại người từng thương tại tiệc cuối năm, phải giới thiệu món ăn đang cầm như thể món đó là trợ lý cứu cánh.
+3|{A} tự làm cuộc thi hát tưởng tượng giữa Trái Tim và Não Bộ khi phát hiện NYC cũng ở lễ hội; mỗi bên hát một câu tự chế.
+3|{A} cùng {B} làm MC mở bán một vé xem phim "Hết thương vẫn còn ăn bánh", hai người thay nhau giới thiệu nội dung phim bằng đúng một câu.
+3|{A} diễn vòng lặp thời gian tưởng tượng: ba lần vào thang máy gặp cùng người cũ, mỗi lần ứng biến một lời chào khác biệt.
+3|{A} đóng vai nhân viên kiểm toán rà soát một tình yêu đã qua trong phim bằng ba hạng mục: thời gian, công sức và số lần đi ăn chung.
+3|{A} bịa chuyện nhân vật tình cờ gặp NYC giữa màn săn kho báu, sau đó quên hết chuyện tình để tập trung giải câu đố.
+3|{A} diễn cảnh người từng yêu mình hỏi thăm chuyện học tập; nhân vật trả lời như đang giới thiệu một công trình khoa học về việc không còn nhớ họ nữa.
+3|{A} dựng một đoạn phim câm: sắp tới giờ gặp lại NYC, nhân vật chỉnh trang tưởng tượng, rồi cuối cùng nhận ra mình đi nhầm ngày.
+3|{A} mô phỏng trò thử giọng diễn viên: một câu "Lâu rồi không gặp" đọc lần lượt kiểu phim học đường, hài kịch và quảng cáo.
+3|{A} giả làm nhân viên cửa hàng ký ức mô tả ưu đãi mua niềm vui mới, tặng kèm quyền không trả lời câu hỏi về chuyện cũ.
+3|{A} làm màn tổng kết năm học của một nhân vật đã chia tay, gắn mỗi môn học với một bài học tình cảm vừa vui vừa thật.
+3|{A} chọn ba lời thoại hư cấu tưởng như rất tình cảm nhưng hóa ra là lời động viên đi ăn, ngủ đủ và làm bài tập; diễn từng câu như phim tình cảm.
+3|{A} và {B} diễn hai khách mua cùng một loại bánh từng được chọn trong lần hẹn cũ tưởng tượng, rồi bịa lý do mới để cả hai vẫn thích món đó.
+3|{A} hóa thân thành người giới thiệu lễ ra mắt bộ sưu tập thói quen mới sau chia tay, mỗi thói quen xuất hiện như một mẫu thời trang.
+3|{A} làm một màn đối đáp giữa phiên bản vừa gặp lại tình đầu và phiên bản sau 10 năm, mỗi bên nói một câu ngạc nhiên và một câu động viên.
+3|{A} kể cảnh hai NYC trong phim cùng tới buổi cắm trại, nhưng người kể chỉ quan tâm chuyện ai mang đèn pin, bánh và áo mưa.
+3|{A} diễn như một nhà ảo thuật giới thiệu màn biến nỗi buồn thất tình thành ba hoạt động mới, phải mô phỏng từng phép biến hình bằng tay.
+3|{A} kết thúc một bộ phim tình đầu hư cấu bằng cảnh quay hậu trường: vừa rời vai diễn đã hỏi cả đoàn có ai đi ăn khuya không.

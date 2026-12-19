@@ -3,15 +3,13 @@ import { ArrowRight, Check, CircleHelp, Flame, Layers, Play, Sparkles, Trash2, U
 import type { Card, Deck, GameConfig, GameLengthOption, GameSession, HeatLevel } from '../types/game';
 import { estimateDeckBuild } from '../engine/deckBuilder';
 import { ConfirmDialog } from '../components/ConfirmDialog';
-import { EVENT_DECK_IDS } from '../components/deckMeta';
 
 export interface LobbyScreenProps {
-  thematicDecks: readonly Deck[];
-  wildcardDeck: Deck | undefined;
   allDecks: readonly Deck[];
   config: GameConfig;
   customCardsDraft: readonly Card[];
   resumableSession: GameSession | null;
+  legacySessionPending?: boolean;
   onChangeConfig: (next: GameConfig) => void;
   onProceedToSetup: () => void;
   onResumeSession: () => void;
@@ -28,23 +26,13 @@ const HEAT_OPTIONS: { levels: HeatLevel[]; label: string; caption: string; mark:
 ];
 
 export function LobbyScreen({
-  thematicDecks, allDecks, config, customCardsDraft, resumableSession,
+  allDecks, config, customCardsDraft, resumableSession, legacySessionPending,
   onChangeConfig, onProceedToSetup, onResumeSession, onDiscardSession,
 }: LobbyScreenProps) {
   const [confirmDiscardOpen, setConfirmDiscardOpen] = useState(false);
   const metrics = useMemo(() => estimateDeckBuild(config, allDecks, customCardsDraft), [config, allDecks, customCardsDraft]);
   const totalCatalog = useMemo(() => allDecks.reduce((sum, deck) => sum + deck.cards.length, 0), [allDecks]);
-  const surpriseOn = config.includeWildcards;
   const canContinue = metrics.finalCardCount > 0;
-
-  const changeSurprises = () => {
-    const enabled = !surpriseOn;
-    onChangeConfig({
-      ...config,
-      includeWildcards: enabled,
-      selectedDeckIds: thematicDecks.map((deck) => deck.id).filter((id) => enabled || !EVENT_DECK_IDS.includes(id)),
-    });
-  };
 
   return (
     <div className="party-lobby app-shell-height">
@@ -60,11 +48,12 @@ export function LobbyScreen({
             <button type="button" onClick={() => setConfirmDiscardOpen(true)} aria-label="Bỏ ván" className="party-icon-button" data-testid="resume-discard-btn"><Trash2 size={17} /></button>
           </section>
         )}
+        {legacySessionPending && <p className="party-footnote" role="status">Ván cũ có thể còn luật chơi trước đây. Vào kèo mới để chơi bản chỉ có Truth và Dare.</p>}
         <section className="party-hero">
           <div className="party-hero-copy">
             <p className="party-kicker"><span></span> Trò chơi nhóm · Truth or Dare</p>
             <h1>Thật lòng<br /><em>hay</em> thử thách<span className="party-logo-dot">?</span></h1>
-            <p className="party-hero-description">Tụ tập đông đủ rồi thì bốc bài thôi. Từ chuyện crush, hội bạn đến mấy pha quê muốn độn thổ!</p>
+            <p className="party-hero-description">Crush, NYC, mấy chuyện chưa kể và mấy pha quê muốn độn thổ. Khai thiệt hay dám làm?</p>
             <div className="party-hero-facts"><span><Users size={17} /> 2–20 người</span><span><Layers size={17} /> {totalCatalog.toLocaleString('vi-VN')} lá</span></div>
           </div>
           <div className="party-hero-art" aria-hidden="true">
@@ -95,11 +84,7 @@ export function LobbyScreen({
             <div className="party-length-options">
               {LENGTH_OPTIONS.map((option) => <button type="button" key={option.value} aria-pressed={config.gameLength === option.value} data-testid={`game-length-${option.value}`} className={config.gameLength === option.value ? 'is-active' : ''} onClick={() => onChangeConfig({...config, gameLength: option.value})}>{option.label}</button>)}
             </div>
-            <button type="button" role="switch" aria-checked={surpriseOn} data-testid="surprise-toggle" onClick={changeSurprises} className="party-surprise-toggle">
-              <span className="party-surprise-icon"><Sparkles size={20}/></span>
-              <span><strong>Thêm cú plot twist</strong><small>Chỉ tay, đấu phản xạ, luật bất ngờ</small></span>
-              <span className={`party-switch ${surpriseOn ? 'is-on' : ''}`}><i></i></span>
-            </button>
+            <p className="party-footnote">2.500 sự thật · 2.500 thử thách</p>
           </div>
         </section>
         <div className="party-start">

@@ -1,0 +1,244 @@
+truth|1|{A} thích được crush rủ đi ăn bất ngờ hay được lên lịch hẹn từ tuần trước?
+truth|1|Gu của {A} là người nói nhiều cho đỡ ngượng hay người chịu ngồi nghe mình kể chuyện?
+truth|1|{A} có tự nhiên kiểm tra tóc tai khi biết lát nữa có khả năng gặp crush không?
+truth|1|Có kiểu giọng cười nào nghe xong là {A} thấy người ta dễ thương hẳn không?
+truth|1|Nếu crush rủ {A} đi hội sách mà mình chẳng mê đọc, có nhận kèo không?
+truth|1|{A} thích một buổi hẹn có đồ ăn ngon hay một buổi hẹn nói chuyện hợp gu?
+truth|1|Nếu crush ngồi cạnh mình trong lớp, {A} nghĩ mình còn tập trung nghe bài được nhiêu phần trăm?
+truth|1|Thấy crush cười với câu joke nhạt của mình, {A} có tự tin lên hẳn không?
+truth|1|{A} nhớ sinh nhật crush dễ hơn hay nhớ lịch kiểm tra dễ hơn?
+truth|1|Nếu được crush chọn một màu áo cho buổi hẹn, {A} muốn màu gì?
+truth|1|Một chiếc biệt danh nghe cưng mà không quá sến, {A} nghĩ tới cái nào?
+truth|1|{A} từng bật lại một bài mình không mê lắm chỉ vì người mình thích hay nghe chưa?
+truth|1|Nếu đi nhà sách chọn quà cho crush với 50k giả tưởng, {A} chọn gì?
+truth|1|Cử chỉ nhỏ như kéo ghế sẵn có khiến {A} tự nhiên có thiện cảm không?
+truth|1|{A} thường hay nhớ chi tiết nào nhất sau khi gặp một người mình thấy dễ thương?
+truth|1|Nếu buổi hẹn đầu tự dưng trời đổ mưa, {A} mong hai đứa làm gì tiếp?
+truth|1|Crush mà có sở thích sưu tầm đồ lặt vặt hơi kỳ, {A} thấy cộng điểm hay trừ điểm?
+truth|1|Chọn một món tráng miệng để mô tả gu tình cảm của {A}, món gì hợp nhất?
+truth|1|{A} sẽ thích crush chịu khó giải bài cho mình hay nấu một món thật ngon?
+truth|1|Đi ngang quán quen của crush, {A} có hay vô thức nhìn vào một cái không?
+truth|1|{A} thích một lời chúc thi thật dài hay vỏn vẹn câu chúc làm mình phì cười?
+truth|1|Nếu crush đưa cho {A} một món ăn tự làm nhưng hơi cháy, phản ứng đầu tiên là gì?
+truth|1|{A} chọn buổi đi chơi ở nơi đông vui hay một góc công viên yên tĩnh?
+truth|1|Người ăn mặc đẹp có gây thương nhớ bằng người biết lắng nghe với {A} không?
+truth|2|Crush hỏi thẳng có phải {A} đang để ý mình không, lúc đó khai thiệt hay chưa biết nói sao?
+truth|2|{A} có nhận ra lúc chính mình bắt đầu tìm cớ để kể chuyện với một người không?
+truth|2|Nếu người ta tỏ tình ngay hôm {A} đang bực vì điểm số, có thấy vui liền không?
+truth|2|{A} thích nghe người ta khen mình có duyên hay khen mình đáng tin hơn?
+truth|2|Có khi nào {A} đang thích ai mà bạn bè biết trước cả mình không?
+truth|2|Nếu crush đột nhiên chuyển trường, {A} muốn giữ liên lạc hay để mọi chuyện tự nhiên?
+truth|2|Trong một buổi đi chơi với crush, {A} sợ bị hết chủ đề hay sợ nói quá nhiều hơn?
+truth|2|Crush cười khi {A} kể chuyện hơi quê, làm sao phân biệt người ta cười với mình và cười mình?
+truth|2|{A} có dễ đổ vì một người nhớ đúng thứ mình lỡ kể từ mấy tháng trước không?
+truth|2|Nếu crush và {A} gu nhạc trái ngược, có vẫn muốn cùng nhau đi concert không?
+truth|2|Lúc thấy người mình thích không vui, {A} thoải mái an ủi hay luống cuống không biết nói gì?
+truth|2|{A} có tự thuyết phục mình thôi đừng thích người ta rồi hôm sau lại quên lời hứa không?
+truth|2|Một người không ngại tỏ ra ngốc nghếch trước mình có khiến {A} thấy gần gũi hơn không?
+truth|2|Nếu hội bạn bảo hai đứa đẹp đôi nhưng mình không thích bị ghép, {A} định nói sao?
+truth|2|Đi chơi với người mình thích mà chẳng ai chụp ảnh, {A} vẫn thấy đáng nhớ chứ?
+truth|2|{A} có tin một tình bạn rất lâu tự nhiên trở thành tình cảm khác được không?
+truth|2|Đang nói chuyện vui, người ta nói mình chỉ xem {A} là bạn, có hết hứng nói tiếp liền không?
+truth|2|{A} muốn được khen trước hội bạn hay nghe một lời khen riêng tư tự nhiên hơn?
+truth|2|Một tin nhắn chậm không giải thích và một câu từ chối rõ ràng, {A} thấy cái nào dễ chấp nhận hơn?
+truth|2|Nếu biết crush cũng ngại chủ động giống mình, {A} có chịu mở lời trước không?
+truth|2|{A} có bao giờ nhầm cảm giác được quan tâm với việc người ta cũng có tình cảm không?
+truth|2|Crush thích đi đây đó còn {A} thích ở nhà, có thấy kiểu đối lập này dễ thương không?
+truth|2|Khi buồn, {A} mong người mình thích cho lời khuyên hay nghe thôi là đủ?
+truth|2|{A} từng đổi ý về một người chỉ vì nhìn thấy cách họ đối xử tử tế với bạn bè chưa?
+truth|2|Nếu lỡ nói một câu vô duyên với crush, {A} có xin lỗi thẳng hay thử cứu bằng câu joke khác?
+truth|2|Đi hẹn mà người ta thật lòng nói mình đang hồi hộp, {A} thấy ngại lây hay bớt ngại?
+truth|3|Nếu phải chọn giữa được người ta thích và được là chính mình bên người ta, {A} chọn bên nào?
+truth|3|{A} thấy thích một người không chắc chắn về mình có đáng để kiên nhẫn không?
+truth|3|Mối quan hệ không có tên nhưng ngày nào cũng quan tâm nhau, {A} muốn làm rõ từ lúc nào?
+truth|3|Khi thấy crush sống tốt hơn mà không cần mình, {A} có thể vẫn mừng cho người ta không?
+truth|3|{A} từng tự đặt kỳ vọng quá cao vào một người chỉ mới quen sơ sơ chưa?
+truth|3|Nếu phải ngưng tìm hiểu nhau vì hai đứa có mục tiêu khác nhau, {A} mong kết thúc kiểu gì?
+truth|3|Một người thích mình thật lòng mà {A} không rung động, nên nói rõ thế nào để đỡ làm họ buồn?
+truth|3|Khi cảm thấy bị bỏ quên, {A} đủ bình tĩnh hỏi thăm hay thường im luôn?
+truth|3|Có điểm nào ở chính mình khiến {A} muốn hoàn thiện trước khi nghiêm túc yêu đương không?
+truth|3|{A} có chấp nhận thích ai đó nhưng vẫn ưu tiên giấc mơ riêng của mình không?
+truth|3|Nếu tình cảm có thể không được đáp lại, {A} tự nhắc mình điều gì để không thấy mình kém đi?
+truth|3|Giữa được thấu hiểu mà ít lời và được bày tỏ liên tục nhưng chưa thấu hiểu, {A} chọn điều gì?
+truth|3|{A} nghĩ việc đặt ranh giới khi mới thích nhau có làm mất sự lãng mạn không?
+truth|3|Có dấu hiệu nào cho {A} biết đã tới lúc dừng đoán ý người ta và tập trung vào mình?
+truth|3|Khi người mình thương gặp khó, {A} sẽ giúp đến đâu để vẫn có thời gian cho bản thân?
+truth|3|{A} thấy chuyện rung động ngay lần đầu có bền được nếu hai đứa chẳng hợp nhau không?
+truth|3|Nếu người ấy không thích xuất hiện trên mạng, {A} có thoải mái giữ chuyện hai đứa kín đáo không?
+truth|3|Có điều gì {A} từng tưởng cần ở người yêu nhưng lớn lên lại thấy không quan trọng nữa?
+truth|3|Nếu quen một người mà bản thân lúc nào cũng phải tỏ ra ổn, {A} có muốn tiếp tục không?
+truth|3|{A} nghĩ mình dễ mềm lòng trước lời hứa hay trước những việc nhỏ được làm đều đặn?
+truth|3|Không thể gặp nhau một thời gian dài, {A} muốn hai người xây dựng niềm tin kiểu nào?
+truth|3|Khi tình cảm bắt đầu khiến bạn bè ít được gặp mình, {A} sẽ điều chỉnh thế nào?
+truth|3|{A} có thể thừa nhận mình không hợp một người dù họ chẳng làm gì sai không?
+truth|3|Điều gì khiến {A} phân biệt giữa yêu một người và cố để được một người chọn?
+truth|3|Nếu tương lai không giống những gì từng tưởng tượng cùng nhau, {A} học cách buông kỳ vọng ra sao?
+truth|3|{A} muốn người bên cạnh hiểu mình ở thời điểm hiện tại hay cùng mình thay đổi về sau hơn?
+dare|1|{A} và {B} giả bộ cùng chọn bàn trong quán nước mà mỗi đứa đều muốn ngồi cạnh cửa sổ.
+dare|1|{A} bán cho {B} một gói bảo hiểm chống quê khi đi gặp crush.
+dare|1|{B} đóng crush đi ngang, {A} diễn ba kiểu đứng chờ sao cho trông như vô tình.
+dare|1|{A} nghĩ tên một món nước dành riêng cho buổi hẹn của hai đứa, {B} phải quảng cáo món đó.
+dare|1|{A} và {B} đếm 3-2-1 rồi cùng nói món ăn muốn gọi trong buổi hẹn đầu, xem trùng không.
+dare|1|{A} và {B} nói hai câu làm quen trong thang máy mà không được hỏi tên hay tuổi.
+dare|1|{A} đóng nhân viên rạp phim, {B} xin tư vấn phim hợp nhất cho hai người mới làm quen.
+dare|1|{B} kể một chuyện cực bình thường, {A} làm biểu cảm như vừa khám phá ra người ta đáng yêu vô lý.
+dare|1|{A} đặt ba câu hỏi cho {B} để tìm ra con vật làm mascot cho buổi hẹn tưởng tượng.
+dare|1|{A} và {B} quảng cáo một buổi đi bộ quanh trường như chuyến du lịch 5 sao.
+dare|1|{A} nói tên một món ăn, {B} phải lái nó thành một câu khen vui cho {A}.
+dare|1|{A} dùng đúng một câu để rủ {B} đi ăn trà sữa theo phong cách thông báo thời tiết.
+dare|1|{A} và {B} chọn một đồ vật vô tri làm quà lưu niệm rồi bịa lý do nó lãng mạn.
+dare|1|{A} giả làm chủ quán cà phê, tự sáng chế hai combo đồ uống dành cho ngày bị crush bơ.
+dare|1|{A} đóng vai người lỡ hẹn với crush vì lên nhầm xe buýt, {B} ứng biến giải pháp cứu kèo.
+dare|1|{B} bất ngờ nói 'ủa mình gặp nhau ở đâu rồi?', {A} nghĩ ngay một câu đáp duyên.
+dare|1|{A} với {B} diễn cảnh đi quán lần đầu, gọi món thấy tên món dài quá đọc muốn hụt hơi.
+dare|1|{A} kể một lý do rất ngớ ngẩn để xin mượn bút của {B}, {B} diễn vai người nhìn thấu hết.
+dare|1|{A} và {B} chọn một bài nhạc tưởng tượng làm nhạc hiệu mỗi lần cả hai xuất hiện trong phim.
+dare|1|{A} tặng lời khen như bình luận viên bóng đá đang xem {B} hoàn thành một pha xử lý đẹp.
+dare|1|{B} chọn tên một loài hoa, {A} phải nghĩ cách giới thiệu nó thành món quà nghe hợp lý.
+dare|1|{A} và {B} mô phỏng cảnh đi chụp photobooth, tự chọn ba dáng vui không cần đụng nhau.
+dare|1|{A} dùng giọng phát thanh viên thông báo có một người đang ngại vì ngồi cạnh crush.
+dare|1|{A} và {B} đóng hai du khách lần đầu tới địa điểm hẹn nhưng lạc ở hai cổng khác nhau.
+dare|1|{A} mời {B} đi ăn bằng một câu chỉ có đúng sáu từ.
+dare|1|{B} hỏi {A} có biết đường tới căn tin không, {A} chỉ đường bằng giọng cực cool rồi tự quên mất.
+dare|1|{A} và {B} cùng chế slogan cho một ngày hội hẹn hò mà vé vào cửa là một câu joke nhạt.
+dare|1|{A} diễn cảnh nhận được lời chúc buổi sáng của crush trong lúc còn ngái ngủ.
+dare|1|{B} tưởng tượng đem tới một món bánh méo xẹo, {A} làm đầu bếp chuyên nghiệp chấm điểm độ đáng yêu.
+dare|1|{A} và {B} mô phỏng cảnh chia nhau chọn phim: một đứa mê hài, một đứa mê trinh thám.
+dare|1|{A} đóng người bán bookmark, thuyết phục {B} rằng nó là quà crush tinh tế hơn một bó hoa.
+dare|1|{A} và {B} mở tiệm trà sữa tưởng tượng, menu phải có tên hai món nghe như hai giai đoạn mập mờ.
+dare|1|{B} ra vẻ lạnh lùng, {A} đặt một câu hỏi về sở thích khiến không khí bớt căng.
+dare|1|{A} giả làm MC trao giải người nở nụ cười làm cả nhóm quên luôn đề kiểm tra.
+dare|1|{A} và {B} diễn đoạn kết buổi hẹn mà xe hai người tới tận hai lần vẫn chưa biết chào tạm biệt sao.
+dare|1|{A} xin {B} tư vấn chọn áo gặp crush mà chỉ được mô tả bằng tên ba món ăn.
+dare|1|{B} đặt một câu hỏi làm quen như chuyện thường, {A} trả lời với giọng nhân vật chính phim thanh xuân.
+dare|1|{A} với {B} nhận vai hai đứa ôn thi chung nhưng chẳng hiểu bài, an ủi nhau bằng một mẹo học bá đạo.
+dare|1|{A} nghĩ một câu xin mở điều hòa trong quán mà nghe hơi thả thính, {B} trả lời sao cho vẫn tỉnh rụi.
+dare|1|{A} đọc ba lời chúc crush trước kỳ thi theo ba giọng: bạn thân, phát thanh viên, robot.
+dare|1|{A} và {B} thay nhau kể tên hoạt động đi chơi tránh nắng, mỗi người một ý rồi chốt đại một kèo.
+dare|1|{B} tưởng tượng hỏi món nào quán bán chạy nhất, {A} dùng lời giới thiệu như phim quảng cáo tình cảm.
+dare|1|{A} và {B} bịa tên hai bộ phim về buổi hẹn đầu, một phim lãng mạn và một phim hài.
+dare|1|{A} làm giọng hướng dẫn viên chỉ {B} cách sống sót khi crush bất ngờ ngồi đối diện tại bàn ăn.
+dare|1|{B} đóng vai bạn thân đang đòi nghe chuyện, {A} kể một cuộc hẹn hoàn toàn bịa bằng ba câu thôi.
+dare|1|{A} và {B} làm phiên bản trailer cho phim 'Hai đứa đặt nhầm một món giống nhau'.
+dare|1|{A} biểu diễn cảnh chuẩn bị gặp crush trong 5 phút mà thử tới thử lui tới ba bộ đồ tưởng tượng.
+dare|1|{A} nói một câu khen {B} không liên quan ngoại hình, {B} đáp lại như vừa nhận cúp vàng.
+dare|1|{A} và {B} vẽ bằng tay trong không khí hai biểu tượng cho một buổi hẹn thành công.
+dare|1|{B} đóng vai người đang đói muốn về, {A} đề xuất một chỗ ăn với cái tên nghe dễ thương nhất.
+dare|1|{A} thử nói câu mở lời gặp crush hai lần: lần đầu run, lần sau tự tin quá mức.
+dare|1|{A} và {B} đổi vai hai bảng chỉ dẫn trong khu vui chơi, cãi nhau xem dẫn khách đi đâu mới vui.
+dare|1|{A} làm phóng viên hỏi {B} ba câu về một buổi đi chơi hoàn toàn hư cấu như đang tác nghiệp.
+dare|1|{A} và {B} tạo tiếng động cùng lời thoại cho cảnh hai người nghe trời mưa mà quên đem dù.
+dare|1|{A} chọn một món ăn vặt làm biểu tượng cho một người dễ thương rồi trình bày lý do với cả hội.
+dare|1|{A} thử giới thiệu {B} như người đồng hành đi ăn đáng tin nhất khu vực, {B} tự thêm một thành tích.
+dare|2|{A} và {B} diễn cảnh hai người cùng tới sớm 20 phút vì sợ người kia phải đợi, rồi giả bộ vừa mới tới.
+dare|2|{B} giả làm đội trưởng hội bạn đang điều tra dấu hiệu người mới biết thích ai, {A} tự bào chữa bằng ba lý do vô lý.
+dare|2|{A} mở một buổi livestream tưởng tượng giới thiệu bí kíp không run trước crush, {B} đóng bình luận viên hỏi xoáy.
+dare|2|{A} và {B} hóa thân làm hai nhân vật anime thấy nhau ở tiệm game nhưng cả hai quên mất tài khoản của mình.
+dare|2|{A} thử khen {B} chỉ bằng các từ hay gặp trong môn Toán, {B} giải nghĩa xem lời khen là gì.
+dare|2|{B} đề xuất một buổi hẹn ở tiệm sửa xe, {A} tìm ba lý do nghe thật tình cảm cho lựa chọn đó.
+dare|2|{A} và {B} diễn cảnh hai đứa định đi ăn món sang sang nhưng vừa nhìn menu đã muốn chuyển qua bánh tráng.
+dare|2|{A} giới thiệu một cuốn sách tình cảm hoàn toàn hư cấu, cả bìa lẫn nội dung đều phải liên quan đến mùa thi.
+dare|2|{B} đóng người lỡ nhận lời đi chơi cùng hai hội một lúc, {A} đưa ra một cách giải quyết tử tế mà hài.
+dare|2|{A} và {B} hóa thành hai nhân vật trong game: một đứa cần tăng chỉ số tự tin, một đứa cần tăng chỉ số bắt chuyện.
+dare|2|{B} nói 'để mai tính', {A} giả làm luật sư tranh luận rằng ngày mai chính là ngày đẹp để chốt kèo.
+dare|2|{A} cùng {B} đọc lời quảng cáo cho loại nước hoa tưởng tượng có mùi mực bút, nắng sân trường và rung động đầu đời.
+dare|2|{A} diễn ba phản ứng khi nhận lời khen từ cùng một crush: lúc có bạn thân bên cạnh, lúc chỉ hai người, lúc đang ăn.
+dare|2|{A} và {B} đóng cảnh ở hội chợ lớp, một đứa bán vé, một đứa hỏi có chương trình giảm giá cho người đang mập mờ không.
+dare|2|{A} phải nghĩ một câu thả thính bằng tên một hành tinh; {B} đáp lại bằng tên một ngôi sao.
+dare|2|{B} đóng crush đến trễ vì trời mưa, {A} tìm một câu mở màn làm hai người đều bớt ngượng.
+dare|2|{A} và {B} tổ chức họp báo sau một buổi hẹn thất bại vì cả hai cùng quên mang tiền tưởng tượng.
+dare|2|{A} giả làm nhân vật phim đọc lời độc thoại về việc lỡ nhầm nụ cười xã giao thành tín hiệu đặc biệt.
+dare|2|{B} mô tả một địa điểm hẹn tệ hại bất kỳ, {A} quảng cáo làm nó thành địa điểm hot nhất trong tuần.
+dare|2|{A} và {B} diễn cảnh hai người bất đồng nên ngồi đầu rạp hay cuối rạp, mỗi đứa dùng một lập luận cực nghiêm túc.
+dare|2|{A} đọc một câu 'tui thấy bạn dễ thương á' bằng giọng GPS, {B} đáp kiểu trợ lý ảo bị lag.
+dare|2|{B} giả bộ lỡ cầm nhầm món quà định tặng bạn thân sang gặp crush, {A} giúp cứu tình huống bằng lời thoại.
+dare|2|{A} và {B} tránh dùng từ 'đẹp', 'xinh', 'dễ thương' mà vẫn mỗi người khen người còn lại một câu nghe tự nhiên.
+dare|2|{A} bịa hai câu slogan cho hội những người đang định chủ động mà chưa dám, cái đầu cổ vũ, cái sau tự trào.
+dare|2|{A} và {B} đang đợi đồ ăn, thử mỗi người kể một mẩu chuyện vui chỉ trong 10 từ.
+dare|2|{B} đóng người lần đầu chơi game cùng crush, {A} vừa làm đồng đội vừa đưa ra lời động viên khi cả hai thua.
+dare|2|{A} đóng huấn luyện viên dạy {B} cách nghe lời khen mà không cười ngượng như bị phát hiện bí mật.
+dare|2|{A} và {B} chế một màn thách đấu tử tế xem ai nghĩ được địa điểm hẹn tiết kiệm nhất mà vẫn vui.
+dare|2|{A} diễn cảnh đang cố tỏ ra trưởng thành trước crush thì làm rơi cả xấp giấy nháp tưởng tượng.
+dare|2|{B} kể một chi tiết không có thật trong buổi hẹn, {A} nối tiếp thành câu chuyện mà tuyệt đối không làm mất logic.
+dare|2|{A} và {B} gặp nhau ở sân bay giả tưởng, chỉ còn một phút trước giờ khởi hành để hẹn một dịp khác.
+dare|2|{A} làm phát ngôn viên cho hội những người trả lời crush xong mới nghĩ được câu duyên hơn, {B} chất vấn một câu.
+dare|2|{A} và {B} chơi cảnh hai người không cùng hiểu một câu thành ngữ, bịa cách hiểu rồi chuyển thành lời thả thính.
+dare|2|{A} ra mắt robot chuyên chữa ngại ngùng trong buổi hẹn, thử biểu diễn hai tính năng cho cả nhóm.
+dare|2|{B} đặt một câu hỏi hết sức bình thường, {A} thử trả lời sao cho nghe như đoạn thoại phim có nhạc nền.
+dare|2|{A} và {B} làm hai nhân viên bán vé cho tour 'Đi một vòng thành phố rồi chốt món ăn', thuyết phục cả hội đặt tour.
+dare|2|{A} dùng tên ba môn học khác nhau để kể quá trình một người hư cấu phát hiện mình đang thích ai.
+dare|2|{A} và {B} bịa một bản tin giao thông về hai nhân vật cứ mò tới cùng một quán vì ngại hẹn nhau.
+dare|2|{B} đóng vị khách đi xem triển lãm, {A} thuyết minh tại sao một tấm vé xe cũ có thể trở thành kỷ niệm đẹp.
+dare|2|{A} và {B} nhập vai hai người cùng đặt chiếc bánh cuối cùng trong tiệm, tự tìm một kết thúc vui vẻ không tranh giành.
+dare|2|{A} đọc lời giới thiệu cho một lớp học 'Cách xin lỗi crush cho đàng hoàng', {B} đưa ra tình huống giả để thực hành.
+dare|2|{A} và {B} làm cảnh hai đứa ngồi quán bánh canh mà nhạc nền bất ngờ chuyển sang nhạc phim hành động.
+dare|2|{A} sáng tác một câu đồng dao về chuyện đi chơi vui đến mức quên luôn giờ mở cửa của quán.
+dare|2|{B} giả làm người quen bất ngờ hỏi 'hai đứa là gì của nhau?', {A} đưa một lời đáp khéo mà không gán ghép ai thật.
+dare|2|{A} với {B} mô phỏng một chuyến đi vừa bắt đầu đã gặp ba sự cố vô hại, cả hai phải giữ được mood vui.
+dare|2|{A} giới thiệu một chiếc máy ảnh tưởng tượng chỉ ghi lại khoảnh khắc người ta cười tự nhiên nhất, {B} làm khách thử máy.
+dare|2|{B} đóng vai người hay nói 'sao cũng được', {A} đặt ba lựa chọn cụ thể để hai đứa chốt được lịch hẹn giả.
+dare|2|{A} biến một cuộc hẹn bị hủy do quán đóng cửa thành bản tin giành giải thưởng sáng tạo trong ngày.
+dare|2|{A} và {B} đóng hai nhân vật ở hai đầu dây trò chơi đoán chữ, gợi ý món quà hư cấu mà không nhắc tên món đồ.
+dare|2|{B} bảo không biết kể chuyện gì, {A} đưa ba câu hỏi khiến hai người có thể nói tiếp trong buổi hẹn tưởng tượng.
+dare|2|{A} với {B} lập nhóm nhạc hai người, tên nhóm nghe giống trạng thái khi gặp crush mà bị mất wifi.
+dare|2|{A} biểu diễn một cảnh chỉ có tiếng thở dài và tiếng huýt sáo để cả hội đoán là nhân vật crush vừa nhận tin gì.
+dare|2|{A} và {B} đóng cảnh cùng làm món tráng miệng mà công thức thiếu hết số đo, hai đứa thống nhất đo bằng 'một chút' ra sao.
+dare|2|{A} bịa một câu chào thật duyên trong hội diễn văn nghệ, {B} cố tình hiểu nhầm thành lời mời lên sân khấu.
+dare|2|{A} và {B} mỗi người làm một đoạn quảng cáo 8 giây cho một buổi hẹn không có điện thoại.
+dare|2|{B} nhận vai người chờ chuyến xe cuối, {A} thử kể một mẩu chuyện có cái kết dễ thương để giết thời gian.
+dare|3|{A} và {B} thử diễn cảnh cả hai đi một vòng siêu thị chỉ để kiếm cớ ở cạnh nhau lâu hơn.
+dare|3|{A} thả một câu hint cực rõ; {B} đáp lại như thể vẫn chưa hiểu. Hai đứa diễn tới khi một bên chịu thua.
+dare|3|{A} và {B} đóng cảnh chia tay ở trạm xe buýt sau một buổi hẹn vui, mỗi đứa chỉ được nói đúng một câu.
+dare|3|{A} thử giải thích với {B} vì sao nhân vật mình lại thuộc lòng món người ta hay gọi.
+dare|3|{B} giả làm đứa bạn đã nhận ra chuyện mập mờ từ lâu, {A} tìm cách chối bằng lý lẽ nghe thật ngớ ngẩn.
+dare|3|{A} tả một lần nhận được lời khen bất ngờ bằng ba biểu cảm liên tiếp, không nói một chữ.
+dare|3|{A} và {B} cùng chế lời giới thiệu hai nhân vật chính cho phim tình cảm lấy bối cảnh sân trường.
+dare|3|{A} nói câu chia tay buổi hẹn sao cho nghe như đang xin thêm năm phút mà không dùng chữ ở lại.
+dare|3|{A} cùng {B} diễn cảnh đứng chờ mưa tạnh mà cả hai đều muốn mưa lâu thêm chút.
+dare|3|{A} đọc lời nhắn chúc thi tưởng tượng với ba giọng: bạn bình thường, người đang thích và người đang cố tỏ vẻ lạnh lùng.
+dare|3|{A} và {B} đóng vai hai người giành nhau quyền chọn nhạc trên chuyến xe cuối năm.
+dare|3|{A} chọn một câu bình thường nhất để mở đầu cuộc hẹn; {B} biến nó thành một tình huống khiến cả hai bật cười.
+dare|3|{A} làm mặt tỉnh bơ khi {B} khen nhân vật của mình ba lần bằng ba kiểu khác nhau.
+dare|3|{A} và {B} ứng biến một cuộc tranh luận xem ai có quyền đặt tên cho cặp nhân vật chính.
+dare|3|{A} đọc một lời thoại tình cảm như đang đọc bản tin dự báo thời tiết.
+dare|3|{A} và {B} đóng cảnh gặp lại ở hội trường sau mấy năm, một đứa nhận ra ngay còn đứa kia nhớ nhầm biệt danh.
+dare|3|{A} bịa một câu chuyện tình bắt đầu từ cái áo khoác bị bỏ quên, kể sao cho cả hội muốn nghe tiếp.
+dare|3|{A} giả làm người đang cố hoàn thành bài tập trong khi {B} cứ hỏi mấy câu khiến nhân vật đỏ mặt.
+dare|3|{A} và {B} thử kể lại cùng một buổi hẹn nhưng một đứa kể như phim hài, một đứa kể như phim buồn.
+dare|3|{A} với {B} cùng đặt ra ba nguyên tắc cho hội những người không biết mở lời trước.
+dare|3|{A} phải nói một lời động viên người đang buồn mà không được dùng từ cố lên.
+dare|3|{A} diễn cảnh đứa bạn lỡ hỏi trúng chuyện tình cảm ngay lúc cả nhà đang ăn cơm.
+dare|3|{A} và {B} đóng cảnh hai nhân vật cùng tới một quán quen rồi nhận ra cả hai chọn đúng bàn cũ.
+dare|3|{A} thử tóm tắt một bộ phim thanh xuân tự chế bằng ba câu nghe như lời review của bạn thân.
+dare|3|{B} đóng vai người không hiểu hint; {A} diễn bằng cách chỉ dùng các tên món ăn để giải thích.
+dare|3|{A} làm vẻ mặt khi tưởng người ta rủ đi riêng mà hóa ra rủ cả nhóm.
+dare|3|{A} và {B} thử diễn cảnh mỗi đứa tìm một cái cớ khác nhau để cùng ra về.
+dare|3|{A} sáng tác ba câu từ chối lịch sự nhưng vẫn khiến một nhân vật tưởng tượng cảm thấy được trân trọng.
+dare|3|{A} và {B} làm phóng viên phỏng vấn nhau về một cuộc hẹn hư cấu có nước mía và mất điện.
+dare|3|{A} tuyên bố một tiêu chuẩn chọn người yêu nghe rất ngầu, rồi tự diễn cảnh mình phá luôn tiêu chuẩn đó.
+dare|3|{A} và {B} tạo hai cái kết khác nhau cho câu chuyện hai người cùng thích một bài hát.
+dare|3|{A} thử đóng vai người nhận ra mình đã hiểu sai một lời thả hint; diễn từ tự tin đến đứng hình.
+dare|3|{A} làm một đoạn độc thoại ngắn về nhân vật cứ tưởng đã hết thích mà vẫn vô thức tìm bóng dáng quen.
+dare|3|{A} và {B} dựng cảnh hai nhân vật đã lên lịch đi ăn mà quán đóng cửa; cứu buổi hẹn trong ba câu thoại.
+dare|3|{A} diễn cảnh nhờ bạn thân tập dượt lời tỏ tình nhưng tập lâu quá quên sạch lời.
+dare|3|{A} chọn một đồ vật trước mặt và bịa lý do nhân vật sẽ giữ nó làm kỷ niệm.
+dare|3|{A} với {B} đóng vai hai người làm chung bài thuyết trình, cố giữ bình tĩnh dù slide cuối là lời khen nhau.
+dare|3|{A} giả làm người phê bình phim chấm điểm một chuyện mập mờ tưởng tượng mà không tiết lộ cái kết.
+dare|3|{A} và {B} dựng đoạn đối thoại chỉ được dùng câu hỏi, chủ đề là ai chọn quán lần sau.
+dare|3|{A} diễn cảnh vừa định bỏ cuộc thì nghe tên mình được gọi từ phía sau.
+dare|3|{A} và {B} làm hai nhân vật đang cãi nhau xem ai đã tự suy diễn từ một cái icon.
+dare|3|{A} bịa tên ba tập cuối của series kể về một nhân vật không dám khai mình thích ai.
+dare|3|{A} đọc một câu thả thính kiểu thông báo nhà trường, càng nghiêm túc càng mắc cười.
+dare|3|{A} và {B} đóng tình huống đi dạo ở Đà Lạt mà cả hai lỡ quên mang áo ấm, tự nghĩ cách cứu kèo.
+dare|3|{A} diễn ba pha của nhân vật khi thấy một lời chúc sinh nhật: đọc lướt, đọc kỹ, rồi cười một mình.
+dare|3|{A} cùng {B} bịa cuộc hội thoại giữa hai người đi hẹn lần đầu nhưng chỉ có một thực đơn bị in ngược.
+dare|3|{A} thử nghĩ một câu chúc ngủ ngon nghe bình thường nhưng làm bạn thân nghe xong phải hú.
+dare|3|{A} và {B} đóng vai hai người đang đợi ảnh chụp chung rửa xong, mỗi người đoán một kiểu ảnh.
+dare|3|{A} thử làm người dẫn chương trình trao giải cho nhân vật gan nhất vì đã chủ động bắt chuyện.
+dare|3|{A} và {B} diễn cảnh cả hai cùng lỡ nói một câu rất sến rồi ngay lập tức đổi chủ đề.
+dare|3|{A} kể một chuyện tình cảm hư cấu bắt đầu từ một cuốn vở mượn, kết thúc bằng một món ăn.
+dare|3|{A} làm giọng nhân vật tự nhắc bản thân đừng suy diễn mà cuối cùng tự suy diễn thêm ba chuyện.
+dare|3|{A} và {B} diễn một buổi hẹn bị bạn thân tưởng tượng bình luận như trận chung kết.
+dare|3|{A} bịa ra một câu trả lời thật duyên khi nhân vật bị hỏi có đang thích ai không, không được nói có hoặc không.
+dare|3|{A} và {B} cùng nghĩ một tên playlist cho quãng thời gian hai nhân vật cứ gặp nhau tình cờ.
+dare|3|{A} đọc câu cuối của phim tưởng tượng về mối tình học trò, sao cho cả hội vừa muốn cười vừa hơi tiếc.

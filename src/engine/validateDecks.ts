@@ -44,6 +44,14 @@ export const EXPECTED_DECK_QUOTAS: Record<
 
 export const EXPECTED_TOTAL_CARDS = 5000;
 
+export const V5_TOPIC_QUOTAS: Record<string, { truth: number; dare: number }> = {
+  nyc_vn: { truth: 500, dare: 400 },
+  crush_vn: { truth: 650, dare: 550 },
+  pair_party_vn: { truth: 400, dare: 650 },
+  friends_vn: { truth: 600, dare: 550 },
+  chaos_party_vn: { truth: 350, dare: 350 },
+};
+
 const CardSchema = z.object({
   id: z.string().min(3).max(40).regex(/^[a-z0-9_]+$/),
   deckId: z.string().min(3),
@@ -52,6 +60,7 @@ const CardSchema = z.object({
   text: z.string().min(10).max(240),
   subtext: z.string().min(2).max(160).optional(),
   requiresPlayers: z.union([z.literal(0), z.literal(1), z.literal(2)]),
+  romanticPair: z.boolean().optional(),
   timerSec: z.number().int().positive().optional(),
   hideUntilStart: z.boolean().optional(),
   durationTurns: z.number().int().min(1).max(12).optional(),
@@ -186,6 +195,7 @@ export function validateDecksCorpus(
   const typeCounts: Record<string, number> = {};
   const globalCardIds = new Set<string>();
   const allCards: Card[] = [];
+  const isV5 = decks.some(deck => deck.id === 'nyc_vn');
 
   for (const deck of decks) {
     const parsedDeck = DeckSchema.safeParse(deck);
@@ -199,7 +209,7 @@ export function validateDecksCorpus(
     }
 
     const levelCounts: Record<HeatLevel, number> = { 1: 0, 2: 0, 3: 0 };
-    const quota = EXPECTED_DECK_QUOTAS[deck.id];
+    const quota = isV5 ? undefined : EXPECTED_DECK_QUOTAS[deck.id];
 
     for (const card of deck.cards) {
       allCards.push(card);
@@ -231,6 +241,8 @@ export function validateDecksCorpus(
           `Card ${card.id} uses disallowed type "${card.type}" for deck "${deck.id}"`,
         );
       }
+      if (isV5 && (card.type !== 'truth' && card.type !== 'dare')) errors.push(`V5 non-Truth/Dare card ${card.id}`);
+      if (isV5 && (card.timerSec !== undefined || card.hideUntilStart !== undefined || card.durationTurns !== undefined || card.actionEffect !== undefined)) errors.push(`V5 event metadata on ${card.id}`);
 
       // Placeholder & requiresPlayers consistency
       const ph = analyzePlaceholders(card.text);
@@ -313,10 +325,16 @@ export function validateDecksCorpus(
         }
       }
     }
+    if (enforceQuotas && isV5) {
+      const target = V5_TOPIC_QUOTAS[deck.id];
+      if (!target || deck.cards.length !== target.truth + target.dare || deck.cards.filter(c=>c.type==='truth').length !== target.truth || deck.cards.filter(c=>c.type==='dare').length !== target.dare) {
+        errors.push(`V5 topic/type quota mismatch: ${deck.id}`);
+      }
+    }
   }
 
   if (enforceQuotas) {
-    for (const expectedDeckId of Object.keys(EXPECTED_DECK_QUOTAS)) {
+    for (const expectedDeckId of Object.keys(isV5 ? V5_TOPIC_QUOTAS : EXPECTED_DECK_QUOTAS)) {
       if (!deckCounts[expectedDeckId]) {
         errors.push(`Missing required deck "${expectedDeckId}"`);
       }

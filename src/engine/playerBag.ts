@@ -56,7 +56,7 @@ export interface PlayerAssignmentResult {
 
 /** Only explicitly romantic packs require romantic-pair consent. */
 export function isRomanticPairCard(card: Card): boolean {
-  return card.requiresPlayers === 2 && ['pair_party_vn', 'couple_vn'].includes(card.deckId);
+  return card.requiresPlayers === 2 && (card.romanticPair === true || ['pair_party_vn', 'couple_vn', 'crush_vn', 'nyc_vn'].includes(card.deckId));
 }
 
 export function getCompatiblePartners(

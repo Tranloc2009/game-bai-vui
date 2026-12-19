@@ -210,14 +210,14 @@ export function buildDeck(
   const thematicCards: Card[] = [];
   for (const id of selectedIds) {
     const deck = deckMap.get(id)!;
-    const filtered = deck.cards.filter((c) => heatSet.has(c.level));
+    const filtered = deck.cards.filter((c) => heatSet.has(c.level) && (config.catalogVersion !== 5 || c.type === 'truth' || c.type === 'dare'));
     thematicCards.push(...filtered);
   }
 
   // Include custom cards (level 2) ONLY when level 2 is selected
   const level2Selected = heatSet.has(2);
   const includedCustom = level2Selected
-    ? customCards.filter((c) => heatSet.has(c.level))
+    ? customCards.filter((c) => heatSet.has(c.level) && (config.catalogVersion !== 5 || c.type === 'truth' || c.type === 'dare'))
     : [];
   const excludedCustom = customCards.length - includedCustom.length;
 
@@ -245,7 +245,7 @@ export function buildDeck(
   // Wildcards
   const wildcardDeck = deckMap.get(WILDCARD_DECK_ID);
   const eligibleWildcards =
-    config.includeWildcards && wildcardDeck
+    config.catalogVersion !== 5 && config.includeWildcards && wildcardDeck
       ? wildcardDeck.cards.filter((c) => heatSet.has(c.level))
       : [];
 

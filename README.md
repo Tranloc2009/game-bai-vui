@@ -1,5 +1,9 @@
 # Bốc Bài — Party Card Table Mode (Offline-First PWA)
 
+## V5 — Truth or Dare only
+
+All new rounds now contain exactly two playable card types: Truth and Dare. The 5,000-card catalog includes 900 ex-relationship prompts, with no vote, speed, wildcard or temporary rule events. Five thematic pools are mixed automatically. The player can opt into compatible romantic pairing or play without it. See `docs/dataset-v5-audit.md` for exact quotas and limitations. Older rounds need to be replaced by a new V5 round (after confirmation).
+
 ## V4 - Gen Z Party
 
 V4 refreshes the Vietnamese voice across the same 5,000-card catalog: school life, group chats, crushes, friend-group plans, relatable awkward moments, fast comedy and more intimate but respectful conversation. The core Truth or Dare, opt-in pairing, offline play and free-skip mechanics remain unchanged. Existing saved rounds retain the card text from when they were created; start a new round to draw from the updated catalog.

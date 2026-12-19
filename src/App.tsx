@@ -1,7 +1,7 @@
 import { useCallback, useEffect, useMemo, useState } from 'react';
 import { MotionConfig } from 'framer-motion';
 import type { Card, GameConfig, GameSession } from './types/game';
-import { ALL_DECKS, THEMATIC_DECKS, WILDCARD_DECK } from './data/decks';
+import { ALL_DECKS, THEMATIC_DECKS } from './data/decks';
 import { useGameSession } from './hooks/useGameSession';
 import { useSoundEffects } from './hooks/useSoundEffects';
 import { useWakeLock } from './hooks/useWakeLock';
@@ -14,7 +14,6 @@ import {
 import { ConfirmDialog } from './components/ConfirmDialog';
 import { PwaUpdateBanner } from './components/PwaUpdateBanner';
 import { LobbyScreen } from './screens/LobbyScreen';
-import { EVENT_DECK_IDS } from './components/deckMeta';
 import { SetupScreen, type PlayerDraftProfile } from './screens/SetupScreen';
 import { TableScreen } from './screens/TableScreen';
 import { RecapScreen } from './screens/RecapScreen';
@@ -22,11 +21,12 @@ import { RecapScreen } from './screens/RecapScreen';
 type AppScreen = 'lobby' | 'setup' | 'playing' | 'recap';
 
 const DEFAULT_CONFIG: GameConfig = {
+  catalogVersion: 5,
   selectedDeckIds: THEMATIC_DECKS.map((deck) => deck.id),
   truthOrDareMode: true,
   pairingMode: 'off',
   heatLevels: [1, 2],
-  includeWildcards: true,
+  includeWildcards: false,
   progressiveDeepTalk: false,
   soundEnabled: true,
   vibrationEnabled: true,
@@ -38,8 +38,7 @@ function loadInitialConfig(): { config: GameConfig; wakeLockPref: boolean } {
   if (!prefs) {
     return { config: DEFAULT_CONFIG, wakeLockPref: true };
   }
-  const surprises = prefs.lastConfig?.truthOrDareMode ? prefs.lastConfig.includeWildcards : true;
-  const validDeckIds = THEMATIC_DECKS.map((deck) => deck.id).filter((id) => surprises || !EVENT_DECK_IDS.includes(id));
+  const validDeckIds = THEMATIC_DECKS.map((deck) => deck.id);
   const validHeats =
     prefs.lastConfig?.heatLevels && prefs.lastConfig.heatLevels.length > 0
       ? prefs.lastConfig.heatLevels
@@ -47,11 +46,12 @@ function loadInitialConfig(): { config: GameConfig; wakeLockPref: boolean } {
 
   return {
     config: {
+      catalogVersion: 5,
       selectedDeckIds: validDeckIds,
       truthOrDareMode: true,
       pairingMode: 'off',
       heatLevels: validHeats,
-      includeWildcards: surprises,
+      includeWildcards: false,
       progressiveDeepTalk: false,
       soundEnabled: prefs.soundEnabled,
       vibrationEnabled: prefs.vibrationEnabled,
@@ -72,6 +72,7 @@ export function App() {
   const [recapTarget, setRecapTarget] = useState<GameSession | null>(null);
 
   const game = useGameSession();
+  const resumableV5 = game.hasResumableSession && game.session?.config.catalogVersion === 5 && game.session.deckQueue.every(card => card.type === 'truth' || card.type === 'dare');
 
   // Derive active audio/vibration prefs from active session while playing, else lobby config
   const effectiveSoundEnabled =
@@ -92,6 +93,7 @@ export function App() {
         vibrationEnabled: nextCfg.vibrationEnabled,
         wakeLockPreferred,
         lastConfig: {
+          catalogVersion: 5,
           selectedDeckIds: nextCfg.selectedDeckIds,
           heatLevels: nextCfg.heatLevels,
           includeWildcards: nextCfg.includeWildcards,
@@ -155,14 +157,14 @@ export function App() {
   }, [config, customCardsDraft, game, playerNamesDraft, playerProfiles, sound]);
 
   const handleResumeSession = useCallback(() => {
-    if (!game.hasResumableSession) return;
+    if (!resumableV5) return;
     sound.unlockAudio();
     setScreen('playing');
-  }, [game.hasResumableSession, sound]);
+  }, [resumableV5, sound]);
 
   const handlePlayAgainFromRecap = useCallback(() => {
     const source = recapTarget ?? game.session ?? game.lastRecapSession;
-    const reuseConfig = source ? source.config : config;
+    const reuseConfig: GameConfig = { ...(source?.config ?? config), catalogVersion: 5, truthOrDareMode: true, includeWildcards: false, progressiveDeepTalk: false, selectedDeckIds: THEMATIC_DECKS.map(d => d.id) };
     const reusePlayers = source ? source.players.map((p) => p.name) : [];
     const reuseCustom = source ? source.customCards : [];
 
@@ -202,12 +204,11 @@ export function App() {
       <div className="tabletop-bg app-shell-height text-slate-50">
         {screen === 'lobby' && (
           <LobbyScreen
-            thematicDecks={THEMATIC_DECKS}
-            wildcardDeck={WILDCARD_DECK}
             allDecks={ALL_DECKS}
             config={config}
             customCardsDraft={customCardsDraft}
-            resumableSession={game.hasResumableSession ? game.session : null}
+            resumableSession={resumableV5 ? game.session : null}
+            legacySessionPending={game.hasResumableSession && !resumableV5}
             onChangeConfig={handleChangeConfig}
             onProceedToSetup={() => setScreen('setup')}
             onResumeSession={handleResumeSession}

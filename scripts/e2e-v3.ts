@@ -22,8 +22,7 @@ async function main() {
     await page.goto(base, { waitUntil: 'networkidle' });
     await page.getByTestId('lobby-continue-btn').waitFor();
     await snap(page, '01-lobby-mobile.png');
-    const surprise = page.getByTestId('surprise-toggle');
-    if (await surprise.getAttribute('aria-checked') === 'true') await surprise.click();
+    assert(await page.getByTestId('surprise-toggle').count() === 0, 'V5 must not expose surprise events');
     await page.getByTestId('game-length-30').click();
     await page.getByTestId('lobby-continue-btn').click();
     for (const name of ['Loc', 'An', 'Minh', 'Mai']) {
@@ -41,6 +40,7 @@ async function main() {
     await snap(page, '03-truth-dare-choice-mobile.png');
     const start = await session(page);
     assert(start, 'Missing active session');
+    assert(start.config.catalogVersion === 5 && !start.config.includeWildcards && start.deckQueue.every((c:{type:string}) => c.type === 'truth' || c.type === 'dare'), 'V5 queue contains events');
     assert(start.choicePending === true, 'Expected concealed choice phase');
     assert(start.config.pairingMode === 'opposite' && start.players[0].pairingConsent && start.players[1].pairingConsent && !start.players[2].pairingConsent, 'Pairing preferences not persisted');
     assert(await page.getByTestId('card-prompt-text').count() === 0, 'Prompt leaked before choosing');

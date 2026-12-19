@@ -1,6 +1,6 @@
 import fs from 'node:fs';
 import path from 'node:path';
-import { ALL_DECKS } from '../src/data/decks';
+import { LEGACY_ALL_DECKS as ALL_DECKS } from '../src/data/decks';
 import { validateDecksCorpus } from '../src/engine/validateDecks';
 
 const report = validateDecksCorpus(ALL_DECKS, {
